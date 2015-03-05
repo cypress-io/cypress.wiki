@@ -2,7 +2,7 @@
 
 ***
 
-#### [cy.get( *selector*, *text* )](#selector-and-text-usage)
+#### [cy.contains( *selector*, *text* )](#selector-and-text-usage)
 
 ***
 
