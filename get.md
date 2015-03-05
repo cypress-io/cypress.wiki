@@ -1,45 +1,93 @@
-### Get
+## cy.get(...)
 
-###### cy.get( *selector* )
-##### Description
-Matches one or more DOM elements based on the CSS-based selector.  Uses the same selector engine as jQuery.  This will **always** query from the root element, and ignore previous commands.
+#### [cy.get( *selector* )](#selector-usage)
 
-###### cy.get( *alias* )
-##### Description
-Alternatively, pass in a '@' character to return an aliased element.
+Matches one or more DOM elements based on the CSS-based selector.  The selector can be any valid jQuery selector.  `cy.get(...)` will **always** query from the root element, and ignore previous commands.
+
+If Cypress does not find any matching element(s), it will continue to retry until the [`commandTimeout`](options) has been reached.
+
+***
+
+#### [cy.get( *alias* )](#alias-usage)
+
+Alternatively, pass in a '@' character to find an aliased element.
 
 Internally Cypress keeps a cache of all aliased elements.  If the element currently exists in the DOM, it is immediately returned.  If the element no longer exists, Cypress will re-query the element based on the previous selector path to find it again.
 
-<br>
-##### Selector Usage
+***
 
-Find the element with an id of `main`
+### Selector Usage
+
+> Find the element with an id of `main`
 
 ```js
 cy.get("#main")
 ```
 
-Find the first `li` descendent within `ul`
+> Find the first `li` descendent within `ul`
 
 ```js
 cy.get("ul li:first")
 ```
 
+> 1. Find the element with class `dropdown menu`, and click it. <br>
+> 2. Break out of previous command chain and query for `#search` from the root document.
+
 ```js
 cy
   .get(".dropdown-menu").click()
-  .get("#search").type("mogwai") //the previous command chain is ignored and we query for "#search" from the root document
+  .get("#search").type("mogwai")
 ```
 
-##### Alias Usage
+> 1. Find the element `form`.
+> 2. Scope all new queries to within `form`.
+> 3. Find the element `input` within `form`.
+> 4. Type `brian` into the `input`.
+> 5. Find the element `textarea` within `form`.
+> 6. Type `is so cool` into the `textarea`.
 
 ```js
-cy.get("#container > ul").as("unorderedList")
-
-cy.get("@unorderedList") //returns the cached element: #container > ul
+cy.get("form").within(function(){
+  cy
+    .get("input").type("brian")
+    .get("textarea").type("is so cool")
+})
 ```
 
-##### Aliasing Explanation
+***
+
+### Alias Usage
+
+> Retreive existing `todos` elements
+
+```js
+cy.get("ul#todos li").as("todos")
+
+cy.get("@todos")
+```
+
+> Alias the `submitBtn` in a beforeEach
+
+```js
+beforeEach(function(){
+  cy.get("button[type=submit]").as("submitBtn").click()
+})
+
+it("disables on click", function(){
+  cy.get("@submitBtn").should("be.disabled")
+})
+```
+
+***
+
+### More about Aliasing
 For a detailed explanation of aliasing, [read more about aliasing here](aliasing).
 
-##### Errors
+***
+
+### Errors
+
+### Related
+1. [contains]()
+2. [within]()
+3. [root]()
