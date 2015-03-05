@@ -1,4 +1,4 @@
-[Home](https://github.com/cypress-io/cypress) <br> <br>
+[Home](home) <br> <br>
 **Commands API** <br>
 [- alert](alert) <br>
 [- and](and) <br>
