@@ -1,6 +1,5 @@
 [Home](https://github.com/cypress-io/cypress/blob/master/README.md) <br> <br>
-
-**API** <br>
+**Commands API** <br>
 [- alert](alert) <br>
 [- and](and) <br>
 [- as](as) <br>
