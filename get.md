@@ -23,28 +23,31 @@ Internally Cypress keeps a cache of all aliased elements.  If the element curren
 ```js
 cy.get("#main")
 ```
+<br>
 
 > Find the first `li` descendent within `ul`
 
 ```js
 cy.get("ul li:first")
 ```
+<br>
 
-> 1. Find the element with class `dropdown menu`, and click it. <br>
-> 2. Break out of previous command chain and query for `#search` from the root document.
+> Find the element with class `dropdown menu`, and click it. <br>
+> Break out of previous command chain and query for `#search` from the root document.
 
 ```js
 cy
   .get(".dropdown-menu").click()
   .get("#search").type("mogwai")
 ```
+<br>
 
-> 1. Find the element `form`.
-> 2. Scope all new queries to within `form`.
-> 3. Find the element `input` within `form`.
-> 4. Type `brian` into the `input`.
-> 5. Find the element `textarea` within `form`.
-> 6. Type `is so cool` into the `textarea`.
+> Find the element `form`. <br>
+> Scope all new queries to within `form`. <br>
+> Find the element `input` within `form`. <br>
+> Type `brian` into the `input`. <br>
+> Find the element `textarea` within `form`. <br>
+> Type `is so cool` into the `textarea`.
 
 ```js
 cy.get("form").within(function(){
@@ -65,6 +68,7 @@ cy.get("ul#todos li").as("todos")
 
 cy.get("@todos")
 ```
+<br>
 
 > Alias the `submitBtn` in a beforeEach
 
@@ -86,6 +90,8 @@ For a detailed explanation of aliasing, [read more about aliasing here](aliasing
 ***
 
 ### Errors
+
+***
 
 ### Related
 1. [contains]()
