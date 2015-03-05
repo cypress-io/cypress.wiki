@@ -1,3 +1,63 @@
-[Home](https://github.com/cypress-io/cypress/blob/master/README.md) <br>
+[Home](https://github.com/cypress-io/cypress/blob/master/README.md) <br> <br>
 
-**API** <br>
+*API** <br>
+[- alert](alert) <br>
+[- and](and) <br>
+[- as](as) <br>
+[- assign](assign) <br>
+[- check](check) <br>
+[- children](children) <br>
+[- clear](clear) <br>
+[- clearCookies](clearCookies) <br>
+[- clearLocalStorage](clearLocalStorage) <br>
+[- click](click) <br>
+[- closest](closest) <br>
+[- confirm](confirm) <br>
+[- contains](contains) <br>
+[- dblclick](dblclick) <br>
+[- document](document) <br>
+[- drag](drag) <br>
+[- each](each) <br>
+[- eq](eq) <br>
+[- eval](eval) <br>
+[- fill](fill) <br>
+[- filter](filter) <br>
+[- find](find) <br>
+[- first](first) <br>
+[- get](get) <br>
+[- hash](hash) <br>
+[- hover](hover) <br>
+[- invoke](invoke) <br>
+[- its](its) <br>
+[- last](last) <br>
+[- location](location) <br>
+[- map](map) <br>
+[- mock](mock) <br>
+[- navigate](navigate) <br>
+[- next](next) <br>
+[- ng (binding)](ng_binding) <br>
+[- ng (model)](ng_model) <br>
+[- ng (repeater)](ng_repeater) <br>
+[- options](options) <br>
+[- parent](parent) <br>
+[- parents](parents) <br>
+[- prev](prev) <br>
+[- root](root) <br>
+[- route](route) <br>
+[- server](server) <br>
+[- should](should) <br>
+[- siblings](siblings) <br>
+[- spy](spy) <br>
+[- stub](stub) <br>
+[- submit](submit) <br>
+[- then](then) <br>
+[- title](title) <br>
+[- to](to) <br>
+[- type](type) <br>
+[- uncheck](uncheck) <br>
+[- until](until) <br>
+[- url](url) <br>
+[- visit](visit) <br>
+[- wait](wait) <br>
+[- window](window) <br>
+[- within](within) <br>
