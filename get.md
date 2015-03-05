@@ -94,6 +94,6 @@ For a detailed explanation of aliasing, [read more about aliasing here](aliasing
 ***
 
 ### Related
-1. [contains]()
-2. [within]()
-3. [root]()
+1. [contains](contains)
+2. [within](within)
+3. [root](root)

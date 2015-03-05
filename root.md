@@ -11,6 +11,6 @@
 ***
 
 ### Related
-1. [get]()
-2. [contains]()
-3. [within]()
+1. [get](get)
+2. [contains](contains)
+3. [within](within)

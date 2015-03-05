@@ -19,6 +19,6 @@
 ***
 
 ### Related
-1. [get]()
-2. [within]()
-3. [root]()
+1. [get](get)
+2. [within](within)
+3. [root](root)
