@@ -1,5 +1,3 @@
-## cy.get(...)
-
 #### [cy.get( *selector* )](#selector-usage)
 
 Matches one or more DOM elements based on the CSS-based selector.  The selector can be any valid jQuery selector.  `cy.get(...)` will **always** query from the root element, and ignore previous commands.
