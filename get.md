@@ -21,14 +21,16 @@ Internally Cypress keeps a cache of all aliased elements.  If the element curren
 ```js
 cy.get("#main")
 ```
-<br>
+
+***
 
 > Find the first `li` descendent within `ul`
 
 ```js
 cy.get("ul li:first")
 ```
-<br>
+
+***
 
 > Find the element with class `dropdown menu`, and click it. <br>
 > Break out of previous command chain and query for `#search` from the root document.
@@ -38,7 +40,8 @@ cy
   .get(".dropdown-menu").click()
   .get("#search").type("mogwai")
 ```
-<br>
+
+***
 
 > Find the element `form`. <br>
 > Scope all new queries to within `form`. <br>
@@ -63,10 +66,10 @@ cy.get("form").within(function(){
 
 ```js
 cy.get("ul#todos li").as("todos")
-
 cy.get("@todos")
 ```
-<br>
+
+***
 
 > Alias the `submitBtn` in a beforeEach
 
@@ -74,7 +77,6 @@ cy.get("@todos")
 beforeEach(function(){
   cy.get("button[type=submit]").as("submitBtn").click()
 })
-
 it("disables on click", function(){
   cy.get("@submitBtn").should("be.disabled")
 })
