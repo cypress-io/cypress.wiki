@@ -23,99 +23,99 @@ Cypress is a test engine that runs unit and integration tests in your browser.
 
 ## API
 ##### Querying
-* [get](../../wiki/get)
-* [contains](../../wiki/contains)
-* [within](../../wiki/within)
-* [root](../../wiki/root)
+* [get](get)
+* [contains](contains)
+* [within](within)
+* [root](root)
 
 ##### Connectors
-* [then](../../wiki/then)
-* [and](../../wiki/and)
-* [its](../../wiki/its)
-* [invoke](../../wiki/invoke)
+* [then](then)
+* [and](and)
+* [its](its)
+* [invoke](invoke)
 
 ##### Assertions
-* [should](../../wiki/should)
-* [to](../../wiki/to)
+* [should](should)
+* [to](to)
 
 #### Navigation
-* [visit](../../wiki/visit)
-* [navigate](../../wiki/navigate)
+* [visit](visit)
+* [navigate](navigate)
 
 ##### AJAX / XHR
-* [server](../../wiki/server)
-* [route](../../wiki/route)
+* [server](server)
+* [route](route)
 
 ##### Spies / Stubs / Mocks
-* [spy](../../wiki/spy)
-* [stub](../../wiki/stub)
-* [mock](../../wiki/mock)
+* [spy](spy)
+* [stub](stub)
+* [mock](mock)
 
 ##### Alerts / Confirms
-* [alert](../../wiki/alert)
-* [confirm](../../wiki/confirm)
+* [alert](alert)
+* [confirm](confirm)
 
 ##### Location (URL)
-* [location](../../wiki/location)
-* [url](../../wiki/url)
-* [hash](../../wiki/hash)
+* [location](location)
+* [url](url)
+* [hash](hash)
 
 ##### Window
-* [window](../../wiki/window)
-* [title](../../wiki/title)
-* [document](../../wiki/document)
+* [window](window)
+* [title](title)
+* [document](document)
 
 ##### Actions
-* [type](../../wiki/type)
-* [click](../../wiki/click)
-* [dblclick](../../wiki/dblclick)
-* [submit](../../wiki/submit)
-* [hover](../../wiki/hover)
-* [drag](../../wiki/drag)
-* [check](../../wiki/check)
-* [uncheck](../../wiki/uncheck)
-* [fill](../../wiki/fill)
-* [clear](../../wiki/clear)
+* [type](type)
+* [click](click)
+* [dblclick](dblclick)
+* [submit](submit)
+* [hover](hover)
+* [drag](drag)
+* [check](check)
+* [uncheck](uncheck)
+* [fill](fill)
+* [clear](clear)
 
 ##### Aliasing
-* [as](../../wiki/as)
-* [assign](../../wiki/assign)
+* [as](as)
+* [assign](assign)
 
 ##### Waiting
-* [wait](../../wiki/wait)
-* [until](../../wiki/until)
+* [wait](wait)
+* [until](until)
 
 ##### Angular
-* [ng (model)](../../wiki/ng_model)
-* [ng (repeater)](../../wiki/ng_repeater)
-* [ng (binding)](../../wiki/ng_binding)
+* [ng (model)](ng_model)
+* [ng (repeater)](ng_repeater)
+* [ng (binding)](ng_binding)
 
 ##### DOM Traversal
-* [find](../../wiki/find)
-* [each](../../wiki/each)
-* [map](../../wiki/map)
-* [filter](../../wiki/filter)
-* [children](../../wiki/children)
-* [eq](../../wiki/eq)
-* [closest](../../wiki/closest)
-* [first](../../wiki/first)
-* [last](../../wiki/last)
-* [next](../../wiki/next)
-* [parent](../../wiki/parent)
-* [parents](../../wiki/parents)
-* [prev](../../wiki/prev)
-* [siblings](../../wiki/siblings)
+* [find](find)
+* [each](each)
+* [map](map)
+* [filter](filter)
+* [children](children)
+* [eq](eq)
+* [closest](closest)
+* [first](first)
+* [last](last)
+* [next](next)
+* [parent](parent)
+* [parents](parents)
+* [prev](prev)
+* [siblings](siblings)
 
 ##### Local Storage
-* [clearLocalStorage](../../wiki/clearLocalStorage)
+* [clearLocalStorage](clearLocalStorage)
 
 ##### Cookies
-* [clearCookies](../../wiki/clearCookies)
+* [clearCookies](clearCookies)
 
 ##### Debugging
-* [debug](../../wiki/debug)
-* [inspect](../../wiki/inspect)
+* [debug](debug)
+* [inspect](inspect)
 
 ##### Misc
-* [eval](../../wiki/eval)
-* [options](../../wiki/options)
+* [eval](eval)
+* [options](options)
