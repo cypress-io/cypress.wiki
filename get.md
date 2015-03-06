@@ -77,6 +77,7 @@ cy.get("@todos")
 beforeEach(function(){
   cy.get("button[type=submit]").as("submitBtn").click()
 })
+
 it("disables on click", function(){
   cy.get("@submitBtn").should("be.disabled")
 })
