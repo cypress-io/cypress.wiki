@@ -84,7 +84,9 @@ cy.get("button").click().its("attr", "class").should("not.eq", "enabled")
 ***
 
 ### Errors
-* undefined property or function will throw
+* can not start a sequence of commands
+* may only be called on existing subject
+* undefined properties or functions will throw
 
 ***
 
