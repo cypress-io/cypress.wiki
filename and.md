@@ -2,7 +2,7 @@
 
 `cy.and(...)` is an alias of [`cy.then(...)`](then).  It's 100% identical.
 
-`cy.and(...)` exists for vocal fluency and personal preference.  Cypress encourages english based sentences that convey your tests' intent.
+`cy.and(...)` exists for vocal fluency and personal preference.  Cypress encourages english based sentences that most clearly convey your tests' intent.
 
 ### And Usage
 
