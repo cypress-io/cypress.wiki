@@ -65,7 +65,7 @@ cy.get("input").its("getKendoDropDownList").and(function(dropDownList){
 })
 ```
 
-`cy.its(...)` compliments `cy.invoke(...)` and should be used interchangable.  We can rewrite the previous example in a more terse way and add an assertion.
+`cy.its(...)` compliments `cy.invoke(...)` and should be used interchangably.  We can rewrite the previous example in a more terse way and add an assertion.
 
 ```js
 cy.get("input").invoke("getKendoDropDownList").invoke("select", "apples").its("val").should("eq", "apples")
