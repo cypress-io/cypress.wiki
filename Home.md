@@ -3,8 +3,10 @@ Cypress is a test engine that runs unit and integration tests in your browser.
 
 ## Core Concepts
 * [commands]
-* [customizations]
-* [tools]
+* [customizing]
+* [assertions]
+* [aliasing]
+* [bundled tools]
 * [debugging]
 * [analytics]
 
