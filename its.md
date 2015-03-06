@@ -1,4 +1,4 @@
-**note:** *`cy.its(...)` is an alias of [`cy.invoke(...)`](invoke).  They're 100% identical.  `cy.its(...)` verbally flows better into an implicit assertion.*
+> **note:** *`cy.its(...)` is an alias of [`cy.invoke(...)`](invoke).  They're 100% identical.  `cy.its(...)` verbally flows better into an implicit assertion.*
 
 #### [cy.its( *propertyName* )](#property-name-usage)
 
