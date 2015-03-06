@@ -1,4 +1,4 @@
-**note:** *`cy.and(...)` is an alias of [`cy.then(...)`](then).  They're 100% identical.*
+> **note:** *`cy.and(...)` is an alias of [`cy.then(...)`](then).  They're 100% identical.*
 
 #### [cy.and( *function* )](#and-usage)
 
