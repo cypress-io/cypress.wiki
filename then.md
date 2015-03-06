@@ -1,14 +1,12 @@
 #### [cy.then( *function* )](#then-usage)
 
-`cy.then(...)` will yield you the current subject.  Be sure to read about [`commands`](commands) in detail if this sounds unfamiliar.
+`cy.then(...)` will yield you the current subject.  Be sure to read about [commands](commands) in detail if this sounds unfamiliar.
 
 `cy.then(...)` is modeled identically to the way `Promises` work in Javascript.  Whatever is returned from the callback function becomes the new subject, and will flow into the next commands, with the exception of `null` and `undefined`.
 
 When `null` or `undefined` is returned by the callback function, the subject will not be modified and will instead carry over to next command.
 
 Just like `Promises`, you can return any compatible `thenable` (anything that has a `.then()` interface) and Cypress will wait for that to resolve before continuing forward through the chain of commands.
-
-`cy.then(...)`
 
 ***
 
@@ -24,7 +22,9 @@ cy.get("form").find("input").then(function($input){
 })
 ```
 
-> Asserting explicitly about the subject `input`
+***
+
+> Asserting explicitly about the subject `li's`
 
 ```js
 cy.get("#todos li").then(function($lis){
@@ -37,7 +37,9 @@ cy.get("#todos li").then(function($lis){
 
 Normally you'd use implicit subject assertions via [should](should) or [to](to), but it's sometimes convenient to write explicit assertions about a given subject.
 
-**Note:** *any errors raised by failed assertions will immediately bubble up and cause the test to fail.  This is opposite of [`wait`](wait).
+**Note:** *any errors raised by failed assertions will immediately bubble up and cause the test to fail.  This is opposite of [`wait`](wait).*
+
+***
 
 > The subject is changed by returning `{foo: 'bar'}`
 
@@ -48,6 +50,8 @@ cy.then(function(){
   // subject is now the obj {foo: "bar"}
 })
 ```
+
+***
 
 > Cypress waits for the Promise to resolve before continuing
 
@@ -63,10 +67,12 @@ cy.get("button").click().then(function($button){
   return p.promise
 })
 
+
 // or bluebird
 cy.get("button").click().then(function($button){
   return Promise.delay(5000)
 })
+
 
 // or jquery deferred's
 cy.get("button").click().then(function($button){
@@ -80,6 +86,7 @@ cy.get("button").click().then(function($button){
 })
 ```
 
+***
 
 > returning `null` or `undefined` will not modify the subject
 
@@ -90,7 +97,9 @@ cy.get("form").then(function($form){
   // the $form subject will automatically
   // carry over and allow for continued chaining
 }).find("input").then(function($input){
-  // we have our real $input element here again
+  // we have our real $input element here since
+  // our form element carried over and we called
+  // .find("input") on it
 })
 ```
 
