@@ -1,6 +1,6 @@
 #### [cy.then( *function* )](#then-usage)
 
-`cy.then(...)` will yield you the current subject.  Be sure to read about [commands](commands) in detail if this sounds unfamiliar.
+`cy.then(...)` will yield you the current subject as the first argument.  Be sure to read about [commands](commands) in detail if this sounds unfamiliar.
 
 `cy.then(...)` is modeled identically to the way `Promises` work in Javascript.  Whatever is returned from the callback function becomes the new subject, and will flow into the next commands, with the exception of `null` and `undefined`.
 
