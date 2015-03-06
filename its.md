@@ -12,7 +12,7 @@
 
 ***
 
-#### [cy.its( *functionName*, *\*arguments* )](#function-with-arguments-usage)
+#### [cy.its( *functionName*, \**arguments* )](#function-with-arguments-usage)
 
 `cy.its("attr", "class")` will forward any additional arguments to the function call.  There are no limits to the number of arguments.
 
