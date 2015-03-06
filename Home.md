@@ -12,7 +12,7 @@ Cypress is a test engine that runs unit and integration tests in your browser.
 * [configuration]
 
 ## Examples
-* [todoMVC]
+* [TodoMVC]
 * [angular phonecat]
 * [rails tutorial]
 * [ember demo]
@@ -31,8 +31,8 @@ Cypress is a test engine that runs unit and integration tests in your browser.
 ##### Connectors
 * [then](../../wiki/then)
 * [and](../../wiki/and)
-* [invoke](../../wiki/invoke)
 * [its](../../wiki/its)
+* [invoke](../../wiki/invoke)
 
 ##### Assertions
 * [should](../../wiki/should)
@@ -111,6 +111,10 @@ Cypress is a test engine that runs unit and integration tests in your browser.
 
 ##### Cookies
 * [clearCookies](../../wiki/clearCookies)
+
+##### Debugging
+* [debug](../../wiki/debug)
+* [inspect](../../wiki/inspect)
 
 ##### Misc
 * [eval](../../wiki/eval)
