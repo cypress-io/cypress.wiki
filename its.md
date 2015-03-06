@@ -85,6 +85,31 @@ cy
 cy.get("button").click().its("attr", "class").should("not.eq", "enabled")
 ```
 
+This is the same as the following explicit assertion:
+
+```js
+cy.get("button").click().then(function($button){
+  expect($button.attr("class")).not.to.eq("enabled")
+})
+```
+
+Additionally the same as jquery-chai assertions:
+
+```js
+cy.get("button").click().then(function($button){
+  expect($button).not.to.have.class("enabled")
+})
+```
+
+***
+
+> Don't use `cy.its(...)` unless necessary <br>
+> This is the most terse way of writing the previous examples
+
+```js
+cy.get("button").click().should("not.have.class", "enabled")
+```
+
 ***
 
 ### Errors
