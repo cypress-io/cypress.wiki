@@ -1,6 +1,6 @@
-#### [cy.and( *function* )](#and-usage)
+**note:** *`cy.and(...)` is an alias of [`cy.then(...)`](then).  They're 100% identical.*
 
-`cy.and(...)` is an alias of [`cy.then(...)`](then).  It's 100% identical.
+#### [cy.and( *function* )](#and-usage)
 
 `cy.and(...)` exists for vocal fluency and personal preference.  Cypress encourages english based sentences that most clearly convey your tests' intent.
 
