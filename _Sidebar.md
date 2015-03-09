@@ -4,6 +4,7 @@
 [- and](and) <br>
 [- as](as) <br>
 [- assign](assign) <br>
+[- blur](blur) <br>
 [- check](check) <br>
 [- children](children) <br>
 [- clear](clear) <br>
@@ -17,12 +18,15 @@
 [- document](document) <br>
 [- drag](drag) <br>
 [- each](each) <br>
+[- end](end) <br>
 [- eq](eq) <br>
 [- eval](eval) <br>
 [- fill](fill) <br>
 [- filter](filter) <br>
 [- find](find) <br>
 [- first](first) <br>
+[- focus](focus) <br>
+[- focused](focused) <br>
 [- get](get) <br>
 [- hash](hash) <br>
 [- hover](hover) <br>
