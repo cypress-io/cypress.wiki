@@ -1,3 +1,7 @@
+## 0.3.7 (03/21/2015)
+Features:
+ - Code Signed Mac App to prevent "Unidentified Developer" message on open
+
 ## 0.3.6 (03/20/2015)
 Features:
  - Added external link to changelog when checking for updates :-)
