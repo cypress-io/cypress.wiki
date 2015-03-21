@@ -1,4 +1,5 @@
-[Home](home) <br> <br>
+[Home](home) <br>
+[Changelog](Changelog) <br> <br>
 **Commands API** <br>
 [- alert](alert) <br>
 [- and](and) <br>
