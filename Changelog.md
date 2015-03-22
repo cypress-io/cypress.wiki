@@ -1,3 +1,11 @@
+## 0.3.8 (03/22/2015)
+Features:
+- Added icons + tray icons
+
+Bugfixes:
+- Prevent cypress.app from showing in taskbar
+- Clicking on tray twice will toggle hide/show of app
+
 ## 0.3.7 (03/21/2015)
 Features:
  - Code Signed Mac App to prevent "Unidentified Developer" message on open
