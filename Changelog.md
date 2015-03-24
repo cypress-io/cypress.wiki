@@ -2,7 +2,7 @@
 Features:
 - Instead of waiting until commands resolve, commands are immediately inserted with a `pending` status
 - Pending commands are now visually distinguishable
-- new `Cypress.Log` interface for greater control over the display of commands
+- Created new `Cypress.Log` interface for greater control over the display of commands
 - Available aliases are now logged in the console on `cy.debug`
 
 Bugfixes:
