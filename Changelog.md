@@ -1,3 +1,20 @@
+## 0.3.9 (03/24/2015)
+Features:
+- Instead of waiting until commands resolve, commands are immediately inserted as `Pending`
+- Pending commands are now visually distinguishable
+- new `Cypress.Log` interface for greater control over the display of commands
+- Available aliases are now logged in the console on `cy.debug`
+
+Bugfixes:
+- Allow projects to be scrolled when >4 are added
+- `cy.type` accepts remaining `input[type=*]` that users can type into
+- Cause + Effect commands are now logged in the correct order.  IE, clicking something which causes another command to insert will be inserted correctly in the order they arrived
+- `numRetries` is no longer shown in commands
+- `cy.clear` now logs a command
+- `Promise.reduce` bugs are now fixed, causing events on a collection of elements in the synchronous wrong order
+- `cy.chain` is now coercively returned instead of `cy` which prevents losing access to the subject in custom commands
+- Trailing slashes are removed when serving initial files from the file system directly
+
 ## 0.3.8 (03/22/2015)
 Features:
 - Added icons + tray icons
