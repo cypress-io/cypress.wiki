@@ -1,3 +1,11 @@
+## 0.3.11 (03/25/2015)
+Bugfixes:
+- Automatic command errors now properly show as errored commands
+- `cy.invoke` now correctly checks for a subject before running
+
+Misc:
+- `cy.Promise` (Bluebird) is now publicly available
+
 ## 0.3.10 (03/24/2015)
 Bugfixes:
 - Test duration is now correct and only updates when tests finish
