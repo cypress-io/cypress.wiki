@@ -1,3 +1,12 @@
+## 0.3.10 (03/24/2015)
+Bugfixes:
+- Test duration is now correct and only updates when tests finish
+- Failing a hook will no longer continue to count the duration forever
+
+Misc:
+- Bumped Mocha to 2.2.1
+- Users now see a specialized error message when Cypress could not serve static files from the file system
+
 ## 0.3.9 (03/24/2015)
 Features:
 - Instead of waiting until commands resolve, commands are immediately inserted with a `pending` status
