@@ -1,3 +1,17 @@
+## 0.3.12 (03/26/2015)
+Bugfixes:
+- Aliases which replay their commands will no longer break the current chain and therefore not unintentionally null our their subject for the next command
+- Highlighting $el's on DOM restore now works again 
+- Asserting against `cy.focused` will indent command logs now
+- Prevent failed `cy.should` and `cy.to` from outputting a second error'd command log
+- Removed memory leaks surrounding mocha runner
+- Captured remote page uncaught errors again which fail corresponding tests
+- Captured spec iframe errors again and preserve their stack trace
+
+Misc:
+- `cy.focused` is now a parent command
+- Memory usage improvements
+
 ## 0.3.11 (03/25/2015)
 Bugfixes:
 - Automatic command errors now properly show as errored commands
