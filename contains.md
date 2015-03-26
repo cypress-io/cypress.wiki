@@ -1,6 +1,6 @@
 #### [cy.contains( *text* )](#text-usage)
 
-Returns the first (deepest) element containing the text.
+Returns the first (deepest) element containing the text.  Elements can naturally contain more than just the text and still match.
 
 Cypress automatically searches the value of `input[type='submit']` since those elements act as `buttons` as per the HTML form spec.
 
@@ -79,27 +79,137 @@ cy.get("form").contains("submit the form!").click()
 
 ***
 
-> Cypress will favor `button`
+> Cypress will favor `button` of any type
 
-TODO
+```html
+<html>
+  <body>
+    <form>
+      <input name="search" />
+      <button>
+        <i class="fa fa-search"></i>
+        <span>Search</span>
+      </button>
+    </form>
+  </body>
+</html>
+```
+
+```js
+//let's make sure the <i> has the class: "fa-search"
+
+//even though the <span> is the deepest element which contains: "Search"
+//Cypress will automatically favor button elements higher in the chain
+
+//in this case the <button> is returned which is why we can now drill
+//into its children
+cy.contains("Search").children("i").should("have.class", "fa-search")
+```
 
 ***
 
 > Cypress will favor `a`
 
-TODO
+```html
+<html>
+  <body>
+    <nav>
+      <a href="/dashboard">
+        <i class="fa fa-dashboard"></i>
+        <span>Dashboard</span>
+      </a>
+      <a href="/users">
+        <i class="fa fa-users"></i>
+        <span>Users</span>
+      </a>
+      <a href="/signout">
+        <i class="fa fa-sign-out"></i>
+        <span>Sign Out</span>
+      </a>
+    </nav>
+  </body>
+</html>
+```
+
+```js
+//even though the <span> is the deepest element which contains: "Sign Out"
+//Cypress will automatically favor anchor elements higher in the chain
+
+//in this case we can assert something about the anchors properties
+cy.get("nav").contains("Sign Out").should("have.attr", "href", "/signout")
+```
 
 ***
 
 > Cypress will favor `label`
 
-TODO
+```html
+<html>
+  <body>
+    <form>
+      <label>
+        <span>Name:</span>
+        <span>
+          <input name="name" />
+        </span>
+      </label>
+      <label>
+        <span>Age:</span>
+        <span>
+          <input name="age" />
+        </span>
+      </label>
+      <button type="submit">Submit</button>
+    </form>
+  </body>
+</html>
+```
+
+```js
+//even though the <span> is the deepest element which contains: "Age"
+//Cypress will automatically favor label elements higher in the chain
+
+//additionally we can omit the colon as long as the element contains
+//at least the text
+
+//in this case we can easily target the input
+//because the label is returned
+cy.contains("Age").find("input").type("29")
+```
 
 ***
 
 > Only the first matched element will be returned
 
-TODO
+```html
+<html>
+  <body>
+    <ul id="header">
+      <li>Welcome, John Doe</li>
+    </ul>
+    <div id="main">
+      <span>These users have 10 connections with John Doe</span>
+      <ul>
+        <li>User 1</li>
+        <li>User 2</li>
+        <li>User 3</li>
+      </ul>
+    </div>
+  </body>
+</html>
+```
+
+```js
+//this will return the <li> in the #header since that is the first
+//element which contains the text "John Doe"
+cy.contains("John Doe")
+
+//if you want to select the <span> inside of #main instead you
+//need to scope the contains first
+
+//now the <span> is returned
+cy.get("#main").contains("John Doe")
+```
 
 ***
 
@@ -124,9 +234,9 @@ TODO
 ```
 
 ```js
-//technically the <html>, <body>, <ul>, and <li> all contain "apples"
+//technically the <html>, <body>, <ul>, and first <li> all contain "apples"
 
-//normally Cypress would return the <li> since that is the deepest first
+//normally Cypress would return the first <li> since that is the deepest first
 //element which contains: "apples"
 
 //to override this behavior, by passing a 'ul' selector we return the ul
@@ -161,9 +271,9 @@ cy.contains("some content")
 
 ```js
 //search within an existing subject for the content
-//contains is now scoped to the aside element and will
+//contains is now scoped to the <aside> element and will
 //only search its DOM descendents for the content
-cy.get("#main-container").find("aside").contains("Add a user")
+cy.get("#main").find("aside").contains("Add a user")
 ```
 
 ***
@@ -210,11 +320,11 @@ cy.contains("Yes I'm sure!").click()
 ```
 
 ```js
-//you can also do this (which is the most typical example)
+//you can also do this
 cy
   .contains("Delete User").click()
 
-  //by using the parent command .get(...) we automatically
+  //by using the parent command .get() we automatically
   //abort previous chains and change the scope to #dialog
   //which contains the content we're looking for
   .get("#dialog").contains("Yes I'm sure!").click()
