@@ -1,10 +1,17 @@
+#### Short Form
+```
+
+```
+
+
+#### Long Form
 ```
       cy.route({
         method: "DELETE",
-        url: /asset_statuses\/\d+/,
+        url: /user\/\d+/,
         status: 412,
         response: {
-          assetsCount: 45
+          rolesCount: 45
         }
       })
 ```
