@@ -83,17 +83,25 @@ cy.get("form").contains("submit the form!").click()
 
 TODO
 
+***
+
 > Cypress will favor `a`
 
 TODO
+
+***
 
 > Cypress will favor `label`
 
 TODO
 
+***
+
 > Only the first matched element will be returned
 
 TODO
+
+***
 
 ### Text Options
 
