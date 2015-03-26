@@ -1,8 +1,14 @@
 #### [cy.get( *selector* )](#selector-usage)
 
-Matches one or more DOM elements based on the CSS-based selector.  The selector can be any valid jQuery selector.  `cy.get(...)` will **always** query from the root element, and ignore previous commands.
+Matches one or more DOM elements based on the CSS-based selector.  The selector can be any valid jQuery selector.  `cy.get(...)` will **always** query from the current scope (default: document), and ignore previous commands.
 
 If Cypress does not find any matching element(s), it will continue to retry until the [`commandTimeout`](options) has been reached.
+
+***
+
+#### [cy.get( *selector*, *options*)](#selector-options)
+
+Pass in an options object to specify the conditions of the element.
 
 ***
 
@@ -57,6 +63,10 @@ cy.get("form").within(function(){
     .get("textarea").type("is so cool")
 })
 ```
+
+***
+
+### Selector Options
 
 ***
 
