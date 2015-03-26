@@ -76,12 +76,16 @@ cy.get("form").within(function(){
 
 ```js
 cy.get("ul#todos li").as("todos")
+
+//...hack hack hack...
+
+//later retrive the todos
 cy.get("@todos")
 ```
 
 ***
 
-> Alias the `submitBtn` in a beforeEach
+> Alias the `submitBtn` in a `beforeEach`
 
 ```js
 beforeEach(function(){
