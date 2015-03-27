@@ -9,5 +9,5 @@ Clears an input field of it's text. It's implementation actually does `{select a
 ```
 
 ```js
-cy.get("input[name=firstName].type('Joseph').clear()
+cy.get("input[name=firstName]").type('Joseph').clear()
 ```
