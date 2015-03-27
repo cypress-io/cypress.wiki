@@ -1,3 +1,19 @@
+## 0.3.13 (03/27/2015)
+Features:
+- `cy.visit` now detects a local url.  `localhost`, `0.0.0.0`, `127.0.0.1` can omit the `http://` protocol
+
+Bugfixes:
+- `cy.contains` now properly escape quotes in the text 
+- `cy.visit` now inserts a trailing slash intelligently into the correct `path` position (not after query params or hashes)
+- `cy.visit` will no longer log 2 failed commands on error
+- Hovering on commands which delay resolving their $el will now properly highlight again
+
+Misc:
+- `cy.debug` returns the current subject now
+- upgraded jsUri to `1.3.0`
+- `cy.visit` now throws when url argument isnt a string
+- `Cypress.Log` instances now fire `attrs:changed` event. Removed `state:change` event.
+
 ## 0.3.12 (03/26/2015)
 Bugfixes:
 - Aliases which replay their commands will no longer break the current chain and therefore not unintentionally null our their subject for the next command
