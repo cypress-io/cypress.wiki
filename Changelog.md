@@ -1,3 +1,7 @@
+## 0.3.14 (03/27/2015)
+Bugfixes:
+- `Socket.io` and `chokidar` are now being cleaned up when a project is closed.  Previously `chokidar` file watchers would stick around indefinitely causing a memory leak each time any project is closed and reopened.
+
 ## 0.3.13 (03/27/2015)
 Features:
 - `cy.visit` now detects a local url.  `localhost`, `0.0.0.0`, `127.0.0.1` can omit the `http://` protocol
