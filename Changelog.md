@@ -1,3 +1,7 @@
+## 0.3.15 (03/28/2015)
+Features:
+- Drastically improved file watching on large projects with many tests.  Instead of choking the CPU at nearly 100% indefinitely we now optimally watch the current working files for changes.
+
 ## 0.3.14 (03/27/2015)
 Bugfixes:
 - `Socket.io` and `chokidar` are now being cleaned up when a project is closed.  Previously `chokidar` file watchers would stick around indefinitely causing a memory leak each time any project is closed and reopened.
