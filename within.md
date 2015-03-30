@@ -4,13 +4,25 @@
 
 ### Within Usage
 
+
+```html
+<form id="login">
+  <input name="email" type="email">
+  <input name="password type="password">
+  <button type="submit">Login</button>
+</form>
+```
+
+```js
+cy.get("#login").within(function() {
+  cy
+    .get("input[name='email']").type("john.doe@email.com")
+    .get("input[name='password']").type("password")
+    .get("form").submit()
+})
+```
 ***
 
 ### Errors
 
 ***
-
-### Related
-1. [get](get)
-2. [contains](contains)
-3. [root](root)
