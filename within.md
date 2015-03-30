@@ -6,7 +6,7 @@
 
 
 ```html
-<form id="login">
+<form>
   <input name="email" type="email">
   <input name="password type="password">
   <button type="submit">Login</button>
@@ -14,11 +14,12 @@
 ```
 
 ```js
-cy.get("#login").within(function() {
+cy.get("form").within(function() {
   cy
     .get("input[name='email']").type("john.doe@email.com")
     .get("input[name='password']").type("password")
-}).get("form").submit()
+    .root().submit()
+})
 ```
 ***
 
