@@ -18,8 +18,7 @@ cy.get("#login").within(function() {
   cy
     .get("input[name='email']").type("john.doe@email.com")
     .get("input[name='password']").type("password")
-    .get("form").submit()
-})
+}).get("form").submit()
 ```
 ***
 
