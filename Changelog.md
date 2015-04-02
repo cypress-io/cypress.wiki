@@ -16,6 +16,7 @@ Misc:
 - Optimized first test run after hard refresh
 - Performance improvements on successive runnable iterations
 - Aborting currently running tests performance improvement
+- Live reload performance improvements when tests are changed
 - Added 100+ tests covering Runner + Reporter behavior
 - Aggressively cleaned up listeners after each test completion + run
 - Added additional `Cypress` events for 3rd party custom handling
