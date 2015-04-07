@@ -1,3 +1,5 @@
+#### [cy.route( *url*, *response* )](#text-usage)
+
 By default, `cy.route()` will assume the route is of `method: "GET"` and `status: 200`. This can be overwritten by passing in a method or status to the route.
 
 #### Short Form (method "GET")
