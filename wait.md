@@ -1,6 +1,6 @@
 
 #### Example of `cy.wait()` for route
-```
+```js
 cy
   .route({
     method: "PUT",
