@@ -1,6 +1,8 @@
+By default, `cy.route()` will assume the route is of `method: "GET"` and `status: 200`. This can be overwritten by passing in a method of status argument.
+
 #### Short Form
 ```
-
+cy.route("DELETE", /users\/\d+/, {})
 ```
 
 
