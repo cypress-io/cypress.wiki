@@ -1,3 +1,9 @@
+## 0.4.1 (04/07/2015)
+Misc
+- Internally restructured Cypress for easier testability / debuggability
+- Organized files around in preparation for OS release
+- Added lightweight module system / optimized Cypress listeners to prevent duplication
+
 ## 0.4.0 (04/02/2015)
 Features:
 - `sinon-as-promised` is now a bundled extension
