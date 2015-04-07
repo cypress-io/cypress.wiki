@@ -1,5 +1,5 @@
 ## 0.4.1 (04/07/2015)
-Misc
+Misc:
 - Internally refactored Cypress for easier testability / debuggability
 - Organized files around in preparation for OS release
 - Added lightweight module system / optimized Cypress listeners to prevent duplicated events
