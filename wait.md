@@ -1,4 +1,4 @@
-#### [cy.route( *alias* )]
+#### [cy.route( *alias* )]()
 
 #### Example of `cy.wait()` for route
 ```js
