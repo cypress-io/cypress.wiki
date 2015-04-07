@@ -10,8 +10,22 @@ cy.route(/users/, {items: [{id: 108, name: "John Doe"}]})
 cy.route("DELETE", /users\/\d+/, {})
 ```
 
+#### Long Form (method "GET")
+```js
+cy.route({
+  url: /user/,
+  response: {
+    items: [
+      {
+        id: 108, 
+        name: "John Doe"
+      }
+    ]
+  }
+})
+```
 
-#### Long Form
+#### Long Form (method "DELETE" / status 412)
 ```js
 cy.route({
   method: "DELETE",
