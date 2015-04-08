@@ -11,6 +11,6 @@ Clicks the element.
 ```
 
 ```js
-//returns <button type="submit">Click</button>
+// returns <button type="submit">Click</button>
 cy.click("button")
 ```
