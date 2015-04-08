@@ -1,5 +1,7 @@
 #### [cy.route( *url*, *response* )]()
 
+Navigates the focused window to a new URL.
+
 By default, `cy.route()` will assume the route is of `method: "GET"` and `status: 200`. This can be overwritten by passing in a method or status to the route.
 
 #### Short Form (method "GET")
