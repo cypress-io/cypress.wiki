@@ -14,6 +14,6 @@ Submits the element, if it is a form.
 ```
 
 ```js
-// returns null
+// returns <form id="contact"></form>
 cy].get("#contact").submit()
 ```
