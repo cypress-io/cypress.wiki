@@ -13,6 +13,6 @@ Types into the element.
 ```
 
 ```js
-// returns ???
+// returns <textarea rows="4" cols="50"></textarea>
 cy.get("textarea").type("Hello world")
 ```
