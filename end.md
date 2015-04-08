@@ -27,4 +27,4 @@ cy
 
 ### Within Usage
 
-> End command chain up to the within scope
+> Ends command chain up to the within scope
