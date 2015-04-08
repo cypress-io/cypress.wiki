@@ -1,6 +1,6 @@
 #### [cy.end()](#usage)
 
-Ends the Cypress command chain and returns null. This is equivalent to the jQuery `end` method.
+Ends the Cypress command chain and returns `null`. This is equivalent to the jQuery `end()` method.
 
 ### Usage
 
