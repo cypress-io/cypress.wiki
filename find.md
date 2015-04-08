@@ -1,4 +1,4 @@
-#### [*parent*.find( *selector* )](#selector-usage)
+#### [cy.find( *selector* )](#selector-usage)
 
 Gets the descendants of the each element in the current set of matched elements within the parent selector.
 
