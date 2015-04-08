@@ -19,8 +19,8 @@ Ends the Cypress command chain and returns ...??. This is equivalent to the jQue
 ```js
 // returns ???
 cy
-  .get("#wrapper") // sets current scope to #wrapper
-    .find(".list") // sets current scope to .list within #wrapper
+  .get("#wrapper")   // sets current scope to #wrapper
+    .find(".list")   // sets current scope to .list within #wrapper
       .find(".item") // sets current scope to .item within .list within #wrapper
-        .end() // resets scope to html
+        .end()       // resets scope to html
 ```
