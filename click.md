@@ -1,6 +1,6 @@
 #### [cy.click( *selector* )](#selector-usage)
 
-Clicks the element.
+Clicks the matching elements.
 
 ### Selector Usage
 
