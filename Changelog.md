@@ -4,6 +4,7 @@ Features:
 
 Bugfixes:
 - Handle `javascripts` and preprocess them as we do regular specs. Fixes: [#15](../issues/15)
+- Fixed an edge case where a `done` callback was being used along with `cy` commands which would cause a timeout after 30 seconds
 
 Misc:
 - Internally refactored Cypress for easier testability / debuggability
