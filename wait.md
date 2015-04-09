@@ -1,6 +1,14 @@
-#### [cy.route( *alias* )]()
+#### [cy.route( *cb*)](#callback-usage)
 
-#### Example of `cy.wait()` for route
+#### [cy.route( *alias* )](#alias-usage)
+
+#### Callback Usage
+```js
+cy.get(".collapse-target").wait(function($target) {
+  return expect($target).to.have["class"]("collapse");
+});
+```
+#### Alias Usage
 ```js
 cy
   .route({
