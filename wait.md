@@ -1,6 +1,10 @@
 #### [cy.route( *cb*)](#callback-usage)
 
+run the function until returns true
+
 #### [cy.route( *alias* )](#alias-usage)
+
+wait until route is found
 
 #### Callback Usage
 ```js
