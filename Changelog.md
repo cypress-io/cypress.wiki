@@ -3,6 +3,7 @@ Bugfixes:
 - Remove accidental `debugger` left in `uncaught` overloads (used only in Dev)
 - Prevent memory leak with Cypress helper listeners on every re-run of the tests
 - Prevent memory leak with custom 3rd party Cypress listeners in spec windows on every re-run of the tests
+- Prevent error from being thrown when `.only`'s are switched in between incomplete test runs
 
 ## 0.4.1 (04/08/2015)
 Features:
