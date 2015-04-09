@@ -3,7 +3,7 @@ Features:
 - `javascripts` files can now utilize `snockets`, `browserify`, or `requirejs`
 
 Bugfixes:
-- Handle `javascripts` and preprocess them as we do regular specs. Fixes: [#15](../../issues/15)
+- Handle `javascripts` and preprocess them as we do regular specs. Fixes: [#15](../issues/15)
 
 Misc:
 - Internally refactored Cypress for easier testability / debuggability
