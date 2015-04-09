@@ -4,7 +4,7 @@ Features:
 
 Bugfixes:
 - Handle `javascripts` and preprocess them as we do regular specs. Fixes: [#15](../issues/15)
-- Fixed an edge case when writing a test with a `done` callback was being used along with `cy` commands which would cause a timeout after 30 seconds
+- Fixed an edge case when writing a test with a `done` callback alongside `cy` commands.  This situation would always cause a timeout after 30 seconds even though the test would pass.
 
 Misc:
 - Internally refactored Cypress for easier testability / debuggability
