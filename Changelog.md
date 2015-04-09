@@ -1,8 +1,15 @@
-## 0.4.1 (04/07/2015)
+## 0.4.1 (04/08/2015)
+Features:
+- `javascripts` files can now utilize `snockets`, `browserify`, or `requirejs`
+
+Bugfixes:
+- Handle `javascripts` and preprocess them as we do regular specs. Fixes: [#15](../../issues/15)
+
 Misc:
 - Internally refactored Cypress for easier testability / debuggability
 - Organized files around in preparation for OS release
 - Added lightweight module system / optimized Cypress listeners to prevent duplicated events
+- Changed url strategy for sending down `spec` files
 
 ## 0.4.0 (04/02/2015)
 Features:
