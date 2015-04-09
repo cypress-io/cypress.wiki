@@ -9,7 +9,7 @@ wait until route is found
 #### Callback Usage
 ```js
 cy.get(".collapse-target").wait(function($target) {
-  expect($target).to.have["class"]("collapse")
+  expect($target).to.have.class("collapse")
 })
 ```
 #### Alias Usage
