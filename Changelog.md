@@ -8,7 +8,7 @@ Misc:
 
 ## 0.4.3 (04/09/2015)
 Features:
-- Added functionality which enables `cy.server` and `cy.routes` to be created prior to `cy.visit`. The server and routes will apply to the next page which is visited. This allow you to stub requests which happen on page load. Suggested in [#17](../issues/17)
+- Added functionality which enables `cy.server` and `cy.routes` to be created prior to `cy.visit`. The server and routes will apply to the next page which is visited. This allows you to stub requests which happen on page load. Suggested in [#17](../issues/17)
 - `cy.visit` now takes an optional `onBeforeLoad` callback option which is invoked when your page begins to render but prior to its load event.
 
 Misc:
