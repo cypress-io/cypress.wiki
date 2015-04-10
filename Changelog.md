@@ -1,6 +1,6 @@
 ## 0.4.4 (04/09/2015)
 Features:
-- Added `cy.not` traversal method
+- Added `cy.not` traversal filtering method. Suggested in [#16](../issues/16)
 
 Misc:
 - Improved error messages for traversal failures. Errors now include the parent context DOM element. Fixes [#11](../issues/11)
