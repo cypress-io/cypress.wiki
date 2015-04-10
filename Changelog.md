@@ -1,3 +1,11 @@
+## 0.4.4 (04/09/2015)
+Features:
+- Added `cy.not` traversal method
+
+Misc:
+- Improved error messages for traversal failures. Errors now include the parent context DOM element. Fixes [#11](../issues/11)
+- Improved error messages for invalid `cy.route` arguments. Fixes [#20](../issues/20)
+
 ## 0.4.3 (04/09/2015)
 Features:
 - Added functionality which enables `cy.server` and `cy.routes` to be created prior to `cy.visit`. The server and routes will apply to the next page which is visited. This allow you to stub requests which happen on page load. Suggested in [#17](../issues/17)
