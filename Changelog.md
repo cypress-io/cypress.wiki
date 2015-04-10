@@ -1,3 +1,10 @@
+## 0.4.5 (04/10/2015)
+Features:
+- Added `cy.wrap` command
+
+Bugfixes:
+- Improved options logging and argument logging for all commands.  Fixes [#8](../issues/8)
+
 ## 0.4.4 (04/09/2015)
 Features:
 - Added `cy.not` traversal filtering method. Suggested in [#16](../issues/16)
