@@ -104,6 +104,20 @@ cy.get("ul.level-2").children()
 
 ##### children Selector Usage
 
+```html
+<div>
+  <span>Hello</span>
+  <p class="selected">Hello Again</p>
+  <div class="selected">And Again</div>
+  <p>And One Last Time</p>
+</div>
+```
+
+```js
+// returns [<p class="selected">Hello Again</p>, <div class="selected">And Again</div>]
+cy.get("div").children(".selected")
+```
+
 ### clear
 
 #### [cy.clear()](#clear-usage)
