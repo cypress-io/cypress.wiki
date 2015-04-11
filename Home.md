@@ -11,6 +11,8 @@ Because these operations are asynchronous, you need to use a [.then()](https://g
 
 ### alert
 
+#### [cy.alert()](#alert-usage)
+
 ### and
 
 > **note:** *`cy.and()` is an alias of [`cy.then()`](https://github.com/cypress-io/cypress/wiki#then).  They're 100% identical.*
