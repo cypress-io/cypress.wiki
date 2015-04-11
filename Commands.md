@@ -8,7 +8,9 @@ Because these operations are asynchronous, you need to use a [.then()](https://g
 
 #### [cy.alert()](#alert-usage)
 
+<br>
 ===
+<br>
 
 ### and
 
@@ -46,31 +48,41 @@ cy.get("button").as("primaryBtn").and(function($button){
 1. [then](https://github.com/cypress-io/cypress/wiki#then)
 2. [wait](https://github.com/cypress-io/cypress/wiki#wait)
 
+<br>
 ===
+<br>
 
 ### as
 
 #### [cy.as( *text* )](#as-usage)
 
+<br>
 ===
+<br>
 
 ### assign
 
 #### [cy.assign( *text* )](#assign-usage)
 
+<br>
 ===
+<br>
 
 ### blur
 
 #### [cy.blur()](#blur-usage)
 
+<br>
 ===
+<br>
 
 ### check
 
 #### [cy.check()](#check-usage)
 
+<br>
 ===
+<br>
 
 ### children
 
@@ -125,7 +137,9 @@ cy.get("ul.level-2").children()
 cy.get("div").children(".selected")
 ```
 
+<br>
 ===
+<br>
 
 ### clear
 
@@ -143,13 +157,17 @@ Clears an input field of it's text. It's implementation actually does `{select a
 cy.get("input[name=firstName]").type('Joseph').clear()
 ```
 
+<br>
 ===
+<br>
 
 ### clearCookies
 
 **NOT IMPLEMENTED**
 
+<br>
 ===
+<br>
 
 ### clearLocalStorage
 
@@ -166,7 +184,9 @@ Clears all data in local storage for the focused window.
 cy.clearLocalStorage()
 ```
 
+<br>
 ===
+<br>
 
 ### click
 
@@ -187,7 +207,9 @@ Clicks the matching elements.
 cy.click("button")
 ```
 
+<br>
 ===
+<br>
 
 ### closest
 
@@ -197,13 +219,17 @@ For each element in the set, get the first element that matches the selector by 
 
 ##### closest Usage
 
+<br>
 ===
+<br>
 
 ### confirm
 
 #### [cy.confirm()](#confirm-usage)
 
+<br>
 ===
+<br>
 
 ### contains
 
@@ -522,7 +548,9 @@ cy
 2. [within](https://github.com/cypress-io/cypress/wiki#within)
 3. [root](https://github.com/cypress-io/cypress/wiki#root)
 
+<br>
 ===
+<br>
 
 ### dblclick
 
@@ -543,25 +571,33 @@ Double-clicks the matching elements.
 cy.get("#nav1").dblclick()
 ```
 
+<br>
 ===
+<br>
 
 ### document
 
 #### [cy.document()](#document-usage)
 
+<br>
 ===
+<br>
 
 ### drag
 
 **NOT IMPLEMENTED**
 
+<br>
 ===
+<br>
 
 ### each
 
 #### [cy.each()](#each-usage)
 
+<br>
 ===
+<br>
 
 ### end
 
@@ -596,25 +632,33 @@ cy
 
 > Ends command chain up to the within scope
 
+<br>
 ===
+<br>
 
 ### eq
 
 #### [cy.eq()](#eq-usage)
 
+<br>
 ===
+<br>
 
 ### eval
 
 #### [cy.eval()](#eval-usage)
 
+<br>
 ===
+<br>
 
 ### fill
 
 #### [cy.fill()](#fill-usage)
 
+<br>
 ===
+<br>
 
 ### filter
 
@@ -622,7 +666,9 @@ cy
 
 Reduce the set of matched elements to those that match the selector.
 
+<br>
 ===
+<br>
 
 ### find
 
@@ -646,7 +692,9 @@ Gets the descendants of the each element in the current set of matched elements 
 cy.get("#parent").find("li")
 ```
 
+<br>
 ===
+<br>
 
 ### first
 
@@ -669,19 +717,25 @@ Reduce the set of matched elements to the first in the set. This method does not
 cy.get("ul").first()
 ```
 
+<br>
 ===
+<br>
 
 ### focus
 
 #### [cy.focus()](#focus-usage)
 
+<br>
 ===
+<br>
 
 ### focused
 
 #### [cy.focused()](#focused-usage)
 
+<br>
 ===
+<br>
 
 ### get
 
@@ -794,13 +848,17 @@ For a detailed explanation of aliasing, [read more about aliasing here](https://
 2. [within](https://github.com/cypress-io/cypress/wiki#within)
 3. [root](https://github.com/cypress-io/cypress/wiki#root)
 
+<br>
 ===
+<br>
 
 ### hash
 
 #### [cy.hash()](#hash-usage)
 
+<br>
 ===
+<br>
 
 ### hover
 
@@ -808,13 +866,17 @@ For a detailed explanation of aliasing, [read more about aliasing here](https://
 
 **NOT IMPLEMENTED
 
+<br>
 ===
+<br>
 
 ### invoke
 
 > **note:** *`cy.invoke()` is an alias of [`cy.its()`](https://github.com/cypress-io/cypress/wiki#its).  They're 100% identical.  `cy.invoke()` verbally flows better when calling methods which don't linguistically match up.*
 
+<br>
 ===
+<br>
 
 ### its
 
@@ -942,7 +1004,9 @@ cy.get("button").click().should("not.have.class", "enabled")
 ##### Related
 1. [invoke](https://github.com/cypress-io/cypress/wiki#invoke)
 
+<br>
 ===
+<br>
 
 ### last
 
@@ -950,13 +1014,17 @@ cy.get("button").click().should("not.have.class", "enabled")
 
 Reduce the set of matched elements to the final one in the set. This command does not accept any arguments.
 
+<br>
 ===
+<br>
 
 ### location
 
 #### [cy.location()](#location-usage)
 
+<br>
 ===
+<br>
 
 ### map
 
@@ -964,19 +1032,25 @@ Reduce the set of matched elements to the final one in the set. This command doe
 
 Pass each element in the current matched set through a function, producing a new object containing the return values.
 
+<br>
 ===
+<br>
 
 ### mock
 
 #### [cy.mock()](#mock-usage)
 
+<br>
 ===
+<br>
 
 ### navigate
 
 #### [cy.navigate()](#navigate-usage)
 
+<br>
 ===
+<br>
 
 ### next
 
@@ -1023,19 +1097,27 @@ cy.get(".second").next()
 cy.get("li").next(".selected")
 ```
 
+<br>
 ===
+<br>
 
 ### ng (binding)
 
+<br>
 ===
+<br>
 
 ### ng (model)
 
+<br>
 ===
+<br>
 
 ### ng (repeater)
 
+<br>
 ===
+<br>
 
 ### not
 
@@ -1043,13 +1125,17 @@ cy.get("li").next(".selected")
 
 Remove elements from the set of matched elements. Opposite of [.filter()](https://github.com/cypress-io/cypress/wiki#filter)
 
+<br>
 ===
+<br>
 
 ### options
 
 #### [cy.options()](#options-usage)
 
+<br>
 ===
+<br>
 
 ### parent
 
@@ -1061,7 +1147,9 @@ Get the parent of each element in the current set of matched elements.
 
 Get the parent of each element in the current set of matched elements filtered by selector.
 
+<br>
 ===
+<br>
 
 ### parents
 
@@ -1073,7 +1161,9 @@ Get the ancestors of each element in the current set of matched elements.
 
 Get the ancestors of each element in the current set of matched elements filtered by selector
 
+<br>
 ===
+<br>
 
 ### prev
 
@@ -1101,13 +1191,17 @@ Get the immediately preceding sibling of each element in the set of matched elem
 cy.get(".third-item").prev()
 ```
 
+<br>
 ===
+<br>
 
 ### root
 
 #### [cy.root()](#root-usage)
 
+<br>
 ===
+<br>
 
 ### route
 
@@ -1153,19 +1247,25 @@ cy.route({
   }
 })
 ```
+<br>
 ===
+<br>
 
 ### server
 
 #### [cy.server()](#server-usage)
 
+<br>
 ===
+<br>
 
 ### should
 
 #### [cy.should()](#should-usage)
 
+<br>
 ===
+<br>
 
 ### siblings
 
@@ -1177,19 +1277,25 @@ Get the siblings of each element in the set of matched elements.
 
 Get the siblings of each element in the set of matched elements filtered by a selector.
 
+<br>
 ===
+<br>
 
 ### spy
 
 #### [cy.agents().spy()](#spy-usage)
 
+<br>
 ===
+<br>
 
 ### stub
 
 #### [cy.agents().stub()](#stub-usage)
 
+<br>
 ===
+<br>
 
 ### submit
 
@@ -1213,7 +1319,9 @@ Submits the element, if it is a form.
 cy].get("#contact").submit()
 ```
 
+<br>
 ===
+<br>
 
 ### then
 
@@ -1328,19 +1436,25 @@ cy.get("form").then(function($form){
 1. [and](https://github.com/cypress-io/cypress/wiki#and)
 2. [wait](https://github.com/cypress-io/cypress/wiki#wait)
 
+<br>
 ===
+<br>
 
 ### title
 
 #### [cy.title()](#title-usage)
 
+<br>
 ===
+<br>
 
 ### to
 
 #### [cy.to()](#to-usage)
 
+<br>
 ===
+<br>
 
 ### type
 
@@ -1363,31 +1477,49 @@ Types into the element.
 cy.get("textarea").type("Hello world")
 ```
 
+<br>
 ===
+<br>
 
 ### uncheck
 
 #### [cy.uncheck()](#uncheck-usage)
 
+<br>
 ===
+<br>
 
 ### until
 
 #### [cy.until()](#until-usage)
 
+<br>
 ===
+<br>
 
 ### url
 
 #### [cy.url()](#url-usage)
 
+<br>
 ===
+<br>
 
 ### visit
 
-#### [cy.visit()](#visit-usage)
+#### [cy.visit( *url* )](#visit-usage)
 
+***
+
+#### [cy.visit( *url*, *options* )](#visit-usage)
+
+***
+
+##### visit usage
+
+<br>
 ===
+<br>
 
 ### wait
 
@@ -1421,13 +1553,17 @@ cy
     .to("deep.eq", [1, 2])
 ```
 
+<br>
 ===
+<br>
 
 ### window
 
 #### [cy.window()](#window-usage)
 
+<br>
 ===
+<br>
 
 ### within
 
@@ -1454,4 +1590,6 @@ cy.get("form").within(function(){
 })
 ```
 
+<br>
 ===
+<br>
