@@ -739,7 +739,7 @@ cy.get("ul").first()
 
 ### get
 
-#### [cy.get( *selector* )](#get-selector-usage)
+#### [cy.get( *selector* )](#get---selector-usage)
 
 Matches one or more DOM elements based on the CSS-based selector.  The selector can be any valid jQuery selector.
 
@@ -749,13 +749,13 @@ If Cypress does not find any matching element(s), it will continue to retry unti
 
 ***
 
-#### [cy.get( *selector*, *options*)](#get-selector-options)
+#### [cy.get( *selector*, *options*)](#get---selector-options-usage)
 
 Pass in an options object to specify the conditions of the element.
 
 ***
 
-#### [cy.get( *alias* )](#get-alias-usage)
+#### [cy.get( *alias* )](#get---alias-usage)
 
 Alternatively, pass in a '@' character to find an aliased element.
 
@@ -809,7 +809,7 @@ cy.get("form").within(function(){
 
 ***
 
-##### `get` - Selector Options
+##### `get` - Selector Options Usage
 
 ***
 
