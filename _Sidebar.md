@@ -9,8 +9,8 @@
 [- check](https://github.com/cypress-io/cypress/wiki#check) <br>
 [- children](https://github.com/cypress-io/cypress/wiki#children) <br>
 [- clear](https://github.com/cypress-io/cypress/wiki#clear) <br>
-[- clearCookies](https://github.com/cypress-io/cypress/wiki#clearCookies) <br>
-[- clearLocalStorage](https://github.com/cypress-io/cypress/wiki#clearLocalStorage) <br>
+[- clearCookies](https://github.com/cypress-io/cypress/wiki#clearcookies) <br>
+[- clearLocalStorage](https://github.com/cypress-io/cypress/wiki#clearlocalstorage) <br>
 [- click](https://github.com/cypress-io/cypress/wiki#click) <br>
 [- closest](https://github.com/cypress-io/cypress/wiki#closest) <br>
 [- confirm](https://github.com/cypress-io/cypress/wiki#confirm) <br>
@@ -39,9 +39,9 @@
 [- mock](https://github.com/cypress-io/cypress/wiki#mock) <br>
 [- navigate](https://github.com/cypress-io/cypress/wiki#navigate) <br>
 [- next](https://github.com/cypress-io/cypress/wiki#next) <br>
-[- ng (binding)](https://github.com/cypress-io/cypress/wiki#ng_binding) <br>
-[- ng (model)](https://github.com/cypress-io/cypress/wiki#ng_model) <br>
-[- ng (repeater)](https://github.com/cypress-io/cypress/wiki#ng_repeater) <br>
+[- ng (binding)](https://github.com/cypress-io/cypress/wiki#ng-binding) <br>
+[- ng (model)](https://github.com/cypress-io/cypress/wiki#ng-model) <br>
+[- ng (repeater)](https://github.com/cypress-io/cypress/wiki#ng-repeater) <br>
 [- options](https://github.com/cypress-io/cypress/wiki#options) <br>
 [- parent](https://github.com/cypress-io/cypress/wiki#parent) <br>
 [- parents](https://github.com/cypress-io/cypress/wiki#parents) <br>
