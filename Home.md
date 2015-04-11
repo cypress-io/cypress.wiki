@@ -1018,6 +1018,8 @@ cy.get(".third-item").prev()
 
 ### root
 
+#### [cy.root()](#root-usage)
+
 ### route
 
 #### [cy.route( *url*, *response* )]()
@@ -1065,13 +1067,29 @@ cy.route({
 
 ### server
 
+#### [cy.server()](#server-usage)
+
 ### should
+
+#### [cy.should()](#should-usage)
 
 ### siblings
 
+#### [cy.siblings()](#siblings-usage)
+
+Get the siblings of each element in the set of matched elements.
+
+#### [cy.siblings( *selector* )](#siblings-selector-usage)
+
+Get the siblings of each element in the set of matched elements filtered by a selector.
+
 ### spy
 
+#### [cy.agents().spy()](#spy-usage)
+
 ### stub
+
+#### [cy.agents().stub()](#stub-usage)
 
 ### submit
 
@@ -1210,7 +1228,11 @@ cy.get("form").then(function($form){
 
 ### title
 
+#### [cy.title()](#title-usage)
+
 ### to
+
+#### [cy.to()](#to-usage)
 
 ### type
 
@@ -1235,11 +1257,19 @@ cy.get("textarea").type("Hello world")
 
 ### uncheck
 
+#### [cy.uncheck()](#uncheck-usage)
+
 ### until
+
+#### [cy.until()](#until-usage)
 
 ### url
 
+#### [cy.url()](#url-usage)
+
 ### visit
+
+#### [cy.visit()](#visit-usage)
 
 ### wait
 
@@ -1274,6 +1304,8 @@ cy
 ```
 
 ### window
+
+#### [cy.window()](#window-usage)
 
 ### within
 
