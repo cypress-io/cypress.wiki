@@ -1,6 +1,7 @@
 [- Home](home) <br>
 [- Changelog](Changelog) <br> <br>
 ### [Commands](https://github.com/cypress-io/cypress/wiki/commands)
+
 **Querying** <br>
 [- get](https://github.com/cypress-io/cypress/wiki/commands#get) <br>
 [- contains](https://github.com/cypress-io/cypress/wiki/commands#contains) <br>
@@ -35,7 +36,7 @@
 [- prev](https://github.com/cypress-io/cypress/wiki/commands#prev) <br>
 [- siblings](https://github.com/cypress-io/cypress/wiki/commands#siblings) <br>
 
-**DOM** Proxies <br>
+**DOM Proxies** <br>
 [- each](https://github.com/cypress-io/cypress/wiki/commands#each) <br>
 [- map](https://github.com/cypress-io/cypress/wiki/commands#map) <br>
 
