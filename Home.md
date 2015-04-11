@@ -5,7 +5,7 @@ Cypress is a test engine that runs unit and integration tests in your browser.
 
 ## Commands API
 
-The Commands API is chainable and is used to execute commands.
+The Commands API is chainable and is used to execute commands. In order to use the Commands API, you need to begin with a parent command. Once you have created a parent command you can then start chaining methods and they will execute in order one after another.
 
 ### alert
 
