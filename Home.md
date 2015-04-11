@@ -1008,11 +1008,147 @@ cy].get("#contact").submit()
 
 ### then
 
+> **note:** *`cy.then(...)` is an alias of [`cy.and(...)`](and).  They're 100% identical.*
+
+#### [cy.then( *function* )](#then-usage)
+
+`cy.then(...)` will yield you the current subject as the first argument.  Be sure to read about [commands](commands) in detail if this sounds unfamiliar.
+
+`cy.then(...)` is modeled identically to the way `Promises` work in Javascript.  Whatever is returned from the callback function becomes the new subject, and will flow into the next commands, with the exception of `null` and `undefined`.
+
+When `null` or `undefined` is returned by the callback function, the subject will not be modified and will instead carry over to next command.
+
+Just like `Promises`, you can return any compatible `thenable` (anything that has a `.then()` interface) and Cypress will wait for that to resolve before continuing forward through the chain of commands.
+
+***
+
+### Then Usage
+
+> The element `input` is yielded
+
+```js
+cy.get("form").find("input").then(function($input){
+  // work with $input subject here
+  // we can potentially use it within an assertion
+  // or just call some methods on it and return a new subject
+})
+```
+
+***
+
+> Asserting explicitly about the subject `li's`
+
+```js
+cy.get("#todos li").then(function($lis){
+  expect($lis).to.have.length(3)
+  expect($lis.eq(0)).to.contain("walk the dog")
+  expect($lis.eq(1)).to.contain("feed the cat")
+  expect($lis.eq(2)).to.contain("write javascript")
+})
+```
+
+Normally you'd use implicit subject assertions via [should](should) or [to](to), but it's sometimes convenient to write explicit assertions about a given subject.
+
+**Note:** *any errors raised by failed assertions will immediately bubble up and cause the test to fail.  This is opposite of [`wait`](wait).*
+
+***
+
+> The subject is changed by returning `{foo: 'bar'}`
+
+```js
+cy.then(function(){
+  return {foo: "bar"}
+}).then(function(obj){
+  // subject is now the obj {foo: "bar"}
+})
+```
+
+***
+
+> Cypress waits for the Promise to resolve before continuing
+
+```js
+// if using Q
+cy.get("button").click().then(function($button){
+  var p = Q.defer()
+
+  setTimeout(function(){
+    p.resolve()
+  }, 5000)
+
+  return p.promise
+})
+
+
+// or bluebird
+cy.get("button").click().then(function($button){
+  return Promise.delay(5000)
+})
+
+
+// or jquery deferred's
+cy.get("button").click().then(function($button){
+  var df = $.Deferred()
+
+  setTimeout(function(){
+    df.resolve()
+  }, 5000)
+
+  return df
+})
+```
+
+***
+
+> returning `null` or `undefined` will not modify the subject
+
+```js
+cy.get("form").then(function($form){
+  console.log("form is:", $form)
+  // undefined is returned here, therefore
+  // the $form subject will automatically
+  // carry over and allow for continued chaining
+}).find("input").then(function($input){
+  // we have our real $input element here since
+  // our form element carried over and we called
+  // .find("input") on it
+})
+```
+
+***
+
+### Errors
+
+***
+
+### Related
+1. [and](and)
+2. [wait](wait)
+
 ### title
 
 ### to
 
 ### type
+
+#### [cy.type( *text* )](#text-usage)
+
+Types into the element.
+
+### Text Usage
+
+> Type into the textarea.
+
+```html
+<form>
+  <textarea rows="4" cols="50"></textarea>
+</form>
+```
+
+```js
+// returns <textarea rows="4" cols="50"></textarea>
+cy.get("textarea").type("Hello world")
+```
 
 ### uncheck
 
@@ -1024,6 +1160,60 @@ cy].get("#contact").submit()
 
 ### wait
 
+#### [cy.route( *cb*)](#callback-usage)
+
+run the function until returns true
+
+#### [cy.route( *alias* )](#alias-usage)
+
+wait until route is found
+
+#### Callback Usage
+```js
+cy.get(".collapse-target").wait(function($target) {
+  expect($target).to.have.class("collapse")
+})
+```
+#### Alias Usage
+```js
+cy
+  .route({
+    method: "PUT",
+    url: /^\/accounts\/\d+/,
+    response: {},
+  }).as("accountPut")
+
+cy
+  .get("form").submit()
+  .wait("@accountPut").its("requestJSON")
+    .should("have.property", "teamIds")
+    .to("deep.eq", [1, 2])
+```
+
 ### window
 
 ### within
+
+#### [cy.within( *function* )](#within-usage)
+
+***
+
+### Within Usage
+
+
+```html
+<form>
+  <input name="email" type="email">
+  <input name="password type="password">
+  <button type="submit">Login</button>
+</form>
+```
+
+```js
+cy.get("form").within(function(){
+  cy
+    .get("input[name='email']").type("john.doe@email.com")
+    .get("input[name='password']").type("password")
+    .root().submit()
+})
+```
