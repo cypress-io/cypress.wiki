@@ -30,6 +30,7 @@
 [- find](https://github.com/cypress-io/cypress/wiki/commands#find) <br>
 [- first](https://github.com/cypress-io/cypress/wiki/commands#first) <br>
 [- last](https://github.com/cypress-io/cypress/wiki/commands#last) <br>
+[- not](https://github.com/cypress-io/cypress/wiki/commands#not) <br>
 [- next](https://github.com/cypress-io/cypress/wiki/commands#next) <br>
 [- parent](https://github.com/cypress-io/cypress/wiki/commands#parent) <br>
 [- parents](https://github.com/cypress-io/cypress/wiki/commands#parents) <br>
