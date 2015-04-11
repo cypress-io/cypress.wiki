@@ -147,5 +147,6 @@ Cypress is a test engine that runs unit and integration tests in your browser.
 ##### Misc
 * [focused](focused)
 * [end](end)
+* [wrap](wrap)
 * [eval](eval)
 * [options](options)
