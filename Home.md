@@ -174,7 +174,15 @@ cy.click("button")
 
 ### closest
 
+#### [cy.closest( *selector* )](#closest-usage)
+
+For each element in the set, get the first element that matches the selector by testing the element itself and traversing up through its ancestors in the DOM tree.
+
+##### closest Usage
+
 ### confirm
+
+#### [cy.confirm()](#confirm-usage)
 
 ### contains
 
@@ -514,9 +522,15 @@ cy.get("#nav1").dblclick()
 
 ### document
 
+#### [cy.document()](#document-usage)
+
 ### drag
 
+**NOT IMPLEMENTED**
+
 ### each
+
+#### [cy.each()](#each-usage)
 
 ### end
 
@@ -553,11 +567,21 @@ cy
 
 ### eq
 
+#### [cy.eq()](#eq-usage)
+
 ### eval
+
+#### [cy.eval()](#eval-usage)
 
 ### fill
 
+#### [cy.fill()](#fill-usage)
+
 ### filter
+
+#### [cy.filter( *selector* )](#filter-usage)
+
+Reduce the set of matched elements to those that match the selector.
 
 ### find
 
@@ -604,7 +628,11 @@ cy.get("ul").first()
 
 ### focus
 
+#### [cy.focus()](#focus-usage)
+
 ### focused
+
+#### [cy.focused()](#focused-usage)
 
 ### get
 
@@ -719,7 +747,13 @@ For a detailed explanation of aliasing, [read more about aliasing here](https://
 
 ### hash
 
+#### [cy.hash()](#hash-usage)
+
 ### hover
+
+#### [cy.hover()](#hover-usage)
+
+**NOT IMPLEMENTED
 
 ### invoke
 
@@ -853,13 +887,27 @@ cy.get("button").click().should("not.have.class", "enabled")
 
 ### last
 
+#### [cy.last()](#last-usage)
+
+Reduce the set of matched elements to the final one in the set. This command does not accept any arguments.
+
 ### location
+
+#### [cy.location()](#location-usage)
 
 ### map
 
+#### [cy.map()](#map-usage)
+
+Pass each element in the current matched set through a function, producing a new object containing the return values.
+
 ### mock
 
+#### [cy.mock()](#mock-usage)
+
 ### navigate
+
+#### [cy.navigate()](#navigate-usage)
 
 ### next
 
@@ -914,13 +962,59 @@ cy.get("li").next(".selected")
 
 ### not
 
+#### [cy.not( *selector* )](#not-selector-usage)
+
+Remove elements from the set of matched elements. Opposite of [.filter()](https://github.com/cypress-io/cypress/wiki#filter)
+
 ### options
+
+#### [cy.options()](#options-usage)
 
 ### parent
 
+#### [cy.parent()](#parent-usage)
+
+Get the parent of each element in the current set of matched elements.
+
+#### [cy.parent( *selector* )](#parent-selector-usage)
+
+Get the parent of each element in the current set of matched elements filtered by selector.
+
 ### parents
 
+#### [cy.parents()](#parents-usage)
+
+Get the ancestors of each element in the current set of matched elements.
+
+#### [cy.parents( *selector* )](#parents-selector-usage)
+
+Get the ancestors of each element in the current set of matched elements filtered by selector
+
 ### prev
+
+#### [cy.prev()](#prev-usage)
+
+Get the immediately preceding sibling of each element in the set of matched elements.
+
+#### [cy.prev( *selector* )](#prev-selector-usage)
+
+Get the immediately preceding sibling of each element in the set of matched elements filtered by selector.
+
+##### prev Usage
+```html
+<ul>
+  <li>list item 1</li>
+  <li>list item 2</li>
+  <li class="third-item">list item 3</li>
+  <li>list item 4</li>
+  <li>list item 5</li>
+</ul>
+```
+
+```js
+// returns <li>list item 2</li>
+cy.get(".third-item").prev()
+```
 
 ### root
 
