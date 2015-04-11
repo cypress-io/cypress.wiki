@@ -1,3 +1,10 @@
+## 0.4.6 (04/11/2015)
+Features:
+- Added "invisible" icon to a command when its matched element(s) are invisible.
+- Running a single test will now automatically expand to display its commands
+- Any failing test will now automatically expand to display its commands
+- Failing tests which become passing will automatically collapse again
+
 ## 0.4.5 (04/10/2015)
 Features:
 - Added `cy.wrap` command
