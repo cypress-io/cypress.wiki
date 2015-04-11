@@ -49,105 +49,132 @@ Cypress is a test engine that runs unit and integration tests in your browser.
 
 ## Commands API
 
+### alert
 
+### and
 
-* [contains](contains)
-* [within](within)
-* [root](root)
+### as
 
-##### Connectors
-* [then](then)
-* [and](and)
-* [its](its)
-* [invoke](invoke)
+### assign
 
-##### Assertions
-* [should](should)
-* [eventually](eventually)
+### blur
 
-#### Navigation
-* [visit](visit)
-* [navigate](navigate)
+### check
 
-##### AJAX / XHR
-* [server](server)
-* [route](route)
+### children
 
-##### Spies / Stubs / Mocks
-* [spy](spy)
-* [stub](stub)
-* [mock](mock)
+### clear
 
-##### Alerts / Confirms
-* [alert](alert)
-* [confirm](confirm)
+### clearCookies
 
-##### Location (URL)
-* [location](location)
-* [url](url)
-* [hash](hash)
+### clearLocalStorage
 
-##### Window
-* [window](window)
-* [title](title)
-* [document](document)
+### click
 
-##### Actions
-* [type](type)
-* [click](click)
-* [dblclick](dblclick)
-* [submit](submit)
-* [hover](hover)
-* [drag](drag)
-* [check](check)
-* [uncheck](uncheck)
-* [fill](fill)
-* [clear](clear)
-* [focus](focus)
-* [blur](blur)
+### closest
 
-##### Aliasing
-* [as](as)
-* [assign](assign)
+### confirm
 
-##### Waiting
-* [wait](wait)
-* [until](until)
+### contains
 
-##### Angular
-* [ng (model)](ng_model)
-* [ng (repeater)](ng_repeater)
-* [ng (binding)](ng_binding)
+### dblclick
 
-##### DOM Traversal
-* [find](find)
-* [each](each)
-* [map](map)
-* [filter](filter)
-* [children](children)
-* [eq](eq)
-* [closest](closest)
-* [first](first)
-* [last](last)
-* [next](next)
-* [parent](parent)
-* [parents](parents)
-* [prev](prev)
-* [siblings](siblings)
+### document
 
-##### Local Storage
-* [clearLocalStorage](clearLocalStorage)
+### drag
 
-##### Cookies
-* [clearCookies](clearCookies)
+### each
 
-##### Debugging
-* [debug](debug)
-* [inspect](inspect)
+### end
 
-##### Misc
-* [focused](focused)
-* [end](end)
-* [wrap](wrap)
-* [eval](eval)
-* [options](options)
+### eq
+
+### eval
+
+### fill
+
+### filter
+
+### find
+
+### first
+
+### focus
+
+### focused
+
+### get
+
+### hash
+
+### hover
+
+### invoke
+
+### its
+
+### last
+
+### location
+
+### map
+
+### mock
+
+### navigate
+
+### next
+
+### ng (binding)
+
+### ng (model)
+
+### ng (repeater)
+
+### not
+
+### options
+
+### parent
+
+### parents
+
+### prev
+
+### root
+
+### route
+
+### server
+
+### should
+
+### siblings
+
+### spy
+
+### stub
+
+### submit
+
+### then
+
+### title
+
+### to
+
+### type
+
+### uncheck
+
+### until
+
+### url
+
+### visit
+
+### wait
+
+### window
+
+### within
