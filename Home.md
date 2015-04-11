@@ -508,6 +508,23 @@ cy
 
 ### dblclick
 
+#### [cy.dblclick()](#usage)
+
+Double-clicks the matching elements.
+
+### Usage
+
+> Double click anchor link
+
+```html
+<a href='#nav1'>Menu</a>
+```
+
+```js
+// returns <a href='#nav1'>Menu</a>
+cy.get("#nav1").dblclick()
+```
+
 ### document
 
 ### drag
@@ -515,6 +532,37 @@ cy
 ### each
 
 ### end
+
+#### [cy.end()](#usage)
+
+Ends the Cypress command chain and returns `null`. This is equivalent to the jQuery `end()` method.
+
+### Usage
+
+> End command chain
+
+```html
+<div id="wrapper">
+  <ul class="list">
+    <li class="item"></li>
+    <li></li>
+    <li></li>
+  </ul>
+</div>
+```
+
+```js
+// returns null
+cy
+  .get("#wrapper")   // sets current scope to #wrapper
+    .find(".list")   // sets current scope to .list within #wrapper
+      .find(".item") // sets current scope to .item within .list within #wrapper
+        .end()       // resets scope to the topmost root scope
+```
+
+### Within Usage
+
+> Ends command chain up to the within scope
 
 ### eq
 
@@ -526,6 +574,26 @@ cy
 
 ### find
 
+#### [cy.find( *selector* )](#selector-usage)
+
+Gets the descendants of the each element in the current set of matched elements within the parent selector.
+
+### Selector Usage
+
+> Get first li within parent
+
+```html
+<ul id="parent">
+  <li class="first"></li>
+  <li class="second"></li>
+</ul>
+```
+
+```js
+// returns [<li class="first"></li>, <li class="second"></li>]
+cy.get("#parent").find("li")
+```
+
 ### first
 
 ### focus
@@ -534,13 +602,254 @@ cy
 
 ### get
 
+#### [cy.get( *selector* )](#selector-usage)
+
+Matches one or more DOM elements based on the CSS-based selector.  The selector can be any valid jQuery selector.  `cy.get(...)` will **always** query from the current scope (default: document), and ignore previous commands.
+
+If Cypress does not find any matching element(s), it will continue to retry until the [`commandTimeout`](options) has been reached.
+
+***
+
+#### [cy.get( *selector*, *options*)](#selector-options)
+
+Pass in an options object to specify the conditions of the element.
+
+***
+
+#### [cy.get( *alias* )](#alias-usage)
+
+Alternatively, pass in a '@' character to find an aliased element.
+
+Internally Cypress keeps a cache of all aliased elements.  If the element currently exists in the DOM, it is immediately returned.  If the element no longer exists, Cypress will re-query the element based on the previous selector path to find it again.
+
+***
+
+### Selector Usage
+
+> Find the element with an id of `main`
+
+```js
+cy.get("#main")
+```
+
+***
+
+> Find the first `li` descendent within `ul`
+
+```js
+cy.get("ul li:first")
+```
+
+***
+
+> Find the element with class `dropdown menu`, and click it. <br>
+> Break out of previous command chain and query for `#search` from the root document.
+
+```js
+cy
+  .get(".dropdown-menu").click()
+  .get("#search").type("mogwai")
+```
+
+***
+
+> Find the element `form`. <br>
+> Scope all new queries to within `form`. <br>
+> Find the element `input` within `form`. <br>
+> Type `brian` into the `input`. <br>
+> Find the element `textarea` within `form`. <br>
+> Type `is so cool` into the `textarea`.
+
+```js
+cy.get("form").within(function(){
+  cy
+    .get("input").type("brian")
+    .get("textarea").type("is so cool")
+})
+```
+
+***
+
+### Selector Options
+
+***
+
+### Alias Usage
+
+> Retreive existing `todos` elements
+
+```js
+cy.get("ul#todos li").as("todos")
+
+//...hack hack hack...
+
+//later retrive the todos
+cy.get("@todos")
+```
+
+***
+
+> Alias the `submitBtn` in a `beforeEach`
+
+```js
+beforeEach(function(){
+  cy.get("button[type=submit]").as("submitBtn").click()
+})
+
+it("disables on click", function(){
+  cy.get("@submitBtn").should("be.disabled")
+})
+```
+
+***
+
+### More about Aliasing
+For a detailed explanation of aliasing, [read more about aliasing here](aliasing).
+
+***
+
+### Errors
+
+***
+
+### Related
+1. [contains](contains)
+2. [within](within)
+3. [root](root)
+
 ### hash
 
 ### hover
 
 ### invoke
 
+> **note:** *`cy.invoke(...)` is an alias of [`cy.its(...)`](its).  They're 100% identical.  `cy.invoke(...)` verbally flows better when calling methods which don't linguistically match up.*
+
 ### its
+
+> **note:** *`cy.its(...)` is an alias of [`cy.invoke(...)`](invoke).  They're 100% identical.  `cy.its(...)` verbally flows better into an implicit assertion.*
+
+#### [cy.its( *propertyName* )](#property-name-usage)
+
+`cy.its("length")` is a convenience method for returning a property's value from the current subject.  The return value will then become the next subject.
+
+***
+
+#### [cy.its( *functionName* )](#function-usage)
+
+`cy.its("val")` can also be used to invoke functions on the subject.  The return value from this function will then become the next subject.
+
+***
+
+#### [cy.its( *functionName*, \**arguments* )](#function-with-arguments-usage)
+
+`cy.its("attr", "class")` will forward any additional arguments to the function call.  There are no limits to the number of arguments.
+
+***
+
+### Property Name Usage
+
+> The current subject's `length` property becomes the new subject
+
+```js
+cy.get("ul li").its("length").then(function(length){
+  // the Number length is the current subject now
+})
+```
+
+***
+
+> Easy implicit subject assertions
+
+```js
+cy.get("ul li").its("length").should("eq", 3)
+```
+
+***
+
+### Function Usage
+
+> Functions are automatically invoked
+
+```js
+cy
+  .get("input")
+    .type("cypress")
+    .type(" is")
+    .type(" great")
+  .its("val").should("eq", "cypress is great")
+```
+
+***
+
+> Useful for 3rd party plugins
+
+```js
+// as a slightly verbose approach
+cy.get("input").its("getKendoDropDownList").and(function(dropDownList){
+  // the return of $input.getKendoDropDownList() has now become the new subject
+
+  // whatever the select method returns becomes the next subject after this
+  return dropDownList.select("apples")
+})
+```
+
+`cy.its(...)` compliments `cy.invoke(...)` and should be used interchangably.  We can rewrite the previous example in a more terse way and add an assertion.
+
+```js
+cy
+  .get("input")
+    .invoke("getKendoDropDownList")
+    .invoke("select", "apples")
+  .its("val").should("eq", "apples")
+```
+
+***
+
+### Function with Arguments Usage
+
+> Arguments are automatically forwarded to the function
+
+```js
+cy.get("button").click().its("attr", "class").should("not.eq", "enabled")
+```
+
+This is the same as the following explicit assertion:
+
+```js
+cy.get("button").click().then(function($button){
+  expect($button.attr("class")).not.to.eq("enabled")
+})
+```
+
+Additionally the same as jquery-chai assertions:
+
+```js
+cy.get("button").click().then(function($button){
+  expect($button).not.to.have.class("enabled")
+})
+```
+
+***
+
+> Don't use `cy.its(...)` unless necessary <br>
+> This is the most terse way of writing the previous examples
+
+```js
+cy.get("button").click().should("not.have.class", "enabled")
+```
+
+***
+
+### Errors
+* can not start a sequence of commands
+* may only be called on existing subject
+* undefined properties or functions will throw
+
+***
+
+### Related
+1. [invoke](invoke)
 
 ### last
 
@@ -553,6 +862,54 @@ cy
 ### navigate
 
 ### next
+
+#### [cy.next()](#non-selector-usage)
+
+Get the immediately following sibling of each element in the set of matched elements. If a selector is provided, it retrieves the next sibling only if it matches that selector.
+
+#### [cy.next( *selector* )](#selector-usage)
+
+Get the immediately following sibling of each element in the set of matched elements. If a selector is provided, it retrieves the next sibling only if it matches that selector.
+
+### Non Selector Usage
+
+> Find the element next to `.second`
+
+```html
+
+    <ul>
+      <li>apples</li>
+      <li class="second">oranges</li>
+      <li>bananas</li>
+    </ul>
+
+```
+
+```js
+//returns <li>bananas</li>
+cy.get(".second").next()
+```
+
+
+### Selector Usage
+
+> Find the very next sibling of each li. Keep only the ones with a class `selected`.
+
+```html
+
+    <ul>
+      <li>apples</li>
+      <li>oranges</li>
+      <li>bananas</li>
+      <li class="selected">pineapples</li>
+    </ul>
+
+```
+
+```js
+//returns <li>pineapples</li>
+cy.get("li").next(".selected")
+```
 
 ### ng (binding)
 
@@ -574,6 +931,49 @@ cy
 
 ### route
 
+#### [cy.route( *url*, *response* )]()
+
+Navigates the focused window to a new URL.
+
+By default, `cy.route()` will assume the route is of `method: "GET"` and `status: 200`. This can be overwritten by passing in a method or status to the route.
+
+#### Short Form (method "GET")
+```js
+cy.route(/users/, {items: [{id: 108, name: "John Doe"}]})
+```
+
+#### Short Form (method "DELETE")
+```js
+cy.route("DELETE", /users\/\d+/, {})
+```
+
+#### Long Form (method "GET")
+```js
+cy.route({
+  url: /users/,
+  response: {
+    items: [
+      {
+        id: 108, 
+        name: "John Doe"
+      }
+    ]
+  }
+})
+```
+
+#### Long Form (method "DELETE" / status 412)
+```js
+cy.route({
+  method: "DELETE",
+  url: /user\/\d+/,
+  status: 412,
+  response: {
+    rolesCount: 45
+  }
+})
+```
+
 ### server
 
 ### should
@@ -585,6 +985,26 @@ cy
 ### stub
 
 ### submit
+
+#### [cy.submit()](#usage)
+
+Submits the element, if it is a form.
+
+### Usage
+
+> Submit a form
+
+```html
+<form id="contact">
+  <input type="text" name="message">
+  <button type="submit">Send</button>
+</form>
+```
+
+```js
+// returns <form id="contact"></form>
+cy].get("#contact").submit()
+```
 
 ### then
 
