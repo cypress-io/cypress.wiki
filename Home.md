@@ -3,50 +3,6 @@ Cypress is a test engine that runs unit and integration tests in your browser.
 
 ## [Changelog](Changelog)
 
-## Core Concepts
-* [overview]
-* [commands]
-  - async everything
-  - subjects
-  - framework
-  - event simulation
-  - customizing / extending
-* [assertions]
-  - explicit
-  - implicit
-  - customizing
-* [aliasing]
-  - hooks
-  - macros
-* [tools]
-  - mocha
-  - chai
-  - jquery-chai
-  - sinon
-  - sinon-chai
-* [debugging]
-* [analytics]
-
-## Getting Started
-* [installation]
-* [configuration]
-* [writing specs]
-  - browserify
-  - require.js
-  - snockets
-* [running tests]
-* [continuous integration]
-
-## Examples
-* [TodoMVC]
-* [angular phonecat]
-* [rails tutorial]
-* [ember demo]
-* [require.js]
-* [browserify]
-* [async (simple)]
-* [async (complex)]
-
 ## Commands API
 
 ### alert
