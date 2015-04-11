@@ -161,19 +161,19 @@ cy.contains("apples")
 > Find the input[type='submit'] by value <br>
 
 ```html
-    <div id="main">
-      <form>
-        <div>
-          <label>name</label>
-          <input name="name" />
-        </div>
-        <div>
-          <label>age</label>
-          <input name="age" />
-        </div>
-        <input type="submit" value="submit the form!" />
-      </form>
+<div id="main">
+  <form>
+    <div>
+      <label>name</label>
+      <input name="name" />
     </div>
+    <div>
+      <label>age</label>
+      <input name="age" />
+    </div>
+    <input type="submit" value="submit the form!" />
+  </form>
+</div>
 ```
 
 ```js
@@ -189,13 +189,13 @@ cy.get("form").contains("submit the form!").click()
 > Cypress will favor `button` of any type
 
 ```html
-    <form>
-      <input name="search" />
-      <button>
-        <i class="fa fa-search"></i>
-        <span>Search</span>
-      </button>
-    </form>
+<form>
+  <input name="search" />
+  <button>
+    <i class="fa fa-search"></i>
+    <span>Search</span>
+  </button>
+</form>
 ```
 
 ```js
@@ -214,20 +214,20 @@ cy.contains("Search").children("i").should("have.class", "fa-search")
 > Cypress will favor `a`
 
 ```html
-    <nav>
-      <a href="/dashboard">
-        <i class="fa fa-dashboard"></i>
-        <span>Dashboard</span>
-      </a>
-      <a href="/users">
-        <i class="fa fa-users"></i>
-        <span>Users</span>
-      </a>
-      <a href="/signout">
-        <i class="fa fa-sign-out"></i>
-        <span>Sign Out</span>
-      </a>
-    </nav>
+<nav>
+  <a href="/dashboard">
+    <i class="fa fa-dashboard"></i>
+    <span>Dashboard</span>
+  </a>
+  <a href="/users">
+    <i class="fa fa-users"></i>
+    <span>Users</span>
+  </a>
+  <a href="/signout">
+    <i class="fa fa-sign-out"></i>
+    <span>Sign Out</span>
+  </a>
+</nav>
 ```
 
 ```js
@@ -243,21 +243,21 @@ cy.get("nav").contains("Sign Out").should("have.attr", "href", "/signout")
 > Cypress will favor `label`
 
 ```html
-    <form>
-      <label>
-        <span>Name:</span>
-        <span>
-          <input name="name" />
-        </span>
-      </label>
-      <label>
-        <span>Age:</span>
-        <span>
-          <input name="age" />
-        </span>
-      </label>
-      <button type="submit">Submit</button>
-    </form>
+<form>
+  <label>
+    <span>Name:</span>
+    <span>
+      <input name="name" />
+    </span>
+  </label>
+  <label>
+    <span>Age:</span>
+    <span>
+      <input name="age" />
+    </span>
+  </label>
+  <button type="submit">Submit</button>
+</form>
 ```
 
 ```js
@@ -277,17 +277,17 @@ cy.contains("Age").find("input").type("29")
 > Only the first matched element will be returned
 
 ```html
-    <ul id="header">
-      <li>Welcome, John Doe</li>
-    </ul>
-    <div id="main">
-      <span>These users have 10 connections with John Doe</span>
-      <ul>
-        <li>User 1</li>
-        <li>User 2</li>
-        <li>User 3</li>
-      </ul>
-    </div>
+<ul id="header">
+  <li>Welcome, John Doe</li>
+</ul>
+<div id="main">
+  <span>These users have 10 connections with John Doe</span>
+  <ul>
+    <li>User 1</li>
+    <li>User 2</li>
+    <li>User 3</li>
+  </ul>
+</div>
 ```
 
 ```js
@@ -313,11 +313,11 @@ cy.get("#main").contains("John Doe")
 > Specify a selector to return a specific element
 
 ```html
-    <ul>
-      <li>apples</li>
-      <li>oranges</li>
-      <li>bananas</li>
-    </ul>
+<ul>
+  <li>apples</li>
+  <li>oranges</li>
+  <li>bananas</li>
+</ul>
 ```
 
 ```js
@@ -626,7 +626,7 @@ it("disables on click", function(){
 ***
 
 ##### More about Aliasing
-For a detailed explanation of aliasing, [read more about aliasing here](aliasing).
+For a detailed explanation of aliasing, [read more about aliasing here](https://github.com/cypress-io/cypress/wiki#alias).
 
 ##### Related
 1. [contains](https://github.com/cypress-io/cypress/wiki#contains)
@@ -792,13 +792,11 @@ Get the immediately following sibling of each element in the set of matched elem
 > Find the element next to `.second`
 
 ```html
-
-    <ul>
-      <li>apples</li>
-      <li class="second">oranges</li>
-      <li>bananas</li>
-    </ul>
-
+<ul>
+  <li>apples</li>
+  <li class="second">oranges</li>
+  <li>bananas</li>
+</ul>
 ```
 
 ```js
@@ -811,12 +809,12 @@ cy.get(".second").next()
 > Find the very next sibling of each li. Keep only the ones with a class `selected`.
 
 ```html
-    <ul>
-      <li>apples</li>
-      <li>oranges</li>
-      <li>bananas</li>
-      <li class="selected">pineapples</li>
-    </ul>
+<ul>
+  <li>apples</li>
+  <li>oranges</li>
+  <li>bananas</li>
+  <li class="selected">pineapples</li>
+</ul>
 ```
 
 ```js
