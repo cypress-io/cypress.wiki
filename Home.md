@@ -9,15 +9,15 @@ Cypress is a test engine that runs unit and integration tests in your browser.
 
 ### and
 
-> **note:** *`cy.and(...)` is an alias of [`cy.then(...)`](then).  They're 100% identical.*
+> **note:** *`cy.and()` is an alias of [`cy.then()`](https://github.com/cypress-io/cypress/wiki#then).  They're 100% identical.*
 
 #### [cy.and( *function* )](#and-usage)
 
-`cy.and(...)` exists for vocal fluency and personal preference.  Cypress encourages english based sentences that most clearly convey your tests' intent.
+`cy.and()` exists for vocal fluency and personal preference.  Cypress encourages english based sentences that most clearly convey your tests' intent.
 
 ##### and Usage
 
-> The subject `li's` is yielded identically to `cy.then(...)`
+> The subject `li's` is yielded identically to `cy.then()`
 
 ```js
 cy.get("#todos li").and(function($lis){
@@ -31,7 +31,7 @@ Normally you'd use implicit subject assertions via [should](should) or [to](to),
 
 ***
 
-> Sometimes `cy.and(...)` connects better verbally
+> Sometimes `cy.and()` connects better verbally
 
 ```js
 cy.get("button").as("primaryBtn").and(function($button){
