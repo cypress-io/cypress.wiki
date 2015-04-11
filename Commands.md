@@ -741,7 +741,9 @@ cy.get("ul").first()
 
 #### [cy.get( *selector* )](#get-selector-usage)
 
-Matches one or more DOM elements based on the CSS-based selector.  The selector can be any valid jQuery selector.  `cy.get(...)` will **always** query from the current scope (default: document), and ignore previous commands.
+Matches one or more DOM elements based on the CSS-based selector.  The selector can be any valid jQuery selector.
+
+`cy.get(...)` will **always** query from the current scope (default: document), and ignore previous commands.
 
 If Cypress does not find any matching element(s), it will continue to retry until the [`commandTimeout`](options) has been reached.
 
@@ -761,7 +763,7 @@ Internally Cypress keeps a cache of all aliased elements.  If the element curren
 
 ***
 
-##### get Selector Usage
+##### `get` - Selector Usage
 
 > Find the element with an id of `main`
 
@@ -807,11 +809,11 @@ cy.get("form").within(function(){
 
 ***
 
-##### get Selector Options
+##### `get` - Selector Options
 
 ***
 
-##### get Alias Usage
+##### `get` - Alias Usage
 
 > Retreive existing `todos` elements
 
