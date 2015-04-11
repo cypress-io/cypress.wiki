@@ -5,6 +5,8 @@ Cypress is a test engine that runs unit and integration tests in your browser.
 
 ## Commands API
 
+The Commands API is chainable and is used to execute commands.
+
 ### alert
 
 ### and
