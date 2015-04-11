@@ -54,16 +54,16 @@
 [- type](https://github.com/cypress-io/cypress/wiki/commands#type) <br>
 [- uncheck](https://github.com/cypress-io/cypress/wiki/commands#uncheck) <br>
 
-**Location** (URL) <br>
+**Location (URL)** <br>
 [- hash](https://github.com/cypress-io/cypress/wiki/commands#hash) <br>
 [- location](https://github.com/cypress-io/cypress/wiki/commands#location) <br>
 [- url](https://github.com/cypress-io/cypress/wiki/commands#url) <br>
 
-**XHR** / AJAX <br>
+**XHR / AJAX** <br>
 [- route](https://github.com/cypress-io/cypress/wiki/commands#route) <br>
 [- server](https://github.com/cypress-io/cypress/wiki/commands#server) <br>
 
-**Spies** / Stubs / Mocks <br>
+**Spies / Stubs / Mocks** <br>
 [- mock](https://github.com/cypress-io/cypress/wiki/commands#mock) <br>
 [- spy](https://github.com/cypress-io/cypress/wiki/commands#spy) <br>
 [- stub](https://github.com/cypress-io/cypress/wiki/commands#stub) <br>
