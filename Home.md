@@ -779,15 +779,15 @@ cy.get("button").click().should("not.have.class", "enabled")
 
 ### next
 
-#### [cy.next()](#non-selector-usage)
+#### [cy.next()](#next-non-selector-usage)
 
 Get the immediately following sibling of each element in the set of matched elements. If a selector is provided, it retrieves the next sibling only if it matches that selector.
 
-#### [cy.next( *selector* )](#selector-usage)
+#### [cy.next( *selector* )](#next-selector-usage)
 
 Get the immediately following sibling of each element in the set of matched elements. If a selector is provided, it retrieves the next sibling only if it matches that selector.
 
-### Non Selector Usage
+### next Non Selector Usage
 
 > Find the element next to `.second`
 
@@ -807,19 +807,17 @@ cy.get(".second").next()
 ```
 
 
-### Selector Usage
+### next Selector Usage
 
 > Find the very next sibling of each li. Keep only the ones with a class `selected`.
 
 ```html
-
     <ul>
       <li>apples</li>
       <li>oranges</li>
       <li>bananas</li>
       <li class="selected">pineapples</li>
     </ul>
-
 ```
 
 ```js
@@ -853,17 +851,17 @@ Navigates the focused window to a new URL.
 
 By default, `cy.route()` will assume the route is of `method: "GET"` and `status: 200`. This can be overwritten by passing in a method or status to the route.
 
-#### Short Form (method "GET")
+#### route Short Form (method "GET")
 ```js
 cy.route(/users/, {items: [{id: 108, name: "John Doe"}]})
 ```
 
-#### Short Form (method "DELETE")
+#### route Short Form (method "DELETE")
 ```js
 cy.route("DELETE", /users\/\d+/, {})
 ```
 
-#### Long Form (method "GET")
+#### route Long Form (method "GET")
 ```js
 cy.route({
   url: /users/,
@@ -878,7 +876,7 @@ cy.route({
 })
 ```
 
-#### Long Form (method "DELETE" / status 412)
+#### route Long Form (method "DELETE" / status 412)
 ```js
 cy.route({
   method: "DELETE",
@@ -902,11 +900,11 @@ cy.route({
 
 ### submit
 
-#### [cy.submit()](#usage)
+#### [cy.submit()](#submit-usage)
 
 Submits the element, if it is a form.
 
-### Usage
+### submit Usage
 
 > Submit a form
 
@@ -924,13 +922,13 @@ cy].get("#contact").submit()
 
 ### then
 
-> **note:** *`cy.then(...)` is an alias of [`cy.and(...)`](and).  They're 100% identical.*
+> **note:** *`cy.then()` is an alias of [`cy.and()`](https://github.com/cypress-io/cypress/wiki#and).  They're 100% identical.*
 
 #### [cy.then( *function* )](#then-usage)
 
-`cy.then(...)` will yield you the current subject as the first argument.  Be sure to read about [commands](commands) in detail if this sounds unfamiliar.
+`cy.then()` will yield you the current subject as the first argument.  Be sure to read about [commands](commands) in detail if this sounds unfamiliar.
 
-`cy.then(...)` is modeled identically to the way `Promises` work in Javascript.  Whatever is returned from the callback function becomes the new subject, and will flow into the next commands, with the exception of `null` and `undefined`.
+`cy.then()` is modeled identically to the way `Promises` work in Javascript.  Whatever is returned from the callback function becomes the new subject, and will flow into the next commands, with the exception of `null` and `undefined`.
 
 When `null` or `undefined` is returned by the callback function, the subject will not be modified and will instead carry over to next command.
 
@@ -938,7 +936,7 @@ Just like `Promises`, you can return any compatible `thenable` (anything that ha
 
 ***
 
-### Then Usage
+### then Usage
 
 > The element `input` is yielded
 
@@ -963,9 +961,9 @@ cy.get("#todos li").then(function($lis){
 })
 ```
 
-Normally you'd use implicit subject assertions via [should](should) or [to](to), but it's sometimes convenient to write explicit assertions about a given subject.
+Normally you'd use implicit subject assertions via [should](https://github.com/cypress-io/cypress/wiki#should) or [to](https://github.com/cypress-io/cypress/wiki#to), but it's sometimes convenient to write explicit assertions about a given subject.
 
-**Note:** *any errors raised by failed assertions will immediately bubble up and cause the test to fail.  This is opposite of [`wait`](wait).*
+**Note:** *any errors raised by failed assertions will immediately bubble up and cause the test to fail.  This is opposite of [`wait`](https://github.com/cypress-io/cypress/wiki#wait).*
 
 ***
 
@@ -1031,15 +1029,9 @@ cy.get("form").then(function($form){
 })
 ```
 
-***
-
-### Errors
-
-***
-
 ### Related
-1. [and](and)
-2. [wait](wait)
+1. [and](https://github.com/cypress-io/cypress/wiki#and)
+2. [wait](https://github.com/cypress-io/cypress/wiki#wait)
 
 ### title
 
@@ -1047,11 +1039,11 @@ cy.get("form").then(function($form){
 
 ### type
 
-#### [cy.type( *text* )](#text-usage)
+#### [cy.type( *text* )](#type-text-usage)
 
 Types into the element.
 
-### Text Usage
+### type Text Usage
 
 > Type into the textarea.
 
@@ -1076,21 +1068,21 @@ cy.get("textarea").type("Hello world")
 
 ### wait
 
-#### [cy.route( *cb*)](#callback-usage)
+#### [cy.wait( *cb*)](#wait-callback-usage)
 
 run the function until returns true
 
-#### [cy.route( *alias* )](#alias-usage)
+#### [cy.wait( *alias* )](#wait-alias-usage)
 
 wait until route is found
 
-#### Callback Usage
+#### wait Callback Usage
 ```js
 cy.get(".collapse-target").wait(function($target) {
   expect($target).to.have.class("collapse")
 })
 ```
-#### Alias Usage
+#### wait Alias Usage
 ```js
 cy
   .route({
@@ -1115,7 +1107,6 @@ cy
 ***
 
 ### Within Usage
-
 
 ```html
 <form>
