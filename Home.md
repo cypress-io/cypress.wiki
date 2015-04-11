@@ -1,109 +1,149 @@
-[Home](home) <br>
-[Changelog](Changelog) <br> <br>
-**[Commands](https://github.com/cypress-io/cypress/wiki/commands)** <br>
+# Documentation
 
-**Querying** <br>
-[- get](https://github.com/cypress-io/cypress/wiki/commands#get) <br>
-[- contains](https://github.com/cypress-io/cypress/wiki/commands#contains) <br>
-[- within](https://github.com/cypress-io/cypress/wiki/commands#within) <br>
-[- root](https://github.com/cypress-io/cypress/wiki/commands#root) <br>
+## Core Concepts
+* [overview]
+* [commands]
+  - async everything
+  - subjects
+  - framework
+  - event simulation
+  - customizing / extending
+* [assertions]
+  - explicit
+  - implicit
+  - customizing
+* [aliasing]
+  - hooks
+  - macros
+* [tools]
+  - mocha
+  - chai
+  - jquery-chai
+  - sinon
+  - sinon-chai
+* [debugging]
+* [analytics]
 
-**Navigation** <br>
-[- navigate](https://github.com/cypress-io/cypress/wiki/commands#navigate) <br>
-[- visit](https://github.com/cypress-io/cypress/wiki/commands#visit) <br>
+## Getting Started
+* [installation]
+* [configuration]
+* [writing specs]
+  - browserify
+  - require.js
+  - snockets
+* [running tests]
+* [continuous integration]
 
-**Connectors** <br>
-[- then](https://github.com/cypress-io/cypress/wiki/commands#then) <br>
-[- and](https://github.com/cypress-io/cypress/wiki/commands#and) <br>
-[- its](https://github.com/cypress-io/cypress/wiki/commands#its) <br>
-[- invoke](https://github.com/cypress-io/cypress/wiki/commands#invoke) <br>
+## Examples
+* [TodoMVC]
+* [angular phonecat]
+* [rails tutorial]
+* [ember demo]
+* [require.js]
+* [browserify]
+* [async (simple)]
+* [async (complex)]
 
-**Assertions** <br>
-[- should](https://github.com/cypress-io/cypress/wiki/commands#should) <br>
-[- eventually](https://github.com/cypress-io/cypress/wiki/commands#eventually) <br>
+## API
+##### Querying
+* [get](commands#get)
+* [contains](commands#contains)
+* [within](commands#within)
+* [root](commands#root)
 
-**DOM** Traversal <br>
-[- children](https://github.com/cypress-io/cypress/wiki/commands#children) <br>
-[- closest](https://github.com/cypress-io/cypress/wiki/commands#closest) <br>
-[- eq](https://github.com/cypress-io/cypress/wiki/commands#eq) <br>
-[- filter](https://github.com/cypress-io/cypress/wiki/commands#filter) <br>
-[- find](https://github.com/cypress-io/cypress/wiki/commands#find) <br>
-[- first](https://github.com/cypress-io/cypress/wiki/commands#first) <br>
-[- last](https://github.com/cypress-io/cypress/wiki/commands#last) <br>
-[- next](https://github.com/cypress-io/cypress/wiki/commands#next) <br>
-[- parent](https://github.com/cypress-io/cypress/wiki/commands#parent) <br>
-[- parents](https://github.com/cypress-io/cypress/wiki/commands#parents) <br>
-[- prev](https://github.com/cypress-io/cypress/wiki/commands#prev) <br>
-[- siblings](https://github.com/cypress-io/cypress/wiki/commands#siblings) <br>
+##### Connectors
+* [then](commands#then)
+* [and](commands#and)
+* [its](commands#its)
+* [invoke](commands#invoke)
 
-**DOM** Proxies <br>
-[- each](https://github.com/cypress-io/cypress/wiki/commands#each) <br>
-[- map](https://github.com/cypress-io/cypress/wiki/commands#map) <br>
+##### Assertions
+* [should](commands#should)
+* [eventually](commands#eventually)
 
-**Actions** <br>
-[- blur](https://github.com/cypress-io/cypress/wiki/commands#blur) <br>
-[- check](https://github.com/cypress-io/cypress/wiki/commands#check) <br>
-[- clear](https://github.com/cypress-io/cypress/wiki/commands#clear) <br>
-[- click](https://github.com/cypress-io/cypress/wiki/commands#click) <br>
-[- dblclick](https://github.com/cypress-io/cypress/wiki/commands#dblclick) <br>
-[- drag](https://github.com/cypress-io/cypress/wiki/commands#drag) <br>
-[- fill](https://github.com/cypress-io/cypress/wiki/commands#fill) <br>
-[- focus](https://github.com/cypress-io/cypress/wiki/commands#focus) <br>
-[- hover](https://github.com/cypress-io/cypress/wiki/commands#hover) <br>
-[- submit](https://github.com/cypress-io/cypress/wiki/commands#submit) <br>
-[- type](https://github.com/cypress-io/cypress/wiki/commands#type) <br>
-[- uncheck](https://github.com/cypress-io/cypress/wiki/commands#uncheck) <br>
+#### Navigation
+* [visit](commands#visit)
+* [navigate](commands#navigate)
 
-**Location** (URL) <br>
-[- hash](https://github.com/cypress-io/cypress/wiki/commands#hash) <br>
-[- location](https://github.com/cypress-io/cypress/wiki/commands#location) <br>
-[- url](https://github.com/cypress-io/cypress/wiki/commands#url) <br>
+##### AJAX / XHR
+* [server](commands#server)
+* [route](commands#route)
 
-**XHR** / AJAX <br>
-[- route](https://github.com/cypress-io/cypress/wiki/commands#route) <br>
-[- server](https://github.com/cypress-io/cypress/wiki/commands#server) <br>
+##### Spies / Stubs / Mocks
+* [spy](commands#spy)
+* [stub](commands#stub)
+* [mock](commands#mock)
 
-**Spies** / Stubs / Mocks <br>
-[- mock](https://github.com/cypress-io/cypress/wiki/commands#mock) <br>
-[- spy](https://github.com/cypress-io/cypress/wiki/commands#spy) <br>
-[- stub](https://github.com/cypress-io/cypress/wiki/commands#stub) <br>
+##### Alerts / Confirms
+* [alert](commands#alert)
+* [confirm](commands#confirm)
 
-**Window** <br>
-[- document](https://github.com/cypress-io/cypress/wiki/commands#document) <br>
-[- title](https://github.com/cypress-io/cypress/wiki/commands#title) <br>
-[- window](https://github.com/cypress-io/cypress/wiki/commands#window) <br>
+##### Location (URL)
+* [location](commands#location)
+* [url](commands#url)
+* [hash](commands#hash)
 
-**Waiting** <br>
-[- until](https://github.com/cypress-io/cypress/wiki/commands#until) <br>
-[- wait](https://github.com/cypress-io/cypress/wiki/commands#wait) <br>
+##### Window
+* [window](commands#window)
+* [title](commands#title)
+* [document](commands#document)
 
-**Aliasing** <br>
-[- as](https://github.com/cypress-io/cypress/wiki/commands#as) <br>
-[- assign](https://github.com/cypress-io/cypress/wiki/commands#assign) <br>
+##### Actions
+* [type](commands#type)
+* [click](commands#click)
+* [dblclick](commands#dblclick)
+* [submit](commands#submit)
+* [hover](commands#hover)
+* [drag](commands#drag)
+* [check](commands#check)
+* [uncheck](commands#uncheck)
+* [fill](commands#fill)
+* [clear](commands#clear)
+* [focus](commands#focus)
+* [blur](commands#blur)
 
-**Alerts** / Confirms <br>
-[- alert](https://github.com/cypress-io/cypress/wiki/commands#alert) <br>
-[- confirm](https://github.com/cypress-io/cypress/wiki/commands#confirm) <br>
+##### Aliasing
+* [as](commands#as)
+* [assign](commands#assign)
 
-**Angular** <br>
-[- ng (binding)](https://github.com/cypress-io/cypress/wiki/commands#ng-binding) <br>
-[- ng (model)](https://github.com/cypress-io/cypress/wiki/commands#ng-model) <br>
-[- ng (repeater)](https://github.com/cypress-io/cypress/wiki/commands#ng-repeater) <br>
+##### Waiting
+* [wait](commands#wait)
+* [until](commands#until)
 
-**Local** Storage <br>
-[- clearLocalStorage](https://github.com/cypress-io/cypress/wiki/commands#clearlocalstorage) <br>
+##### Angular
+* [ng (model)](commands#ng_model)
+* [ng (repeater)](commands#ng_repeater)
+* [ng (binding)](commands#ng_binding)
 
-**Cookies** <br>
-[- clearCookies](https://github.com/cypress-io/cypress/wiki/commands#clearcookies) <br>
+##### DOM Traversal
+* [find](commands#find)
+* [each](commands#each)
+* [map](commands#map)
+* [filter](commands#filter)
+* [children](commands#children)
+* [eq](commands#eq)
+* [closest](commands#closest)
+* [first](commands#first)
+* [last](commands#last)
+* [next](commands#next)
+* [parent](commands#parent)
+* [parents](commands#parents)
+* [prev](commands#prev)
+* [siblings](commands#siblings)
 
-**Debugging** <br>
-[- debug](https://github.com/cypress-io/cypress/wiki/commands#debug) <br>
-[- inspect](https://github.com/cypress-io/cypress/wiki/commands#inspect) <br>
+##### Local Storage
+* [clearLocalStorage](commands#clearLocalStorage)
 
-**Misc** <br>
-[- end](https://github.com/cypress-io/cypress/wiki/commands#end) <br>
-[- eval](https://github.com/cypress-io/cypress/wiki/commands#eval) <br>
-[- focused](https://github.com/cypress-io/cypress/wiki/commands#focused) <br>
-[- options](https://github.com/cypress-io/cypress/wiki/commands#options) <br>
-[- wrap](https://github.com/cypress-io/cypress/wiki/commands#wrap) <br>
+##### Cookies
+* [clearCookies](commands#clearCookies)
 
+##### Debugging
+* [debug](commands#debug)
+* [inspect](commands#inspect)
+
+##### Misc
+* [focused](commands#focused)
+* [end](commands#end)
+* [wrap](commands#wrap)
+* [eval](commands#eval)
+* [options](commands#options)
