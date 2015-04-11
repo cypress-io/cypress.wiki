@@ -15,7 +15,7 @@ Cypress is a test engine that runs unit and integration tests in your browser.
 
 `cy.and(...)` exists for vocal fluency and personal preference.  Cypress encourages english based sentences that most clearly convey your tests' intent.
 
-### And Usage
+#### And Usage
 
 > The subject `li's` is yielded identically to `cy.then(...)`
 
