@@ -15,7 +15,7 @@ Cypress is a test engine that runs unit and integration tests in your browser.
 
 `cy.and(...)` exists for vocal fluency and personal preference.  Cypress encourages english based sentences that most clearly convey your tests' intent.
 
-##### And Usage
+##### and Usage
 
 > The subject `li's` is yielded identically to `cy.then(...)`
 
@@ -39,7 +39,7 @@ cy.get("button").as("primaryBtn").and(function($button){
 })
 ```
 
-### Related
+##### Related
 1. [then](https://github.com/cypress-io/cypress/wiki#then)
 2. [wait](https://github.com/cypress-io/cypress/wiki#wait)
 
@@ -59,7 +59,7 @@ cy.get("button").as("primaryBtn").and(function($button){
 
 Clears an input field of it's text. It's implementation actually does `{select all}{backspace}` in [jQuery Simulate Ext](https://github.com/j-ulrich/jquery-simulate-ext)
 
-### Clear Usage
+##### clear Usage
 
 ```html
 <input type="text" name="firstName" />
@@ -79,7 +79,7 @@ cy.get("input[name=firstName]").type('Joseph').clear()
 
 Clears all data in local storage for the focused window.
 
-### clearLocalStorage Usage
+##### clearLocalStorage Usage
 
 > Clear Local Storage
 
@@ -94,7 +94,7 @@ cy.clearLocalStorage()
 
 Clicks the matching elements.
 
-### Click Selector Usage
+##### click Selector Usage
 
 > Click the button
 
@@ -139,7 +139,7 @@ Using a selector allows you to return *higher* up elements in the tree which con
 
 ***
 
-### Contains Text Usage
+##### contains Text Usage
 
 > Find the deepest element containing the text `apples`
 
@@ -304,11 +304,11 @@ cy.get("#main").contains("John Doe")
 
 ***
 
-### Contains Text Options
+##### contains Text Options
 
 ***
 
-### Selector and Text Usage
+##### contains Selector and Text Usage
 
 > Specify a selector to return a specific element
 
@@ -335,7 +335,7 @@ cy.contains("ul", "apples")
 
 ***
 
-### Notes
+##### Notes
 
 `cy.contains` is a dual command.  This means it can act as both a `parent` and a `child`.  Read more about [`commands`](commands) if this is unfamiliar.
 
@@ -419,11 +419,11 @@ cy
 
 ***
 
-### Contains Errors
+##### contains Errors
 
 ***
 
-### Related
+##### Related
 1. [get](https://github.com/cypress-io/cypress/wiki#get)
 2. [within](https://github.com/cypress-io/cypress/wiki#within)
 3. [root](https://github.com/cypress-io/cypress/wiki#root)
@@ -459,7 +459,7 @@ cy.get("#nav1").dblclick()
 
 Ends the Cypress command chain and returns `null`. This is equivalent to the jQuery `end()` method.
 
-### End Usage
+##### end Usage
 
 > End command chain
 
@@ -482,7 +482,7 @@ cy
         .end()       // resets scope to the topmost root scope
 ```
 
-### Within Usage
+##### ends Within Usage
 
 > Ends command chain up to the within scope
 
@@ -500,7 +500,7 @@ cy
 
 Gets the descendants of the each element in the current set of matched elements within the parent selector.
 
-### find Selector Usage
+##### find Selector Usage
 
 > Get first li within parent
 
@@ -546,7 +546,7 @@ Internally Cypress keeps a cache of all aliased elements.  If the element curren
 
 ***
 
-### get Selector Usage
+##### get Selector Usage
 
 > Find the element with an id of `main`
 
@@ -592,11 +592,11 @@ cy.get("form").within(function(){
 
 ***
 
-### get Selector Options
+##### get Selector Options
 
 ***
 
-### get Alias Usage
+##### get Alias Usage
 
 > Retreive existing `todos` elements
 
@@ -625,10 +625,10 @@ it("disables on click", function(){
 
 ***
 
-### More about Aliasing
+##### More about Aliasing
 For a detailed explanation of aliasing, [read more about aliasing here](aliasing).
 
-### Related
+##### Related
 1. [contains](https://github.com/cypress-io/cypress/wiki#contains)
 2. [within](https://github.com/cypress-io/cypress/wiki#within)
 3. [root](https://github.com/cypress-io/cypress/wiki#root)
@@ -663,7 +663,7 @@ For a detailed explanation of aliasing, [read more about aliasing here](aliasing
 
 ***
 
-### its Property Name Usage
+##### its Property Name Usage
 
 > The current subject's `length` property becomes the new subject
 
@@ -683,7 +683,7 @@ cy.get("ul li").its("length").should("eq", 3)
 
 ***
 
-### its Function Usage
+##### its Function Usage
 
 > Functions are automatically invoked
 
@@ -722,7 +722,7 @@ cy
 
 ***
 
-### its Function with Arguments Usage
+##### its Function with Arguments Usage
 
 > Arguments are automatically forwarded to the function
 
@@ -757,14 +757,14 @@ cy.get("button").click().should("not.have.class", "enabled")
 
 ***
 
-### Errors
+##### its Errors
 * can not start a sequence of commands
 * may only be called on existing subject
 * undefined properties or functions will throw
 
 ***
 
-### Related
+##### Related
 1. [invoke](https://github.com/cypress-io/cypress/wiki#invoke)
 
 ### last
@@ -787,7 +787,7 @@ Get the immediately following sibling of each element in the set of matched elem
 
 Get the immediately following sibling of each element in the set of matched elements. If a selector is provided, it retrieves the next sibling only if it matches that selector.
 
-### next Non Selector Usage
+##### next Non Selector Usage
 
 > Find the element next to `.second`
 
@@ -806,8 +806,7 @@ Get the immediately following sibling of each element in the set of matched elem
 cy.get(".second").next()
 ```
 
-
-### next Selector Usage
+##### next Selector Usage
 
 > Find the very next sibling of each li. Keep only the ones with a class `selected`.
 
@@ -851,17 +850,17 @@ Navigates the focused window to a new URL.
 
 By default, `cy.route()` will assume the route is of `method: "GET"` and `status: 200`. This can be overwritten by passing in a method or status to the route.
 
-#### route Short Form (method "GET")
+##### route Short Form (method "GET")
 ```js
 cy.route(/users/, {items: [{id: 108, name: "John Doe"}]})
 ```
 
-#### route Short Form (method "DELETE")
+##### route Short Form (method "DELETE")
 ```js
 cy.route("DELETE", /users\/\d+/, {})
 ```
 
-#### route Long Form (method "GET")
+##### route Long Form (method "GET")
 ```js
 cy.route({
   url: /users/,
@@ -876,7 +875,7 @@ cy.route({
 })
 ```
 
-#### route Long Form (method "DELETE" / status 412)
+##### route Long Form (method "DELETE" / status 412)
 ```js
 cy.route({
   method: "DELETE",
@@ -904,7 +903,7 @@ cy.route({
 
 Submits the element, if it is a form.
 
-### submit Usage
+##### submit Usage
 
 > Submit a form
 
@@ -936,7 +935,7 @@ Just like `Promises`, you can return any compatible `thenable` (anything that ha
 
 ***
 
-### then Usage
+##### then Usage
 
 > The element `input` is yielded
 
@@ -1029,7 +1028,7 @@ cy.get("form").then(function($form){
 })
 ```
 
-### Related
+##### Related
 1. [and](https://github.com/cypress-io/cypress/wiki#and)
 2. [wait](https://github.com/cypress-io/cypress/wiki#wait)
 
@@ -1043,7 +1042,7 @@ cy.get("form").then(function($form){
 
 Types into the element.
 
-### type Text Usage
+##### type Text Usage
 
 > Type into the textarea.
 
@@ -1076,13 +1075,13 @@ run the function until returns true
 
 wait until route is found
 
-#### wait Callback Usage
+##### wait Callback Usage
 ```js
 cy.get(".collapse-target").wait(function($target) {
   expect($target).to.have.class("collapse")
 })
 ```
-#### wait Alias Usage
+##### wait Alias Usage
 ```js
 cy
   .route({
@@ -1106,7 +1105,7 @@ cy
 
 ***
 
-### Within Usage
+##### within Usage
 
 ```html
 <form>
