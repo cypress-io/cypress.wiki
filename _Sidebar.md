@@ -1,6 +1,6 @@
 [Home](home) <br>
 [Changelog](Changelog) <br> <br>
-**Commands API** <br>
+**[Commands API](https://github.com/cypress-io/cypress/wiki#commands-api)** <br>
 [- alert](alert) <br>
 [- and](and) <br>
 [- as](as) <br>
