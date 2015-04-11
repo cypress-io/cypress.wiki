@@ -1,8 +1,6 @@
 # Cypress.io
 Cypress is a test engine that runs unit and integration tests in your browser.
 
-## Getting Started
-
 ## [Changelog](Changelog)
 
 ## Commands API
