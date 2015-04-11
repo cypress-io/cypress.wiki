@@ -46,104 +46,104 @@
 
 ## API
 ##### Querying
-* [get](get)
-* [contains](contains)
-* [within](within)
-* [root](root)
+* [get](commands#get)
+* [contains](commands#contains)
+* [within](commands#within)
+* [root](commands#root)
 
 ##### Connectors
-* [then](then)
-* [and](and)
-* [its](its)
-* [invoke](invoke)
+* [then](commands#then)
+* [and](commands#and)
+* [its](commands#its)
+* [invoke](commands#invoke)
 
 ##### Assertions
-* [should](should)
-* [eventually](eventually)
+* [should](commands#should)
+* [eventually](commands#eventually)
 
 #### Navigation
-* [visit](visit)
-* [navigate](navigate)
+* [visit](commands#visit)
+* [navigate](commands#navigate)
 
 ##### AJAX / XHR
-* [server](server)
-* [route](route)
+* [server](commands#server)
+* [route](commands#route)
 
 ##### Spies / Stubs / Mocks
-* [spy](spy)
-* [stub](stub)
-* [mock](mock)
+* [spy](commands#spy)
+* [stub](commands#stub)
+* [mock](commands#mock)
 
 ##### Alerts / Confirms
-* [alert](alert)
-* [confirm](confirm)
+* [alert](commands#alert)
+* [confirm](commands#confirm)
 
 ##### Location (URL)
-* [location](location)
-* [url](url)
-* [hash](hash)
+* [location](commands#location)
+* [url](commands#url)
+* [hash](commands#hash)
 
 ##### Window
-* [window](window)
-* [title](title)
-* [document](document)
+* [window](commands#window)
+* [title](commands#title)
+* [document](commands#document)
 
 ##### Actions
-* [type](type)
-* [click](click)
-* [dblclick](dblclick)
-* [submit](submit)
-* [hover](hover)
-* [drag](drag)
-* [check](check)
-* [uncheck](uncheck)
-* [fill](fill)
-* [clear](clear)
-* [focus](focus)
-* [blur](blur)
+* [type](commands#type)
+* [click](commands#click)
+* [dblclick](commands#dblclick)
+* [submit](commands#submit)
+* [hover](commands#hover)
+* [drag](commands#drag)
+* [check](commands#check)
+* [uncheck](commands#uncheck)
+* [fill](commands#fill)
+* [clear](commands#clear)
+* [focus](commands#focus)
+* [blur](commands#blur)
 
 ##### Aliasing
-* [as](as)
-* [assign](assign)
+* [as](commands#as)
+* [assign](commands#assign)
 
 ##### Waiting
-* [wait](wait)
-* [until](until)
+* [wait](commands#wait)
+* [until](commands#until)
 
 ##### Angular
-* [ng (model)](ng_model)
-* [ng (repeater)](ng_repeater)
-* [ng (binding)](ng_binding)
+* [ng (model)](commands#ng_model)
+* [ng (repeater)](commands#ng_repeater)
+* [ng (binding)](commands#ng_binding)
 
 ##### DOM Traversal
-* [find](find)
-* [each](each)
-* [map](map)
-* [filter](filter)
-* [children](children)
-* [eq](eq)
-* [closest](closest)
-* [first](first)
-* [last](last)
-* [next](next)
-* [parent](parent)
-* [parents](parents)
-* [prev](prev)
-* [siblings](siblings)
+* [find](commands#find)
+* [each](commands#each)
+* [map](commands#map)
+* [filter](commands#filter)
+* [children](commands#children)
+* [eq](commands#eq)
+* [closest](commands#closest)
+* [first](commands#first)
+* [last](commands#last)
+* [next](commands#next)
+* [parent](commands#parent)
+* [parents](commands#parents)
+* [prev](commands#prev)
+* [siblings](commands#siblings)
 
 ##### Local Storage
-* [clearLocalStorage](clearLocalStorage)
+* [clearLocalStorage](commands#clearLocalStorage)
 
 ##### Cookies
-* [clearCookies](clearCookies)
+* [clearCookies](commands#clearCookies)
 
 ##### Debugging
-* [debug](debug)
-* [inspect](inspect)
+* [debug](commands#debug)
+* [inspect](commands#inspect)
 
 ##### Misc
-* [focused](focused)
-* [end](end)
-* [wrap](wrap)
-* [eval](eval)
-* [options](options)
+* [focused](commands#focused)
+* [end](commands#end)
+* [wrap](commands#wrap)
+* [eval](commands#eval)
+* [options](commands#options)

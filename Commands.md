@@ -1,4 +1,4 @@
-## Commands API
+## Commands
 
 The Commands API is chainable and is used to execute commands. In order to use the Commands API, you need to begin with a parent command. Once you have created a parent command you can then start chaining methods and they will execute in order one after another.
 
