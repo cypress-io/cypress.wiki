@@ -39,15 +39,9 @@ cy.get("button").as("primaryBtn").and(function($button){
 })
 ```
 
-***
-
-### Errors
-
-***
-
 ### Related
-1. [then](then)
-2. [wait](wait)
+1. [then](https://github.com/cypress-io/cypress/wiki#then)
+2. [wait](https://github.com/cypress-io/cypress/wiki#wait)
 
 ### as
 
@@ -61,11 +55,11 @@ cy.get("button").as("primaryBtn").and(function($button){
 
 ### clear
 
-#### [cy.clear()]
+#### [cy.clear()](#clear-usage)
 
 Clears an input field of it's text. It's implementation actually does `{select all}{backspace}` in [jQuery Simulate Ext](https://github.com/j-ulrich/jquery-simulate-ext)
 
-### Usage
+### Clear Usage
 
 ```html
 <input type="text" name="firstName" />
@@ -81,11 +75,11 @@ cy.get("input[name=firstName]").type('Joseph').clear()
 
 ### clearLocalStorage
 
-#### [cy.clearLocalStorage()](#usage)
+#### [cy.clearLocalStorage()](#clearlocalstorage-usage)
 
 Clears all data in local storage for the focused window.
 
-### Usage
+### clearLocalStorage Usage
 
 > Clear Local Storage
 
@@ -96,11 +90,11 @@ cy.clearLocalStorage()
 
 ### click
 
-#### [cy.click( *selector* )](#selector-usage)
+#### [cy.click( *selector* )](#click-selector-usage)
 
 Clicks the matching elements.
 
-### Selector Usage
+### Click Selector Usage
 
 > Click the button
 
@@ -119,7 +113,7 @@ cy.click("button")
 
 ### contains
 
-#### [cy.contains( *text* )](#text-usage)
+#### [cy.contains( *text* )](#contains-text-usage)
 
 Returns the first (deepest) element containing the text.  Elements can naturally contain more than just the text and still match.
 
@@ -131,13 +125,13 @@ If Cypress does not find a matching element, it will continue to retry until the
 
 ***
 
-#### [cy.contains( *text*, *options* )](#text-options)
+#### [cy.contains( *text*, *options* )](#contains-text-options)
 
 Pass in an options object to specify the conditions of the element.
 
 ***
 
-#### [cy.contains( *selector*, *text* )](#selector-and-text-usage)
+#### [cy.contains( *selector*, *text* )](#contains-selector-and-text-usage)
 
 Specify a selector to filter elements containing the text.  Cypress will **ignores** it's default preference for `input[type='submit']`, `button`, `a`, `label`.
 
@@ -145,20 +139,16 @@ Using a selector allows you to return *higher* up elements in the tree which con
 
 ***
 
-### Text Usage
+### Contains Text Usage
 
 > Find the deepest element containing the text `apples`
 
 ```html
-<html>
-  <body>
-    <ul>
-      <li>apples</li>
-      <li>oranges</li>
-      <li>bananas</li>
-    </ul>
-  </body>
-</html>
+<ul>
+  <li>apples</li>
+  <li>oranges</li>
+  <li>bananas</li>
+</ul>
 ```
 
 ```js
@@ -171,8 +161,6 @@ cy.contains("apples")
 > Find the input[type='submit'] by value <br>
 
 ```html
-<html>
-  <body>
     <div id="main">
       <form>
         <div>
@@ -186,8 +174,6 @@ cy.contains("apples")
         <input type="submit" value="submit the form!" />
       </form>
     </div>
-  </body>
-</html>
 ```
 
 ```js
@@ -203,8 +189,6 @@ cy.get("form").contains("submit the form!").click()
 > Cypress will favor `button` of any type
 
 ```html
-<html>
-  <body>
     <form>
       <input name="search" />
       <button>
@@ -212,8 +196,6 @@ cy.get("form").contains("submit the form!").click()
         <span>Search</span>
       </button>
     </form>
-  </body>
-</html>
 ```
 
 ```js
@@ -232,8 +214,6 @@ cy.contains("Search").children("i").should("have.class", "fa-search")
 > Cypress will favor `a`
 
 ```html
-<html>
-  <body>
     <nav>
       <a href="/dashboard">
         <i class="fa fa-dashboard"></i>
@@ -248,8 +228,6 @@ cy.contains("Search").children("i").should("have.class", "fa-search")
         <span>Sign Out</span>
       </a>
     </nav>
-  </body>
-</html>
 ```
 
 ```js
@@ -265,8 +243,6 @@ cy.get("nav").contains("Sign Out").should("have.attr", "href", "/signout")
 > Cypress will favor `label`
 
 ```html
-<html>
-  <body>
     <form>
       <label>
         <span>Name:</span>
@@ -282,8 +258,6 @@ cy.get("nav").contains("Sign Out").should("have.attr", "href", "/signout")
       </label>
       <button type="submit">Submit</button>
     </form>
-  </body>
-</html>
 ```
 
 ```js
@@ -303,8 +277,6 @@ cy.contains("Age").find("input").type("29")
 > Only the first matched element will be returned
 
 ```html
-<html>
-  <body>
     <ul id="header">
       <li>Welcome, John Doe</li>
     </ul>
@@ -316,8 +288,6 @@ cy.contains("Age").find("input").type("29")
         <li>User 3</li>
       </ul>
     </div>
-  </body>
-</html>
 ```
 
 ```js
@@ -334,7 +304,7 @@ cy.get("#main").contains("John Doe")
 
 ***
 
-### Text Options
+### Contains Text Options
 
 ***
 
@@ -343,15 +313,11 @@ cy.get("#main").contains("John Doe")
 > Specify a selector to return a specific element
 
 ```html
-<html>
-  <body>
     <ul>
       <li>apples</li>
       <li>oranges</li>
       <li>bananas</li>
     </ul>
-  </body>
-</html>
 ```
 
 ```js
@@ -453,22 +419,22 @@ cy
 
 ***
 
-### Errors
+### Contains Errors
 
 ***
 
 ### Related
-1. [get](get)
-2. [within](within)
-3. [root](root)
+1. [get](https://github.com/cypress-io/cypress/wiki#get)
+2. [within](https://github.com/cypress-io/cypress/wiki#within)
+3. [root](https://github.com/cypress-io/cypress/wiki#root)
 
 ### dblclick
 
-#### [cy.dblclick()](#usage)
+#### [cy.dblclick()](#dblclick-usage)
 
 Double-clicks the matching elements.
 
-### Usage
+### dblclick Usage
 
 > Double click anchor link
 
@@ -489,11 +455,11 @@ cy.get("#nav1").dblclick()
 
 ### end
 
-#### [cy.end()](#usage)
+#### [cy.end()](#end-usage)
 
 Ends the Cypress command chain and returns `null`. This is equivalent to the jQuery `end()` method.
 
-### Usage
+### End Usage
 
 > End command chain
 
@@ -530,11 +496,11 @@ cy
 
 ### find
 
-#### [cy.find( *selector* )](#selector-usage)
+#### [cy.find( *selector* )](#find-selector-usage)
 
 Gets the descendants of the each element in the current set of matched elements within the parent selector.
 
-### Selector Usage
+### find Selector Usage
 
 > Get first li within parent
 
@@ -558,7 +524,7 @@ cy.get("#parent").find("li")
 
 ### get
 
-#### [cy.get( *selector* )](#selector-usage)
+#### [cy.get( *selector* )](#get-selector-usage)
 
 Matches one or more DOM elements based on the CSS-based selector.  The selector can be any valid jQuery selector.  `cy.get(...)` will **always** query from the current scope (default: document), and ignore previous commands.
 
@@ -566,13 +532,13 @@ If Cypress does not find any matching element(s), it will continue to retry unti
 
 ***
 
-#### [cy.get( *selector*, *options*)](#selector-options)
+#### [cy.get( *selector*, *options*)](#get-selector-options)
 
 Pass in an options object to specify the conditions of the element.
 
 ***
 
-#### [cy.get( *alias* )](#alias-usage)
+#### [cy.get( *alias* )](#get-alias-usage)
 
 Alternatively, pass in a '@' character to find an aliased element.
 
@@ -580,7 +546,7 @@ Internally Cypress keeps a cache of all aliased elements.  If the element curren
 
 ***
 
-### Selector Usage
+### get Selector Usage
 
 > Find the element with an id of `main`
 
@@ -626,11 +592,11 @@ cy.get("form").within(function(){
 
 ***
 
-### Selector Options
+### get Selector Options
 
 ***
 
-### Alias Usage
+### get Alias Usage
 
 > Retreive existing `todos` elements
 
@@ -662,16 +628,10 @@ it("disables on click", function(){
 ### More about Aliasing
 For a detailed explanation of aliasing, [read more about aliasing here](aliasing).
 
-***
-
-### Errors
-
-***
-
 ### Related
-1. [contains](contains)
-2. [within](within)
-3. [root](root)
+1. [contains](https://github.com/cypress-io/cypress/wiki#contains)
+2. [within](https://github.com/cypress-io/cypress/wiki#within)
+3. [root](https://github.com/cypress-io/cypress/wiki#root)
 
 ### hash
 
@@ -679,31 +639,31 @@ For a detailed explanation of aliasing, [read more about aliasing here](aliasing
 
 ### invoke
 
-> **note:** *`cy.invoke(...)` is an alias of [`cy.its(...)`](its).  They're 100% identical.  `cy.invoke(...)` verbally flows better when calling methods which don't linguistically match up.*
+> **note:** *`cy.invoke()` is an alias of [`cy.its()`](https://github.com/cypress-io/cypress/wiki#its).  They're 100% identical.  `cy.invoke()` verbally flows better when calling methods which don't linguistically match up.*
 
 ### its
 
-> **note:** *`cy.its(...)` is an alias of [`cy.invoke(...)`](invoke).  They're 100% identical.  `cy.its(...)` verbally flows better into an implicit assertion.*
+> **note:** *`cy.its()` is an alias of [`cy.invoke()`](https://github.com/cypress-io/cypress/wiki#invoke).  They're 100% identical.  `cy.its()` verbally flows better into an implicit assertion.*
 
-#### [cy.its( *propertyName* )](#property-name-usage)
+#### [cy.its( *propertyName* )](#its-property-name-usage)
 
 `cy.its("length")` is a convenience method for returning a property's value from the current subject.  The return value will then become the next subject.
 
 ***
 
-#### [cy.its( *functionName* )](#function-usage)
+#### [cy.its( *functionName* )](#its-function-usage)
 
 `cy.its("val")` can also be used to invoke functions on the subject.  The return value from this function will then become the next subject.
 
 ***
 
-#### [cy.its( *functionName*, \**arguments* )](#function-with-arguments-usage)
+#### [cy.its( *functionName*, \**arguments* )](#its-function-with-arguments-usage)
 
 `cy.its("attr", "class")` will forward any additional arguments to the function call.  There are no limits to the number of arguments.
 
 ***
 
-### Property Name Usage
+### its Property Name Usage
 
 > The current subject's `length` property becomes the new subject
 
@@ -723,7 +683,7 @@ cy.get("ul li").its("length").should("eq", 3)
 
 ***
 
-### Function Usage
+### its Function Usage
 
 > Functions are automatically invoked
 
@@ -750,7 +710,7 @@ cy.get("input").its("getKendoDropDownList").and(function(dropDownList){
 })
 ```
 
-`cy.its(...)` compliments `cy.invoke(...)` and should be used interchangably.  We can rewrite the previous example in a more terse way and add an assertion.
+`cy.its()` compliments `cy.invoke()` and should be used interchangably.  We can rewrite the previous example in a more terse way and add an assertion.
 
 ```js
 cy
@@ -762,7 +722,7 @@ cy
 
 ***
 
-### Function with Arguments Usage
+### its Function with Arguments Usage
 
 > Arguments are automatically forwarded to the function
 
@@ -788,7 +748,7 @@ cy.get("button").click().then(function($button){
 
 ***
 
-> Don't use `cy.its(...)` unless necessary <br>
+> Don't use `cy.its()` unless necessary <br>
 > This is the most terse way of writing the previous examples
 
 ```js
@@ -805,7 +765,7 @@ cy.get("button").click().should("not.have.class", "enabled")
 ***
 
 ### Related
-1. [invoke](invoke)
+1. [invoke](https://github.com/cypress-io/cypress/wiki#invoke)
 
 ### last
 
