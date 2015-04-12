@@ -43,7 +43,7 @@ cy
 
 ### Notes
 
-> Hash is a shortcut for cy.location().hash
+> Hash is a shortcut for `cy.location().hash`
 
 These 3 assertions are all the same.
 
