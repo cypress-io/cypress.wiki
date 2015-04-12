@@ -1,3 +1,7 @@
+Type | Returns
+--- | ---
+[Child Command](/commands#child) | Current Subject
+
 ### [cy.click()](#usage)
 
 Clicks the current subject.
