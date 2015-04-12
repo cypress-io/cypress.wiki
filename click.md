@@ -1,4 +1,4 @@
-### [cy.click()](#click-usage)
+### [cy.click()](#usage)
 
 Clicks the current subject.
 
