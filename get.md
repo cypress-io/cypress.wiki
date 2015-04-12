@@ -1,7 +1,4 @@
-### get
-
-#### [cy.get( *selector* )](#get---selector-usage)
-
+### [cy.get( *selector* )](#selector-usage)
 Matches one or more DOM elements based on the CSS-based selector.  The selector can be any valid jQuery selector.
 
 `cy.get(...)` will **always** query from the current scope (default: document), and ignore previous commands.
@@ -10,21 +7,21 @@ If Cypress does not find any matching element(s), it will continue to retry unti
 
 ***
 
-#### [cy.get( *selector*, *options*)](#get---selector-options-usage)
-
+### [cy.get( *selector*, *options*)](#selector-options-usage)
 Pass in an options object to specify the conditions of the element.
+- `visible`  **Default:** null
+- `exist`    **Default:** true
 
 ***
 
-#### [cy.get( *alias* )](#get---alias-usage)
-
+### [cy.get( *alias* )](#get---alias-usage)
 Alternatively, pass in a '@' character to find an aliased element.
 
 Internally Cypress keeps a cache of all aliased elements.  If the element currently exists in the DOM, it is immediately returned.  If the element no longer exists, Cypress will re-query the element based on the previous selector path to find it again.
 
 ***
 
-##### `get` - Selector Usage
+### Selector Usage
 
 > Find the element with an id of `main`
 
@@ -70,11 +67,38 @@ cy.get("form").within(function(){
 
 ***
 
-##### `get` - Selector Options Usage
+### Selector Options Usage
+Specifying the conditions of an element, such as its visibility and its existance is an extremely powerful way to control the state of your application.
+
+All commands which interact with the DOM support these options. For more advanced examples and suggested use-case, [you can read more about command options here](command-options).
+
+> Specify that an element should be visible
+
+```js
+// here we are specifying to only resolve the 'get'
+// when the matched element becomes visible
+cy.get("#search input", {visible: true}).type("brian")
+```
 
 ***
 
-##### `get` - Alias Usage
+> Specify that an element should not be visible
+
+```js
+cy.get("button", {visible: false})
+```
+
+***
+
+> Specific that an element should not exist
+
+```js
+cy.get("#footer", {exist: false})
+```
+
+***
+
+### Alias Usage
 
 > Retreive existing `todos` elements
 
@@ -103,10 +127,10 @@ it("disables on click", function(){
 
 ***
 
-##### More about Aliasing
-For a detailed explanation of aliasing, [read more about aliasing here](https://github.com/cypress-io/cypress/wiki#alias).
+### More about Aliasing
+For a detailed explanation of aliasing, [read more about aliasing here](aliasing).
 
-##### Related
-1. [contains](https://github.com/cypress-io/cypress/wiki#contains)
-2. [within](https://github.com/cypress-io/cypress/wiki#within)
-3. [root](https://github.com/cypress-io/cypress/wiki#root)
+### Related
+1. [contains](contains)
+2. [within](within)
+3. [root](root)
