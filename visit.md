@@ -1,6 +1,4 @@
-### visit
-
-#### [cy.visit( *url* )](#visit---usage)
+### [cy.visit( *url* )](#usage)
 
 Visits a remote url to begin functional testing. This will most likely be the first command you run.
 
@@ -8,7 +6,7 @@ Visits a remote url to begin functional testing. This will most likely be the fi
 
 ***
 
-#### [cy.visit( *url*, *options* )](#visit---options-usage)
+### [cy.visit( *url*, *options* )](#options-usage)
 
 Visit optionally accepts an `options` object:
  - `timeout`      **Default:** 15000ms
@@ -17,7 +15,7 @@ Visit optionally accepts an `options` object:
 
 ***
 
-##### `visit` - Usage
+### Usage
 
 > Visit a local server running on http://localhost:8000
 
@@ -73,7 +71,7 @@ Read more about [`configuration`](configuration) here.
 
 ***
 
-##### `visit` - Options Usage
+### Options Usage
 
 > Change the default timeout
 
@@ -117,7 +115,7 @@ cy.visit("http://localhost:3000/#/users", {
 
 ***
 
-##### Notes
+### Notes
 
 > Visit will always yield the remote page's window object when it resolves
 
@@ -179,5 +177,5 @@ cy
 
 Cypress will automatically apply the server + routes to the very next `visit` and does so immediately before any of your application code runs.
 
-##### Related
+### Related
 1. [navigate](https://github.com/cypress-io/cypress/navigate)
