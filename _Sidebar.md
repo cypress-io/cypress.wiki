@@ -5,11 +5,11 @@
 ### [Examples](https://github.com/cypress-io/cypress/wiki/examples)
 ### [Commands](https://github.com/cypress-io/cypress/wiki/commands)
 
-**Querying** <br>
-[- get](https://github.com/cypress-io/cypress/wiki/get) <br>
-[- contains](https://github.com/cypress-io/cypress/wiki/contains) <br>
-[- within](https://github.com/cypress-io/cypress/wiki/within) <br>
-[- root](https://github.com/cypress-io/cypress/wiki/root) <br>
+&nbsp;&nbsp;**Querying** <br>
+&nbsp;&nbsp;[- get](https://github.com/cypress-io/cypress/wiki/get) <br>
+&nbsp;&nbsp;[- contains](https://github.com/cypress-io/cypress/wiki/contains) <br>
+&nbsp;&nbsp;[- within](https://github.com/cypress-io/cypress/wiki/within) <br>
+&nbsp;&nbsp;[- root](https://github.com/cypress-io/cypress/wiki/root) <br>
 
 **Navigation** <br>
 [- navigate](https://github.com/cypress-io/cypress/wiki/navigate) <br>
