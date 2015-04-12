@@ -5,7 +5,7 @@
 * [commands]
   - async everything
   - subjects
-  - framework
+  - options
   - event simulation
   - customizing / extending
 * [assertions]
