@@ -6,11 +6,14 @@ Returns the current URL as a string.
 
 ### Usage
 
-> This is a shortcut for `cy.location().href`
+> Assert the URL is `http://localhost:8000/users/1/edit`
 
+```js
+// clicking the anchor causes the browser to follow the link
 cy
   .get("#user-edit a").click()
-  .url().should("eq", "http://localhost:8000/users/1/edit")
+  .url().should("eq", "http://localhost:8000/users/1/edit") // => true
+```
 
 ***
 
