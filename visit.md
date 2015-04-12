@@ -2,14 +2,16 @@
 
 #### [cy.visit( *url* )](#visit---usage)
 
-Visits a remote url to begin functional testing.  `cy.visit(...)` resolves when the remote page fires its `load` event.
+Visits a remote url to begin functional testing. This will most likely be the first command you run.
+
+`cy.visit(...)` resolves when the remote page fires its `load` event.
 
 ***
 
 #### [cy.visit( *url*, *options* )](#visit---options-usage)
 
 Visit optionally accepts an `options` object:
- - `timeout`      **Default:** 15000
+ - `timeout`      **Default:** 15000ms
  - `onBeforeLoad` **Default:** function(){}
  - `onLoad`       **Default:** function(){}
 
@@ -64,6 +66,8 @@ Having Cypress serve your files is useful in simple projects and example apps, b
 // http://localhost:3000/#/dashboard
 cy.visit("dashboard")
 ```
+
+This is highly recommended. Simply configure `baseUrl` in the `cypress.json` file to prevent repeating yourself in every single `cy.visit(...)`.
 
 Read more about [`configuration`](configuration) here.
 
@@ -123,6 +127,8 @@ cy.visit("index.html").then(function(contentWindow)){
 }
 ```
 
+***
+
 > Cypress automatically wipes page state between visits
 
 Whenever you `cy.visit(...)`, Cypress will automatically wipe the state of the page before navigating to an external page.
@@ -172,3 +178,6 @@ cy
 ```
 
 Cypress will automatically apply the server + routes to the very next `visit` and does so immediately before any of your application code runs.
+
+##### Related
+1. [navigate](https://github.com/cypress-io/cypress/navigate)
