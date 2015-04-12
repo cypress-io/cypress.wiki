@@ -1,22 +1,22 @@
 ### [cy.hash()](#usage)
 
-Returns the current URL hash as a string.
+Returns the current URL hash as a string, including the `#` character.
 
-The `#` character is not included.
+If no `#` character is present, an empty string will be returned.
 
 ***
 
 ### Usage
 
-> Assert the hash is `/users/1`
+> Assert the hash is `#/users/1`
 
 Given this remote URL:
 `http://localhost:8000/app/#/users/1`
 
-Hash would return `/users/1`
+Hash would return `#/users/1`
 
 ```js
-cy.hash().should("eq", "/users/1") // => true
+cy.hash().should("eq", "#/users/1") // => true
 ```
 
 ***
@@ -45,19 +45,19 @@ cy
 
 > Hash is a shortcut for cy.location().hash
 
-These 3 expectations are all the same.
+These 3 assertions are all the same.
 
 ```js
 // verbose
 cy.location().then(function(location){
-  expect(location.hash).to.eq("/users/1")
+  expect(location.hash).to.eq("#/users/1")
 })
 
 // better
-cy.location().its("hash").should("eq", "/users/1")
+cy.location().its("hash").should("eq", "#/users/1")
 
 // best
-cy.hash().should("eq", "/users/1")
+cy.hash().should("eq", "#/users/1")
 ```
 
 ***
