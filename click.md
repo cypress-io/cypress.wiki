@@ -1,5 +1,3 @@
-**Type:** Child Command
-
 #### [cy.click()](#click-usage)
 
 Clicks the current subject.
