@@ -127,6 +127,18 @@ cy.visit("index.html").then(function(contentWindow)){
 
 ***
 
+> Visit will automatically follow redirects
+
+```js
+// we aren't logged in, and our webserver
+// redirects us to /login
+cy
+  .visit("http://localhost3000/admin")
+  .url().should("match", /login/)
+```
+
+***
+
 > Cypress automatically wipes page state between visits
 
 Whenever you `cy.visit(...)`, Cypress will automatically wipe the state of the page before navigating to an external page.
