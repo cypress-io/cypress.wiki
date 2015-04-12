@@ -1,7 +1,7 @@
 ###[Home](home) <br>
 ###[Changelog](changelog) <br>
 ###[Core Concepts](core)
-###[Getting Start](getting_started)
+###[Getting Started](getting_started)
 ###[Examples](examples)
 ###[Commands](commands)
 
