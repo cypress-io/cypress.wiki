@@ -1,6 +1,8 @@
 ### [cy.hash()](#usage)
 
-Returns the current hash in the URL as a string.
+Returns the current URL hash as a string.
+
+The `#` character is not included.
 
 ***
 
@@ -8,18 +10,31 @@ Returns the current hash in the URL as a string.
 
 > Assert the hash is correct
 
+Given this remote URL:
+`http://localhost:8000/app/#/users/1`
+
+Hash would return `/users/1`
+
 ```js
-// URL is currently: http://localhost:8000/app/#/users/1
-// hash() will return '/users/1'
-cy.hash().should("eq", "/users/1")
+cy.hash().should("eq", "/users/1") // => true
 ```
 
 > Assert the hash matches via regex
 
+```html
+<ul id="users">
+  <li>
+    <a href="#/users/8fc45b67-d2e5-465a-b822-b281d9c8e4d1">
+      <img src="/some/picture.png" />
+    </a>
+  </li>
+</ul>
+```
+
 ```js
 cy
-  .get("#images li").find("a").click()
-  .hash().should("match", /\images\/.+$/)
+  .get("#users li").find("a").click()
+  .hash().should("match", /users\/.+$/)
 ```
 
 ***
