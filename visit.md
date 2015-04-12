@@ -178,4 +178,4 @@ cy
 Cypress will automatically apply the server + routes to the very next `visit` and does so immediately before any of your application code runs.
 
 ### Related
-1. [navigate](https://github.com/cypress-io/cypress/navigate)
+1. [navigate](navigate)
