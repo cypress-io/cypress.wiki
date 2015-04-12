@@ -17,6 +17,18 @@ cy
 
 ***
 
+> URL is a shortcut for `cy.location().href`
+
+`cy.url()` uses `href` under the hood.
+
+```js
+// these return the same string
+cy.url()
+cy.location().its("href")
+```
+
+***
+
 ### Notes
 
 > Why is this command called `url` instead of `href`?
