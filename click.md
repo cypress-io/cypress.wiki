@@ -2,6 +2,8 @@
 
 Clicks the current subject.
 
+Like all child commands, `click` returns the current subject for further chaining.
+
 ##### Usage
 
 > Click the button
