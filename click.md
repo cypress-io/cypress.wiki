@@ -4,6 +4,8 @@ Clicks the current subject.
 
 Like all child commands, `click` returns the current subject for further chaining.
 
+Like all `action` commands, the subject must be visible in order to be clicked.
+
 ##### Usage
 
 > Click the button
@@ -19,6 +21,8 @@ cy.get("button").click()
 
 ***
 
+##### Notes
+
 > Event Simulation
 ```js
 // mousedown
@@ -26,3 +30,9 @@ cy.get("button").click()
 // click
 cy.get("input[type=submit]").click()
 ```
+
+***
+
+> Coordinates of a click
+
+
