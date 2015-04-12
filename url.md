@@ -1,3 +1,45 @@
-### url
+### [cy.url()](#usage)
 
-#### [cy.url()](#url-usage)
+Returns the current URL as a string.
+
+***
+
+### Usage
+
+> This is a shortcut for `cy.location().href`
+
+cy
+  .get("#user-edit a").click()
+  .url().should("eq", "http://localhost:8000/users/1/edit")
+
+***
+
+### Notes
+
+> Why is this command called `url` instead of `href`?
+
+Given this remote URL:
+
+`http://localhost:8000/index.html`
+
+All 3 of these assertions are the same.
+
+```js
+cy.location().its("href").should("eq", "http://localhost:8000/index.html")
+
+cy.location().invoke("toString").should("eq", "http://localhost:8000/index.html")
+
+cy.url().should("eq", "http://localhost:8000/index.html")
+```
+
+`href` and `toString` come from the `window.location` spec.
+
+But you may be wondering where the `url` property comes from.  Per the `window.location` spec, there actually isn't a `url` property on the `location` object.
+
+`cy.url()` exists because its what most developers naturally assume would return them the full current URL.  We almost never refer to the URL as an `href`.
+
+***
+
+### Related
+1. [hash](hash)
+1. [location](location)
