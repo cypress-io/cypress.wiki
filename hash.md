@@ -8,7 +8,7 @@ The `#` character is not included.
 
 ### Usage
 
-> Assert the hash is correct
+> Assert the hash is `/users/1`
 
 Given this remote URL:
 `http://localhost:8000/app/#/users/1`
@@ -18,6 +18,8 @@ Hash would return `/users/1`
 ```js
 cy.hash().should("eq", "/users/1") // => true
 ```
+
+***
 
 > Assert the hash matches via regex
 
@@ -34,7 +36,7 @@ cy.hash().should("eq", "/users/1") // => true
 ```js
 cy
   .get("#users li").find("a").click()
-  .hash().should("match", /users\/.+$/)
+  .hash().should("match", /users\/.+$/) // => true
 ```
 
 ***
@@ -57,6 +59,8 @@ cy.location().its("hash").should("eq", "/users/1")
 // best
 cy.hash().should("eq", "/users/1")
 ```
+
+***
 
 ### Related
 1. [location](location)
