@@ -1,18 +1,18 @@
-### click
+**Type:** Child Command
 
-#### [cy.click( *selector* )](#click-selector-usage)
+#### [cy.click()](#click-usage)
 
-Clicks the matching elements.
+Clicks the current subject.
 
-##### click Selector Usage
+##### Usage
 
 > Click the button
 
 ```html
-<button type="submit">Click</button>
+<button type="submit">Submit</button>
 ```
 
 ```js
-// returns <button type="submit">Click</button>
-cy.click("button")
+// returns <button type="submit">Submit</button>
+cy.get("button").click()
 ```
