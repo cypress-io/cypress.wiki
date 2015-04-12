@@ -1,5 +1,7 @@
 [- Home](home) <br>
 [- Changelog](Changelog) <br> <br>
+### [Core Concepts](https://github.com/cypress-io/cypress/wiki/core)
+### [Examples](https://github.com/cypress-io/cypress/wiki/examples)
 ### [Commands](https://github.com/cypress-io/cypress/wiki/commands)
 
 **Querying** <br>
