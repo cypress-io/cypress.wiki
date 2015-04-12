@@ -1,4 +1,4 @@
-#### [cy.click()](#click-usage)
+### [cy.click()](#click-usage)
 
 Clicks the current subject.
 
@@ -6,7 +6,7 @@ Like all child commands, `click` returns the current subject for further chainin
 
 Like all `action` commands, the subject must be visible in order to be clicked.
 
-##### Usage
+### Usage
 
 > Click the button
 
@@ -21,7 +21,7 @@ cy.get("button").click()
 
 ***
 
-##### Notes
+### Notes
 
 > Event Simulation
 ```js
