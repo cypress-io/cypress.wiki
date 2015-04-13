@@ -197,24 +197,29 @@ cy.get("#dialog").find("button", {exist: false})
 ```
 
 ```js
-// contains dynamically accepts up to 3 arguments, therefore options is the 3rd argument
+// contains dynamically accepts up to 3 arguments
+// therefore options is the 3rd argument
 cy.contains("li", "Brian Mann", {visible: true})
 ```
 
 ```js
-// contains also supports 2 arguments, therefore options is now the 2nd argument
+// contains also supports 2 arguments
+// therefore options is now the 2nd argument
 cy.contains("Submit!", {visible: true})
 ```
 
+**Note:**
 > Many commands are modeled after jQuery methods. These commands always share the same querying rules, and number of arguments as their jQuery counterparts.
 
 #### Visible Options
 
-By default `visible` options are set to **null**. That means that Cypress is agnostic as to whether the element is visible or invisible.
+By default `visible` options are set to `null`. That means that Cypress is agnostic as to whether the element is visible or invisible.
 
 By providing a value other than `null`, you are **explictly** telling Cypress not to resolve this command until the matching element(s) meet this visibility state.
 
-This is **not** the same thing as providing a *filter*.
+This is **not** the same thing as providing a *filter* for finding an element based on its visibility.
+
+The `visible` options are much more powerful. They easily communicate how Cypress should proceed with your chain of commands.
 
 Simple Example:
 
