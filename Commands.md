@@ -174,6 +174,37 @@ cy
 
 ## Options
 
+All commands which interact with the DOM support the same options. They key to handling even the most complex and sophisticated actions is understanding when to use these options.
+
+Option | Default | Accepts
+--- | --- | ---
+visible | null | `true` or `false` or `null`
+exist | true | `true` or `false`
+exists | true | `true` or `false`
+
+`exist` and `exists` are aliases of one another. They both exist for gramatical fluency. Sometimes it reads better to pass `exists` when you know you are querying for multiple elements.  It reads better to pass `exist` when you're querying for only one specific element.
+
+No matter how many dynamic arguments a command supports, you always pass its options (optionally) as the last argument.
+
+```js
+// children only accepts options as its 1st and only argument
+cy.get("#dialog").children({exist: false})
+```
+
+```js
+// contains accepts up to 3 arguments, therefore options is the 3rd argument
+cy.contains("li", "Brian Mann", {visible: true})
+```
+
+```js
+// contains also supports 2 arguments, therefore options is now the 2nd argument
+cy.contains("Submit!", {visible: true})
+```
+
+#### Visible Options
+
+#### Exist / Exists Options
+
 ## Events
 
 ## Customizing
