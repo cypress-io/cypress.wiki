@@ -1,27 +1,35 @@
 ## Core Concepts
-* [overview]
-* [Commands](commands)
-  - [Async](commands#async)
-  - [Subjects](commands#subjects)
-  - [Chaining](commands#chaining)
-  - [Options](commands#options)
-  - [Events](commands#events)
-  - [Customizing](commands#customizing)
-* [assertions]
-  - explicit
-  - implicit
-  - customizing
-* [aliasing]
-  - hooks
-  - macros
-* [tools]
-  - mocha
-  - chai
-  - jquery-chai
-  - sinon
-  - sinon-chai
-* [debugging]
-* [analytics]
+
+##### [Overview](overview)
+
+##### [Commands](commands)
+- [Async](commands#async)
+- [Subjects](commands#subjects)
+- [Chaining](commands#chaining)
+- [Options](commands#options)
+- [Events](commands#events)
+- [Customizing](commands#customizing)
+
+##### [Assertions](assertions)
+- [Explicit](assertions#explicit)
+- [Implicit](assertions#implicit)
+- [Customizing](assertions#customizing)
+
+##### [Aliasing](aliasing)
+- [Hooks](aliasing#hooks)
+- [Macros](aliasing#macros)
+
+##### [Tools](tools)
+- [Mocha](tools#mocha)
+- [Chai](tools#chai)
+- [Chai-jQuery](tools#chai-jquery)
+- [Sinon](tools#sinon)
+- [Sinon-Chai](tools#sinon-chai)
+- [Sinon-As-Promised](tools#sinon-as-promised)
+
+##### [Debugging](debugging)
+
+##### [Analytics](analytics)
 
 ## Getting Started
 * [installation]
