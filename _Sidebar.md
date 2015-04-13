@@ -1,11 +1,10 @@
-###[Home](home) <br>
+######[Home](home)
+---
 ###[Changelog](changelog) <br>
 ###[Core Concepts](core)
 ###[Getting Started](getting_started)
 ###[Examples](examples)
-
 ---
-
 ###[Commands](commands)
 
 &nbsp;&nbsp;**Querying** <br>
