@@ -2,12 +2,12 @@
 
 ## Core Concepts
 * [overview]
-* [commands](commands)
-  [- async](commands#async)
-  [- subjects](commands#subjects)
-  [- options](commands#options)
-  [- events](commands#events)
-  [- customizing](commands#customizing)
+* [Commands](commands)
+  - [Async](commands#async)
+  - [Subjects](commands#subjects)
+  - [Options](commands#options)
+  - [Events](commands#events)
+  - [Customizing](commands#customizing)
 * [assertions]
   - explicit
   - implicit
