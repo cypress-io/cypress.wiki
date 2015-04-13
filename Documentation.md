@@ -1,5 +1,3 @@
-# Documentation
-
 ## Core Concepts
 * [overview]
 * [Commands](commands)
