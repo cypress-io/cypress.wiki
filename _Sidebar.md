@@ -1,4 +1,4 @@
-######[Home](home)
+###[Home](home)
 ---
 ###[Changelog](changelog) <br>
 ###[Core Concepts](core)
