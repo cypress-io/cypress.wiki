@@ -100,7 +100,8 @@ cy
   // visit is a parent command which is initially called off the cy object
   .visit("http://localhost:8000")
 
-  // get ignores previously run commands and will query by default from the root document
+  // get ignores previously run commands and will query by default
+  // from the root document
   .get("#main").find("button").click().should("have.class", "active")
 
   // because get is a parent command, when we use it a 2nd time here
