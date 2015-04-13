@@ -221,6 +221,9 @@ This is **not** the same thing as providing a *filter* for finding an element ba
 
 The `visible` options are much more powerful. They easily communicate how Cypress should proceed with your chain of commands.
 
+**Note:**
+> Cypress calculates an elements visibility the same way jQuery does.
+
 Simple Example:
 
 ```js
@@ -282,19 +285,35 @@ In this much more complex example, there are several asynchrounous actions takin
 
 ```js
 cy
+  // fill in the form inputs
   .get("form").fill({
     firstName: "Brian",
     lastName: "Mann",
     age: 29,
     gender: "male"
-  }).submit()
+  })
+  // submit the form
+  .submit()
 
+  // force cypress not to resolve this 'get' UNTIL the <form> element is no longer visible
+  // this IS NOT saying to "query for the invisible form element"
+  // this IS     saying "once you find the form element, wait UNTIL it is invisible, before resolving"
+  // the moment the <form> element becomes invisible, this command will resolve and proceed onwards
   .get("form", {visible: false})
+
+  // after the form resolves when it becomes invisible
+  // wait UNTIL the <div#message> element becomes visible
+  // the 'get' will retry until this element becomes visible
+  // else it will time out waiting and provide a very explicit error message
   .get("#message", {visible: true}).should("have.text", "Successfully created user: Brian Mann")
 ```
 
+Our test is much less brittle, and is completely decoupled from the implementation defailts of our application's code.
 
-> Cypress calculates an elements visibility the same way jQuery does.
+We could choose to remove the fadeOut, or increase its duration without having to touch our test. We simply describe the state our application **has** to be in for our commands to resolve.
+
+If the application never reaches this state, the commands will time out, and will provide a precise error message.
+
 
 #### Exist / Exists Options
 
