@@ -4,7 +4,7 @@
 - [Events](#events)
 - [Customizing](#customizing)
 
-### Async
+## Async
 
 When writing functional (integration) tests, you will inevitably traverse the DOM, and apply user actions to it. In traditional server-side rendered views, it's unlikely you'll be dealing with much dynamic application state. However, if you're writing an application using a modern Javascript framework, you'll likely need to navigate through highly complex, dynamic situations.
 
@@ -18,7 +18,7 @@ The Command API perfectly balances readability, terseness, flexibility, and capa
 
 You'll quickly notice that the Command API is fluent - that is, you chain all commands together - similar to how jQuery's API is designed.
 
-### Subjects
+## Subjects
 
 Commands work just like Javascript `Promises`. That is, the resolved value of one command becomes the `subject` of the next command - just like a waterfall.
 
@@ -64,8 +64,8 @@ cy.get("#main").find("button").then(function($button){
 
 When chaining together multiple commands you rarely have to yield it via a `then`. Cypress favors readability and terseness, and even [assertions](assertions) can be implicitly run without having to use a `then` command.
 
-### Options
+## Options
 
-### Events
+## Events
 
-### Customizing
+## Customizing
