@@ -1,4 +1,4 @@
-###[Home](home) <br>
+###[Home](documentation) <br>
 ###[Changelog](changelog) <br>
 ###[Core Concepts](core)
 ###[Getting Started](getting_started)
