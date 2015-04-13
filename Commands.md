@@ -123,7 +123,8 @@ Examples of child commands:
 
 Each of the above commands requires an existing subject, and more specifically an existing DOM subject. It wouldn't make sense to `click` into nothing, nor would it make sense to `type` or query for `children` of nothing.
 
-If child commands have specific rules which are not met, they will throw a very explicit error telling you why they can't be invoked at that time.
+**Note:**
+> If child commands have specific rules which are not met, they will throw a very explicit error telling you why they can't be invoked at that time.
 
 Looking at our previous example:
 
@@ -163,7 +164,7 @@ Examples of dual commands:
 ```js
 
 cy
-  // contains is a dual command which can naturally start a chain of commands
+  // contains can act as a parent command, starting a chain of commands
   .contains("John Doe").click()
 
   // or it can act as a child command, scoped to the 'get' parent command
@@ -182,7 +183,7 @@ visible | null | `true` or `false` or `null`
 exist | true | `true` or `false`
 exists | true | `true` or `false`
 
-`exist` and `exists` are aliases of one another. They both exist for gramatical fluency. Sometimes it reads better to pass `exists` when you know you are querying for multiple elements.  It reads better to pass `exist` when you're querying for only one specific element.
+`exist` and `exists` are aliases of one another. They differ in gramatical fluency. Sometimes it reads better to pass `exists` when you know you are querying for multiple elements.  Other times, it reads better to pass `exist` when you're querying for only one specific element.
 
 No matter how many dynamic arguments a command supports, you always pass its options (optionally) as the last argument.
 
@@ -222,7 +223,7 @@ This is **not** the same thing as providing a *filter* for finding an element ba
 The `visible` options are much more powerful. They easily communicate how Cypress should proceed with your chain of commands.
 
 **Note:**
-> Cypress calculates an elements visibility the same way jQuery does.
+> Cypress calculates an elements visibility [the same way jQuery does](https://api.jquery.com/visible-selector/).
 
 Simple Example:
 
@@ -239,14 +240,22 @@ $("button").click(function(e){
 })
 ```
 
+In this simple example we are binding to the `click` event of our button, and then after an indeterminate period of time, we are showing the `form input` and adding the class of active.
+
 ```js
 // Test Code
 cy
+  // click the button
   .get("button").click()
+
+  // explicitly force cypress to wait until this input is visible
+  // once it is, assert it has the class 'active'
   .get("form input", {visible: true}).should("have.class", "active")
 ```
 
-NEED TO WRITE about SIMPLE EXAMPLE HERE.
+By providing the `visible: true` option, we are telling Cypress not to resolve the `get` **until** the matching element: `form input` is in the `visible` state. Cypress will continue to wait until this element reaches this state or eventually time out waiting.
+
+These options are the building blocks for testing highly complex application behavior.
 
 ***
 
@@ -284,6 +293,7 @@ In this much more complex example, there are several asynchrounous actions takin
 4. Our success message is then shown after everything else completes
 
 ```js
+// Test Code
 cy
   // fill in the form inputs
   .get("form").fill({
@@ -325,14 +335,113 @@ cy
   .get("#message", {visible: true}).contains("Successfully created user: Brian Mann")
 ```
 
-Our test is much less brittle, and is completely decoupled from the implementation defailts of our application's code.
+Our test is much less brittle, and is completely decoupled from the implementation details of our application's code.
 
 We could choose to remove the fadeOut, or increase its duration without having to touch our test. We simply describe the state our application **has** to be in for our commands to resolve.
 
 If the application never reaches this state, the commands will time out, and will provide a precise error message.
 
-
 #### Exist / Exists Options
+
+By default, `exist` options are set to `true`. That means Cypress will not resolve any commands **until** at least 1 matched element exists in the DOM.
+
+Consider this simple example:
+
+```js
+// Application Code
+$("button").click(function(){
+
+  // when our button is clicked, append a new DOM element
+  // to the body after 500 ms
+  setTimeout(function(){
+    $("body").append($("<div id='message'>You clicked the button!</div>"))
+  }, 500)
+})
+```
+
+```js
+// Test Code
+cy
+  // click the button
+  .get("button").click()
+
+  // query for the element <div#message>
+  // this command is not resolved until
+  // an element matches this query
+  .get("#message")
+
+  // ...more commands below...
+  ...
+```
+
+Our `get("#message")` will not resolve until a matching element is found in the document.
+
+This is very common in other testing tools as well. However, Cypress also adds the inverse of this option, which is `exist: false`.
+
+The difference is that Cypress will then wait for the matching element **not** to exist before moving on.
+
+Once again, all DOM based commands support this option.
+
+Here is a more complex example:
+
+```js
+// Application Code
+$("button").click(function(){
+
+  // spawn a modal after the button is clicked
+  var modal = $("#modal").modal({
+
+    // when our modal is 'submitted'
+    onSubmit: function(){
+      // display a loading spinner
+      var loading = $("#loading").show().text("Loading...")
+
+      // post some arbitrary data to /users
+      $.post("/users", {data: {...}).then(function(response){
+        // when the response comes back
+
+        // hide the loading message after 100ms
+        loading.fadeOut(100)
+
+        // close the modal, which animates fading out
+        modal.close(function(){
+
+          // and after its closed display the response
+          // from the server
+          $("#message").text(response)
+        })
+      })
+    }
+  })
+})
+```
+
+To summarize this example:
+
+1. We open a modal when our button is clicked
+2. When the modal is submitted we display a loading indicator
+3. We send an AJAX request to the server
+4. When the AJAX comes back we fade out the loading indicator
+5. We then close the modal which animates fading out
+6. When the modal finished closing we display the servers response
+
+Here's how you would use `exist` options to test this:
+
+```js
+// Test Code
+cy
+  .get("button").click()
+  .get("#modal").within(function(){
+    cy
+      .get("button[type=submit]").click()
+      .get("#loading").contains("Loading...")
+      .get("#loading", {exist: false})
+      .root().children({exists: false})
+  })
+  .get("#message").contains("Success!")
+
+```
+
 
 ## Events
 
