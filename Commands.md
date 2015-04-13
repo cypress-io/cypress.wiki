@@ -305,7 +305,10 @@ cy
   // wait UNTIL the <div#message> element becomes visible
   // the 'get' will retry until this element becomes visible
   // else it will time out waiting and provide a very explicit error message
-  .get("#message", {visible: true}).should("have.text", "Successfully created user: Brian Mann")
+  .get("#message", {visible: true})
+
+    // once our <div#message> is visible we can query for its contents
+    .contains("Successfully created user: Brian Mann")
 ```
 
 Our test is much less brittle, and is completely decoupled from the implementation defailts of our application's code.
