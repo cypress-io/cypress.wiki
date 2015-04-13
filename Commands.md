@@ -1,18 +1,21 @@
 - [Async](#async)
 - [Subjects](#subjects)
+- [Chaining](#chaining)
 - [Options](#options)
 - [Events](#events)
 - [Customizing](#customizing)
 
 ## Async
 
-When writing functional (integration) tests, you will inevitably traverse the DOM, and apply user actions to it. In traditional server-side rendered views, it's unlikely you'll be dealing with much dynamic application state. However, if you're writing an application using a modern Javascript framework, you'll likely need to navigate through highly complex, dynamic situations.
+When writing functional (integration) tests, you will inevitably traverse the DOM, and perform user actions. In traditional server-side rendered views, it's unlikely you'll be dealing with many application state changes. However, if you're writing an application using a modern Javascript framework, you'll likely need to navigate through highly complex, dynamic situations.
 
 Luckily, Cypress is designed to handle both of these situations perfectly well.
 
 The architecture of Cypress focuses around asynchronousity. The DOM is a highly complex, mutable object, and to handle the indeterminate state of the DOM, we've designed our commands to be async.
 
-Because all commands are async, this gives us many advantages. All commands can retry until a certain condition you've specified is met. Commands can be replayed, inserted between others, or even conditionally run. Cypress has designed around async disadvantages such as introducing a concept known as [aliasing](aliasing). This works around the need to assign values to variables.
+Because all commands are async, this gives us many advantages. All commands can retry until a certain condition you've specified is met. Commands can be replayed, inserted between others, or even conditionally run. Cypress can also look ahead (or look behind) at commands which have yet to run, and alter its current behavior.
+
+Cypress has designed around async disadvantages such as introducing a concept known as [aliasing](aliasing). This works around the need to assign values to variables.
 
 The Command API perfectly balances readability, terseness, flexibility, and capability all while being designed similar to API's you're already familiar with.
 
@@ -62,7 +65,106 @@ cy.get("#main").find("button").then(function($button){
 })
 ```
 
-When chaining together multiple commands you rarely have to yield it via a `then`. Cypress favors readability and terseness, and even [assertions](assertions) can be implicitly run without having to use a `then` command.
+When chaining together multiple commands you rarely have to yield the subject via a `then`. Cypress favors readability and terseness, and even [assertions](assertions) can be implicitly run without having to use a `then` command.
+
+```js
+// we're testing that an 'actve' class is applied to our button
+// after its been clicked by a user
+cy.get("#main").find("button").click().should("have.class", "active")
+```
+
+## Chaining
+
+Because Cypress implements a fluent API, all commands are linked together.  Cypress has a small but powerful set of rules to know how to process the chain of commands.
+
+There are 3 types of commands:
+
+- Parent Commands
+- Child Commands
+- Dual Commands
+
+#### Parent Commands
+
+Parent commands always **begin** a new chain of commands. Even if you've written a previous chain, parent commands will always start a new chain, and ignore existing ones.
+
+These are the commands you'll first write off of the `cy` object.
+
+Examples of parent commands:
+ - [visit](visit)
+ - [server](server)
+ - [get](get)
+ - [root](root)
+
+```js
+cy
+  // visit is a parent command which is initially called off the cy object
+  .visit("http://localhost:8000")
+
+  // get ignores previously run commands and will query by default from the root document
+  .get("#main").find("button").click().should("have.class", "active")
+
+  // because get is a parent command, when we use it a 2nd time here
+  // the previous chain is ignored and we query from the root document again
+  .get("input").type("foobarbaz")
+```
+
+#### Child Commands
+
+Child commands are always chained off of a **parent** command. This makes sense when you think about it.
+
+Examples of child commands:
+- [click](click)
+- [type](type)
+- [find](find)
+- [children](children)
+- [should](should)
+
+Each of the above commands requires an existing subject, and more specifically an existing DOM subject. It wouldn't make sense to `click` into nothing, nor would it make sense to `type` or query for `children` of nothing.
+
+Looking at our previous example:
+
+```js
+cy
+  .visit("http://localhost:8000")
+
+  .get("#main")
+    // we find the button based on the existing DOM subject <div#main>
+    .find("button")
+
+    // then we click the button subject
+    .click()
+
+    // and click returns the existing <button> subject
+    // so we can now assert that this button has the active class
+    .should("have.class", "active")
+
+  .get("input")
+
+    // we can only type into an existing DOM subject
+    .type("foobarbaz")
+```
+
+#### Dual Commands
+
+While parent commands always start a new chain of commands, and child commands require being chained to a parent command, `dual commands` can act as both.
+
+That is, they can **start** a new chain, or be chained off of an **existing** chain.
+
+Examples of dual commands:
+- [contains](contains)
+- [wait](wait)
+
+```js
+
+cy
+  // contains is a dual command which can start a chain of commands
+  .contains("John Doe").click()
+
+  // or it can act as a child command, scoped to the 'get' parent command
+  // which only searches for content inside of the <form> element
+  .get("form").contains("Submit!").click()
+
+```
 
 ## Options
 
