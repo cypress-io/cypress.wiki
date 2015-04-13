@@ -3,6 +3,7 @@
 * [Commands](commands)
   - [Async](commands#async)
   - [Subjects](commands#subjects)
+  - [Chaining](commands#chaining)
   - [Options](commands#options)
   - [Events](commands#events)
   - [Customizing](commands#customizing)
