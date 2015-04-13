@@ -425,7 +425,37 @@ To summarize this example:
 5. We then close the modal which animates fading out
 6. When the modal finished closing we display the servers response
 
-Here's how you would use `exist` options to test this:
+Here's how you could use `exist` options to test this:
+
+```js
+// Test Code
+cy
+  .get("button").click()
+
+  // create a new scope within <div#modal>
+  .get("#modal").within(function(){
+    cy
+      // submit the modal
+      .get("button[type=submit]").click()
+
+      // ensure the loading indicator has the Loading... content
+      .get("#loading").contains("Loading...")
+
+      // wait for the loading indicator to no longer exist
+      .get("#loading", {exist: false})
+
+      // root refers to <div#modal>
+      // we wait for it to no longer have children
+      .root().children({exists: false})
+  })
+
+  // after all of the previous commands finish
+  // ensure our <div#message> contains "Success!"
+  .get("#message").contains("Success!")
+
+```
+
+With line breaks and comments removed:
 
 ```js
 // Test Code
@@ -441,7 +471,6 @@ cy
   .get("#message").contains("Success!")
 
 ```
-
 
 ## Events
 
