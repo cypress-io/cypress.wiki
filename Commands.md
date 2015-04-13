@@ -174,7 +174,7 @@ cy
 
 ## Options
 
-All commands which interact with the DOM support the same options. They key to handling even the most complex and sophisticated actions is understanding when to use these options.
+All commands which interact with the DOM support the same options. They key to testing even the most complex and sophisticated application state is understanding when to use these options.
 
 Option | Default | Accepts
 --- | --- | ---
@@ -192,7 +192,12 @@ cy.get("#dialog").children({exist: false})
 ```
 
 ```js
-// contains accepts up to 3 arguments, therefore options is the 3rd argument
+// find accepts a selector, therefore options is passed as the 2nd argument
+cy.get("#dialog").find("button", {exist: false})
+```
+
+```js
+// contains dynamically accepts up to 3 arguments, therefore options is the 3rd argument
 cy.contains("li", "Brian Mann", {visible: true})
 ```
 
@@ -201,7 +206,90 @@ cy.contains("li", "Brian Mann", {visible: true})
 cy.contains("Submit!", {visible: true})
 ```
 
+> Many commands are modeled after jQuery methods. These commands always share the same querying rules, and number of arguments as their jQuery counterparts.
+
 #### Visible Options
+
+By default `visible` options are set to **null**. That means that Cypress is agnostic as to whether the element is visible or invisible.
+
+By providing a value other than `null`, you are **explictly** telling Cypress not to resolve this command until the matching element(s) meet this visibility state.
+
+This is **not** the same thing as providing a *filter*.
+
+Simple Example:
+
+```js
+// Application Code
+$("button").click(function(e){
+
+  // after our button is clicked
+  // wait 500ms before showing the input
+  // and adding its active class
+  setTimeout(function(){
+    $("form input").show().addClass("active")
+  }, 500)
+})
+```
+
+```js
+// Test Code
+cy
+  .get("button").click()
+  .get("form input", {visible: true}).should("have.class", "active")
+```
+
+NEED TO WRITE about SIMPLE EXAMPLE HERE.
+
+***
+
+Complex Example:
+
+```js
+// Application Code
+// when our form is submitted
+$("form").submit(function(e){
+  $form = $(e.target)
+
+  // serialize the form data
+  data = form.serializeData()
+
+  // post it over AJAX to our backend
+  $.post("/users", {data: data}).then(function(response){
+
+    // when the AJAX completes successfully
+    // fade out our form over 200 ms
+    $form.fadeOut(200, function()){
+
+      // then show the message with the response
+      // from our server
+      $("#message").show().text(response)
+    }
+  })
+})
+```
+
+In this much more complex example, there are several asynchrounous actions taking place in our application code.
+
+1. The form data is sent over AJAX
+2. The server responds after an indeterminate period of time
+3. Our form fades out over an indeterminate period of time
+4. Our success message is then shown after everything else completes
+
+```js
+cy
+  .get("form").fill({
+    firstName: "Brian",
+    lastName: "Mann",
+    age: 29,
+    gender: "male"
+  }).submit()
+
+  .get("form", {visible: false})
+  .get("#message", {visible: true}).should("have.text", "Successfully created user: Brian Mann")
+```
+
+
+> Cypress calculates an elements visibility the same way jQuery does.
 
 #### Exist / Exists Options
 
