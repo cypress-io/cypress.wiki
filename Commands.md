@@ -311,6 +311,20 @@ cy
     .contains("Successfully created user: Brian Mann")
 ```
 
+With comments and line breaks removed:
+
+```js
+cy
+  .get("form").fill({
+    firstName: "Brian",
+    lastName: "Mann",
+    age: 29,
+    gender: "male"
+  }).submit()
+  .get("form", {visible: false})
+  .get("#message", {visible: true}).contains("Successfully created user: Brian Mann")
+```
+
 Our test is much less brittle, and is completely decoupled from the implementation defailts of our application's code.
 
 We could choose to remove the fadeOut, or increase its duration without having to touch our test. We simply describe the state our application **has** to be in for our commands to resolve.
