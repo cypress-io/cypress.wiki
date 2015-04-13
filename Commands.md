@@ -183,7 +183,7 @@ visible | null | `true` or `false` or `null`
 exist | true | `true` or `false`
 exists | true | `true` or `false`
 
-`exist` and `exists` are aliases of one another. They differ in gramatical fluency. Sometimes it reads better to pass `exists` when you know you are querying for multiple elements.  Other times, it reads better to pass `exist` when you're querying for only one specific element.
+`exist` and `exists` are aliases of one another. They differ only in gramatical fluency. Sometimes it reads better to pass `exists` when you know you are querying for multiple elements.  Other times, it reads better to pass `exist` when you're querying for only one specific element.
 
 No matter how many dynamic arguments a command supports, you always pass its options (optionally) as the last argument.
 
