@@ -110,7 +110,7 @@ cy
 
 #### Child Commands
 
-Child commands are always chained off of a **parent** command. This makes sense when you think about it.
+Child commands are always chained off of a **parent** command, or another **child** command. This makes sense when you think logically about it.
 
 Examples of child commands:
 - [click](click)
@@ -121,6 +121,8 @@ Examples of child commands:
 
 Each of the above commands requires an existing subject, and more specifically an existing DOM subject. It wouldn't make sense to `click` into nothing, nor would it make sense to `type` or query for `children` of nothing.
 
+If child commands have specific rules which are not met, they will throw a very explicit error telling you why they can't be invoked at that time.
+
 Looking at our previous example:
 
 ```js
@@ -128,19 +130,21 @@ cy
   .visit("http://localhost:8000")
 
   .get("#main")
-    // we find the button based on the existing DOM subject <div#main>
+    // we find the button within the existing DOM subject <div#main>
+    // our subject now becomes the <button> element
     .find("button")
 
-    // then we click the button subject
+    // then we click the <button> subject
     .click()
 
-    // and click returns the existing <button> subject
-    // so we can now assert that this button has the active class
+    // click does not change the subject
+    // it returns the existing <button> subject
+    // so we can now assert that this <button> has the active class
     .should("have.class", "active")
 
   .get("input")
 
-    // we can only type into an existing DOM subject
+    // we can now type into an existing DOM <input /> subject
     .type("foobarbaz")
 ```
 
@@ -157,7 +161,7 @@ Examples of dual commands:
 ```js
 
 cy
-  // contains is a dual command which can start a chain of commands
+  // contains is a dual command which can naturally start a chain of commands
   .contains("John Doe").click()
 
   // or it can act as a child command, scoped to the 'get' parent command
