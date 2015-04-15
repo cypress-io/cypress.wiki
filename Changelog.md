@@ -1,6 +1,6 @@
 ## 0.4.7 (04/15/2015)
 Misc:
-- Automated NW tests during deployment in preparation for `0.5.0` release
+- Automated functional NW tests during deployment in preparation for `0.5.0` release
 
 ## 0.4.6 (04/11/2015)
 Features:
