@@ -1,3 +1,7 @@
+## 0.5.0 (04/15/2015)
+Misc:
+- Snapshot source code
+
 ## 0.4.7 (04/15/2015)
 Misc:
 - Added automated functional NW tests during deployment in preparation for `0.5.0` release
