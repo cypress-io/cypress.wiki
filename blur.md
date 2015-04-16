@@ -10,5 +10,5 @@ Have a parent element lose focus. `.blur()` is a child command and should be app
 
 ```js
 // returns <textarea name="comment"></textarea>
-cy.get("[name='note']").type("foo").blur()
+cy.get("[name='comment']").type("foo").blur()
 ```
