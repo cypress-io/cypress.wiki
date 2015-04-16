@@ -1,3 +1,8 @@
+## 0.5.1 (04/16/2015)
+Misc:
+- Updated dependencies: `bluebird`, `fs-extra`, `sinon-as-promised`
+- Updated `nw` to `0.12.1`
+
 ## 0.5.0 (04/15/2015)
 Misc:
 - Snapshot source code
