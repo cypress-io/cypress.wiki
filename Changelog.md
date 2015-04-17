@@ -1,3 +1,7 @@
+## 0.5.2 (04/17/2015)
+Bugfixes:
+- Fixed missing files from deployment. Added tests around this.
+
 ## 0.5.1 (04/16/2015)
 Misc:
 - Updated dependencies: `bluebird`, `fs-extra`, `sinon-as-promised`
