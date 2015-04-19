@@ -1,3 +1,9 @@
+## 0.5.3 (04/19/2015)
+Bugfixes:
+- Handle relative path segments which walk up past the remote host `../../assets/app.css`
+- Throw explicit error for `null`, `undefined`, and `""` arguments to `cy.contains`. Fixes [#24](../issues/24)
+- Improved `onConsole` message for `cy.focused` when no element was returned
+
 ## 0.5.2 (04/17/2015)
 Bugfixes:
 - Fixed missing files from deployment. Added tests around this.
