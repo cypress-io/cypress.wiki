@@ -334,6 +334,6 @@ cy
 ***
 
 ### Related
-1. [get](https://github.com/cypress-io/cypress/wiki#get)
-2. [within](https://github.com/cypress-io/cypress/wiki#within)
-3. [root](https://github.com/cypress-io/cypress/wiki#root)
+1. [get](get)
+2. [within](within)
+3. [root](root)
