@@ -167,7 +167,7 @@ One common scenario Cypress supports is visiting a remote page and also preventi
 
 You may think this works:
 
-```
+```js
 cy
   .visit("http://localhost:8000/#/app")
   .server()
