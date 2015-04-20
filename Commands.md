@@ -4,7 +4,7 @@
 - [Chaining](#chaining)
 - [Options](#options)
 - [Events](#events)
-- [Customizing](#customizing)
+- [Extending](#extending)
 
 ## Async
 
@@ -474,4 +474,4 @@ cy
 
 ## Events
 
-## Customizing
+## Extending

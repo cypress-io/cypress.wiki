@@ -8,7 +8,7 @@
 - [Chaining](commands#chaining)
 - [Options](commands#options)
 - [Events](commands#events)
-- [Customizing](commands#customizing)
+- [Extending](commands#extending)
 
 #### [Assertions](assertions)
 - [Explicit](assertions#explicit)
