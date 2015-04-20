@@ -12,7 +12,7 @@ Assertions verify an expectation.
 
 Cypress makes assertions extremely visually prominent, and they are designed to be as debuggable as possible.
 
-Under the hood Cypress has automatically bundles [Chai](tools#chai).
+Under the hood Cypress has automatically bundled [Chai](tools#chai).
 
 Chai by default has **3** interfaces: `expect`, `assert`, and `should`.
 
@@ -45,8 +45,6 @@ assert.isTrue(true, "true should be true") // passes
 
 > Combining commands + assertions
 
-In this example we have written an explicit assertion because the subject of the last command: the `<input>` is yielded and our `expect` method operates on this DOM object.
-
 In almost all other Javascript testing tools, this is the norm of what you would see.
 
 ```js
@@ -54,6 +52,8 @@ cy.get("input").then(function($input){
   expect($input).to.have.attr("name", "firstName")
 })
 ```
+
+In this example we have written an explicit assertion because the subject of the last command: the `<input>` is yielded and our `expect` method operates on this DOM object.
 
 When writing **unit tests** in Cypress, you'll mostly use this method of writing assertions.
 
@@ -155,9 +155,9 @@ Writing implicit assertions will automatically provide you a specific error mess
 expect({foo: "foo"}).to.deel.eq({foo: "foo"}) // undefined is not a function
 ```
 
-In this example we mistyped the chainer getter method: `deel` when we meant to type `deep`. We would have to additional debug `undefined is not a function` to figure out what went wrong.
+In this example we mistyped the chainer getter method: `deel` when we meant to type `deep`. We would have to additionally debug `undefined is not a function` to figure out what went wrong.
 
-Using an implicit assertion makes this immediately obvious.
+Alternatively using an implicit assertion makes this immediately obvious.
 
 ```js
 cy.get("button").should("not.have.clas", "active") // The chainer: 'clas' was not found. Building implicit assertion failed.
