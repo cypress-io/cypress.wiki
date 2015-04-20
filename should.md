@@ -228,7 +228,7 @@ In other words, Cypress isn't doing an eval, and passing anything that isn't a v
 
 Cypress makes it easy to chain assertions together. Just be wary that your assertion does not change the subject.
 
-In this example we should the alias of `should` which is `and`. Both of these methods are identical.
+In this example we use `and` which is the alias of `should`. Both of these methods are identical, and work well together.
 
 ```js
 // our subject is not changed by our first assertion, therefore we can use
@@ -239,7 +239,7 @@ cy.get("option:first").should("be.selected").and("have.value", "Metallica")
 
 > Assertions may change the subject
 
-Sometimes using a specific chainer will automatically change the subject. Cypress will follow this new subject. If chai internally changes the subject, then that is what is returned.
+Sometimes using a specific chainer will automatically change the assertion subject. Cypress will follow this new subject. If `chai` internally changes the subject, then that is what is returned.
 
 For instance in `chai`, the method [`have.property("...")`](http://chaijs.com/api/bdd/) will automatically change the subject.
 
