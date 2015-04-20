@@ -1,7 +1,7 @@
 TODO:
-1. add screenshots for assertions.
-2. describe how multiple assertions are recommended now since they're obvious in the log
-3. talk about the 3rd party tools
+ 1. add screenshots for assertions.
+ 2. describe how multiple assertions are recommended now since they're obvious in the log
+ 3. talk about the 3rd party tools
 
 ### Assertions
 - [Explicit](#explicit)
