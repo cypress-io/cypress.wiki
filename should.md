@@ -106,6 +106,8 @@ The `chainers` that `cy.should` accepts come from a variety of places. These are
 
 Additionally they come from [chai-jquery](https://github.com/chaijs/chai-jquery).
 
+TODO: Should we list out all of the chainer methods here?
+
 ***
 
 > Use these chainers as strings
