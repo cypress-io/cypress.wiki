@@ -122,7 +122,6 @@ You may write this:
 ```js
 cy.get("#header").should("contain", "Hello, John Doe!")
 ```
-
 Once again this is the same thing as writing:
 
 ```js
@@ -144,6 +143,18 @@ cy.get("#header").contains("Hello, John Doe!")
 ```
 
 Additionally you won't see an assertion in the Command Log, which reduces noise.
+
+```js
+cy.get("button[type=submit]").should("not.be.visible")
+```
+
+This is unnecessary as well. All DOM commands support the same [command options](commands#options).
+
+```js
+cy.get("button[type=submit]", {visible: false})
+```
+
+Using command options gives you many benefits over an implicit assertion, such as retry capabilities.
 
 ***
 
