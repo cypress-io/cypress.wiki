@@ -1,3 +1,5 @@
+> **note:** [`cy.should`](should) is an alias of [`cy.and`](and)
+
 Use `cy.should` to construct implicit assertions based on the current subject.
 
 Make sure to [read all about assertions](assertions) first if this makes no sense.
