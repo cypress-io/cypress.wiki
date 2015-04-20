@@ -68,9 +68,9 @@ cy.get("form").within(function(){
 ***
 
 ### Selector Options Usage
-Specifying the conditions of an element, such as its visibility and its existance is an extremely powerful way to control the state of your application.
+All DOM based commands support the same options. These options control the existance and visibility of elements which is an extremely powerful way to control the state of your application.
 
-All commands which interact with the DOM support these options. For more advanced examples and suggested use-case, [you can read more about command options here](command-options).
+For more advanced examples and suggested use-case, [you can read more about command options here](commands#options).
 
 > Specify that an element should be visible
 

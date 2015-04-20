@@ -1,6 +1,4 @@
-### contains
-
-#### [cy.contains( *text* )](#contains-text-usage)
+### [cy.contains( *text* )](#text-usage)
 
 Returns the first (deepest) element containing the text.  Elements can naturally contain more than just the text and still match.
 
@@ -12,13 +10,13 @@ If Cypress does not find a matching element, it will continue to retry until the
 
 ***
 
-#### [cy.contains( *text*, *options* )](#contains-text-options)
+### [cy.contains( *text*, *options* )](#text-options)
 
 Pass in an options object to specify the conditions of the element.
 
 ***
 
-#### [cy.contains( *selector*, *text* )](#contains-selector-and-text-usage)
+### [cy.contains( *selector*, *text* )](#selector-and-text-usage)
 
 Specify a selector to filter elements containing the text.  Cypress will **ignores** it's default preference for `input[type='submit']`, `button`, `a`, `label`.
 
@@ -26,7 +24,7 @@ Using a selector allows you to return *higher* up elements in the tree which con
 
 ***
 
-##### contains Text Usage
+### Text Usage
 
 > Find the deepest element containing the text `apples`
 
@@ -191,11 +189,36 @@ cy.get("#main").contains("John Doe")
 
 ***
 
-##### contains Text Options
+### Text Options
+All DOM based commands support the same options. These options control the existance and visibility of elements which is an extremely powerful way to control the state of your application.
+
+For more advanced examples and suggested use-case, [you can read more about command options here](commands#options).
+
+> Specify that an element containing the text should be visible
+
+```js
+cy.contains("John Doe", {visible: true})
+```
 
 ***
 
-##### contains Selector and Text Usage
+> Specify that an element containing the test should not be visible
+
+```js
+cy.contains("John Doe", {visible: false})
+```
+
+***
+
+> Specific that an element should not contain the text
+
+```js
+cy.contains("404: some error message", {exist: false})
+```
+
+***
+
+### Selector and Text Usage
 
 > Specify a selector to return a specific element
 
@@ -222,7 +245,7 @@ cy.contains("ul", "apples")
 
 ***
 
-##### Notes
+### Notes
 
 `cy.contains` is a dual command.  This means it can act as both a `parent` and a `child`.  Read more about [`commands`](commands) if this is unfamiliar.
 
@@ -306,11 +329,11 @@ cy
 
 ***
 
-##### contains Errors
+### contains Errors
 
 ***
 
-##### Related
+### Related
 1. [get](https://github.com/cypress-io/cypress/wiki#get)
 2. [within](https://github.com/cypress-io/cypress/wiki#within)
 3. [root](https://github.com/cypress-io/cypress/wiki#root)
