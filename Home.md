@@ -66,13 +66,12 @@
 
 ##### Connectors
 * [then](then)
-* [and](and)
 * [its](its)
 * [invoke](invoke)
 
 ##### Assertions
+* [and](and)
 * [should](should)
-* [eventually](eventually)
 
 ##### DOM Traversal
 * [children](children)

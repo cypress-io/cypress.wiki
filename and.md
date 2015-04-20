@@ -1,35 +1,44 @@
-### and
+> **note:** `cy.and` is an alias of [`cy.should`](should).
 
-> **note:** *`cy.and()` is an alias of [`cy.then()`](https://github.com/cypress-io/cypress/wiki#then).  They're 100% identical.*
+`cy.and` exists because it flows better when chaining together multiple assertions.
 
-#### [cy.and( *function* )](#and-usage)
-
-`cy.and()` exists for vocal fluency and personal preference.  Cypress encourages english based sentences that most clearly convey your tests' intent.
-
-##### and Usage
-
-> The subject `li's` is yielded identically to `cy.then()`
+Take this **explicit** assertion for example in raw `chai`.
 
 ```js
-cy.get("#todos li").and(function($lis){
-  expect($lis).to.have.length(3)
-  expect($lis.eq(0)).to.contain("walk the dog")
-  expect($lis.eq(1)).to.contain("feed the cat")
-  expect($lis.eq(2)).to.contain("write javascript")
-})
+expect({foo: "bar"}).to.have.property("foo").and.eq("bar")
 ```
-Normally you'd use implicit subject assertions via [should](should) or [to](to), but it's sometimes convenient to write explicit assertions about a given subject.
+
+Cypress adds the `and` method to reproduce this same assertion behavior.
+
+It works well when the subject is changed by an assertion, but also when the subject remains the same.
 
 ***
 
-> Sometimes `cy.and()` connects better verbally
+> Chain assertions together about the same subject
 
 ```js
-cy.get("button").as("primaryBtn").and(function($button){
-  $button.toggle()
-})
+cy.get("button").should("have.class", "active").and("not.be.disabled")
 ```
 
-##### Related
-1. [then](https://github.com/cypress-io/cypress/wiki#then)
-2. [wait](https://github.com/cypress-io/cypress/wiki#wait)
+***
+
+> Chain assertions together even when the subject changes
+
+```html
+<ul>
+  <li>
+    <a href="users/123/edit">Edit User</a>
+  </li>
+</ul>
+```
+
+```js
+// 'have.attr' changes the subject to the return of the 'href' attribute
+// which returns the string: 'users/123/edit' which we match a regex against
+cy.get("a").should("have.attr", "href").and("match", /users\/d+\/edit/)
+```
+
+***
+
+### Related
+1. [should](should)

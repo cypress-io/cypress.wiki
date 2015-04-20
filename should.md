@@ -256,4 +256,3 @@ cy.get("body").should("have.css", "font-family").and("match", /sans-serif/)
 
 ### Related
 1. [and](and)
-2. [eventually](eventually)
