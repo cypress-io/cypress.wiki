@@ -94,6 +94,7 @@ Under the hood, Cypress will construct the assertion identically to the explicit
 > Implicit assertions are less verbose and more readable
 
 ```js
+// have.attr comes from chai-jquery
 cy.get("input").should("have.attr", "name", "firstName")
 ```
 
@@ -107,7 +108,7 @@ cy.get("input").then(function($input){
 
 The `should` method will automatically operate on the current subject. The first argument to `should` represents the method getters you would write in chai. All other arguments are passed to the method getters.
 
-You can [read more about should](commands#should) in detail.
+You can [read more about should](should) in detail.
 
 ***
 
@@ -120,11 +121,13 @@ For instance, given a DOM element, you may want to assert that it contains speci
 You may write this:
 
 ```js
+// this assertion is unncessary
 cy.get("#header").should("contain", "Hello, John Doe!")
 ```
 Once again this is the same thing as writing:
 
 ```js
+// same as above, but much more verbose
 cy.get("#header").then(function($header){
   expect($header).to.contain("Hello, John Doe!")
 })
@@ -139,18 +142,21 @@ The `cy.contains` command already does this, and will **only** resolve when an e
 You can remove the implicit assertion and just write:
 
 ```js
+// much better, no assertion
 cy.get("#header").contains("Hello, John Doe!")
 ```
 
 Additionally you won't see an assertion in the Command Log, which reduces noise.
 
 ```js
+// this assertion is also unnecessary
 cy.get("button[type=submit]").should("not.be.visible")
 ```
 
 This is unnecessary as well. All DOM commands support the same [command options](commands#options).
 
 ```js
+// much better, use command options
 cy.get("button[type=submit]", {visible: false})
 ```
 
