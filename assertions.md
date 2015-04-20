@@ -116,9 +116,11 @@ You can [read more about should](should) in detail.
 
 Cypress automatically supports retrying assertions until they pass or time out.
 
-You can [read more about eventually](should#retry-support-with-eventually) in detail
+You can [read more about eventually](should#retry-support-with-eventually) in detail.
 
 ```js
+// after we click the button assert that the button should
+// eventually have the '.active' class
 cy.get("a.active").should("eventually.not.have.class", "focused")
 ```
 

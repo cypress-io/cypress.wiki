@@ -131,7 +131,7 @@ The `chainers` that `cy.should` accepts come from a variety of places. These are
 
 Additionally they come from [chai-jquery](https://github.com/chaijs/chai-jquery).
 
-Finally, Cypress adds its own `eventually` chainer which will [automatically retry an assertion](#retry-support-with-eventually)
+Finally, Cypress adds its own `eventually` chainer which will automatically [retry an assertion](#retry-support-with-eventually).
 
 List of chainers:
 
