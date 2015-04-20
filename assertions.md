@@ -164,3 +164,9 @@ cy.get("button").should("not.have.clas", "active") // The chainer: 'clas' was no
 ```
 
 ## Customizing
+
+Cypress formats assertions to prominently indicate expected values, actual values, and messages.
+
+It does this by bolding these values in the Command Log.
+
+Additionally clicking any assertion will print out the raw Javascript objects or values. This allows you to inspect them in your console and / or work with them. This makes debugging complex object structures much easier.
