@@ -127,6 +127,7 @@ In this example we should the alias of `should` which is `and`. Both of these me
 // continue to assert against it
 cy.get("option:first").should("be.selected").and("have.value", "Metallica")
 ```
+***
 
 > Assertions may change the subject
 
