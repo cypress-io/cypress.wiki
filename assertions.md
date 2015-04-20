@@ -112,6 +112,18 @@ You can [read more about should](should) in detail.
 
 ***
 
+> Retry support via `eventually`
+
+Cypress automatically supports retrying assertions until they pass or time out.
+
+You can [read more about eventually](should#retry-support-with-eventually) in detail
+
+```js
+cy.get("a.active").should("eventually.not.have.class", "focused")
+```
+
+***
+
 > Implicit commands without an assertion
 
 Cypress allows you to additionally omit an assertion where commands automatically guarantee you a given state.

@@ -100,13 +100,117 @@ In other words, instead of the `$a` being returned, in fact the href's **value**
 
 ***
 
+### Retry Support with Eventually
+
+You can easily cue Cypress to retry an assertion until it passes or times out.
+
+Simply use the chainer: `eventually` before your assertion.
+
+> Retry until the assertion passes
+
+```js
+// Application Code
+$("button").click(function(){
+  $button = $(this)
+
+  setTimeout(function(){
+    $button.addClass("active")
+  }, 1000)
+})
+```
+
+```js
+cy.get("button").click().should("eventually.have.class", "active")
+```
+
+***
+
 ### Notes
 
 The `chainers` that `cy.should` accepts come from a variety of places. These are the language chain getter methods that [chai](http://chaijs.com/api/bdd/) introduces in their API.
 
 Additionally they come from [chai-jquery](https://github.com/chaijs/chai-jquery).
 
-TODO: Should we list out all of the chainer methods here?
+Finally, Cypress adds its own `eventually` chainer which will [automatically retry an assertion](#retry-support-with-eventually)
+
+List of chainers:
+
+**[Chai](http://chaijs.com/api/bdd/)**
+- to
+- be
+- been
+- is
+- that
+- which
+- and
+- has
+- have
+- with
+- at
+- of
+- same
+- not
+- deep
+- any
+- all
+- a / an
+- include / contain / includes / contains
+- ok
+- true
+- false
+- null
+- undefined
+- exist
+- empty
+- arguments / Arguments
+- equal / equals / eq / deep.equal
+- eql / eqls
+- above / gt / greaterThan
+- least / gte
+- below / lt / lessThan
+- most / lte
+- within
+- instanceof / instanceOf
+- property / deep.property
+- ownProperty / haveOwnProperty
+- length / lengthOf
+- match
+- string
+- keys / key
+- throw / throws / Throw
+- respondTo
+- itself
+- satisfy
+- closeTo
+- members
+- change / changes / Change
+- increase / increases / Increase
+- decrease / decreases / Decrease
+
+**[Chai-jQuery](https://github.com/chaijs/chai-jquery)**
+- attr
+- prop
+- css
+- data
+- class
+- id
+- html
+- text
+- value
+- visible
+- hidden
+- selected
+- checked
+- enabled
+- disabled
+- empty
+- exist
+- match
+- contain
+- descendents
+
+**[Cypress](#retry-support-with-eventually)**
+- eventually
 
 ***
 
