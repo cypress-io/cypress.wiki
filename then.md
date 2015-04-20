@@ -39,7 +39,7 @@ cy.get("#todos li").then(function($lis){
 })
 ```
 
-Normally you'd use implicit subject assertions via [should](https://github.com/cypress-io/cypress/wiki#should) or [to](https://github.com/cypress-io/cypress/wiki#to), but it's sometimes convenient to write explicit assertions about a given subject.
+Normally you'd use implicit subject assertions via [should](should) or [and](and), but it's sometimes convenient to write explicit assertions about a given subject.
 
 **Note:** *any errors raised by failed assertions will immediately bubble up and cause the test to fail.  This is opposite of [`wait`](https://github.com/cypress-io/cypress/wiki#wait).*
 
@@ -92,7 +92,7 @@ cy.get("button").click().then(function($button){
 
 ***
 
-> returning `null` or `undefined` will not modify the subject
+> Returning `null` or `undefined` will not modify the subject
 
 ```js
 cy.get("form").then(function($form){
@@ -108,5 +108,6 @@ cy.get("form").then(function($form){
 ```
 
 ##### Related
-1. [and](https://github.com/cypress-io/cypress/wiki#and)
-2. [wait](https://github.com/cypress-io/cypress/wiki#wait)
+1. [its](its)
+2. [invoke](invoke)
+3. [wait](wait)

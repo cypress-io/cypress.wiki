@@ -122,4 +122,5 @@ cy.get("button").click().should("not.have.class", "enabled")
 ***
 
 ##### Related
-1. [invoke](https://github.com/cypress-io/cypress/wiki#invoke)
+1. [invoke](invoke)
+1. [then](then)
