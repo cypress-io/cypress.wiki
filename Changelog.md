@@ -1,3 +1,11 @@
+## 0.5.4 (04/20/2015)
+Features:
+- Enhanced `cy.should` to accept `eventually` flag to automatically retry assertions until timeout is reached
+
+Misc:
+- Repurposed `cy.and` to be an alias of `cy.should` for chainability
+- Removed `cy.to`
+
 ## 0.5.3 (04/19/2015)
 Bugfixes:
 - Handle relative path segments which walk up past the remote host `../../assets/app.css`
