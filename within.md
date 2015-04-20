@@ -1,4 +1,4 @@
-### [cy.within( *function* )](#within-usage)
+### [cy.within( *function* )](#usage)
 
 ***
 
