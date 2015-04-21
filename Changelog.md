@@ -1,3 +1,12 @@
+## 0.5.5 (04/20/2015)
+Features:
+- When main app window comes into focus, it will automatically focus other peripheral windows
+- Added explicit error message when using child commands on a subject which has been detached or removed from the DOM
+- Cypress now detects when an async test is passed and not all commands have finished running. It will throw an explicit error message in this situation.
+
+Misc:
+- Error messages no longer break within words
+
 ## 0.5.4 (04/20/2015)
 Features:
 - Enhanced `cy.should` to accept `eventually` flag to automatically retry assertions until timeout is reached
