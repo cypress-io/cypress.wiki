@@ -4,7 +4,7 @@ Features:
 
 Bugfixes:
 - `cy.visit` now properly times out when the `load` event does not occur within the time out window
-- If a page loads after a visit times out it will no longer cause an exception in the `onBeforeLoad` handler
+- If a page loads after a `cy.visit` times out it will no longer cause an exception in the `onBeforeLoad` handler
 
 Misc:
 - Increased `cy.visit` timeout from **15s** to **20s**
