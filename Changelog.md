@@ -1,3 +1,13 @@
+## 0.5.7 (04/23/2015)
+Features:
+- The insanity that is URL parsing to figure out absolute, relative, absolute-path-relative, http, sub domains, and local files should work in most cases. In other words, Cypress has implemented the vast majority of browser logic based on the [w3c URL spec](http://www.w3.org/TR/url-1/#url-parsing).
+
+Bugfixes:
+- Prevent reverting the DOM while tests are running. Fixes [#28](../issues/28) 
+- Fix edge case with forced focusing / blurring an element when document is not in focus and the element is no longer in the DOM
+- Visiting relative paths which are served from your file system works again
+- Visiting absolute paths in the iframe now displays the correct URL in the address bar again
+
 ## 0.5.6 (04/22/2015)
 Features:
 - Cypress now detects the difference between a forced async `done` test timeout vs a regular command timeout, and will throw the appropriate message indicating whether the user forgot to simply invoke `done` or whether the timeout happened due to a command.
