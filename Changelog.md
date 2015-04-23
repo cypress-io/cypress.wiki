@@ -1,6 +1,6 @@
 ## 0.5.7 (04/23/2015)
 Features:
-- The insanity that is URL parsing to figure out absolute, relative, absolute-path-relative, http, sub domains, and local files should work in most cases. In other words, Cypress has implemented the vast majority of browser logic based on the [w3c URL spec](http://www.w3.org/TR/url-1/#url-parsing).
+- The insanity that is URL parsing to figure out absolute, relative, absolute-path-relative, http, sub domains, and local files should work in most cases. In other words, Cypress has implemented the vast majority of url parsing based on the [w3c URL spec](http://www.w3.org/TR/url-1/#url-parsing).
 
 Bugfixes:
 - Prevent reverting the DOM while tests are running. Fixes [#28](../issues/28) 
