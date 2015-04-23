@@ -9,7 +9,7 @@ Visits a remote url to begin functional testing. This will most likely be the fi
 ### [cy.visit( *url*, *options* )](#options-usage)
 
 Visit optionally accepts an `options` object:
- - `timeout`      **Default:** 15000ms
+ - `timeout`      **Default:** 20000ms
  - `onBeforeLoad` **Default:** function(){}
  - `onLoad`       **Default:** function(){}
 
