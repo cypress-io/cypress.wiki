@@ -131,7 +131,6 @@
 
 ##### Aliasing
 * [as](as)
-* [assign](assign)
 
 ##### Alerts / Confirms
 * [alert](alert)
