@@ -84,7 +84,6 @@
 
 &nbsp;&nbsp;**Aliasing** <br>
 &nbsp;&nbsp;[- as](as) <br>
-&nbsp;&nbsp;[- assign](assign) <br>
 
 &nbsp;&nbsp;**Alerts / Confirms** <br>
 &nbsp;&nbsp;[- alert](alert) <br>
