@@ -1,3 +1,19 @@
+## 0.5.8 (04/24/2015)
+Features:
+- `cy.as` can now alias primitives and objects other than routes or DOM
+- `cy.as` automatically assigns this alias to `runnable.ctx` which makes it available synchronously 
+- `cy.as` blacklists several reserved words and will throw if you attempt to alias as one of them
+- `cy.get` can now accept all alias types and will display the labels in the UI differently based on the alias type
+
+Bugfixes:
+- `cy.as` now throws on empty strings or non string arguments
+- Native app debug logs no longer sort in the wrong direction
+- Permissions are now restored during a cypress update for the `logs` and `cache`
+
+Misc:
+- Removed `cy.assign`, this has been folded into `cy.as`
+- Updated `chokidar` to `1.0.1`
+
 ## 0.5.7 (04/23/2015)
 Features:
 - The insanity that is URL parsing to figure out absolute, relative, absolute-path-relative, http, sub domains, and local files should work in most cases. In other words, Cypress has implemented the vast majority of url parsing based on the [w3c URL spec](http://www.w3.org/TR/url-1/#url-parsing).
