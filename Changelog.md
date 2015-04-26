@@ -4,11 +4,11 @@ Features:
 - `cy.as` automatically assigns this alias to `runnable.ctx` which makes it available synchronously 
 - `cy.as` blacklists several reserved words and will throw if you attempt to alias as one of them
 - `cy.get` can now accept all alias types and will display the labels in the UI differently based on the alias type
-- Cypress now displays a message when the update is actually being applied instead of doing nothing and looking like its crashed
+- Cypress now displays a message when the Desktop App update is actually being applied instead of doing nothing and looking like its crashed
 
 Bugfixes:
 - `cy.as` now throws on empty strings or non string arguments
-- Native app debug logs no longer sort in the wrong direction
+- Desktop App debug logs no longer sort in the wrong direction
 - Permissions are now restored during a cypress update for the `logs` and `cache`
 - Prevent 3rd party windows from gaining focus over main window
 
