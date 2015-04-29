@@ -1,3 +1,17 @@
+## 0.5.10 (04/27/2015)
+Features
+- `cy.server` now accepts a `delay` option which will delay all responses to requests (including 404) based on the value in ms
+- `cy.server` now accepts a `respond` option which can turn off automatic responding to requests
+- `cy.route` now accepts a `delay` option which overrides the delay option set in `cy.server`
+- `cy.route` now accepts a `respond` option which will turn off automatic responding to just matched requests
+- `cy.wait` now accepts an alias property called `request`. Example: `cy.wait("@getUsers.request")` which will resolve once the XHR is initially requested, before it is responded to.  This allows you to test things when a request is in flight.
+- Added `cy.respond` command which will respond to all pending requests when `{respond: false}` is set in the `server` or `route`
+- `cy.debug` now displays pending requests and completed requests
+- The command UI now displays pending requests as a `pending command`
+
+Misc:
+- Updated `sinon` to `1.14.1`
+
 ## 0.5.9 (04/26/2015)
 Features
 - Added `cy.spread` method which spreads an array as individual arguments to a callback function (like `cy.then`)
