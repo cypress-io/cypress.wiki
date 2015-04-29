@@ -56,6 +56,7 @@ cy.route({
 ```
 
 ##### route Long Form (delay in response)
+You can optionally pass in a delay options which will cause a delay (in ms) to the response. The example below will cause the response to be delayed by 3 secs.
 
 ```js
 cy.route({
