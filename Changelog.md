@@ -4,6 +4,7 @@ Features
 - `cy.server` now accepts a `respond` option which can turn off automatic responding to requests
 - `cy.route` now accepts a `delay` option which overrides the delay option set in `cy.server`
 - `cy.route` now accepts a `respond` option which will turn off automatic responding to just matched requests
+- Fixes [#14](../issues/14) 
 - `cy.wait` now accepts an alias property called `request`. Example: `cy.wait("@getUsers.request")` which will resolve once the XHR is initially requested, before it is responded to.  This allows you to test things when a request is in flight.
 - Added `cy.respond` command which will respond to all pending requests when `{respond: false}` is set in the `server` or `route`
 - `cy.debug` now displays pending requests and completed requests
