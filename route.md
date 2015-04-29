@@ -42,3 +42,15 @@ cy.route({
   }
 })
 ```
+
+##### route Long Form (no response)
+This will cause the request to never respond. This is great for when testing how your UI performs while waiting for a response from a route (such as loading).
+
+```js
+cy.route({
+  method: "PATCH",
+  url: /answers\/\d+/,
+  response: {},
+  respond: false
+});
+```
