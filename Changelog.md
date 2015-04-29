@@ -1,4 +1,11 @@
-## 0.5.10 (04/27/2015)
+## 0.5.11 (04/29/2015)
+Bugfixes:
+- Fixed missing `aliasType` from primitives and some DOM aliases, which prevent the background color from displaying in the UI.
+
+Misc:
+- Optimized performance for hovering / exiting commands. Heavily reduced the CPU on revert / restore the DOM.
+
+## 0.5.10 (04/28/2015)
 Features
 - `cy.server` now accepts a `delay` option which will delay all responses to requests (including 404) based on the value in ms
 - `cy.server` now accepts a `respond` option which can turn off automatic responding to requests
