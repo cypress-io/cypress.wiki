@@ -54,3 +54,14 @@ cy.route({
   respond: false
 });
 ```
+
+##### route Long Form (delay in response)
+
+```js
+cy.route({
+  method: "PATCH",
+  url: /answers\/\d+/,
+  response: {},
+  delay: 3000
+});
+```
