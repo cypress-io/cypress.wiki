@@ -19,6 +19,14 @@ Ideally, throughout your test / develop cycle, you'll want to mock as many reque
 
 However, we recommend writing some tests and not mocking the **critical path** of your application. A great example is a `user login` system. You'll probably want to have real integration tests around this, and login as a real user would.
 
+##### Mocking Responses
+
+Cypress has everything you need when you decide to mock responses. It's API is designed to be as easy, flexible, and obvious as possible. It additionally makes debugging the request / response lifecycle incredibly easy.
+
+Mocking a response is completely transparent to your application. Your application won't know that the response is mocked. Therefore it requires no code changes. You can easily simulate network delay, you can automatically send a response, change the status, the response body, headers, etc.
+
+Additionally you can configure the Cypress `server` to ignore certain request patterns. This is useful when your application fetches javascript templates or source files.
+
 ##### Allowing requests to go out
 
 Whenever a request *really* goes out to the server, you will additionally need to ensure your server is capable of handling that type request. For instance, if you were to POST to `/users/123/comments` to create a new user comment, your server will need to already have a user with `{id: 123}` in the database.
@@ -30,14 +38,6 @@ Cypress [has an example of this](https://github.com/cypress-io/cypress-examples)
 In the mean time, you'll need to pre-seed your database with fixtures so it can accept requests. This may mean creating some fake users ahead of running your tests. This isn't ideal, but it is possible to do today.
 
 Once we've built the adapter for your back-end, you'll be able to communicate with your server in real-time while your tests run.
-
-##### Mocking Responses
-
-Cypress has everything you need when you decide to mock responses. It's API is designed to be as easy, flexible, and obvious as possible. It additionally makes debugging the request / response lifecycle incredibly easy.
-
-Mocking a response is completely transparent to your application. Your application won't know that the response is mocked. Therefore it requires no code changes. You can easily simulate network delay, you can automatically send a response, change the status, the response body, headers, etc.
-
-Additionally you can configure the Cypress `server` to ignore certain request patterns. This is useful when your application fetches javascript templates or source files.
 
 ##### Mix and Match
 
