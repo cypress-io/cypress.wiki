@@ -15,10 +15,10 @@
 - [Implicit](assertions#implicit)
 - [Customizing](assertions#customizing)
 
-#### [Server](server)
-- [Strategy](server#strategy)
-- [Routing](server#routing)
-- [Responding](server#responding)
+#### [Server](xhr)
+- [Strategy](xhr#strategy)
+- [Routing](xhr#routing)
+- [Responding](xhr#responding)
 
 #### [Aliasing](aliasing)
 - [Hooks](aliasing#hooks)
