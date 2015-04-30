@@ -21,6 +21,7 @@
 &nbsp;&nbsp;[- then](then) <br>
 &nbsp;&nbsp;[- its](its) <br>
 &nbsp;&nbsp;[- invoke](invoke) <br>
+&nbsp;&nbsp;[- spread](spread) <br>
 
 &nbsp;&nbsp;**Assertions** <br>
 &nbsp;&nbsp;[- and](and) <br>
@@ -66,6 +67,7 @@
 
 &nbsp;&nbsp;**XHR / AJAX** <br>
 &nbsp;&nbsp;[- route](route) <br>
+&nbsp;&nbsp;[- respond](respond) <br>
 &nbsp;&nbsp;[- server](server) <br>
 &nbsp;&nbsp;[- respond](respond) <br>
 

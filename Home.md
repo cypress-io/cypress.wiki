@@ -15,6 +15,11 @@
 - [Implicit](assertions#implicit)
 - [Customizing](assertions#customizing)
 
+##### [Server](server)
+- [Strategy](server#strategy)
+- [Routing](server#routing)
+- [Responding](server#responding)
+
 ##### [Aliasing](aliasing)
 - [Hooks](aliasing#hooks)
 - [Macros](aliasing#macros)
@@ -68,6 +73,7 @@
 * [then](then)
 * [its](its)
 * [invoke](invoke)
+* [spread](spread)
 
 ##### Assertions
 * [and](and)
@@ -113,6 +119,7 @@
 
 ##### XHR / AJAX
 * [server](server)
+* [respond](respond)
 * [route](route)
 
 ##### Spies / Stubs / Mocks

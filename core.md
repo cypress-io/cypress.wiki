@@ -15,6 +15,11 @@
 - [Implicit](assertions#implicit)
 - [Customizing](assertions#customizing)
 
+#### [Server](server)
+- [Strategy](server#strategy)
+- [Routing](server#routing)
+- [Responding](server#responding)
+
 #### [Aliasing](aliasing)
 - [Hooks](aliasing#hooks)
 - [Macros](aliasing#macros)
