@@ -1,3 +1,15 @@
+## 0.5.12 (04/30/2015)
+Features:
+- Introduced new **command option** `length` which cues Cypress into not resolving matched elements until their length matches the option provided.
+
+Bugfixes:
+- `cy.respond` will not resolve until all of the queue'd XHR's have resolved
+
+Misc:
+- Cypress now throws on `cy.should` if any DOM member isnt in the DOM, except for `exist` assertions
+- Cypress now throws on `eventually.have.length` assertions. Use implicit `{length: n}` command options instead.
+- Cypress overrides chai `exist` assertion to really mean: "does this subject exist in the document?"
+
 ## 0.5.11 (04/29/2015)
 Bugfixes:
 - Fixed missing `aliasType` from primitives and some DOM aliases, which prevent the background color from displaying in the UI.
