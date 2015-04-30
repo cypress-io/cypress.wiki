@@ -1,3 +1,5 @@
 ### server
 
-#### [cy.server()](#server-usage)
+#### [cy.server( *options* )](#server-usage)
+
+
