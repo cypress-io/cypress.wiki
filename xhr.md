@@ -5,7 +5,7 @@
 
 ## Strategy
 
-It's impossible these days to write an application that doesn't involve AJAX. The good news is that Cypress allows you, the developer to decide the best strategy when writing  tests.
+It's impossible these days to write an application that doesn't involve AJAX. The good news is that Cypress allows you, the developer to decide the best strategy to handle these types of requests.
 
 In true integration tests, you'd typically allow your application to make real requests, thus ensuring your server responds with the correct response.
 
@@ -42,3 +42,19 @@ Additionally you can configure the Cypress `server` to ignore certain request pa
 ##### Mix and Match
 
 There's nothing stopping you from mixing and matching, or even having some redudant coverage. For instance you may decide not to mock the **happy path** of a feature, to ensure it's really working top to bottom, but then mock the remaining edge cases that may come up.
+
+## Routing
+- explain setting up a server
+- configuration options
+- what this does
+- creating routes
+- screenshots
+- debugging
+
+## Response
+- simulating delay
+- response
+- changing headers
+- 404 responses
+
+## Debugging
