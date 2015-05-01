@@ -54,14 +54,14 @@ Every time you reference an alias you use the character `@`, which you can think
 
 The first use case you'll encounter is referencing a DOM Element.
 
-> Assign a collection of <tr> as 'rows'
+> Assign a collection of `<tr>` as 'rows'
 
 ```js
 // alias all of the tr's found in the table as 'rows'
 cy.get("table").find("tr").as("rows")
 ```
 
-Internally Cypress has made a reference to the collection of <tr>'s returned as the alias 'rows'.
+Internally Cypress has made a reference to the collection of `<tr>`s returned as the alias 'rows'.
 
 To reference these same 'rows' later in Cypress, you use the `cy.get` command.
 
