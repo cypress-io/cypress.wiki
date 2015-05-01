@@ -124,10 +124,10 @@ cy
     response: {
       rolesCount: 45
     },
-    delay: 500
+    delay: 500,
     headers: {
       "X-Token": null
-    }
+    },
     onRequest: function(xhr) {
       // do something with the
       // raw XHR object when the
@@ -159,8 +159,8 @@ You can control [when your pending requests are responded to](respond).
 cy
   .server()
   .route({
-    url: /authentication/
-    response: {}
+    url: /authentication/,
+    response: {},
     respond: false
   })
   .login("username", "password")
@@ -180,7 +180,7 @@ cy.route({
   url: /answers\/\d+/,
   response: {},
   delay: 3000
-});
+})
 ```
 
 ***
