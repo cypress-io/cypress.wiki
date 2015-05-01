@@ -405,7 +405,7 @@ $("button").click(function(){
       $.post("/users", {data: {...}).then(function(response){
         // when the response comes back
 
-        // hide the loading message after 100ms
+        // remove the loading message after 100ms
         loading.fadeOut(100)
 
         // close the modal, which animates fading out
@@ -430,7 +430,7 @@ To summarize this example:
 5. We then close the modal which animates fading out
 6. When the modal finished closing we display the servers response
 
-Here's how you could use `exist` options to test this:
+Here's how you could use `exist` and `visible` options to test this:
 
 ```js
 // Test Code
@@ -446,12 +446,13 @@ cy
       // ensure the loading indicator has the Loading... content
       .get("#loading").contains("Loading...")
 
-      // wait for the loading indicator to no longer exist
-      .get("#loading", {exist: false})
+      // wait for the loading indicator to no longer be visible
+      // which happens when our response comes back from the server
+      .get("#loading", {visible: false})
 
       // root refers to <div#modal>
       // we wait for it to no longer have children
-      .root().children({exists: false})
+      .root().children({exist: false})
   })
 
   // after all of the previous commands finish
@@ -470,8 +471,8 @@ cy
     cy
       .get("button[type=submit]").click()
       .get("#loading").contains("Loading...")
-      .get("#loading", {exist: false})
-      .root().children({exists: false})
+      .get("#loading", {visible: false})
+      .root().children({exist: false})
   })
   .get("#message").contains("Success!")
 
