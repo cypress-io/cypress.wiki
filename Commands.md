@@ -182,6 +182,7 @@ Option | Default | Accepts
 visible | null | `true` or `false` or `null`
 exist | true | `true` or `false`
 exists | true | `true` or `false`
+length | null | `number`
 
 `exist` and `exists` are aliases of one another. They differ only in gramatical fluency. Sometimes it reads better to pass `exists` when you know you are querying for multiple elements.  Other times, it reads better to pass `exist` when you're querying for only one specific element.
 
@@ -207,6 +208,10 @@ cy.contains("li", "Brian Mann", {visible: true})
 // contains also supports 2 arguments
 // therefore options is now the 2nd argument
 cy.contains("Submit!", {visible: true})
+```
+
+```js
+cy.get("ul").find("li", {length: 3})
 ```
 
 **Note:**
@@ -470,6 +475,45 @@ cy
   })
   .get("#message").contains("Success!")
 
+```
+
+#### Length Options
+`length` specifies the number of elements that should be found before resolving.
+
+This is incredibly useful when you are for instance **deleting** or **adding** items which change the number of DOM elements found in a collection.
+
+You will also find yourself using this option when dealing with **animations**.
+
+```html
+<ul>
+  <li>
+    <button class="delete">X</button>
+  </li>
+  <li>
+    <button class="delete">X</button>
+  </li>
+  <li>
+    <button class="delete">X</button>
+  </li>
+</ul>
+```
+
+```js
+// Application Code
+$(".delete").click(function(e){
+  var row = $(e.target).parent("li")
+
+  row.fadeOut(500, function(){
+    row.remove()
+  })
+})
+```
+
+```js
+// Test Code
+cy
+  .get(".delete:first").click()
+  .get("ul").find("li", {length: 2})
 ```
 
 ## Events
