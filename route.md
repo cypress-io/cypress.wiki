@@ -26,8 +26,8 @@ Pass in an object containing the following key/values.
 - `status`      **Default** 200
 - `headers`     **Default** {}
 - `contentType` **Default** "application/json"
-- `delay`       **Default** (inherited from `cy.server` **delay** property)
-- `respond`     **Default** (inherited from `cy.server` **respond** property)
+- `delay`       **Default** (inherited from `cy.server` **delay** option)
+- `respond`     **Default** (inherited from `cy.server` **respond** option)
 - `onRequest`   **Default** function(){}
 - `onRequest`   **Default** function(){}
 
@@ -106,6 +106,7 @@ cy
   .server()
 
   // match all DELETE requests to "/users"
+  // and respond with an empty JSON object
   .route("DELETE", "/users", {})
 ```
 
@@ -193,6 +194,16 @@ By default, **all** requests which do not match a route will automatically be ha
 - Status: `404`
 - Response: `""`
 - Headers: `{}`
+
+***
+
+> Responses are automatically JSON.stringify()
+
+By default, passing an `object literal` as the `response` will go through `JSON.stringify()` before being handed off as the actual response.
+
+In other words, you don't have to worry about converting between JSON and basic object literals. Just set your response and Cypress will figure out the conversion.
+
+If you pass a string instead of an object, it is passed on as is without being transformed.
 
 ***
 
