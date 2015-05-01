@@ -7,7 +7,7 @@ Under the hood this is actually a shortcut for writing `cy.type("{selectall}{bac
 ### Usage
 
 ```html
-<input type="text" name="firstName" value="John Doe" />
+<input name="firstName" value="John Doe" />
 ```
 
 ```js
