@@ -12,7 +12,7 @@ run the function until it does not throw
 
 ### [cy.wait( *alias* )](#alias-usage)
 
-wait until route is found
+wait until the `nth` request matches this route alias
 
 ***
 
@@ -44,11 +44,11 @@ cy
     method: "PUT",
     url: /^\/accounts\/\d+/,
     response: {},
-  }).as("accountPut")
+  }).as("putAccount")
 
 cy
   .get("form").submit()
-  .wait("@accountPut").its("requestJSON")
+  .wait("@putAccount").its("requestJSON")
     .should("have.property", "teamIds")
     .and("deep.eq", [1, 2])
 ```
