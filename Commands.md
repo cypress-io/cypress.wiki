@@ -480,7 +480,7 @@ cy
 #### Length Options
 `length` specifies the number of elements that should be found before resolving.
 
-This is incredibly useful when you are for instance **deleting** or **adding** items which change the number of DOM elements found in a collection.
+This is incredibly useful when you are for instance **adding** or **deleting** items which change the number of DOM elements found in a collection.
 
 You will also find yourself using this option when dealing with **animations**.
 
@@ -501,10 +501,14 @@ You will also find yourself using this option when dealing with **animations**.
 ```js
 // Application Code
 $(".delete").click(function(e){
-  var row = $(e.target).parent("li")
+  // get the parent li row
+  var $row = $(e.target).parent("li")
 
-  row.fadeOut(500, function(){
-    row.remove()
+  // fade out the row
+  $row.fadeOut(500, function(){
+
+    // then remove it
+    $row.remove()
   })
 })
 ```
@@ -513,6 +517,8 @@ $(".delete").click(function(e){
 // Test Code
 cy
   .get(".delete:first").click()
+
+  // do not resolve until li's length is 2
   .get("ul").find("li", {length: 2})
 ```
 
