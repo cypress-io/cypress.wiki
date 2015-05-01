@@ -2,7 +2,12 @@
 
 Clears an value of an `<input />` or `<textarea>`.
 
-Under the hood this is actually a shortcut for writing `cy.type("{selectall}{backspace}")`.
+Under the hood this is actually a shortcut for writing:
+
+```js
+cy.type("{selectall}{backspace}")
+```
+***
 
 ### Usage
 
