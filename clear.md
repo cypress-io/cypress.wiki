@@ -1,15 +1,16 @@
-### clear
+### [cy.clear()](#usage)
 
-#### [cy.clear()](#clear-usage)
+Clears an value of an `<input />` or `<textarea>`.
 
-Clears an input field of it's text. It's implementation actually does `{select all}{backspace}` in [jQuery Simulate Ext](https://github.com/j-ulrich/jquery-simulate-ext)
+Under the hood this is actually a shortcut for writing `cy.type("{selectall}{backspace}").
 
-##### clear Usage
+### Usage
 
 ```html
-<input type="text" name="firstName" />
+<input type="text" name="firstName" value="John Doe" />
 ```
 
 ```js
-cy.get("input[name=firstName]").type('Joseph').clear()
+// clears the existing value first before typing
+cy.get("input[name=firstName]").clear().type("Brian")
 ```
