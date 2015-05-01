@@ -190,9 +190,9 @@ cy.route({
 
 By default, **all** requests which do not match a route will automatically be handed back:
 
-- **Status**: 404
-- **Body**: ""
-- **Headers**: {}
+- Status: `404`
+- Response: `""`
+- Headers: `{}`
 
 ***
 
