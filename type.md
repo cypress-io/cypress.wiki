@@ -1,10 +1,12 @@
-### type
-
-#### [cy.type( *text* )](#type-text-usage)
+### [cy.type( *text* )](#usage)
 
 Types into the element.
 
-##### type Text Usage
+Issues `keydown`, `keyup`, `keypress` events for each character.
+
+***
+
+### Usage
 
 > Type into the textarea.
 
@@ -15,6 +17,7 @@ Types into the element.
 ```
 
 ```js
-// returns <textarea rows="4" cols="50"></textarea>
+// issues all key-based events
+// and returns <textarea> for further chaining
 cy.get("textarea").type("Hello world")
 ```

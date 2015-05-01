@@ -1,10 +1,12 @@
-### submit
+### [cy.submit()](#usage)
 
-#### [cy.submit()](#submit-usage)
+Submits the current subject, if it is a form.
 
-Submits the element, if it is a form.
+Follows all of the rules of form submission per the w3c spec.
 
-##### submit Usage
+***
+
+### Usage
 
 > Submit a form
 
@@ -16,6 +18,7 @@ Submits the element, if it is a form.
 ```
 
 ```js
-// returns <form id="contact"></form>
-cy].get("#contact").submit()
+// submits the form and performs all default actions
+// and returns <form> for further chaining
+cy.get("#contact").submit()
 ```

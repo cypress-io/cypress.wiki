@@ -1,10 +1,12 @@
-### blur
-
-#### [cy.blur()](#blur-usage)
+### [cy.blur()](#usage)
 
 Force the blur event to trigger on the current subject.
 
 Returns the existing subject.
+
+***
+
+### Usage
 
 ```html
 <textarea name="comment"></textarea>

@@ -2,4 +2,4 @@
 
 #### [cy.hover()](#hover-usage)
 
-**NOT IMPLEMENTED
+**NOT IMPLEMENTED**
