@@ -1,14 +1,17 @@
 ### blur
 
-#### [*selector*.blur()](#blur-usage)
+#### [cy.blur()](#blur-usage)
 
-Have a parent element lose focus. `.blur()` is a child command and should be applied to an existing Cypress scope.
+Force the blur event to trigger on the current subject.
+
+Returns the existing subject.
 
 ```html
 <textarea name="comment"></textarea>
 ```
 
 ```js
-// returns <textarea name="comment"></textarea>
+// causes the blur event to fire on the <textarea>
+// and returns the same <textarea> for further chaining
 cy.get("[name='comment']").type("foo").blur()
 ```
