@@ -21,8 +21,11 @@
 - [Responding](xhr#responding)
 
 ##### [Aliasing](aliasing)
+- [DOM Elements](aliasing#elements)
+- [Routes](aliasing#routes)
+- [Objects](aliasing#objects)
 - [Hooks](aliasing#hooks)
-- [Macros](aliasing#macros)
+- [Properties](aliasing#properties)
 
 ##### [Tools](tools)
 - [Mocha](tools#mocha)
