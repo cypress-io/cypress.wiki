@@ -6,7 +6,7 @@ Make sure to [read all about assertions](assertions) first if this makes no sens
 
 Also be sure to [read about 3rd party tools](tools) Cypress bundles in.
 
-### [cy.should( chainers )](#chainers-usage)
+### [cy.should( •chainers* )](#chainers-usage)
 
 Implicitly assert about the current subject.
 
@@ -14,7 +14,7 @@ Returns the existing current subject.
 
 ***
 
-### [cy.should( chainers, value )](#chainers-with-value-usage)
+### [cy.should( •chainers*, *value* )](#chainers-with-value-usage)
 
 Implicitly assert a value about the current subject.
 
@@ -24,7 +24,7 @@ Some chai methods and chai-jquery methods return a new (different) subject for c
 
 ***
 
-### [cy.should( chainers, method, value )](#chainers-with-method-and-value-usage)
+### [cy.should( •chainers*, *method*, *value* )](#chainers-with-method-and-value-usage)
 
 Implicitly assert about the subject by calling a method and providing a value to that method.
 
