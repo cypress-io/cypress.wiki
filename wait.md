@@ -4,7 +4,7 @@ Wait a specific amount of `ms` before resolving and continuing onto the next com
 
 ***
 
-### [cy.wait( *cb*)](#callback-usage)
+### [cy.wait( *function* )](#function-usage)
 
 run the function until it does not throw
 
@@ -25,7 +25,7 @@ cy.wait(500)
 
 ***
 
-### Callback Usage
+### Function Usage
 
 ```js
 cy.get(".collapse-target").wait(function($target) {
