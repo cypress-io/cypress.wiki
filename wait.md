@@ -1,26 +1,43 @@
-### wait
-
 ### [cy.wait( *number* )](#number-usage)
 
 Wait a specific amount of `ms` before resolving and continuing onto the next command.
+
+***
 
 ### [cy.wait( *cb*)](#callback-usage)
 
 run the function until it does not throw
 
+***
+
 ### [cy.wait( *alias* )](#alias-usage)
 
 wait until route is found
 
+***
+
 ### Number Usage
 
+```js
+// wait 500ms before resolving
+cy.wait(500)
+```
+
+***
+
 ### Callback Usage
+
 ```js
 cy.get(".collapse-target").wait(function($target) {
-  expect($target).to.have.class("collapse")
+  expect($target).not.to.have.class("collapsing")
+  expect($target).to.have.class("collapsed")
 })
 ```
+
+***
+
 ### Alias Usage
+
 ```js
 cy
   .route({
@@ -33,5 +50,6 @@ cy
   .get("form").submit()
   .wait("@accountPut").its("requestJSON")
     .should("have.property", "teamIds")
-    .to("deep.eq", [1, 2])
+    .and("deep.eq", [1, 2])
 ```
+
