@@ -14,7 +14,7 @@ Pass in an options object to specify the conditions of the element.
 
 ***
 
-### [cy.get( *alias* )](#get---alias-usage)
+### [cy.get( *alias* )](#alias-usage)
 Alternatively, pass in a '@' character to find an aliased element.
 
 Internally Cypress keeps a cache of all aliased elements.  If the element currently exists in the DOM, it is immediately returned.  If the element no longer exists, Cypress will re-query the element based on the previous selector path to find it again.
