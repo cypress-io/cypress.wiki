@@ -2,8 +2,6 @@ Use `cy.route` to automatically route requests to responses.
 
 Make sure to [read all about server strategy](xhr) first.
 
-To add routes [be sure to start your server](server).
-
 ### [cy.route( *url*, *response* )](#url-and-response-usage)
 
 Set a route matching the `url` with the supplied `response`.
@@ -20,7 +18,7 @@ Set a route matching the `method`, `url` with the supplied `response`.
 
 ### [cy.route( *options* )](#options-usage)
 
-Pass in an object containing `method`, `url`, `response`, `status`, `headers`, `contentType`, `delay`, `respond`, `onRequest`, or `onResponse`.
+Pass in an object containing the following key/values.
 
 - `method`      **Default** "GET"
 - `url`         **Default** null
@@ -142,6 +140,8 @@ cy
   })
 ```
 
+***
+
 > Controlling when and if responses happen
 
 You can invidually control requests from automatically be responded to.
@@ -190,9 +190,9 @@ cy.route({
 
 By default, **all** requests which do not match a route will automatically be handed back:
 
-**Status**: 404
-**Body**: ""
-**Headers**: {}
+- **Status**: 404
+- **Body**: ""
+- **Headers**: {}
 
 ***
 
