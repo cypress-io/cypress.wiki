@@ -1,10 +1,8 @@
-### dblclick
+### [cy.dblclick()](#usage)
 
-#### [cy.dblclick()](#dblclick-usage)
+Double-clicks the current subject.
 
-Double-clicks the matching elements.
-
-### dblclick Usage
+### Usage
 
 > Double click anchor link
 
@@ -13,6 +11,6 @@ Double-clicks the matching elements.
 ```
 
 ```js
-// returns <a href='#nav1'>Menu</a>
+// returns the <a> for further chaining
 cy.get("#nav1").dblclick()
 ```
