@@ -1,20 +1,26 @@
 ### wait
 
-#### [cy.wait( *cb*)](#wait-callback-usage)
+### [cy.wait( *number* )](#number-usage)
 
-run the function until returns true
+Wait a specific amount of `ms` before resolving and continuing onto the next command.
 
-#### [cy.wait( *alias* )](#wait-alias-usage)
+### [cy.wait( *cb*)](#callback-usage)
+
+run the function until it does not throw
+
+### [cy.wait( *alias* )](#alias-usage)
 
 wait until route is found
 
-##### wait Callback Usage
+### Number Usage
+
+### Callback Usage
 ```js
 cy.get(".collapse-target").wait(function($target) {
   expect($target).to.have.class("collapse")
 })
 ```
-##### wait Alias Usage
+### Alias Usage
 ```js
 cy
   .route({
