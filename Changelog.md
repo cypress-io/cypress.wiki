@@ -7,6 +7,7 @@ Bugfixes:
 - Argument formatting display for command messages is fixed. There were instances of leading commas, or no commas on some commands.
 
 Misc:
+- Changed default port from `3000` to `2020` to avoid standard port conflicts with commonly used backends.
 - Updated `bluebird` to `2.9.25`
 - Began implementation in preparation for **cross browser testing** coming sometime relatively soon
 
