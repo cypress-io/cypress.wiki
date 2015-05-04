@@ -1,3 +1,15 @@
+## 0.5.13 (05/04/2015)
+Features:
+- New `cy.message` and `cy.msg` commands in preparation for `cypress-rails`, `cypress-node`, `cypress-*` packages/gem to talk directly to your backend.
+
+Bugfixes:
+- Using `querying` or `traversal` commands will no longer throw a 2nd command error when using improper sizzle selectors.
+- Argument formatting display for command messages is fixed. There were instances of leading commas, or no commas on some commands.
+
+Misc:
+- Updated `bluebird` to `2.9.25`
+- Began implementation in preparation for **cross browser testing** coming sometime relatively soon
+
 ## 0.5.12 (04/30/2015)
 Features:
 - Introduced new **command option** `length` which cues Cypress into not resolving matched elements until their length matches the option provided.
