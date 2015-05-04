@@ -1,6 +1,6 @@
 ## 0.5.13 (05/04/2015)
 Features:
-- New `cy.message` and `cy.msg` commands in preparation for `cypress-rails`, `cypress-node`, `cypress-*` packages/gem to talk directly to your backend.
+- New `cy.message` and `cy.msg` commands in preparation for `cypress-ruby`, `cypress-node`, `cypress-*` packages/gem to talk directly to your backend.
 
 Bugfixes:
 - Using `querying` or `traversal` commands will no longer throw a 2nd command error when using improper sizzle selectors.
