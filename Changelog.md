@@ -1,7 +1,7 @@
 ## 0.5.14 (05/06/2015)
 Features:
 - Cypress now works with JS applications that use `pushState` and `replaceState` routing (commonly known as `HTML5 History`) without having to change any application code.
-- Cypress now correctly updates the remote URL whenever your application changes its URL through the vast variety of ways it can do this.
+- Cypress now always updates the remote URL whenever your application changes its URL through the vast variety of ways it can do this.
 
 Bugfixes:
 - Removed `iframe` and `link[rel=stylesheet]` elements during DOM revert
