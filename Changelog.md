@@ -1,3 +1,17 @@
+## 0.5.14 (05/06/2015)
+Features:
+- Cypress now works with JS applications that use `pushState` and `replaceState` routing (commonly known as `HTML5 History`) without having to change any application code.
+- Cypress now correctly updates the remote URL whenever your application changes its URL through the vast variety of ways it can do this.
+
+Bugfixes:
+- Removed `iframe` and `link[rel=stylesheet]` elements during DOM revert
+- Server instrument now correctly displays the number of responses their cooresponding routes have had
+- Spies/Stubs/Mocks instrument now correctly display the number of calls their cooresponding methods have had
+- When users navigate begin pages with commands (like `cy.click`), Cypress now correctly waits until the page has finished loading before running more commands. Previously this wait for the `unload` event, which did not fire synchronously, and now we bind to `beforeunload` which does.  Additionally Cypress checks to ensure `beforeunload` did not return a non-undefined value.
+
+Misc:
+- More changes to prepare for server adapters
+
 ## 0.5.13 (05/04/2015)
 Features:
 - New `cy.message` and `cy.msg` commands in preparation for `cypress-ruby`, `cypress-node`, `cypress-*` packages/gem to talk directly to your backend.
