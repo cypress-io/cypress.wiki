@@ -1,6 +1,6 @@
 ### [cy.visit( *url* )](#usage)
 
-Visits a remote url to begin functional testing. This will most likely be the first command you run.
+Visit a remote url. This will most likely be the first command you run.
 
 `cy.visit(...)` resolves when the remote page fires its `load` event.
 
@@ -101,7 +101,7 @@ cy.visit("http://localhost:3000/#dashboard", {
 
 ```js
 // onLoad is called once your page has fired its load event.
-// all of the scripts, stylesheets, html and othe resources
+// all of the scripts, stylesheets, html and other resources
 // are guaranteed to be available at this point.
 cy.visit("http://localhost:3000/#/users", {
   onLoad: function(contentWindow){
@@ -143,7 +143,7 @@ cy
 
 Whenever you `cy.visit(...)`, Cypress will automatically wipe the state of the page before navigating to an external page.
 
-Interally Cypress will visit `about:blank` which flushes the window.
+Internally Cypress will visit `about:blank` which flushes the window.
 
 ```js
 // internally this does the following:
@@ -174,7 +174,7 @@ cy
   .route(/users/, {...})
 ```
 
-But if your app makes a request upon being initialized, the above code will not work.  `cy.visit(...)` will resolve once its `load` event fires.  The `server` and `route` commands are not processed until **after** `visit` resolves.
+But if your app makes a request upon being initialized, **the above code will not work**.  `cy.visit(...)` will resolve once its `load` event fires.  The `server` and `route` commands are not processed until **after** `visit` resolves.
 
 Many applications will have already begun routing, initialization, and requests by the time `visit` resolves. Therefore creating a `cy.server` will happen too late, and requests will go out.
 
