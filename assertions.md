@@ -10,23 +10,23 @@ TODO:
 
 Assertions verify an expectation.
 
-Cypress makes assertions extremely visually prominent, and they are designed to be as debuggable as possible.
+Cypress emphasizes assertions in the commands UI and attempts to make failed assertions easy to debug.
 
 Under the hood Cypress has automatically bundled [Chai](tools#chai).
 
 Chai by default has **3** interfaces: `expect`, `assert`, and `should`.
 
-Cypress automatically makes `expect` and `assert` available in your tests, however `should` is overloaded by Cypress as part of its Command API and is thus not available.
+Cypress automatically makes [expect](http://chaijs.com/api/bdd/) and [assert](http://chaijs.com/api/assert/) available in your tests, however `should` is overloaded by Cypress as part of its Command API and is thus not available.
 
 Chai's methods are extended by several 3rd party modules, which are automatically included. You can [read all about these additional tools here](tools).
 
 ## Explicit
 
-An explicit assertion is an assertion that is written utilizing the chai's `expect` or `assert`. There is no magic to these assertions. Whatever you assert inside or outside of Cypress is identical.
+An explicit assertion is an assertion that is written utilizing Chai's `expect` or `assert`. There is no magic to these assertions. Whatever you assert inside or outside of Cypress is identical.
 
 ***
 
-> Chai `expect` is globally availabe
+> Chai `expect` is globally available
 
 ```js
 expect(true).to.be.true // passes
@@ -45,7 +45,7 @@ assert.isTrue(true, "true should be true") // passes
 
 > Combining commands + assertions
 
-In almost all other Javascript testing tools, this is the norm of what you would see.
+In almost all JavaScript testing tools, this is the norm of what you would see.
 
 ```js
 cy.get("input").then(function($input){
@@ -53,21 +53,21 @@ cy.get("input").then(function($input){
 })
 ```
 
-In this example we have written an explicit assertion because the subject of the last command: the `<input>` is yielded and our `expect` method operates on this DOM object.
+In this example we have written an explicit assertion. The subject of the last command, the `<input>`, is yielded and our `expect` method operates on this DOM object.
 
 When writing **unit tests** in Cypress, you'll mostly use this method of writing assertions.
 
-There's nothing wrong with this example, but its very verbose.
+There's nothing wrong with this example, but it's very verbose.
 
-However when writing **functional** / **integration** tests it will almost always make more sense to use [implicit](#implicit) assertions.
+When writing **functional** / **integration** tests it will almost always make more sense to use [implicit](#implicit) assertions.
 
 ***
 
 > Writing multiple assertions
 
-One useful example of writing **explicit** assertions is when you need to assert multiple times about the same subject.
+One useful example of writing **explicit** assertions is when you need to assert multiple things about the same subject.
 
-In this example, we assert 3 different things on 3 different object, but all originating from the `xhr` subject.
+In this example, we assert 3 different things on 3 different objects, all originating from the `xhr` subject.
 
 ```js
 cy
@@ -75,8 +75,8 @@ cy
   .route("PUT", /users/, {...}).as("putUser")
   .get("form").submit()
   .wait("@putUser").then(function(xhr){
-    expect(xhr.url).to.eq("/users/123")
-    expect(xhr.requestJSON).to.deep.eq({name: "brian", age: 29})
+    expect(xhr.url).to.match(/users/)
+    expect(xhr.requestJSON).to.deep.eq({name: "Brian", age: 29})
     expect(xhr.getRequestHeader("X-Token")).to.eq("abc-123-456-defg")
   })
 ```
