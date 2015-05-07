@@ -292,7 +292,7 @@ $("form").submit(function(e){
 })
 ```
 
-In this much more complex example, there are several asynchrounous actions taking place in our application code.
+In this much more complex example, there are several asynchronous actions taking place in our application code.
 
 1. The form data is sent over AJAX
 2. The server responds after an indeterminate period of time
@@ -314,14 +314,14 @@ cy
 
   // force cypress not to resolve this 'get' UNTIL the <form> element is no longer visible
   // this IS NOT saying to "query for the invisible form element"
-  // this IS     saying "once you find the form element, wait UNTIL it is invisible, before resolving"
-  // the moment the <form> element becomes invisible, this command will resolve and proceed onwards
+  // this IS saying "once you find the form element, wait UNTIL it is invisible, before resolving"
+  // the moment the <form> element becomes invisible, this command will resolve and proceed
   .get("form", {visible: false})
 
   // after the form resolves when it becomes invisible
   // wait UNTIL the <div#message> element becomes visible
   // the 'get' will retry until this element becomes visible
-  // else it will time out waiting and provide a very explicit error message
+  // else it will time out waiting and provide an error message
   .get("#message", {visible: true})
 
     // once our <div#message> is visible we can query for its contents
@@ -342,7 +342,7 @@ cy
   .get("#message", {visible: true}).contains("Successfully created user: Brian Mann")
 ```
 
-Our test is much less brittle, and is completely decoupled from the implementation details of our application's code.
+Our test is much less brittle and is completely decoupled from the implementation details of our application's code.
 
 We could choose to remove the fadeOut, or increase its duration without having to touch our test. We simply describe the state our application **has** to be in for our commands to resolve.
 
@@ -378,7 +378,6 @@ cy
   .get("#message")
 
   // ...more commands below...
-  ...
 ```
 
 Our `get("#message")` will not resolve until a matching element is found in the document.
