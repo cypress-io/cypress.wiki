@@ -2,7 +2,7 @@
 
 Use `cy.should` to construct implicit assertions based on the current subject.
 
-Make sure to [read all about assertions](assertions) first if this makes no sense.
+Make sure to [read all about assertions](assertions) first if this is unfamiliar.
 
 Also be sure to [read about 3rd party tools](tools) Cypress bundles in.
 
@@ -12,6 +12,9 @@ Implicitly assert about the current subject.
 
 Returns the existing current subject.
 
+```js
+cy.get("button[type=submit]").should("not.be.disabled")
+```
 ***
 
 ### [cy.should( *chainers*, *value* )](#chainers-with-value-usage)
@@ -20,15 +23,23 @@ Implicitly assert a value about the current subject.
 
 Returns the existing current subject (usually).
 
-Some chai methods and chai-jquery methods return a new (different) subject for chainability.
+Some chai methods and chai-jQuery methods return a new (different) subject for chain-ability.
 
+```js
+cy.get("li").should("have.class", "active")
+```
 ***
 
 ### [cy.should( *chainers*, *method*, *value* )](#chainers-with-method-and-value-usage)
 
 Implicitly assert about the subject by calling a method and providing a value to that method.
 
-Returns the new assertion subject for further assertion chainability.
+Returns the new assertion subject for further assertion chain-ability.
+
+```js
+// have.attr comes from chai-jquery
+cy.get("input").should("have.attr", "name", "firstName")
+```
 
 ***
 
@@ -218,9 +229,9 @@ List of chainers:
 
 > Use these chainers as strings
 
-You may have noticed when utilizing these chainers you write them as `strings`. Cypress automatically splits the strings by `.` via a `reduce` to chain them all together.
+When utilizing these chainers you write them as `strings`. Cypress automatically splits the strings by `.` via a `reduce` to chain them all together.
 
-In other words, Cypress isn't doing an eval, and passing anything that isn't a valid chainer will result in an explicit error message.
+In other words, Cypress isn't doing an eval. Therefore passing anything that isn't a valid chainer will result in an explicit error message.
 
 ***
 
@@ -248,7 +259,7 @@ Additionally in [`jquery-chai`](https://github.com/chaijs/chai-jquery#attrname-v
 As long as you're aware of the internal subject changing, you can still continue to chain assertions.
 
 ```js
-// in this example our subject was changed to the string 'Times' because
+// in this example our subject was changed to the string 'sans-serif' because
 // have.css("font-family") internally changed the assertion subject
 // which overrode what we normally return
 cy.get("body").should("have.css", "font-family").and("match", /sans-serif/)
