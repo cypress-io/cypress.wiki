@@ -20,11 +20,11 @@ Providing a negative number indicates a position starting from the end of the se
 ```
 
 ```js
-cy.get("li").eq(1).contains("siamese") // -> true
+cy.get("li").eq(1).contains("siamese") // true
 ```
 
 > Find the 2nd from the last element within the elements
 
 ```js
-cy.get("li").eq(-2).contains("sphynx") // -> true
+cy.get("li").eq(-2).contains("sphynx") // true
 ```
