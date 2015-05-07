@@ -12,7 +12,7 @@ By default this will match `GET` request methods.
 
 ### [cy.route( *method*, *url*, *response* )](#method-url-and-response-usage)
 
-Set a route matching the `method`, `url` with the supplied `response`.
+Set a route matching the `method` and `url` with the supplied `response`.
 
 ***
 
