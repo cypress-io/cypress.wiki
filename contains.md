@@ -1,10 +1,8 @@
 ### [cy.contains( *text* )](#text-usage)
 
-Returns the first (deepest) element containing the text.  Elements can naturally contain more than just the text and still match.
+Returns the deepest element containing the text.  Elements can contain *more* than the desired text and still match.
 
-Cypress automatically searches the value of `input[type='submit']` since those elements act as `buttons` as per the HTML form spec.
-
-Additionally, Cypress will prefer these elements `input[type='submit']`, `button`, `a`, `label`.
+Additionally, Cypress will prefer these elements (in this order) `input[type='submit']`, `button`, `a`, `label` over the deepest element found.
 
 If Cypress does not find a matching element, it will continue to retry until the [`commandTimeout`](options) has been reached.
 
@@ -18,9 +16,9 @@ Pass in an options object to specify the conditions of the element.
 
 ### [cy.contains( *selector*, *text* )](#selector-and-text-usage)
 
-Specify a selector to filter elements containing the text.  Cypress will **ignores** it's default preference for `input[type='submit']`, `button`, `a`, `label`.
+Specify a selector to filter elements containing the text.  Cypress will **ignore** it's default preference of `input[type='submit']`, `button`, `a`, `label` for the specified selector.
 
-Using a selector allows you to return *higher* up elements in the tree which contain the specific text.
+Using a selector allows you to return more *shallow* elements in the tree which contain the specific text.
 
 ***
 
@@ -63,7 +61,7 @@ cy.contains("apples")
 
 ```js
 //get the form element
-//search inside its descendents for the content 'submit the form!'
+//search inside its descendants for the content 'submit the form!'
 //find the input[type='submit'] element
 //click it
 cy.get("form").contains("submit the form!").click()
@@ -84,13 +82,13 @@ cy.get("form").contains("submit the form!").click()
 ```
 
 ```js
-//let's make sure the <i> has the class: "fa-search"
+// let's make sure the <i> has the class: "fa-search"
 
-//even though the <span> is the deepest element which contains: "Search"
-//Cypress will automatically favor button elements higher in the chain
+// even though the <span> is the deepest element which contains: "Search"
+// Cypress will automatically favor button elements higher in the chain
 
-//in this case the <button> is returned which is why we can now drill
-//into its children
+// in this case the <button> is returned which is why we can now drill
+// into its children
 cy.contains("Search").children("i").should("have.class", "fa-search")
 ```
 
@@ -116,10 +114,10 @@ cy.contains("Search").children("i").should("have.class", "fa-search")
 ```
 
 ```js
-//even though the <span> is the deepest element which contains: "Sign Out"
-//Cypress will automatically favor anchor elements higher in the chain
+// even though the <span> is the deepest element which contains: "Sign Out"
+// Cypress will automatically favor anchor elements higher in the chain
 
-//in this case we can assert something about the anchors properties
+// in this case we can assert on the anchors properties
 cy.get("nav").contains("Sign Out").should("have.attr", "href", "/signout")
 ```
 
@@ -146,11 +144,11 @@ cy.get("nav").contains("Sign Out").should("have.attr", "href", "/signout")
 ```
 
 ```js
-//even though the <span> is the deepest element which contains: "Age"
-//Cypress will automatically favor label elements higher in the chain
+// even though the <span> is the deepest element which contains: "Age"
+// Cypress will automatically favor label elements higher in the chain
 
-//additionally we can omit the colon as long as the element contains
-//at least the text
+// additionally we can omit the colon as long as the element
+// at least contains the text 'Age'
 
 //in this case we can easily target the input
 //because the label is returned
@@ -163,10 +161,10 @@ cy.contains("Age").find("input").type("29")
 
 ```html
 <ul id="header">
-  <li>Welcome, John Doe</li>
+  <li>Welcome, Jane Lane</li>
 </ul>
 <div id="main">
-  <span>These users have 10 connections with John Doe</span>
+  <span>These users have 10 connections with Jane Lane</span>
   <ul>
     <li>User 1</li>
     <li>User 2</li>
@@ -176,33 +174,33 @@ cy.contains("Age").find("input").type("29")
 ```
 
 ```js
-//this will return the <li> in the #header since that is the first
-//element which contains the text "John Doe"
-cy.contains("John Doe")
+// this will return the <li> in the #header since that is the first
+// element which contains the text "Jane Lane"
+cy.contains("Jane Lane")
 
-//if you want to select the <span> inside of #main instead you
-//need to scope the contains first
+// if you want to select the <span> inside of #main instead
+// you need to scope the contains first
 
 //now the <span> is returned
-cy.get("#main").contains("John Doe")
+cy.get("#main").contains("Jane Lane")
 ```
 
 ***
 
 ### Text Options
-All DOM based commands support the same options. These options control the existance and visibility of elements which is an extremely powerful way to control the state of your application.
+All DOM based commands support the same options. These options control the existence and visibility of elements which is an extremely powerful way to control the state of your application.
 
 For more advanced examples and suggested use-case, [you can read more about command options here](commands#options).
 
 > Specify that an element containing the text should be visible
 
 ```js
-cy.contains("John Doe", {visible: true})
+cy.contains("Jane Lane", {visible: true})
 ```
 
 ***
 
-> Specify that an element containing the test should not be visible
+> Specify that an element containing the text should not be visible
 
 ```js
 cy.contains("John Doe", {visible: false})
@@ -223,23 +221,27 @@ cy.contains("404: some error message", {exist: false})
 > Specify a selector to return a specific element
 
 ```html
-<ul>
-  <li>apples</li>
-  <li>oranges</li>
-  <li>bananas</li>
-</ul>
+<html>
+  <body>
+    <ul>
+      <li>apples</li>
+      <li>oranges</li>
+      <li>bananas</li>
+    </ul>
+  </body>
+</html>
 ```
 
 ```js
-//technically the <html>, <body>, <ul>, and first <li> all contain "apples"
+// technically the <html>, <body>, <ul>, and first <li> all contain "apples"
 
-//normally Cypress would return the first <li> since that is the deepest first
-//element which contains: "apples"
+// normally Cypress would return the first <li> since that is the deepest
+// element which contains: "apples"
 
-//to override this behavior, by passing a 'ul' selector we return the ul
-//element since it also contains the text
+// to override this behavior, pass a 'ul' selector
+// this returns the ul element since it also contains the text
 
-//returns <ul>...</ul>
+// returns <ul>...</ul>
 cy.contains("ul", "apples")
 ```
 
@@ -247,7 +249,7 @@ cy.contains("ul", "apples")
 
 ### Notes
 
-`cy.contains` is a dual command.  This means it can act as both a `parent` and a `child`.  Read more about [`commands`](commands) if this is unfamiliar.
+`cy.contains` is a dual command.  This means it can act as both a `parent` and a `child` command.  Read more about [`commands`](commands) if this is unfamiliar.
 
 Because it is a dual command it can either **begin** a chain of commands or work off of an **existing** chain.
 
