@@ -176,7 +176,7 @@ cy
 
 But if your app makes a request upon being initialized, **the above code will not work**.  `cy.visit(...)` will resolve once its `load` event fires.  The `server` and `route` commands are not processed until **after** `visit` resolves.
 
-Many applications will have already begun routing, initialization, and requests by the time `visit` resolves. Therefore creating a `cy.server` will happen too late, and requests will go out.
+Many applications will have already begun routing, initialization, and requests by the time `visit` resolves. Therefore creating a `cy.server` will happen too late, and Cypress will not process the requests.
 
 Luckily Cypress supports this use case easily. Simply reverse the order of the commands:
 
