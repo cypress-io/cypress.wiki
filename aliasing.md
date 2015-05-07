@@ -76,11 +76,11 @@ Because we've used the `@` character in our `cy.get` argumetn, instead of queryi
 
 ***
 
-> When references no longer exist in the DOM
+> When alias references no longer exist in the DOM
 
-Cypress automatically knows when it should hand back existing elements, or re-query for new ones.
+Cypress automatically decides when it should hand back existing elements, or re-query for new ones.
 
-In advanced Javascript applications, you are likely re-rendering parts of the DOM constantly. If you alias DOM elements which are removed by the time you run `cy.get`, Cypress will automatically re-query the DOM to find these elements again.
+In advanced JavaScript applications, you may be re-rendering parts of the DOM constantly. If you alias DOM elements that are removed by the time you run `cy.get`, Cypress will automatically re-query the DOM to find these elements again.
 
 Here's an example:
 
@@ -97,7 +97,7 @@ Here's an example:
 </ul>
 ```
 
-Let's imagine when we click the `.edit` button that our `<li>` is re-rendered. Instead of displaying the edit button it instead displays an `<input />` text field allowing you to change the todo. The previous `<li>` is completely removed, and a new `<li>` is inserted in its place.
+Let's imagine when we click the `.edit` button that our `<li>` is re-rendered in the DOM. Instead of displaying the edit button, it instead displays an `<input />` text field allowing you to edit the todo. The previous `<li>` is completely removed, and a new `<li>` is inserted in its place.
 
 Cypress is smart enough to figure out stale alias references.
 
@@ -109,19 +109,19 @@ cy
     .find("input").type("Clean the kitchen")
 ```
 
-When we reference `@firstTodo` Cypress checks to see if all elements its referencing are still in the DOM. If they are, it will return those existing elements. If they aren't, Cypress will actually **replay** the commands leading up to that alias.
+When we reference `@firstTodo`, Cypress checks to see if all elements its referencing are still in the DOM. If they are, it will return those existing elements. If they aren't, Cypress will actually **replay** the commands leading up to the alias definition.
 
 In our case it would actually re-issue the commands: `cy.get("#todos li").eq(0)`. Everything "just works" because the new `<li>` is found again.
 
 ***
 
-> BEWARE: thar be dragons with aliasing a complex series of commands
+> BEWARE: thar be dragons with aliasing a complex series of commands!
 
-**Usually** replaying previous commands will return you what you expect, but not always. This is actually very complicated to get right, and Cypress may change this algorithm at a later time.
+**Usually** replaying previous commands will return you what you expect, but not always. This is actually very complicated to get right, and Cypress may improve this algorithm at a later time.
 
-To make it much easier on Cypress, don't alias DOM elements far down a chain of commands - alias them as soon as possible with as few commands preceding it as possible.
+It is recommended to not alias DOM elements far down a chain of commands - alias them as soon as possible with as few commands preceding it as possible.
 
-When in doubt, you can **always** issue a regular `cy.get` to query for new elements.
+When in doubt, you can **always** issue a regular `cy.get` to query for the elements again.
 
 ## Routes
 
