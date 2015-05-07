@@ -6,7 +6,7 @@
 
 `cy.then()` will yield you the current subject as the first argument.  Be sure to read about [commands](commands) in detail if this sounds unfamiliar.
 
-`cy.then()` is modeled identically to the way `Promises` work in Javascript.  Whatever is returned from the callback function becomes the new subject, and will flow into the next commands, with the exception of `null` and `undefined`.
+`cy.then()` is modeled identically to the way `Promises` work in JavaScript.  Whatever is returned from the callback function becomes the new subject, and will flow into the next command, with the exception of `null` and `undefined`.
 
 When `null` or `undefined` is returned by the callback function, the subject will not be modified and will instead carry over to next command.
 
@@ -28,7 +28,7 @@ cy.get("form").find("input").then(function($input){
 
 ***
 
-> Asserting explicitly about the subject `li's`
+> Asserting explicitly about the subject `li`'s
 
 ```js
 cy.get("#todos li").then(function($lis){
@@ -41,7 +41,7 @@ cy.get("#todos li").then(function($lis){
 
 Normally you'd use implicit subject assertions via [should](should) or [and](and), but it's sometimes convenient to write explicit assertions about a given subject.
 
-**Note:** *any errors raised by failed assertions will immediately bubble up and cause the test to fail.  This is opposite of [`wait`](https://github.com/cypress-io/cypress/wiki#wait).*
+**Note:** *any errors raised by failed assertions will immediately bubble up and cause the test to fail.  This is the opposite of [`wait`](wait).*
 
 ***
 
@@ -72,13 +72,13 @@ cy.get("button").click().then(function($button){
 })
 
 
-// or bluebird
+// if using bluebird
 cy.get("button").click().then(function($button){
   return Promise.delay(5000)
 })
 
 
-// or jquery deferred's
+// if using jQuery deferred's
 cy.get("button").click().then(function($button){
   var df = $.Deferred()
 
