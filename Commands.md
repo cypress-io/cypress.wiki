@@ -166,7 +166,7 @@ Examples of dual commands:
 cy
   // contains can act as a parent command, starting a chain of commands
   // as a parent command, contains will query from the root document by default
-  .contains("John Doe").click()
+  .contains("Jane Lane").click()
 
   // or it can act as a child command, scoped to the 'get' parent command's subject
   // which only searches for content inside of the <form> element
@@ -180,29 +180,30 @@ All commands which interact with the DOM support options. The key to testing eve
 
 Option | Default | Accepts
 --- | --- | ---
-visible | null | `true` or `false` or `null`
-exist | true | `true` or `false`
-exists | true | `true` or `false`
+visible | null | `true`, `false`, `null`
+exist | true | `true`, `false`
+exists | true | `true`, `false`
 length | null | `number`
 
-`exist` and `exists` are aliases of one another. They differ only in gramatical fluency. Sometimes it reads better to pass `exists` when you know you are querying for multiple elements.  Other times, it reads better to pass `exist` when you're querying for only one specific element.
+`exist` and `exists` are aliases of one another. They only differ grammatically. Sometimes it reads better to pass `exists` when you know you are querying for multiple elements.  Other times, it reads better to pass `exist` when you're querying for only one specific element.
 
-No matter how many dynamic arguments a command supports, you always pass its options (optionally) as the last argument.
+No matter how many dynamic arguments a command supports, you always pass it's options (optionally) as the last argument.
 
 ```js
-// children only accepts options as its 1st and only argument
+// children accepts options as its 1st and only argument
 cy.get("#dialog").children({exist: false})
 ```
 
 ```js
-// find accepts a selector, therefore options is passed as the 2nd argument
+// find accepts a selector as it's 1st argument
+// therefore options is passed as the 2nd argument
 cy.get("#dialog").find("button", {exist: false})
 ```
 
 ```js
 // contains dynamically accepts up to 3 arguments
 // therefore options is the 3rd argument
-cy.contains("li", "Brian Mann", {visible: true})
+cy.contains("li", "Jane Lane", {visible: true})
 ```
 
 ```js
