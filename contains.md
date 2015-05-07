@@ -251,7 +251,7 @@ cy.contains("ul", "apples")
 
 `cy.contains` is a dual command.  This means it can act as both a `parent` and a `child` command.  Read more about [`commands`](commands) if this is unfamiliar.
 
-Because it is a dual command it can either **begin** a chain of commands or work off of an **existing** chain.
+Because it is a dual command it can either **begin** a chain of commands or work off of an **existing** subject.
 
 Read more about [`chaining`](chaining) here.
 
@@ -260,7 +260,7 @@ Read more about [`chaining`](chaining) here.
 > Start a chain of commands
 
 ```js
-//search from the root scope (default: document)
+// search from the root scope (default: document)
 cy.contains("some content")
 ```
 
@@ -269,9 +269,9 @@ cy.contains("some content")
 > Find content within an existing scope
 
 ```js
-//search within an existing subject for the content
-//contains is now scoped to the <aside> element and will
-//only search its DOM descendents for the content
+// search within an existing subject for the content
+// contains is now scoped to the <aside> element and will
+// only search its DOM descendants for the content
 cy.get("#main").find("aside").contains("Add a user")
 ```
 
@@ -280,19 +280,19 @@ cy.get("#main").find("aside").contains("Add a user")
 > Be wary of chaining multiple contains <br>
 
 ```js
-//let's imagine a scenario where you click a User's Delete button
-//and a dialog appears asking you to confirm this deletion.
+// let's imagine a scenario where you click a user's delete button
+// and a dialog appears asking you to confirm this deletion.
 
-//the following will not work:
+// the following will not work:
 cy
   .contains("Delete User").click()
 
-  //because this is chained off of the existing subject
-  //Cypress will look inside of the existing subject
-  //for the new content
+  // because this is chained off of the existing button subject
+  // Cypress will look inside of the existing button subject
+  // for the new content
 
-  //in other words Cypress will look inside of the element
-  //containing "Delete User" for the content: "Yes I'm sure!"
+  // in other words Cypress will look inside of the element
+  // containing "Delete User" for the content: "Yes I'm sure!"
   .contains("Yes, I'm sure!").click()
 
 ```
@@ -303,29 +303,29 @@ cy
 
 ```js
 cy
-  //explicitly .end() the previous chain
+  // explicitly .end() the previous chain
   .contains("Delete User").click().end()
 
-  //Cypress will now search the root scope
-  //for this content (default: document)
+  // Cypress will now search the root scope
+  // for this content (default: document)
   .contains("Yes, I'm sure!").click()
 ```
 
 ```js
-//alternatively just call cy again which
-//automatically creates a new chain from the root scope
+// alternatively just call cy again which
+// automatically creates a new chain from the root scope
 cy.contains("Delete User").click()
 cy.contains("Yes I'm sure!").click()
 ```
 
 ```js
-//you can also do this
+// you can also do this
 cy
   .contains("Delete User").click()
 
-  //by using the parent command .get() we automatically
-  //abort previous chains and change the scope to #dialog
-  //which contains the content we're looking for
+  // by using the parent command .get() we automatically
+  // abort previous chains and change the scope to #dialog
+  // which contains the content we're looking for
   .get("#dialog").contains("Yes I'm sure!").click()
 ```
 
