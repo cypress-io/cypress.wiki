@@ -272,10 +272,10 @@ Complex Example:
 // Application Code
 // when our form is submitted
 $("form").submit(function(e){
-  $form = $(e.target)
+  var $form = $(e.target)
 
   // serialize the form data
-  data = form.serializeData()
+  var data = form.serializeData()
 
   // post it over AJAX to our backend
   $.post("/users", {data: data}).then(function(response){
