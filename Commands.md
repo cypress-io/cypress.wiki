@@ -54,9 +54,9 @@ For instance you **cannot** do this:
 button = cy.get("#main").find("button")
 ```
 
-Just like `Promises`, the value which async commands return can only be yielded in a callback function.
+Just like `Promises`, the value that async commands return can only be yielded in a callback function.
 
-If you want to retrieve the resolved value (the subject) of each command, simply use a `then` command, the same way you would with `Promises`.
+If you want to retrieve the resolved value (the subject) of a command, simply use a `then` command, the same way you would with `Promises`.
 
 ```js
 cy.get("#main").find("button").then(function($button){
@@ -69,14 +69,14 @@ cy.get("#main").find("button").then(function($button){
 When chaining together multiple commands you rarely have to yield the subject via a `then`. Cypress favors readability and terseness, and even [assertions](assertions) can be implicitly run without having to use a `then` command.
 
 ```js
-// we're testing that an 'actve' class is applied to our button
+// we're testing that an 'active' class is applied to our button
 // after its been clicked by a user
 cy.get("#main").find("button").click().should("have.class", "active")
 ```
 
 ## Chaining
 
-Because Cypress implements a fluent API, all commands are linked together.  Cypress has a small but powerful set of rules to know how to process the chain of commands.
+Because Cypress implements a fluent API, all commands are linked together.  Cypress has a small, but powerful, set of rules to know how to process the chain of commands.
 
 There are 3 types of commands:
 
@@ -86,9 +86,9 @@ There are 3 types of commands:
 
 #### Parent Commands
 
-Parent commands always **begin** a new chain of commands. Even if you've written a previous chain, parent commands will always start a new chain, and ignore existing ones.
+Parent commands always **begin** a new chain of commands. Even if you've written a previous chain, parent commands will always start a new chain, and ignore existing chains.
 
-These are the commands you'll first write off of the `cy` object.
+These are the commands you'll write first off of the `cy` object.
 
 Examples of parent commands:
  - [visit](visit)
@@ -101,27 +101,27 @@ cy
   // visit is a parent command which is initially called off the cy object
   .visit("http://localhost:8000")
 
-  // get ignores previously run commands and will query by default
+  // get ignores previously run commands and will query (by default)
   // from the root document
   .get("#main").find("button").click().should("have.class", "active")
 
-  // because get is a parent command, when we use it a 2nd time here
-  // the previous chain is ignored and we query from the root document again
+  // because get is a parent command, when we use it a 2nd time in a chain
+  // the previous chain is ignored and we query from the root document
   .get("input").type("foobarbaz")
 ```
 
 #### Child Commands
 
-Child commands are always chained off of a **parent** command, or another **child** command. This makes sense when you think logically about it.
+Child commands are always chained off of a **parent** command, or another **child** command.
 
 Examples of child commands:
+- [find](find)
 - [click](click)
 - [type](type)
-- [find](find)
 - [children](children)
 - [should](should)
 
-Each of the above commands requires an existing subject, and more specifically an existing DOM subject. It wouldn't make sense to `click` into nothing, nor would it make sense to `type` or query for `children` of nothing.
+Each of the above commands require an existing subject, and more specifically an existing DOM subject. It wouldn't make sense to `click` into nothing, nor would it make sense to `type` or query for `children` of nothing.
 
 **Note:**
 > If child commands have specific rules which are not met, they will throw a very explicit error telling you why they can't be invoked at that time.
@@ -140,14 +140,14 @@ cy
     // then we click the <button> subject
     .click()
 
-    // click does not change the subject
+    // the click command does not change the subject
     // it returns the existing <button> subject
-    // so we can now assert that this <button> has the active class
+    // we can now assert that this <button> has the class 'active'
     .should("have.class", "active")
 
   .get("input")
 
-    // we can now type into an existing DOM <input /> subject
+    // we type into an existing DOM <input /> subject
     .type("foobarbaz")
 ```
 
