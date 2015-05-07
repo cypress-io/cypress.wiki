@@ -181,8 +181,8 @@ All commands which interact with the DOM support options. The key to testing eve
 Option | Default | Accepts
 --- | --- | ---
 [visible](#visible-options) | null | `true`, `false`, `null`
-[exist]() | true | `true`, `false`
-[exists]() | true | `true`, `false`
+[exist](#exist--exists-options) | true | `true`, `false`
+[exists](#exist--exists-options) | true | `true`, `false`
 [length](#length-options) | null | `number`
 
 `exist` and `exists` are aliases of one another. They only differ grammatically. Sometimes it reads better to pass `exists` when you know you are querying for multiple elements.  Other times, it reads better to pass `exist` when you're querying for only one specific element.
