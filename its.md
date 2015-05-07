@@ -1,6 +1,6 @@
 ### its
 
-> **note:** *`cy.its()` is an alias of [`cy.invoke()`](https://github.com/cypress-io/cypress/wiki#invoke).  They're 100% identical.  `cy.its()` verbally flows better into an implicit assertion.*
+> **note:** *`cy.its()` is an alias of [`cy.invoke()`](invoke).  They're 100% identical.  `cy.its()` grammatically works better when used in an implicit assertion.*
 
 #### [cy.its( *propertyName* )](#its-property-name-usage)
 
