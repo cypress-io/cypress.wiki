@@ -5,7 +5,7 @@
 
 ## Strategy
 
-It's impossible these days to write an application that doesn't involve AJAX. The good news is that Cypress allows you, the developer to decide the best strategy to handle these types of requests.
+It's almost impossible these days to write an application that doesn't involve AJAX. The good news is that Cypress allows you, the developer, to decide the best strategy to handle these types of requests.
 
 In true integration tests, you'd typically allow your application to make real requests, thus ensuring your server responds with the correct response.
 
@@ -15,9 +15,9 @@ Cypress supports both of these options.
 
 #### Choosing the Right Strategy
 
-Ideally, throughout your test / develop cycle, you'll want to mock as many requests as possible. Cypress makes handling AJAX calls dead simple, and they're ridiculously easy to debug.
+Ideally, throughout your test/development cycle, you'll want to mock as many requests as possible. Cypress makes handling AJAX calls simple and easy to debug.
 
-However, we recommend writing some tests and not mocking the **critical path** of your application. A great example is a `user login` system. You'll probably want to have real integration tests around this, and login as a real user would.
+However, we recommend writing *some* tests without mocking the **critical path** of your application. A great example is a `user login` system. You'll probably want to have real integration tests around this and login as a real user would.
 
 #### Mocking Responses
 
