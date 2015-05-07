@@ -67,7 +67,7 @@ cy.get("input").its("getKendoDropDownList").and(function(dropDownList){
 })
 ```
 
-`cy.its()` compliments `cy.invoke()` and should be used interchangably.  We can rewrite the previous example in a more terse way and add an assertion.
+`cy.its()` compliments `cy.invoke()` and should be used interchangeably.  We can rewrite the previous example in a more terse way and add an assertion.
 
 ```js
 cy
@@ -95,7 +95,7 @@ cy.get("button").click().then(function($button){
 })
 ```
 
-Additionally the same as jquery-chai assertions:
+Additionally the same as jQuery-chai assertions:
 
 ```js
 cy.get("button").click().then(function($button){
