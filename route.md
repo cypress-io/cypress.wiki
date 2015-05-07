@@ -20,16 +20,18 @@ Set a route matching the `method` and `url` with the supplied `response`.
 
 Pass in an object containing the following key/values.
 
-- `method`      **Default** "GET"
-- `url`         **Default** null
-- `response`    **Default** null
-- `status`      **Default** 200
-- `headers`     **Default** {}
-- `contentType` **Default** "application/json"
-- `delay`       **Default** (inherited from `cy.server` **delay** option)
-- `respond`     **Default** (inherited from `cy.server` **respond** option)
-- `onRequest`   **Default** function(){}
-- `onRequest`   **Default** function(){}
+| Option | Default | 
+| ------ | ------- |
+|`method`|      "GET"|
+|`url`|         null|
+|`response`|    null|
+|`status`|      200|
+|`headers`|     {}|
+|`contentType`| "application/json"|
+|`delay`|       (inherited from `cy.server` **delay** option)|
+|`respond`|     (inherited from `cy.server` **respond** option)|
+|`onRequest`|   function(){}|
+|`onRequest`|   function(){}|
 
 ***
 
