@@ -180,10 +180,10 @@ All commands which interact with the DOM support options. The key to testing eve
 
 Option | Default | Accepts
 --- | --- | ---
-visible | null | `true`, `false`, `null`
-exist | true | `true`, `false`
-exists | true | `true`, `false`
-length | null | `number`
+[visible](#visible-options) | null | `true`, `false`, `null`
+[exist]() | true | `true`, `false`
+[exists]() | true | `true`, `false`
+[length](#length-options) | null | `number`
 
 `exist` and `exists` are aliases of one another. They only differ grammatically. Sometimes it reads better to pass `exists` when you know you are querying for multiple elements.  Other times, it reads better to pass `exist` when you're querying for only one specific element.
 
@@ -429,7 +429,7 @@ To summarize this example:
 3. We send an AJAX request to the server
 4. When the AJAX comes back we fade out the loading indicator
 5. We then close the modal which animates fading out
-6. When the modal finished closing we display the servers response
+6. When the modal finishes closing we display the servers response
 
 Here's how you could use `exist` and `visible` options to test this:
 
@@ -482,7 +482,7 @@ cy
 #### Length Options
 `length` specifies the number of elements that should be found before resolving.
 
-This is incredibly useful when you are for instance **adding** or **deleting** items which change the number of DOM elements found in a collection.
+This is incredibly useful when you are **adding** or **deleting** items which change the number of DOM elements found.
 
 You will also find yourself using this option when dealing with **animations**.
 
