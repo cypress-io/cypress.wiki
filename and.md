@@ -1,6 +1,6 @@
 > **note:** [`cy.and`](and) is an alias of [`cy.should`](should)
 
-`cy.and` exists because it flows better when chaining together multiple assertions.
+`cy.and` exists because it grammatically flows better when chaining together multiple assertions.
 
 Take this **explicit** assertion for example in raw `chai`.
 
@@ -22,7 +22,7 @@ cy.get("button").should("have.class", "active").and("not.be.disabled")
 
 ***
 
-> Chain assertions together even when the subject changes
+> Chain assertions together when the subject changes
 
 ```html
 <ul>
@@ -34,8 +34,8 @@ cy.get("button").should("have.class", "active").and("not.be.disabled")
 
 ```js
 // 'have.attr' changes the subject to the return of the 'href' attribute
-// which returns the string: 'users/123/edit' which we match a regex against
-cy.get("a").should("have.attr", "href").and("match", /users\/d+\/edit/)
+// which returns the string: 'users/123/edit' which match using a regex
+cy.get("a").should("have.attr", "href").and("match", /users\/\d+\/edit/)
 ```
 
 ***
