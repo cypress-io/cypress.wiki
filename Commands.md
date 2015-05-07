@@ -8,7 +8,7 @@
 
 ## Async
 
-When writing functional (integration) tests, you will inevitably traverse the DOM, and perform user actions. In traditional server-side rendered views, it's unlikely you'll be dealing with many application state changes. However, if you're writing an application using a modern Javascript framework, you'll likely need to navigate through highly complex, dynamic situations.
+When writing functional (integration) tests, you will inevitably traverse the DOM, and perform user actions. In traditional server-side rendered views, it's unlikely you'll be dealing with many application state changes. However, if you're writing an application using a modern JavaScript framework, you'll likely need to navigate through highly complex, dynamic situations.
 
 Luckily, Cypress is designed to handle both of these situations perfectly well.
 
