@@ -6,7 +6,7 @@ Features:
 Bugfixes:
 - Removed `iframe` and `link[rel=stylesheet]` elements during DOM revert
 - Server instrument now correctly displays the number of responses their corresponding routes have had
-- Spies/Stubs/Mocks instrument now correctly display the number of calls their corresponding methods have had
+- Spies/Stubs/Mocks instrument now correctly displays the number of calls their corresponding methods have had
 - When users navigate begin pages with commands (like `cy.click`), Cypress now correctly waits until the page has finished loading before running more commands. Previously this wait for the `unload` event, which did not fire synchronously, and now we bind to `beforeunload` which does.  Additionally Cypress checks to ensure `beforeunload` did not return a non-undefined value.
 
 Misc:
