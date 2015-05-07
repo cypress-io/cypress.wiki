@@ -153,7 +153,7 @@ cy
 
 #### Dual Commands
 
-While parent commands always start a new chain of commands, and child commands require being chained to a parent command, `dual commands` can act as both.
+While parent commands always start a new chain of commands and child commands require being chained to a parent command, `dual commands` can behave as both parent or child commands.
 
 That is, they can **start** a new chain, or be chained off of an **existing** chain.
 
@@ -165,9 +165,10 @@ Examples of dual commands:
 
 cy
   // contains can act as a parent command, starting a chain of commands
+  // as a parent command, contains will query from the root document by default
   .contains("John Doe").click()
 
-  // or it can act as a child command, scoped to the 'get' parent command
+  // or it can act as a child command, scoped to the 'get' parent command's subject
   // which only searches for content inside of the <form> element
   .get("form").contains("Submit!").click()
 
@@ -175,7 +176,7 @@ cy
 
 ## Options
 
-All commands which interact with the DOM support the same options. They key to testing even the most complex and sophisticated application state is understanding when to use these options.
+All commands which interact with the DOM support options. The key to testing even the most complex and sophisticated application state is understanding when to use these options.
 
 Option | Default | Accepts
 --- | --- | ---
