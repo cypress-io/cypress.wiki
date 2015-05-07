@@ -31,7 +31,11 @@ The `.children()` method optionally accepts a selector expression. If the select
 ```
 
 ```js
-// returns [<li class="item-a"></li>, <li class="item-b"></li>, <li class="item-c"></li>]
+// returns [
+//  <li class="item-a"></li>, 
+//  <li class="item-b"></li>, 
+//  <li class="item-c"></li>
+// ]
 cy.get("ul.level-2").children()
 ```
 
