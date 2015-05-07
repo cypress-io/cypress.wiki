@@ -35,7 +35,7 @@ Using a selector allows you to return more *shallow* elements in the tree which 
 ```
 
 ```js
-//returns <li>apples</li>
+// returns <li>apples</li>
 cy.contains("apples")
 ```
 
@@ -60,10 +60,10 @@ cy.contains("apples")
 ```
 
 ```js
-//get the form element
-//search inside its descendants for the content 'submit the form!'
-//find the input[type='submit'] element
-//click it
+// get the form element
+// search inside its descendants for the content 'submit the form!'
+// find the input[type='submit'] element
+// click it
 cy.get("form").contains("submit the form!").click()
 ```
 
