@@ -17,12 +17,12 @@ var body = $("body")
 // do more work between here
 
 // later use this body reference
-body.find("button").trigger(...)
+body.find("button")
 ```
 
 In jQuery we can assign regular values because work is performed synchronously.
 
-In Cypress every command is async, and therefore there is no immediate return value. You'd have to do something like this to get access to previously resolved values:
+In Cypress every command is async, so there is no immediate return value. You'd have to do something like this to get access to previously resolved values:
 
 ```js
 _this = this
@@ -34,25 +34,25 @@ cy.get("body").then(function($body){
 // more work here
 
 cy.then(function(){
-  cy.wrap(_this.body).find("button")...
+  cy.wrap(_this.body).find("button")
 })
 ```
 
-Of course this is not good. It's clunky and nearly impossible to figure out what's going on. With complex Javascript applications it's almost worthless anyway because element references are usually stale by the time you use them - that is those elements may no longer be in the DOM by the time you're ready to use them.
+Of course this is not good. It's clunky and nearly impossible to figure out what's going on. With complex JavaScript applications it's almost worthless because element references may no longer be in the DOM by the time you're ready to use them.
 
-Aliasing was invented to not only solve async referencing issues, but to additionally solve `DOM Element` re-querying, `routing` requests and responses, `server` integration, and a high degree of automated error handling. Not to mention, aliasing gives you a human readable word for a potentially complex series of events. Aliasing is prominently displayed in the **Command UI** making it even easier to understand relationships.
+Aliasing was designed in Cypress to not only solve async referencing issues, but to additionally solve `DOM Element` re-querying, `routing` requests and responses, `server` integration, and a high degree of automated error handling. Not to mention, aliasing gives you a human readable word for a potentially complex series of events. Aliasing is prominently displayed in the **Command Log** making it even easier to understand relationships.
 
 Aliasing is incredibly powerful but very simple to use.
 
-To create an alias you [always use the `cy.as` command](as).
+To create an alias you [use the `cy.as` command](as).
 
-You can reference aliases in various commands like [wait](wait) or [get](get).
+You can reference aliases in commands like [wait](wait) or [get](get).
 
-Every time you reference an alias you use the character `@`, which you can think of as "A" for alias, or as a pointer like how variables point to memory references.
+Every time you reference an alias you use the character `@`, which you can think of as "a" for alias. Or you can think of an alias as a pointer (like how variables point to memory).
 
 ## DOM Elements
 
-The first use case you'll encounter is referencing a DOM Element.
+One use case for aliasing is for referencing a DOM Element.
 
 > Assign a collection of `<tr>` as 'rows'
 
@@ -72,7 +72,7 @@ To reference these same 'rows' later in Cypress, you use the `cy.get` command.
 cy.get("@rows").first().find(".delete").click()
 ```
 
-Because we've used the `@` character in our `cy.get`, instead of querying the DOM for elements, `cy.get` instead looked for an existing alias called `rows` and returned the reference it already had.
+Because we've used the `@` character in our `cy.get` argumetn, instead of querying the DOM for elements, `cy.get` instead looks for any existing aliases called `rows` and returns the reference it finds.
 
 ***
 
