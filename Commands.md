@@ -80,9 +80,9 @@ Because Cypress implements a fluent API, all commands are linked together.  Cypr
 
 There are 3 types of commands:
 
-- [Parent Commands](#parent_commands)
-- Child Commands
-- Dual Commands
+- [Parent Commands](#parent-commands)
+- [Child Commands](#child-commands)
+- [Dual Commands](#dual-commands)
 
 #### Parent Commands
 
