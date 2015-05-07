@@ -14,17 +14,17 @@ Luckily, Cypress is designed to handle both of these situations perfectly well.
 
 The architecture of Cypress focuses around asynchronicity. The DOM is a highly complex, mutable object, and to handle the indeterminate state of the DOM, we've designed our commands to be async.
 
-Because all commands are async, this gives us many advantages. All commands can retry until a certain condition you've specified is met. Commands can be replayed, inserted between others, or even conditionally run. Cypress can also look ahead (or look behind) at commands which have yet to run, and alter its current behavior.
+Because all commands are async, this gives us many advantages. All commands can retry until a certain specified condition is met. Commands can be replayed, inserted between others, or even conditionally run. Cypress can also look ahead (or look behind) at commands which have yet to run, and alter its current behavior.
 
-Cypress has designed around async disadvantages such as introducing a concept known as [aliasing](aliasing). This works around the need to assign values to variables.
+Cypress is designed around async disadvantages. One example is a concept known as [aliasing](aliasing). This works around the need to assign values to variables.
 
-The Command API perfectly balances readability, terseness, flexibility, and capability all while being designed similar to API's you're already familiar with.
+The Command API attempts to balance readability, terseness, flexibility, and capability all while being designed similar to API's you're already familiar with.
 
-You'll quickly notice that the Command API is fluent - that is, you chain all commands together - similar to how jQuery's API is designed.
+The Command API is fluent - that is, you chain all commands together - similar to how jQuery's API is designed.
 
 ## Subjects
 
-Commands work just like Javascript `Promises`. That is, the resolved value of one command becomes the `subject` of the next command - just like a waterfall.
+Commands work just like JavaScript `Promises`. That is, the resolved value of one command becomes the `subject` of the next command - just like a waterfall.
 
 ```js
 cy
