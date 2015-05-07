@@ -125,7 +125,7 @@ When in doubt, you can **always** issue a regular `cy.get` to query for the elem
 
 ## Routes
 
-Using route aliases makes dealing with AJAX requests actually easy.
+Using route aliases makes dealing with AJAX requests much easier.
 
 ```js
 cy
@@ -139,14 +139,14 @@ Once you've given your route an alias, you can easily use it to indicate to Cypr
 
 ***
 
-> Cue Cypress to wait until this request happens
+> Cue Cypress to wait until the request happens
 
 Imagine your application's code is as follows:
 
 ```js
 // Application Code
 $("form").submit(function(){
-  data = $(this).serializeData()
+  var data = $(this).serializeData()
 
   // simple example of an async
   // request which only goes out
@@ -157,7 +157,7 @@ $("form").submit(function(){
 })
 ```
 
-You can indicate to Cypress to wait until it sees a request which matches your aliased route [using the wait command](wait).
+You can indicate to Cypress to wait until it sees a request which matches your aliased route using the [wait](wait) command.
 
 ```js
 cy
@@ -165,17 +165,17 @@ cy
   .wait("@postUser")
 ```
 
-Telling Cypress to **wait for a AJAX request that matches the route: `postUsers`** has an enormous amount of advantages.
+Telling Cypress to **wait for an AJAX request that matches the route: `postUsers`** has enormous advantages.
 
-##### 1. Waiting for an explicit route reference isn't flaky
+##### 1. Waiting for an explicit route reference isn't flaky.
 
-As opposed to waiting for an arbitrary period of time, waiting for a specific aliased route is not flaky.
+As opposed to waiting for an arbitrary period of time, waiting for a specific aliased route is much more stable.
 
-##### 2. Cypress will resolve if there's already been a request that matches the alias
+##### 2. Cypress will resolve if there's already been a request that matches the alias.
 
-##### 3. The actual XHR request object will be yielded to you as the next subject
+##### 3. The actual XHR request object will be yielded to you as the next subject.
 
-##### 4. Errors are immediately obvious.
+##### 4. Errors are more obvious.
 
 ## Objects
 
