@@ -10,7 +10,7 @@ TODO:
 
 Assertions verify an expectation.
 
-Cypress emphasizes assertions in the commands UI and attempts to make failed assertions easy to debug.
+Cypress emphasizes assertions in the Command Log and attempts to make failed assertions easy to debug.
 
 Under the hood Cypress has automatically bundled [Chai](tools#chai).
 
@@ -121,7 +121,7 @@ You can [read more about eventually](should#retry-support-with-eventually) in de
 ```js
 // after we click the button assert that the button should
 // eventually have the '.active' class
-cy.get("a.active").should("eventually.not.have.class", "focused")
+cy.get("button").should("eventually.have.class", "active")
 ```
 
 ***
@@ -135,10 +135,10 @@ For instance, given a DOM element, you may want to assert that it contains speci
 You may write this:
 
 ```js
-// this assertion is unncessary
+// this assertion is unnecessary
 cy.get("#header").should("contain", "Hello, John Doe!")
 ```
-Once again this is the same thing as writing:
+This is the same thing as writing:
 
 ```js
 // same as above, but much more verbose
@@ -156,7 +156,7 @@ The `cy.contains` command already does this, and will **only** resolve when an e
 You can remove the implicit assertion and just write:
 
 ```js
-// much better, no assertion
+// much better, no explicit assertion
 cy.get("#header").contains("Hello, John Doe!")
 ```
 
@@ -186,12 +186,13 @@ Writing implicit assertions will automatically provide you a specific error mess
 expect({foo: "foo"}).to.deel.eq({foo: "foo"}) // undefined is not a function
 ```
 
-In this example we mistyped the chainer getter method: `deel` when we meant to type `deep`. We would have to additionally debug `undefined is not a function` to figure out what went wrong.
+In this example we mistyped the chainer getter method: `deep` when we typed `deel`. Normally we would have to additionally debug `undefined is not a function` to figure out what went wrong.
 
 Alternatively using an implicit assertion makes this immediately obvious.
 
 ```js
-cy.get("button").should("not.have.clas", "active") // The chainer: 'clas' was not found. Building implicit assertion failed.
+cy.get("button").should("not.have.clas", "active") 
+// The chainer: 'clas' was not found. Building implicit assertion failed.
 ```
 
 ## Customizing
@@ -200,4 +201,4 @@ Cypress formats assertions to prominently indicate expected values, actual value
 
 It does this by bolding these values in the Command Log.
 
-Additionally clicking any assertion will print out the raw Javascript objects or values. This allows you to inspect them in your console and / or work with them. This makes debugging complex object structures much easier.
+Additionally clicking any assertion will print out the raw JavaScript objects or values. This allows you to inspect them in your console and/or work with them. This makes debugging complex object structures much easier.
