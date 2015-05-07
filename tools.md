@@ -1,10 +1,10 @@
 ### Tools
-[Mocha](#mocha)
-[Chai](#chai)
-[Chai-jQuery](#chai-jquery)
-[Sinon](#sinon)
-[Sinon-Chai](#sinon-chai)
-[Sinon-As-Promised](#sinon-as-promised)
+- [Mocha](#mocha)
+- [Chai](#chai)
+- [Chai-jQuery](#chai-jquery)
+- [Sinon](#sinon)
+- [Sinon-Chai](#sinon-chai)
+- [Sinon-As-Promised](#sinon-as-promised)
 
 ## Mocha
 
