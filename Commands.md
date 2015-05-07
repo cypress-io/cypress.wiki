@@ -203,7 +203,7 @@ cy.get("#dialog").find("button", {exist: false})
 ```js
 // contains dynamically accepts up to 3 arguments
 // therefore options is the 3rd argument
-cy.contains("li", "Jane Lane", {visible: true})
+cy.contains("li", "Jane Lane", {visible: false})
 ```
 
 ```js
@@ -223,14 +223,14 @@ cy.get("ul").find("li", {length: 3})
 
 By default `visible` options are set to `null`. That means that Cypress is agnostic as to whether the element is visible or invisible.
 
-By providing a value other than `null`, you are **explictly** telling Cypress not to resolve this command until the matching element(s) meet this visibility state.
+By providing a value other than `null`, you are **explicitly** telling Cypress not to resolve this command until the matching element(s) meet the specified visibility state.
 
 This is **not** the same thing as providing a *filter* for finding an element based on its visibility.
 
-The `visible` options are much more powerful. They easily communicate how Cypress should proceed with your chain of commands.
+The `visible` options are much more powerful. They easily communicate how Cypress should proceed with the chain of commands.
 
 **Note:**
-> Cypress calculates an elements visibility [the same way jQuery does](https://api.jquery.com/visible-selector/).
+> Cypress calculates an element's visibility [the same way jQuery does](https://api.jquery.com/visible-selector/).
 
 Simple Example:
 
@@ -240,14 +240,14 @@ $("button").click(function(e){
 
   // after our button is clicked
   // wait 500ms before showing the input
-  // and adding its active class
+  // and adding the class 'active'
   setTimeout(function(){
     $("form input").show().addClass("active")
   }, 500)
 })
 ```
 
-In this simple example we are binding to the `click` event of our button, and then after an indeterminate period of time, we are showing the `form input` and adding the class of active.
+In the example above we are binding to the `click` event of our button. Then after an indeterminate period of time, we are showing the `form input` and adding the class of active.
 
 ```js
 // Test Code
@@ -260,7 +260,7 @@ cy
   .get("form input", {visible: true}).should("have.class", "active")
 ```
 
-By providing the `visible: true` option, we are telling Cypress not to resolve the `get` **until** the matching element: `form input` is in the `visible` state. Cypress will continue to wait until this element reaches this state or eventually time out waiting.
+By providing the `visible: true` option, we are telling Cypress not to resolve the `get` **until** the matching element: `form input` is in a `visible` state. Cypress will continue to wait until this element reaches this state or eventually time out waiting.
 
 These options are the building blocks for testing highly complex application behavior.
 
