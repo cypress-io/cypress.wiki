@@ -12,7 +12,7 @@ When writing functional (integration) tests, you will inevitably traverse the DO
 
 Luckily, Cypress is designed to handle both of these situations perfectly well.
 
-The architecture of Cypress focuses around asynchronousity. The DOM is a highly complex, mutable object, and to handle the indeterminate state of the DOM, we've designed our commands to be async.
+The architecture of Cypress focuses around asynchronicity. The DOM is a highly complex, mutable object, and to handle the indeterminate state of the DOM, we've designed our commands to be async.
 
 Because all commands are async, this gives us many advantages. All commands can retry until a certain condition you've specified is met. Commands can be replayed, inserted between others, or even conditionally run. Cypress can also look ahead (or look behind) at commands which have yet to run, and alter its current behavior.
 
