@@ -31,7 +31,7 @@ Pass in an object containing the following key/values.
 |`delay`|       (inherited from `cy.server` **delay** option)|
 |`respond`|     (inherited from `cy.server` **respond** option)|
 |`onRequest`|   function(){}|
-|`onRequest`|   function(){}|
+|`onResponse`|   function(){}|
 
 ***
 
@@ -59,7 +59,7 @@ cy
 
 > Matching requests and routes
 
-Any request which matches the `method`, and `url` of a route will be responded to based on the configuration of that route.
+Any request that matches the `method` and `url` of a route will be responded to based on the configuration of that route.
 
 If a request doesn't match any route [it will automatically receive a 404](#notes).
 
@@ -68,7 +68,7 @@ For instance given we have the following routes:
 ```js
 cy
   .server()
-  .route(/users/, [{id: 19, name: "Brian"}, {id: 20, name: "Ryan"}])
+  .route(/users/, [{id: 19, name: "Laura"}, {id: 20, name: "Jamie"}])
   .route("POST", /messages/, {id: 123, message: "foobarbaz!"})
   .get("form").submit()
 ```
@@ -91,9 +91,9 @@ $("form").submit(function(){
 
 The above application code will issue **3** AJAX requests.
 
-1. The `GET /users` will match our 1st route, it will respond with 200 and the array of users
-2. The `POST /messages` will match our 2nd route, it will respond with 200 with message object.
-3. The `GET /updates` did not match any route, and its response was automatically sent back a **404** with empty response body.
+1. The `GET /users` will match our 1st route, it will respond with 200 and the array of users.
+2. The `POST /messages` will match our 2nd route, it will respond with 200 with the message object.
+3. The `GET /updates` did not match any routes, and its response automatically sent back a **404** with an empty response body.
 
 All of these responses were **automatically** responded to after `10ms` which is the default delay.
 
@@ -101,7 +101,7 @@ All of these responses were **automatically** responded to after `10ms` which is
 
 ### Method, Url, and Response Usage
 
-> Specific the method
+> Specify the method
 
 ```js
 cy
@@ -147,7 +147,7 @@ cy
 
 > Controlling when and if responses happen
 
-You can invidually control requests from automatically be responded to.
+You can individually control when and if requests are responded to.
 
 By default your routes will inherit the `cy.server` **respond** setting, which is true by default.
 
@@ -189,7 +189,7 @@ cy.route({
 
 ### Notes
 
-> Requests which dont match a route
+> Requests which don't match a route
 
 By default, **all** requests which do not match a route will automatically be handed back:
 
