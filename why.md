@@ -23,6 +23,7 @@ Testing is the essential bedrock of software. There are many tools for testing s
 * Work in all decently modern browsers `IE9+`
 * Replace server side testing tools like `Capybara`
 * Talk directly to your backend server for seeding / querying
+* Require zero code changes to existing applications
 * Never have to code or deal with `Selenium`
 * Make writing tests an enjoyable / fun experience
 * Encourage and demonstrate how to write good tests
