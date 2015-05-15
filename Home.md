@@ -2,7 +2,7 @@
 - [Overview](why#overview)
 - [FAQ](why#frequently-asked-questions)
 
-## Core Concepts
+## Intro + Guides
 
 ##### [Commands](commands)
 - [Async](commands#async)
