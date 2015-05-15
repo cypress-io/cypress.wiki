@@ -22,7 +22,7 @@ Cypress has adopted Mocha's `bdd` syntax, which fits perfectly with both integra
 * afterEach
 * afterEach
 
-Additionally Mocha gives us excellent `async` support, along with support for using `it.only` to run a single test. Cypress has extended Mocha, sanding off the rough edges, weird edge cases, bugs, and error messages. However if you've used `Mocha` or `Jasmine` before, you'll instantly fit right in.
+Additionally Mocha gives us excellent `async` support, along with support for using `it.only` to run a single test. Cypress has extended Mocha, sanding off the rough edges, weird edge cases, bugs, and error messages. These fixes are all completely transparent.
 
 ## Chai
 
