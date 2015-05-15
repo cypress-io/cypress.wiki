@@ -34,9 +34,13 @@ While Mocha provides us a framework to structure our tests, `chai` gives us the 
 
 [Chai-jQuery docs](http://chaijs.com/plugins/chai-jquery)
 
+When writing integration tests, you will work endlessly with the DOM. Cypress brings in `chai-jquery`, which automatically extends `chai` with specific `jquery` chainer methods. Cypress additionally tacks on retry support using [eventually](should#retry-support-with-eventually)/
+
 ## Sinon
 
 [Sinon docs](http://sinonjs.org/)
+
+When writing unit tests, or even in integration-like tests, you'll regularly need to ability to `stub` and `spy` methods. Additionally `sinon` brings in the ability to stop or accelerate time, and create fake servers. Cypress passes on some of `sinons` API without modifying it, but Cypress has built an entire layer on the concept of [creating servers and routing](xhr) on the client.
 
 ## Sinon-Chai
 
