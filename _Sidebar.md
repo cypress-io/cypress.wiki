@@ -1,6 +1,6 @@
-###[Home](home)
----
 ###[Changelog](changelog) <br>
+---
+###[Why Cypress?](why)
 ###[Core Concepts](core)
 ###[Getting Started](getting_started)
 ###[Examples](examples)
