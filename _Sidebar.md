@@ -1,8 +1,8 @@
 ###[Changelog](changelog) <br>
 ---
 ###[Why Cypress?](why)
-###[Core Concepts](core)
-###[Getting Started](getting_started)
+###[Intro Guides](core)
+###[Installation](getting_started)
 ###[Examples](examples)
 ---
 ###[Commands](commands)
