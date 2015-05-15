@@ -32,7 +32,7 @@ While Mocha provides us a framework to structure our tests, `chai` gives us the 
 
 ## Chai-jQuery
 
-[Chai-jQuery docs](http://chaijs.com/plugins/chai-jquery)
+[Chai-jQuery docs](https://github.com/chaijs/chai-jquery)
 
 When writing integration tests, you will work endlessly with the DOM. Cypress brings in `chai-jquery`, which automatically extends `chai` with specific `jquery` chainer methods. Cypress additionally tacks on retry support using [eventually](should#retry-support-with-eventually)/
 
