@@ -1,11 +1,11 @@
 ###[Changelog](changelog) <br>
 ---
 ###[Why Cypress?](why)
-###[Intro Guides](core)
+###[Intro + Guides](core)
 ###[Installation](getting_started)
 ###[Examples](examples)
 ---
-###[Commands](commands)
+###[Command API](commands)
 
 &nbsp;&nbsp;**Querying** <br>
 &nbsp;&nbsp;[- get](get) <br>
