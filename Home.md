@@ -43,8 +43,8 @@
 
 ##### [Analytics](analytics)
 
-## Getting Started
-* [installation]
+## Installation
+* [desktop app]
 * [configuration]
 * [writing specs]
   - browserify
