@@ -2,7 +2,7 @@
 - [Overview](why#overview)
 - [FAQ](why#frequently-asked-questions)
 
-## Intro + Guides
+## Fundamentals
 
 ##### [Commands](commands)
 - [Async](commands#async)
