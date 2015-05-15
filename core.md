@@ -1,4 +1,4 @@
-## Core Concepts
+## Fundamentals
 
 #### [Overview](overview)
 
