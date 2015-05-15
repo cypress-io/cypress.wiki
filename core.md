@@ -1,7 +1,5 @@
 ## Fundamentals
 
-#### [Overview](overview)
-
 #### [Commands](commands)
 - [Async](commands#async)
 - [Subjects](commands#subjects)
