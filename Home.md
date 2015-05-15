@@ -1,5 +1,6 @@
 ## Why Cypress?
 - [Overview](why#overview)
+- [FAQ](why#frequently-asked-questions)
 
 ## Core Concepts
 
