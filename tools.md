@@ -6,13 +6,29 @@
 - [Sinon-Chai](#sinon-chai)
 - [Sinon-As-Promised](#sinon-as-promised)
 
+Cypress bundles together a best-in-class set of tools and builds heavily on them. Much of the Cypress API is rooted in the path these tools have paved.
+
 ## Mocha
 
 [Mocha docs](http://mochajs.org/)
 
+Cypress has adopted Mocha's `bdd` syntax, which fits perfectly with both integration and unit testing. All of the tests you'll be writing sit on the fundamental harness Mocha provides namely:
+
+* describe
+* context
+* it
+* before
+* beforeEach
+* afterEach
+* afterEach
+
+Additionally Mocha gives us excellent `async` support, along with support for using `it.only` to run a single test. Cypress has extended Mocha, sanding off the rough edges, weird edge cases, bugs, and error messages. However if you've used `Mocha` or `Jasmine` before, you'll instantly fit right in.
+
 ## Chai
 
 [Chai docs](http://chaijs.com/)
+
+While Mocha provides us a framework to structure our tests, `chai` gives us the ability to easily write assertions. Chai gives us very readable assertions with excellent error messages. Cypress extends this, fixes several common pitfalls, and wraps `chai's` DSL using [subjects](assertions) and the [should](should) command.
 
 ## Chai-jQuery
 
