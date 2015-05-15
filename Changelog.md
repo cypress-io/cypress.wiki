@@ -1,6 +1,6 @@
 ## 0.6.0 (05/14/2015)
 Features:
-- Pushstate application routing now work 100% reliably with NO hacky overrides in all browsers
+- Pushstate application routing now works 100% reliably with NO hacky overrides in all browsers
 - All incompatible `a` / `link` / `form` elements are transparently rewritten to be compatible including FQDN and protocol-less `href` / `src`
 - Cookies are automatically cleared between page refreshes, during app startup, and leaving the test page
 - 3rd Party cookies are now additionally cleared.  All cookies are now accessible to the client in preparation for `cy.clearCookies`.
