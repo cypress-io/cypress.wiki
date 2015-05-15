@@ -100,10 +100,6 @@
 * [prev](prev)
 * [siblings](siblings)
 
-##### DOM Proxies
-* [each](each)
-* [map](map)
-
 ##### Actions
 * [type](type)
 * [click](click)
