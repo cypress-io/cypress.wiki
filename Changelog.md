@@ -1,7 +1,10 @@
 ## 0.6.1 (05/15/2015)
 Bugfixes:
 - Using the `length` option in traversal commands works properly now. Fixes [#38](../issues/38) 
-- Command logging now works even if no `cy` commands have been issued. Fixes [#37](../issues/37) 
+- Command logging now works even if no `cy` commands have been issued. Fixes [#37](../issues/37)
+
+Misc:
+- Removed cy proxy commands: `each`, `map`. These didn't really "fit" into the concept of a command, and with `cy.invoke` or `cy.its` they're accessible anyway, so nothing is really lost.
 
 ## 0.6.0 (05/14/2015)
 Features:
