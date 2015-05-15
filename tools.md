@@ -46,7 +46,7 @@ Dealing with AJAX/XHR's on the client has traditionally been extremely difficult
 
 ## Sinon-Chai
 
-[Sinon-Chai docs](http://chaijs.com/plugins/sinon-chai)
+[Sinon-Chai docs](https://github.com/domenic/sinon-chai)
 
 When working with `stubs` or `spies` you'll regularly want to use those when writing `chai` assertions. Cypress bundles in `sinon-chai` which extends `chai` allowing you to write assertions about these `stubs` and `spies`.
 
