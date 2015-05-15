@@ -52,6 +52,6 @@ When working with `stubs` or `spies` you'll regularly want to use those when wri
 
 ## Sinon-As-Promised
 
-[Sinon-As-Promised docs](https://www.npmjs.com/package/sinon-as-promised)
+[Sinon-As-Promised docs](https://github.com/bendrucker/sinon-as-promised)
 
 `sinon-as-promised` gives you the ability to stub methods which return `Promises`. To fulfill the async contract of these methods, you'll use `sinon-as-promised` to force these methods to easily `resolve` or `reject` at your discretion.
