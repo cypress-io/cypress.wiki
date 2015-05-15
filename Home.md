@@ -1,3 +1,6 @@
+## Why Cypress?
+- [Overview](why#overview)
+
 ## Core Concepts
 
 ##### [Commands](commands)
