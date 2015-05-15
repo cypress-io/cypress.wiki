@@ -42,10 +42,6 @@
 &nbsp;&nbsp;[- prev](prev) <br>
 &nbsp;&nbsp;[- siblings](siblings) <br>
 
-&nbsp;&nbsp;**DOM Proxies** <br>
-&nbsp;&nbsp;[- each](each) <br>
-&nbsp;&nbsp;[- map](map) <br>
-
 &nbsp;&nbsp;**Actions** <br>
 &nbsp;&nbsp;[- blur](blur) <br>
 &nbsp;&nbsp;[- check](check) <br>
