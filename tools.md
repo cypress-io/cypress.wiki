@@ -48,6 +48,10 @@ Dealing with AJAX/XHR's on the client has traditionally been extremely difficult
 
 [Sinon-Chai docs](http://chaijs.com/plugins/sinon-chai)
 
+When working with `stubs` or `spies` you'll regularly want to use those when writing `chai` assertions. Cypress bundles in `sinon-chai` which extends `chai` allowing you to write assertions about these `stubs` and `spies`.
+
 ## Sinon-As-Promised
 
 [Sinon-As-Promised docs](https://www.npmjs.com/package/sinon-as-promised)
+
+`sinon-as-promised` gives you the ability to stub methods which return `Promises`. To fulfill the async contract of these methods, you'll use `sinon-as-promised` to force these methods to easily `resolve` or `reject` at your discretion.
