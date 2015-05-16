@@ -1,10 +1,8 @@
-### clearLocalStorage
+### [cy.clearLocalStorage()](#usage)
 
-#### [cy.clearLocalStorage()](#clearlocalstorage-usage)
+Clears all data in local storage.
 
-Clears all data in local storage for the focused window.
-
-##### clearLocalStorage Usage
+##### Usage
 
 > Clear Local Storage
 
