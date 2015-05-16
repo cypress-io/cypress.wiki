@@ -8,18 +8,18 @@
 
 Testing is the essential bedrock of software, and I think we can all agree it's a must-have.  So why isn't every web application fully covered with tests? There are many testing tools for the front end, but most (if not all) suffer from these crippling problems:
 
-* Testing environments takes too long to initially setup.
+* Testing environments take too long to initially setup.
 * Tests are often extremely brittle, and randomly fail.
 * Running an entire test suite takes minutes, if not hours to complete.
 * Debugging across browsers and browser versions is incredibly time consuming.
 * Error messages are obtuse, indirect, and increase the time it takes to debug.
-* Integration / Functional tests are coupled directly to the server.
-* Dealing with mock data, or fixtures, is non-existant or difficult
-* Testing often occurs *after* features are built because they're impossible to TDD
-* Unit testing Javascript is reasonably acceptable but unit testing alone does not verify your application actually works for real users
-* Integration testing tools melt down on modern single-page Javascript applications
-* Testing through a console is perfectly acceptable for a machine, but trying to debug screenshots or text is impossible because you're building a web application for users, not machines
-* Selenium drivers differ in implementation details which means our code breaks across different browsers (sound familiar?)
+* Integration / functional tests are coupled directly to the server.
+* Handling mock data, or fixtures, is difficult.
+* Testing often occurs *after* features are built because there isn't an easy TDD process available.
+* Even though unit testing JavaScript is reasonably simple, unit testing alone does not verify your application is fully functioning for users.
+* Integration testing tools have trouble handling complicated asynchronous logic that is found on most modern single-page JavaScript applications.
+* Testing through a console is obscure and fails to give full visibility on the problems your users will face using your web application.
+* Selenium drivers differ in implementation details which means code breaks across different browsers and browser versions.
 
 Because of these reasons it's often difficult or impossible to test modern web applications. Often it takes longer to write a passing test of a feature, than to actually build the feature in the first place.
 
