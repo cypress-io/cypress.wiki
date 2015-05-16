@@ -65,6 +65,11 @@ No. But if you're wanting to test parts of your application which are utterly un
 #### I'm still confused, how is this different than Karma, Capybara, Protractor, SauceLabs, etc?
 
 #### If Cypress runs in the browser, doesn't that mean it's sandboxed?
+Yes, technically; it's sandboxed and has to follow the same rules as every other browser (while its running in the bowser). That's actually a good thing because it doesn't require a browser extension, and it naturally works across all browsers (which enables cross-browser testing).
+
+But there are certain downsides to this, which Cypress already addresses. The one major advantage Cypress has over every other solution is that it is **installed** on your local machine. So there is an app running which enables Cypress to do anything it wants outside of the browser transparently. This enables Cypress to do things outside of the browser sandbox and then report those results back to the browser.
+
+The end result is that while Selenium-based tools run without certain browser restrictions, Cypress also bypasses those, while actually adding many features Selenium tools are incapable of achieving.
 
 #### Since Cypress runs in the browser, how can it talk to my backend?
 Regardless of which type of application you have, or plan to build, Cypress can communicate with the backend through one of its adapters. We are currently building adapters for:
