@@ -1,6 +1,6 @@
 ### Why Cypress?
 - [Overview](#overview)
-- [Goals](#goals)
+- [Goals](#goals-of-cypress)
 - [FAQ](#frequently-asked-questions)
 - [Screenshots](#screenshots)
 
