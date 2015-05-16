@@ -48,3 +48,32 @@ Cypress aims to solve the biggest difficulties when it comes to testing web appl
 * Encourage and demonstrate how to write good tests
 
 ## Frequently Asked Questions
+
+##### What kinds of applications can I test with Cypress?
+
+##### Can I use Cypress to script user-actions on an external site like `gmail.com`?
+No. There are already lots of tools to do that. Using Cypress to test against a 3rd party application makes no sense and it's supported anyway. It **may** work but the defeats the purpose of why it was created. You use Cypress *while* you develop **your** application, it helps you write your tests.
+
+##### Does Cypress require me to change any of my existing code?
+No. 
+
+##### I'm still confused, how is this different than Karma, Capybara, Protractor, SauceLabs, etc?
+
+##### If Cypress runs in the browser, doesn't that mean it's sandboxed?
+
+##### Since Cypress runs in the browser, how can it talk to my backend?
+
+##### We use websockets, will Cypress work with that?
+Yes.
+
+##### Will Cypress work for my CI provider?
+Yes.
+
+#### We have the craziest most insane authentication system ever, will Cypress work with that?
+If you're using some crazy thumb-print, retinal-scan, time-based, key-changing, microphone audial decoding mechanism to log in your users, then no, Cypress won't work with that.  But seriously, Cypress is a **development** tool, which makes it easy to test your web applications. If your application is doing 100x things to make it extremely difficult to access, Cypress won't magically make it any easier.
+
+Because Cypress is a development tool, make your application accessible while in development mode. If you want, simply disable any crazy kind of authentication systems while you're in your testing environment. After all, that's why we have different environments! Normally you already have a development environment, a testing environment, a staging environment, and a production environment.  So simply expose the parts of your system you want accessible in each appropriate environment.
+
+In doing so, Cypress may not be able to give you 100% coverage without you changing anything, but that's okay. Just use different tools to test the crazier, less accessible parts of your application, and let Cypress test the other 99%.
+
+Just remember, Cypress won't make a non-testable application suddenly testable. It's on your shoulders to architect in an accessible manner.
