@@ -56,6 +56,9 @@ The API scales well in both situations, however there are certain commands which
 
 Cypress enables you to pick the best testing strategy. You may choose not to involve the server for most tests (which is a good thing), and mock all requests/responses to and from the server. You may also choose to perform full-blown integration tests, where no data is mocked, and everything goes through the server. The implementation is completely up to you, the developer.
 
+#### What backend server do I have to use?
+Any and all. Ruby, Node, C#, PHP, none of that matters. You'll write your tests in `Javascript`, but beyond that Cypress will everywhere. To talk directly to your backend from your tests, you will need one of our adapters. Read on for more information on that.
+
 #### Does Cypress require me to change any of my existing code?
 No. But if you're wanting to test parts of your application which are utterly un-testable, you'll need to refactor those. 
 
