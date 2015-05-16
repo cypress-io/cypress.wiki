@@ -15,19 +15,19 @@ Testing is the essential bedrock of software, and I think we can all agree it's 
 * Error messages are obtuse, indirect, and increase the time it takes to debug.
 * Integration / functional tests are coupled directly to the server.
 * Handling mock data, or fixtures, is difficult.
-* Testing often occurs *after* features are built because there isn't an easy TDD process available.
+* Testing often occurs *after* features are built because there isn't an easy test-driven development (TDD) process available.
 * Even though unit testing JavaScript is reasonably simple, unit testing alone does not verify your application is fully functioning for users.
 * Integration testing tools have trouble handling complicated asynchronous logic that is found on most modern single-page JavaScript applications.
 * Testing through a console is obscure and fails to give full visibility on the problems your users will face using your web application.
 * Selenium drivers differ in implementation details which means code breaks across different browsers and browser versions.
 
-Because of these reasons it's often difficult or impossible to test modern web applications. Often it takes longer to write a passing test of a feature, than to actually build the feature in the first place.
+These are just a few reasons why it's often difficult or impossible to test modern web applications. Often it takes longer to write a passing test for a feature, than to actually build the feature.
 
-There is so much mental friction for writing tests, we just see it as another layer to cut through. Because testing is often brittle, we lose the confidence that they're delivering additional value.
+There is a lot of mental friction when writing tests. Testing just becomes another layer to cut through. Because testing is often brittle, we lose confidence that our tests are delivering any additional value.
 
-Because of all of this additional complexity, most organizations have an entire QA department dedicated to these tasks.
+Because of this complexity, most organizations have an entire Quality Assurance (QA) department dedicated to these tasks.
 
-Cypress aims to solve the biggest difficulties when it comes to testing web applications. It aims to reduce the mental effort required by working alongside your typical development workflow (in the browser), and allowing you to see your application at all times. This enables you to test while you develop since there is no context shift between testing and development.
+Cypress aims to solve the biggest difficulties when it comes to testing web applications. It aims to reduce the mental effort required to write tests. Cypress works in your typical development workflow (in the browser) and allows you to see your application while it's being tested. This enables you to practice TDD since there is no context shift between testing and development.
 
 ## Goals
 
