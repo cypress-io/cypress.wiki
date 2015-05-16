@@ -2,6 +2,7 @@
 - [Overview](why#overview)
 - [Goals](why#goals)
 - [FAQ](why#frequently-asked-questions)
+- [Screenshots](why#screenshots)
 
 ## Fundamentals
 
