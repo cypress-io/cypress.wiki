@@ -113,7 +113,7 @@ All of these technologies together are coordinated and enable Cypress to work, w
 #### Since Cypress runs in the browser, how can it talk to my backend?
 Regardless of which type of application you have, or plan to build, Cypress can communicate with the backend through one of its adapters. We are currently building adapters for:
 
-* Ruby
+* Rails
 * Node
 * .NET 
 * PHP
@@ -124,6 +124,7 @@ Each adapter will be made available in each language's package system, and will 
 * Seeding the database
 * Requesting specific data
 * Asking if emails were sent
+* Anything else your backend needs to provide
 
 As is the philosophy of Cypress, using these adapters should be painless and simple to install. Error messages will flow directly into browser, and you'll be able to diagnose / debug easily.
 
