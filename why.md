@@ -2,6 +2,7 @@
 - [Overview](#overview)
 - [Goals](#goals)
 - [FAQ](#frequently-asked-questions)
+- [Screenshots](#screenshots)
 
 ## Overview
 
