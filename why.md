@@ -29,23 +29,23 @@ Because of this complexity, most organizations have an entire Quality Assurance 
 
 Cypress aims to solve the biggest difficulties when it comes to testing web applications. It aims to reduce the mental effort required to write tests. Cypress works in your typical development workflow (in the browser) and allows you to see your application while it's being tested. This enables you to practice TDD since there is no context shift between testing and development.
 
-## Goals
+## Goals of Cypress
 
-* Write your first test in less than 5 minutes
-* Make testing the same as your normal development process
-* Drive your application at all times with your tests instead of manual effort
-* Provide the **easiest** most debuggable error messages ever
-* Make dealing with `AJAX/XHR` ridiculously simple
-* Provide cross-browser testing and debugging **without** leaving Chrome
-* Instantly integrate any CI provider
-* Work with every JS framework, current and future
-* Work in all decently modern browsers `IE9+`
-* Replace server side testing tools like `Capybara`
-* Talk directly to your backend server for seeding / querying
-* Require zero code changes to existing applications
-* Never have to code or deal with `Selenium`
-* Make writing tests an enjoyable / fun experience
-* Encourage and demonstrate how to write good tests
+* Allow you to write your first test in less than 5 minutes.
+* Make testing a process that works with your normal development process.
+* Allow you to drive your application with your tests instead of manual interactions.
+* Provide the **clearest**, most debuggable error messages ever.
+* Make dealing with `AJAX/XHR` ridiculously simple.
+* Provide cross-browser testing and debugging **without** leaving Google Chrome.
+* Instantly integrate any Continuous Integration (CI) provider.
+* Work with every JavaScript framework (current and future).
+* Work in all most modern browsers (`IE9+`).
+* Replace server side testing tools like `Capybara`.
+* Allow you to communicate directly to your backend server for seeding / querying.
+* Require zero code changes to your existing applications.
+* Eliminate the need to code or deal with `Selenium`.
+* Make writing tests an enjoyable / fun experience.
+* Encourage and demonstrate how to write good tests.
 
 ## Frequently Asked Questions
 
