@@ -6,14 +6,14 @@
 
 ## Overview
 
-Testing is the essential bedrock of software, and I think we can all agree it's a must-have.  So why doesn't every web application come loaded with tests? There are many testing tools for the front end, but most if not all suffer from these crippling problems:
+Testing is the essential bedrock of software, and I think we can all agree it's a must-have.  So why isn't every web application fully covered with tests? There are many testing tools for the front end, but most (if not all) suffer from these crippling problems:
 
-* Testing takes too long to initially setup
-* Tests are often extremely brittle, and randomly break
-* Running an entire test suite takes minutes, if not hours to complete
-* Debugging across browsers is excruciatingly painful
-* Error messages are obtuse, indirect, and take too long to debug
-* Integration / Functional tests are coupled directly to the server
+* Testing environments takes too long to initially setup.
+* Tests are often extremely brittle, and randomly fail.
+* Running an entire test suite takes minutes, if not hours to complete.
+* Debugging across browsers and browser versions is incredibly time consuming.
+* Error messages are obtuse, indirect, and increase the time it takes to debug.
+* Integration / Functional tests are coupled directly to the server.
 * Dealing with mock data, or fixtures, is non-existant or difficult
 * Testing often occurs *after* features are built because they're impossible to TDD
 * Unit testing Javascript is reasonably acceptable but unit testing alone does not verify your application actually works for real users
@@ -55,9 +55,6 @@ Cypress was originally designed to be used in modern Javascript applications, bu
 The API scales well in both situations, however there are certain commands which are useful primarily in Javascript based applications, and won't see much usage from traditional server-side applications.
 
 Cypress enables you to pick the best testing strategy. You may choose not to involve the server for most tests (which is a good thing), and mock all requests/responses to and from the server. You may also choose to perform full-blown integration tests, where no data is mocked, and everything goes through the server. The implementation is completely up to you, the developer.
-
-#### What backend server do I have to use?
-Any and all. Ruby, Node, C#, PHP, none of that matters. You'll write your tests in `Javascript`, but beyond that Cypress will everywhere. To talk directly to your backend from your tests, you will need one of our adapters. Read on for more information on that.
 
 #### Does Cypress require me to change any of my existing code?
 No. But if you're wanting to test parts of your application which are utterly un-testable, you'll need to refactor those. 
