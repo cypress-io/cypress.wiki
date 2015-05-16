@@ -6,10 +6,20 @@
 
 ## Overview
 
-Testing is the essential bedrock of software. There are many tools for testing servers, as `HTTP` has been around a long time. When it comes to testing your web application - the thing that users actually **see** and **care** about, you're pretty much on your own.
+Testing is the essential bedrock of software, and I think we can all agree it's a must-have.  So why doesn't every web application come loaded with tests? There are many testing tools for the front end, but most if not all suffer from these crippling problems:
 
-* The existing testing tools are primarily focused around `Selenium`.
-* Cypress aims to make testing web applications orders of magnitude easier.
+* Testing takes too long to initially setup
+* Tests are often extremely brittle, and randomly break
+* Running an entire test suite takes minutes, if not hours to complete
+* Debugging across browsers is excruciatingly painful
+* Error messages are obtuse, indirect, and take too long to debug
+* Integration / Functional tests are coupled directly to the server
+* Dealing with mock data, or fixtures, is non-existant or difficult
+* Testing often occurs *after* features are built because they're impossible to TDD
+* Unit testing Javascript is reasonably acceptable but unit testing alone does not verify your application actually works for real users
+* Integration testing tools melt down on complex Javascript applications
+* Testing through a console is perfectly acceptable for a machine, but trying to debug screenshots or text is impossible because you're building a web application for users, not machines
+* Selenium drivers differ in implementation details which causes even more fracturing and headaches
 
 ## Goals
 
