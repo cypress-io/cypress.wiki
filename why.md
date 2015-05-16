@@ -71,10 +71,10 @@ Each adapter will be made available in each language's package system, and will 
 Cypress enables you to pick the best testing strategy. You may choose not to involve the server for most tests (which is a good thing), and mock all requests/responses to and from the server. You may also choose to perform full-blown integration tests, where no data is mocked, and everything goes through the server. The implementation is completely up to you, the developer.
 
 ##### Can I use Cypress to script user-actions on an external site like `gmail.com`?
-No. There are already lots of tools to do that. Using Cypress to test against a 3rd party application makes no sense and it's supported anyway. It **may** work but the defeats the purpose of why it was created. You use Cypress *while* you develop **your** application, it helps you write your tests.
+No. There are already lots of tools to do that. Using Cypress to test against a 3rd party application makes no sense and isn't supported. It **may** work but the defeats the purpose of why it was created. You use Cypress *while* you develop **your** application, it helps you write your tests.
 
 ##### Does Cypress require me to change any of my existing code?
-No. 
+No. But if you're wanting to test parts of your application which are utterly un-testable, you'll need to refactor those. 
 
 ##### I'm still confused, how is this different than Karma, Capybara, Protractor, SauceLabs, etc?
 
