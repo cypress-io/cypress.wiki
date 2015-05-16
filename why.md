@@ -21,6 +21,14 @@ Testing is the essential bedrock of software, and I think we can all agree it's 
 * Testing through a console is perfectly acceptable for a machine, but trying to debug screenshots or text is impossible because you're building a web application for users, not machines
 * Selenium drivers differ in implementation details which means our code breaks across different browsers (sound familiar?)
 
+Because of these reasons it's often difficult or impossible to test modern web applications. Often it takes longer to write a passing test of a feature, than to actually build the feature in the first place.
+
+There is so much mental friction for writing tests, we just see it as another layer to cut through. Because testing is often brittle, we lose the confidence that they're delivering additional value.
+
+Because of all of this additional complexity, most organizations have an entire QA department dedicated to these tasks.
+
+Cypress aims to solve the biggest difficulties when it comes to testing web applications. It aims to reduce the mental effort required by working alongside your typical development workflow (in the browser), and allowing you to see your application at all times. This enables you to test while you develop since there is no context shift between testing and development.
+
 ## Goals
 
 * Write your first test in less than 5 minutes
