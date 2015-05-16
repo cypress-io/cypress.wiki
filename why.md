@@ -81,6 +81,8 @@ Each adapter will be made available in each language's package system, and will 
 * Requesting specific data
 * Asking if emails were sent
 
+As is the philosophy of Cypress, using these adapters should be painless and simple to install. Error messages will flow directly into browser, and you'll be able to diagnose / debug easily.
+
 #### We use websockets, will Cypress work with that?
 Yes.
 
