@@ -50,27 +50,27 @@ Cypress aims to solve the biggest difficulties when it comes to testing web appl
 ## Frequently Asked Questions
 
 #### What kinds of applications can I test with Cypress?
-Cypress was originally designed to be used in modern Javascript applications, but actually it fits in perfectly even on traditional server-side HTML based applications as well.
+Cypress was originally designed to be used in modern JavaScript applications, but Cypress works perfectly on traditional server-side HTML based applications as well.
 
-The API scales well in both situations, however there are certain commands which are useful primarily in Javascript based applications, and won't see much usage from traditional server-side applications.
+The API scales well in both situations, however there are certain commands which are useful primarily in JavaScript-based applications and won't see much use in traditional server-side applications.
 
-Cypress enables you to pick the best testing strategy. You may choose not to involve the server for most tests (which is a good thing), and mock all requests/responses to and from the server. You may also choose to perform full-blown integration tests, where no data is mocked, and everything goes through the server. The implementation is completely up to you, the developer.
+Cypress enables you to pick the best testing strategy. You may choose not to involve the server for most tests (which is a good thing) and mock all requests/responses to and from the server. You may also choose to perform full-blown integration tests, where no data is mocked, and everything goes through the server. The implementation is completely up to you.
 
 #### Does Cypress require me to change any of my existing code?
-No. But if you're wanting to test parts of your application which are utterly un-testable, you'll need to refactor those. 
+No. But if you're wanting to test parts of your application which are not decoupled and easily testable, you'll need to refactor those as you would for any testing. 
 
-#### I'm still confused, how is this different than Mocha, Karma, Capybara, Protractor, SauceLabs, etc?
-Cypress is kind of a hybrid application/framework/service all rolled into one. It takes a little bit for each of those tools and brings them all together.
+#### How is this different than Mocha, Karma, Capybara, Protractor, SauceLabs, etc?
+Cypress is kind of a hybrid application/framework/service all rolled into one. It takes a little bit of each of those tools and brings them all together.
 
 **Mocha** <br>
-Mocha is a testing framework for Javascript. Mocha gives you the `it`, `describe`, `beforeEach` methods. Cypress isn't **different** than Mocha, it actually **uses** Mocha under the hood. So all of your tests will be written on top of Mocha's `bdd` interface.
+[Mocha](http://mochajs.org/) is a testing framework for JavaScript. Mocha gives you the `it`, `describe`, `beforeEach` methods. Cypress isn't **different** from Mocha, it actually **uses** Mocha under the hood. All of your tests will be written on top of Mocha's `bdd` interface.
 
 **Karma** <br>
-This is a unit testing runner for Javascript, which can work with either `Jasmine`, `Mocha`, or another Javascript testing framework.
+[Karma](http://karma-runner.github.io/) is a unit testing runner for JavaScript, which can work with either `Jasmine`, `Mocha`, or another JavaScript testing framework.
 
-Karma also watches your JS files, live reloads when they change, and is also the `reporter` for your tests failing / passing. It runs from the command line.
+Karma also watches your JavaScript files, live reloads when they change, and is also the `reporter` for your tests failing / passing. It runs from the command line.
 
-Cypress would essentially replace Karma because it does all of these things, and much more. 
+Cypress would essentially replace Karma because it does all of this and much more. 
 
 **Capybara** <br>
 Capybara is a `Ruby` specific tool which allows you to write integration tests for your web applications. In the Rails world, this is the *go-to* tool for testing your application. It uses `Selenium` or another headless driver under the hood to interact with browsers. It's API consists of commands which query for DOM elements, perform user actions, navigate around, etc.
