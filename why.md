@@ -17,7 +17,7 @@ Testing is the essential bedrock of software, and I think we can all agree it's 
 * Dealing with mock data, or fixtures, is non-existant or difficult
 * Testing often occurs *after* features are built because they're impossible to TDD
 * Unit testing Javascript is reasonably acceptable but unit testing alone does not verify your application actually works for real users
-* Integration testing tools melt down on complex Javascript applications
+* Integration testing tools melt down on modern single-page Javascript applications
 * Testing through a console is perfectly acceptable for a machine, but trying to debug screenshots or text is impossible because you're building a web application for users, not machines
 * Selenium drivers differ in implementation details which causes even more fracturing and headaches
 
