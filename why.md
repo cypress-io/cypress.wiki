@@ -114,7 +114,7 @@ All of these technologies together are coordinated and enable Cypress to work, w
 Seriously, Cypress has already solved these issues transparently without it causing you to change anything in your application. Everything should just work. Even clearing all cookies from Javascript.
 
 #### Since Cypress runs in the browser, how can it talk to my backend?
-Regardless of which type of application you have, or plan to build, Cypress can communicate with the backend through one of its adapters. We are currently building adapters for:
+While you'll always write your tests in Javascript, it's often important to talk to your backend prior to a test running, or throughout a test, or even after a test finishes. Regardless of which type of application you have, or plan to build, Cypress can communicate with the backend through one of its adapters. We are currently building adapters for:
 
 * Rails
 * Node
@@ -130,6 +130,8 @@ Each adapter will be made available in each language's package system, and will 
 * Anything else your backend needs to provide
 
 As is the philosophy of Cypress, using these adapters should be painless and simple to install. Error messages will flow directly into browser, and you'll be able to diagnose / debug easily.
+
+These adapters are completely optional and are only necessary if you intend to test through to your server. If you only write Javascript unit tests or mock request/responses you won't need these.
 
 #### We use websockets, will Cypress work with that?
 Yes.
