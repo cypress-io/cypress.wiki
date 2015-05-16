@@ -106,22 +106,22 @@ With Cypress, you'd still get errors from SauceLabs, but instead of leaving Cypr
 #### If Cypress runs in the browser, doesn't that mean it's sandboxed?
 Yes, technically; it's sandboxed and has to follow the same rules as every other browser. That's actually a good thing because it doesn't require a browser extension, and it naturally works across all browsers (which enables cross-browser testing).
 
-But Cypress is actually way beyond just a basic Javascript application running in the browser. That's one part, but it's also a `Desktop Application` running, it communicates with backend web services, and has language-specific adapters which are installed in your project.
+But Cypress is actually way beyond just a basic JavaScript application running in the browser. That's one part, but it's also a `Desktop Application`, communicates with backend web services, and has language-specific adapters which are installed in your project.
 
 All of these technologies together are coordinated and enable Cypress to work, which extends its capabilities far outside of the browser sandbox. Without these, Cypress would not work at all. While it's possible limitations may arise, these will be the minority. For the vast majority of your web development, Cypress will work just fine, and already **does** work.
 
-#### Seriously, I know there are security restrictions for Javascript running in the browser!
-Seriously, Cypress has already solved these issues transparently without it causing you to change anything in your application. Everything should just work. Even clearing all cookies from Javascript.
+#### Seriously, I know there are security restrictions for JavaScript running in the browser!
+Seriously, Cypress has already solved these issues transparently without it causing you to change anything in your application. Everything should just work. Even clearing all cookies from JavaScript.
 
 #### Since Cypress runs in the browser, how can it talk to my backend?
-While you'll always write your tests in Javascript, it's often important to talk to your backend prior to a test running, or throughout a test, or even after a test finishes. Regardless of which type of application you have, or plan to build, Cypress can communicate with the backend through one of its adapters. We are currently building adapters for:
+While you'll always write your tests in JavaScript, it's often important to talk to your backend prior to a test running, or throughout a test, or even after a test finishes. Regardless of which type of application you have, or plan to build, Cypress can communicate with the backend through one of its adapters. We are currently building adapters for:
 
 * Rails
 * Node
 * .NET 
 * PHP
 
-Each adapter will be made available in each language's package system, and will have separate repo's detailing the installation, configuration, etc. Using these adapters allows Cypress to pass messages to the backend for things like:
+Each adapter will be made available in each language's package system, and will have separate repositories detailing the installation, configuration, etc. Using these adapters will allow Cypress to pass messages to the backend for things like:
 
 * Querying the database
 * Seeding the database
@@ -129,11 +129,11 @@ Each adapter will be made available in each language's package system, and will 
 * Asking if emails were sent
 * Anything else your backend needs to provide
 
-As is the philosophy of Cypress, using these adapters should be painless and simple to install. Error messages will flow directly into browser, and you'll be able to diagnose / debug easily.
+As is the philosophy of Cypress, using these adapters should be painless and simple to install. Error messages will display directly in the browser and you'll be able to diagnose / debug easily.
 
-These adapters are completely optional and are only necessary if you intend to test through to your server. If you only write Javascript unit tests or mock request/responses you won't need these.
+These adapters are completely optional and are only necessary if you intend to test end to end with your server. If you only write JavaScript unit tests or mock request/responses you won't need these.
 
-#### We use websockets, will Cypress work with that?
+#### We use WebSockets, will Cypress work with that?
 Yes.
 
 #### Will Cypress work for my CI provider?
@@ -142,11 +142,11 @@ Yes.
 #### We have the craziest most insane authentication system ever, will Cypress work with that?
 If you're using some crazy thumb-print, retinal-scan, time-based, key-changing, microphone audial decoding mechanism to log in your users, then no, Cypress won't work with that.  But seriously, Cypress is a **development** tool, which makes it easy to test your web applications. If your application is doing 100x things to make it extremely difficult to access, Cypress won't magically make it any easier.
 
-Because Cypress is a development tool, make your application accessible while in development mode. If you want, simply disable any crazy kind of authentication systems while you're in your testing environment. After all, that's why we have different environments! Normally you already have a development environment, a testing environment, a staging environment, and a production environment.  So simply expose the parts of your system you want accessible in each appropriate environment.
+Because Cypress is a development tool, you can always make your application more accessible while in your development environment. If you want, simply disable crazy steps in your authentication systems while you're in your testing environment. After all, that's why we have different environments! Normally you already have a development environment, a testing environment, a staging environment, and a production environment.  So simply expose the parts of your system you want accessible in each appropriate environment.
 
 In doing so, Cypress may not be able to give you 100% coverage without you changing anything, but that's okay. Just use different tools to test the crazier, less accessible parts of your application, and let Cypress test the other 99%.
 
-Just remember, Cypress won't make a non-testable application suddenly testable. It's on your shoulders to architect in an accessible manner.
+Just remember, Cypress won't make a non-testable application suddenly testable. It's on your shoulders to architect your code in an accessible manner.
 
 #### Can I use Cypress to script user-actions on an external site like `gmail.com`?
-No. There are already lots of tools to do that. Using Cypress to test against a 3rd party application makes no sense and isn't supported. It **may** work but the defeats the purpose of why it was created. You use Cypress *while* you develop **your** application, it helps you write your tests.
+No. There are already lots of tools to do that. Using Cypress to test against a 3rd party application is not supported. It **may** work but will defeat the purpose of why it was created. You use Cypress *while* you develop **your** application, it helps you write your tests.
