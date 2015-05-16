@@ -110,6 +110,9 @@ But Cypress is actually way beyond just a basic Javascript application running i
 
 All of these technologies together are coordinated and enable Cypress to work, which extends its capabilities far outside of the browser sandbox. Without these, Cypress would not work at all. While it's possible limitations may arise, these will be the minority. For the vast majority of your web development, Cypress will work just fine, and already **does** work.
 
+#### Seriously, I know there are security restrictions for Javascript running in the browser!
+Seriously, Cypress has already solved these issues transparently without it causing you to change anything in your application. Everything should just work. Even clearing all cookies from Javascript.
+
 #### Since Cypress runs in the browser, how can it talk to my backend?
 Regardless of which type of application you have, or plan to build, Cypress can communicate with the backend through one of its adapters. We are currently building adapters for:
 
