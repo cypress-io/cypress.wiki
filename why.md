@@ -50,6 +50,25 @@ Cypress aims to solve the biggest difficulties when it comes to testing web appl
 ## Frequently Asked Questions
 
 ##### What kinds of applications can I test with Cypress?
+Cypress was originally designed to be used in modern Javascript applications, but actually it fits in perfectly even on traditional server-side HTML based applications as well.
+
+The API scales well in both situations, however there are certain commands which are useful primarily in Javascript based applications, and won't see much usage from traditional server-side applications.
+
+Regardless of which type of application you have, or plan to build, Cypress can communicate with the backend through one of its adapters. We are currently building adapters for:
+
+* Ruby
+* Node
+* .NET 
+* PHP
+
+Each adapter will be made available in each language's package system, and will have separate repo's detailing the installation, configuration, etc. Using these adapters allows Cypress to pass messages to the backend for things like:
+
+* Querying the database
+* Seeding the database
+* Requesting specific data
+* Asking if emails were sent
+
+Cypress enables you to pick the best testing strategy. You may choose not to involve the server for most tests (which is a good thing), and mock all requests/responses to and from the server. You may also choose to perform full-blown integration tests, where no data is mocked, and everything goes through the server. The implementation is completely up to you, the developer.
 
 ##### Can I use Cypress to script user-actions on an external site like `gmail.com`?
 No. There are already lots of tools to do that. Using Cypress to test against a 3rd party application makes no sense and it's supported anyway. It **may** work but the defeats the purpose of why it was created. You use Cypress *while* you develop **your** application, it helps you write your tests.
