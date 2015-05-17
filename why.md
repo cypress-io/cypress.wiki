@@ -148,5 +148,8 @@ In doing so, Cypress may not be able to give you 100% coverage without you chang
 
 Just remember, Cypress won't make a non-testable application suddenly testable. It's on your shoulders to architect your code in an accessible manner.
 
+#### I have an insanely complex JavaScript application with dragging and dropping, complex virtual DOM interactions, async loading templates, two-way-data-binding, pushState routing, all on the latest and greatest JS framework which I wrote and released today... will Cypress work?
+Yes, definitely yes.
+
 #### Can I use Cypress to script user-actions on an external site like `gmail.com`?
 No. There are already lots of tools to do that. Using Cypress to test against a 3rd party application is not supported. It **may** work but will defeat the purpose of why it was created. You use Cypress *while* you develop **your** application, it helps you write your tests.
