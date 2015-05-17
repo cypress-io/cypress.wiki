@@ -57,7 +57,7 @@ The API scales well in both situations, however there are certain commands which
 Cypress enables you to pick the best testing strategy. You may choose not to involve the server for most tests (which is a good thing) and mock all requests/responses to and from the server. You may also choose to perform full-blown integration tests, where no data is mocked, and everything goes through the server. The implementation is completely up to you.
 
 #### Does Cypress require me to change any of my existing code?
-No. But if you're wanting to test parts of your application which are not decoupled and easily testable, you'll need to refactor those as you would for any testing. 
+No. But if you're wanting to test parts of your application which are not easily testable, you'll need to refactor those as you would for any testing. 
 
 #### How is this different than Mocha, Karma, Capybara, Protractor, SauceLabs, etc?
 Cypress is kind of a hybrid application/framework/service all rolled into one. It takes a little bit of each of those tools and brings them all together.
