@@ -51,7 +51,7 @@ There's nothing stopping you from mixing and matching these strategies by mockin
 - screenshots
 - debugging
 
-## Response
+## Responding
 - simulating delay
 - response
 - changing headers
