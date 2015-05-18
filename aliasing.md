@@ -25,7 +25,7 @@ In jQuery we can assign regular values because work is performed synchronously.
 In Cypress every command is async, so there is no immediate return value. You'd have to do something like this to get access to previously resolved values:
 
 ```js
-_this = this
+var _this = this
 
 cy.get("body").then(function($body){
   _this.body = $body
