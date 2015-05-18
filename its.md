@@ -1,26 +1,24 @@
-### its
-
 > **note:** *`cy.its()` is an alias of [`cy.invoke()`](invoke).  They're 100% identical.  `cy.its()` grammatically works better when used in an implicit assertion.*
 
-#### [cy.its( *propertyName* )](#its-property-name-usage)
+### [cy.its( *propertyName* )](#property-name-usage)
 
 `cy.its("length")` is a convenience method for returning a property's value from the current subject.  The return value will then become the next subject.
 
 ***
 
-#### [cy.its( *functionName* )](#its-function-usage)
+### [cy.its( *functionName* )](#function-usage)
 
 `cy.its("val")` can also be used to invoke functions on the subject.  The return value from this function will then become the next subject.
 
 ***
 
-#### [cy.its( *functionName*, \**arguments* )](#its-function-with-arguments-usage)
+### [cy.its( *functionName*, \**arguments* )](#function-with-arguments-usage)
 
 `cy.its("attr", "class")` will forward any additional arguments to the function call.  There are no limits to the number of arguments.
 
 ***
 
-##### its Property Name Usage
+### Property Name Usage
 
 > The current subject's `length` property becomes the new subject
 
@@ -40,7 +38,7 @@ cy.get("ul li").its("length").should("eq", 3)
 
 ***
 
-##### its Function Usage
+### Function Usage
 
 > Functions are automatically invoked
 
@@ -79,7 +77,7 @@ cy
 
 ***
 
-##### its Function with Arguments Usage
+### Function with Arguments Usage
 
 > Arguments are automatically forwarded to the function
 
@@ -114,13 +112,12 @@ cy.get("button").click().should("not.have.class", "enabled")
 
 ***
 
-##### its Errors
+### Errors
 * can not start a sequence of commands
 * may only be called on existing subject
 * undefined properties or functions will throw
 
 ***
 
-##### Related
+### Related
 1. [invoke](invoke)
-1. [then](then)
