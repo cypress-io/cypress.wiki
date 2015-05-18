@@ -33,8 +33,4 @@
 - [Sinon-Chai](tools#sinon-chai)
 - [Sinon-As-Promised](tools#sinon-as-promised)
 
-#### [Customizing](customizing)
-
-#### [Debugging](debugging)
-
 #### [Analytics](analytics)
