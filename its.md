@@ -1,4 +1,4 @@
-> **note:** *`cy.its()` is an alias of [`cy.invoke()`](invoke).  They're 100% identical.  `cy.its()` grammatically works better when used in an implicit assertion.*
+> **note:** *`cy.its()` is an synonym of [`cy.invoke()`](invoke).  They're 100% identical.  `cy.its()` grammatically works better when used in an implicit assertion.*
 
 ### [cy.its( *propertyName* )](#property-name-usage)
 
