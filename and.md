@@ -1,4 +1,4 @@
-> **note:** [`cy.and`](and) is an alias of [`cy.should`](should)
+> **note:** [`cy.and`](and) is an synonym of [`cy.should`](should)
 
 `cy.and` exists because it grammatically flows better when chaining together multiple assertions.
 
