@@ -1,3 +1,8 @@
+## 0.6.2 (05/20/2015)
+Bugfixes:
+- Using the `length` option in `querying` or `traversal` now logs out in the command log. Fixes [#40](../issues/40)
+- Other scenarios are fixed where command options would show incorrect number of object keys due to a bug in underscore's `reduce` with an object that has a `length` key. Fixes [#35](../issues/35)
+
 ## 0.6.1 (05/15/2015)
 Bugfixes:
 - Using the `length` option in traversal commands works properly now. Fixes [#38](../issues/38) 
