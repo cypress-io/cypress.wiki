@@ -1,6 +1,6 @@
 ## 0.6.3 (05/20/2015)
 Misc:
-- Ignore self signed SSL's
+- Cypress should work with self signed SSL's now
 
 ## 0.6.2 (05/20/2015)
 Bugfixes:
