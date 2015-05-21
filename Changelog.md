@@ -1,3 +1,9 @@
+## 0.6.4 (05/21/2015)
+Bugfixes:
+- Host header https protocol handling fixed
+- Incorrectly handling query params on redirects fixed
+- Other header edge cases fixed
+
 ## 0.6.3 (05/20/2015)
 Misc:
 - Cypress should work with self signed SSL's now
