@@ -1,3 +1,7 @@
+## 0.6.3 (05/20/2015)
+Misc:
+- Ignore self signed SSL's
+
 ## 0.6.2 (05/20/2015)
 Bugfixes:
 - Using the `length` option in `querying` or `traversal` commands now logs out in the command log. Fixes [#40](../issues/40)
