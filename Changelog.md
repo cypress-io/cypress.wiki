@@ -1,3 +1,7 @@
+## 0.6.6 (05/31/2015)
+Bugfixes:
+- Fixed regression related to `cy.visit` not re-visiting when current match matches remote url
+
 ## 0.6.5 (05/23/2015)
 Features:
 - When Cypress detects a regular HTTP page loading event (where we're leaving the current page and requesting a new one) it will now insert a `loading` command which indicates to the user Cypress has stopped running commands until the new page loads.
