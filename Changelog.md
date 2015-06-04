@@ -4,7 +4,7 @@ Features:
 - Hitboxes are now displayed on the screen based on the actual coordinates where an `action command` event took place
 - Click events now display event information about the `mousedown` / `mouseup` / `click` default action + propagation in the command console
 - Preventing default action on `mousedown` will no longer give focus as per the spec
-- Click events are now issued in the middle of an element (taking into account 2d transforms) and provide the coordinates in the command console and in the actual event
+- Click events are now issued in the exact center of an element (taking into account 2d transforms) and provide the coordinates in the command console and in the actual event
 - Click events now take into account whether the associated element is being covered up by another element, and will retry or fail with an exact error message if the click was unable to be issued due to this reason
 - Click events will now intelligently provide `focus` to the first focusable element on the stack at the click coordinates, or will give `focus` to the window
 - Click events will issue the click to the topmost element based on the click coordinates and not necessarily to the element you requested to be clicked (which simulates exactly how a real click works). If this happens it is noted in the command console and provides the `Actual Element Clicked`.
