@@ -1,20 +1,20 @@
 ## 0.6.8 (06/5/2015)
 Features:
-- `cy.clearCookie` and `cy.clearCookies` have been added as new commands
-- Cypress will automatically clear all cookies **before** each test run
-- Named the spec + app iframed so that inside of Chrome Dev Tools the iframe changing select will clearly distinguish which iframe is which
+- `cy.clearCookie` and `cy.clearCookies` have been added as new commands.
+- Cypress will automatically clear all cookies **before** each test run.
+- Named the spec + app iframe so that inside of Chrome Dev Tools the iframe selector will clearly distinguish which iframe is your application versus Cypress.
 
 Bugfixes:
-- Hitbox is no longer covered up by element layers on DOM revert
-- Finally tracked down and fixed edge case causing empty view to display. Fixes [#13](../issues/13)
+- Hitbox is no longer covered up by element layers on DOM revert.
+- Finally tracked down and fixed edge case causing empty view to display when tests were not empty. Fixes [#13](../issues/13)
 
 Misc:
-- `cy.visit` now accepts `{log: false}` to prevent logging out (useful in custom commands)
-- `cy.contains` is now scoped by default to the `<body>` instead of `document` which prevents it from returning elements in the `head` like `title` accidentally
+- `cy.visit` now accepts `{log: false}` to prevent logging out (useful in custom commands).
+- `cy.contains` is now scoped by default to the `<body>` instead of `document` which prevents it from returning elements in the `head` like `title`.
 
 ## 0.6.7 (06/4/2015)
 Features:
-- When reverting the DOM, associated command elements are now automatically scrolled into view
+- When reverting the DOM, associated command elements are now automatically scrolled into view.
 - Hitboxes are now displayed on the screen based on the actual coordinates where an `action command` event took place
 - Click events now display event information about the `mousedown` / `mouseup` / `click` default action + propagation in the command console
 - Preventing default action on `mousedown` will no longer give focus as per the spec
