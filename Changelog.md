@@ -1,3 +1,17 @@
+## 0.6.8 (06/5/2015)
+Features:
+- `cy.clearCookie` and `cy.clearCookies` have been added as new commands
+- Cypress will automatically clear all cookies **before** each test run
+- Named the spec + app iframed so that inside of Chrome Dev Tools the iframe changing select will clearly distinguish which iframe is which
+
+Bugfixes:
+- Hitbox is no longer covered up by element layers on DOM revert
+- Finally tracked down and fixed edge case causing empty view to display. Fixes [#13](../issues/13)
+
+Misc:
+- `cy.visit` now accepts `{log: false}` to prevent logging out (useful in custom commands)
+- `cy.contains` is now scoped by default to the `<body>` instead of `document` which prevents it from returning elements in the `head` like `title` accidentally
+
 ## 0.6.7 (06/4/2015)
 Features:
 - When reverting the DOM, associated command elements are now automatically scrolled into view
