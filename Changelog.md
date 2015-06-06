@@ -1,4 +1,8 @@
-## 0.6.8 (06/5/2015)
+## 0.6.9 (06/06/2015)
+Bugfixes:
+- Custom commands no longer error out if they are the very first `cy` command
+
+## 0.6.8 (06/05/2015)
 Features:
 - `cy.clearCookie` and `cy.clearCookies` have been added as new commands.
 - Cypress will automatically clear all cookies **before** each test run.
@@ -12,7 +16,7 @@ Misc:
 - `cy.visit` now accepts `{log: false}` to prevent logging out (useful in custom commands).
 - `cy.contains` is now scoped by default to the `<body>` instead of `document` which prevents it from returning elements in the `head` like `title`.
 
-## 0.6.7 (06/4/2015)
+## 0.6.7 (06/04/2015)
 Features:
 - When reverting the DOM, associated command elements are now automatically scrolled into view.
 - Hitboxes are now displayed on the screen based on the actual coordinates where an `action command` event took place
