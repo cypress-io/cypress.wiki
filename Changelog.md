@@ -1,7 +1,7 @@
 ## 0.6.11 (06/08/2015)
 Bugfixes:
 - `cy.clear` and `cy.type` no longer output additional error'd commands when their associated `click` fails
-- Changed scrolling elements into view to use top strategy instead of bottom which fixes times where the middle of an element was not yet in the viewport. Fixes [#41](../issues/41).
+- Changed scrolling elements into view to use top strategy instead of bottom which fixes times where the middle of an element was not yet in the viewport. Fixes [#42](../issues/42).
 
 Misc:
 - `cy.submit` now errors if its been called on >1 form element. Fixes [#41](../issues/41).
