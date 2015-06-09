@@ -1,3 +1,12 @@
+## 0.6.12 (06/09/2015)
+Bugfixes
+- When Cypress detects a `page loading` event it will now clear out the subject so the next commands cannot reference previous page DOM elements
+- `cy.check` and `cy.uncheck` will no longer output additional error'd commands when their associated `click` fails
+
+Misc:
+- `cy.type`, `cy.clear`, `cy.check`, `cy.uncheck` now all take `{force: true}` options to force the click to happen and skip additional clickable checks
+- Now when you click the giant yellow failure messages if the error is a `CypressError` instead of logging nothing it will now find the command associated to that error and display the same message as if you clicked the failed command
+
 ## 0.6.11 (06/08/2015)
 Bugfixes:
 - `cy.clear` and `cy.type` no longer output additional error'd commands when their associated `click` fails
