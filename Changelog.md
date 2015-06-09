@@ -4,7 +4,7 @@ Bugfixes:
 - Changed scrolling elements into view to use top strategy instead of bottom which fixes times where the middle of an element was not yet in the viewport
 
 Misc:
-- `cy.submit` now errors if its been called on >1 form element. [#41](../issues/41)
+- `cy.submit` now errors if its been called on >1 form element. Fixes [#41](../issues/41).
 - Coordinates and hitboxes are now logged and displayed on `cy.clear` and `cy.type`
 
 ## 0.6.10 (06/06/2015)
