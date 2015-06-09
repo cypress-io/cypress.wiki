@@ -1,3 +1,12 @@
+## 0.6.10 (06/08/2015)
+Bugfixes:
+- `cy.clear` and `cy.type` no longer output additional error'd commands when their associated `click` fails
+- Changed scrolling elements into view to use top strategy instead of bottom which fixes times where the middle of an element was not yet in the viewport
+
+Misc:
+- `cy.submit` now errors if its been called on >1 form element
+- Coordinates and hitboxes are now logged and displayed on `cy.clear` and `cy.type`
+
 ## 0.6.10 (06/06/2015)
 Bugfixes:
 - Improved clicking algorithm to reduce edge cases where element could not be clicked but should have been able to be clicked.
