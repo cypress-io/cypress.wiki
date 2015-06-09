@@ -1,4 +1,4 @@
-## 0.6.10 (06/08/2015)
+## 0.6.11 (06/08/2015)
 Bugfixes:
 - `cy.clear` and `cy.type` no longer output additional error'd commands when their associated `click` fails
 - Changed scrolling elements into view to use top strategy instead of bottom which fixes times where the middle of an element was not yet in the viewport
