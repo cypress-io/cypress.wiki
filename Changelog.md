@@ -1,5 +1,12 @@
+## 0.6.13 (06/09/2015)
+Bugfixes:
+- Traversal methods now correctly return their `$el` even when `{log: false}` option is passed
+
+Misc:
+- `cy.type` now works with `contenteditable` attributes
+
 ## 0.6.12 (06/09/2015)
-Bugfixes
+Bugfixes:
 - When Cypress detects a `page loading` event it will now clear out the subject so the next commands cannot reference previous page DOM elements
 - `cy.check` and `cy.uncheck` will no longer output additional error'd commands when their associated `click` fails
 
