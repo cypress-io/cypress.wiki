@@ -52,6 +52,7 @@
 &nbsp;&nbsp;[- fill](fill) <br>
 &nbsp;&nbsp;[- focus](focus) <br>
 &nbsp;&nbsp;[- hover](hover) <br>
+&nbsp;&nbsp;[- select](select) <br>
 &nbsp;&nbsp;[- submit](submit) <br>
 &nbsp;&nbsp;[- type](type) <br>
 &nbsp;&nbsp;[- uncheck](uncheck) <br>
