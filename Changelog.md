@@ -1,3 +1,15 @@
+## 0.6.14 (06/11/2015)
+Features:
+- Command logging has been upgraded to support "page events", which are different than commands. Now events which happen (XHR/page load/url change/spies/stubs/mocks) log out visually differently and do not use a command number. This should be easier to parse what was a real command and what was a page event.
+- When the url changes this is now logged as a page event, and its `onConsole` logs what caused it to change
+
+Misc:
+- Internal refactor / improvements to support long lived runnable objects to work with page events
+- Request Commands (now page events) have now been renamed to 'XHR'
+- `cy.document` now returns the raw document object instead of a jquery wrapped document object
+- When `cy.its` or `cy.invoke` fails it will include the current subject in the `onConsole` log
+- `cy.wait` now logs out when its referenced aliases, and its `onConsole` output displays the XHR return values
+
 ## 0.6.13 (06/09/2015)
 Bugfixes:
 - Traversal methods now correctly return their `$el` even when `{log: false}` option is passed
