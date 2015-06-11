@@ -9,6 +9,7 @@ Misc:
 - `cy.document` now returns the raw document object instead of a jquery wrapped document object
 - When `cy.its` or `cy.invoke` fails it will include the current subject in the `onConsole` log
 - `cy.wait` now logs out when its referenced aliases, and its `onConsole` output displays the XHR return values
+- `cy.hash` and `cy.url` no longer pass the return value as the command log's `message`, which made no sense and was unlike every other command
 
 ## 0.6.13 (06/09/2015)
 Bugfixes:
