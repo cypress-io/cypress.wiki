@@ -4,7 +4,7 @@
 - [Chaining](#chaining)
 - [Options](#options)
 - [Events](#events)
-- [Customizing](#customizing
+- [Customizing](#customizing)
 
 ## Async
 
