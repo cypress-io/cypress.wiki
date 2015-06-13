@@ -532,4 +532,4 @@ Cypress comes with its own API for creating custom commands. In fact, the same p
 
 This allows you to build up specific commands for your application which take their own custom arguments, and perform their own custom behavior. 
 
-For example, the first custom command you'll probably create is the canonical `login` command. This could would usually navigate to your login page, fill out a username / password combination, submit the form, and then assert that the dashboard page comes up (or whatever happens upon successful login).
+For example, the first custom command you'll probably create is the canonical `login` command. This typically would navigate the user to your `/login` url, fill out a username / password combination, submit the form, and then assert that the dashboard page comes up (or whatever happens upon successful login).
