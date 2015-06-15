@@ -10,7 +10,7 @@ Features:
 - `cy.route` now accepts an **alias** as its response
 - `cy.route` additionally accepts a special `fixture:` or `fx:` keyword which automatically loads the fixture as the response
 
-Bugfix:
+Bugfixes:
 - Clicking giant yellow CypressError now displays associated XHR error in the console
 
 Misc:
