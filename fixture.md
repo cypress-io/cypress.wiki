@@ -56,6 +56,53 @@ Cypress will additionally automatically rewrite and format your fixture files. T
 
 ***
 
+> Usage with `cy.route()`
+
+Fixtures can be referenced directly by the special keywords: `fixture:` and `fx:`.
+
+This enables you to set a fixture as the response for a route without having to first use the `cy.fixture` command.
+
+Example 1:
+
+```javascript
+cy.route("GET", /users/, "fixture:users") // these are the same
+cy.route("GET", /users/, "fx:users")      // these are the same
+```
+
+This saves you from having to explicitly load the fixture first.
+
+It also saves you from having to provide a reference directly to the fixture data.
+
+Example 2:
+
+```javascript
+cy
+  .fixture("users").then(function(json){
+    cy.route("GET", /users/, json)
+  })
+```
+
+However if you still need access to the fixture data, instead of yielding the fixture's data in Example #2, we can make use of aliasing.
+
+Example 3:
+
+```javascript
+cy
+  .fixture("users").as("usersJSON")
+  .route("GET", /users/, "@usersJSON")
+  ...
+  ...
+  ...
+  .then(function(){
+    // we have access to this.usersJSON since it was aliased
+    this.usersJSON
+  })
+```
+
+Using an alias provides a benefit of terseness, readability, but still allowing you access to the alias'd object later on.
+
+***
+
 ### More about Fixtures
 For a detailed explanation of when and why to use fixtures, [read more about fixtures here](fixtures).
 
