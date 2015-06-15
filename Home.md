@@ -149,6 +149,9 @@
 * [ng (repeater)](ng_repeater)
 * [ng (binding)](ng_binding)
 
+##### Fixtures
+* [fixture](fixture)
+
 ##### Local Storage
 * [clearLocalStorage](clearLocalStorage)
 
