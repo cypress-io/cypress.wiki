@@ -90,9 +90,9 @@ Example 3:
 cy
   .fixture("users").as("usersJSON")
   .route("GET", /users/, "@usersJSON")
-  ...
-  later on
-  ...
+
+  ...later on...
+
   .then(function(){
     // we have access to this.usersJSON since it was aliased
     this.usersJSON
