@@ -97,7 +97,9 @@ cy
   })
 ```
 
-Using an alias provides a benefit of terseness, readability, but still allowing you access to the alias'd object later on.
+Using an alias provides the benefit of terseness and readability, yet still allows you access to the alias'd object later on for direct manipulation.
+
+This is useful when asserting about values in the fixture object, or perhaps changing its values prior to handing it off to a `cy.route`.
 
 ***
 
