@@ -35,6 +35,7 @@
 
 #### [Fixtures](fixtures)
 - [What are fixtures](fixtures#what-are-fixtures)
+- [Supported Formats](fixtures#supported-formats)
 - [Fixtures vs Factories](fixtures#fixtures-vs-factories)
 - [Routing Responses](fixtures#routing-responses)
 - [Organizing](fixtures#organizing)
