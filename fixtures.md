@@ -1,5 +1,6 @@
 ### Fixtures
 - [What are fixtures](#what-are-fixtures)
+- [Supported Formats](#supported-formats)
 - [Fixtures vs Factories](#fixtures-vs-factories)
 - [Routing Responses](#routing-responses)
 - [Organizing](#organizing)
