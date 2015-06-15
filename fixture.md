@@ -42,6 +42,18 @@ Cypress will search for files called `admin` and resolve the first one in this o
 
 ***
 
+### Notes
+
+> Validation
+
+Cypress will automatically validate your fixtures. If your `.json`, `.js`, or `.coffee`  files contain syntax errors, they will automatically be sent to your client.
+
+> Formatting
+
+Cypress will additionally automatically rewrite and format your fixture files. That means you can paste in a single line of `json` for instance, and the next time Cypress serves this fixture, it will format / indent the `json` which makes it easier to read and debug.
+
+***
+
 ### More about Fixtures
 For a detailed explanation of when and why to use fixtures, [read more about fixtures here](fixtures).
 
