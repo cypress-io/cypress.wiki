@@ -16,7 +16,7 @@ Bugfix:
 Misc:
 - RegExp arguments are now properly formatted in the command log
 - Update `bluebird` to `2.9.27`
-- Update `glob` to 
+- Update `glob` to `5.0.10`
 
 ## 0.6.14 (06/11/2015)
 Features:
