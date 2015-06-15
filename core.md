@@ -34,5 +34,9 @@
 - [Sinon-As-Promised](tools#sinon-as-promised)
 
 #### [Fixtures](fixtures)
+- [What are fixtures](fixtures#what-are-fixtures)
+- [Fixtures vs Factories](fixtures#fixtures-vs-factories)
+- [Routing Responses](fixtures#routing-responses)
+- [Organizing](fixtures#organizing)
 
 #### [Debugging](debugging)
