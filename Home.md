@@ -39,6 +39,8 @@
 - [Sinon-Chai](tools#sinon-chai)
 - [Sinon-As-Promised](tools#sinon-as-promised)
 
+#### [Fixtures](fixtures)
+
 ##### [Debugging](debugging)
 
 ## Installation
