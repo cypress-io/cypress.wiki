@@ -69,9 +69,7 @@ cy.route("GET", /users/, "fixture:users") // these are the same
 cy.route("GET", /users/, "fx:users")      // these are the same
 ```
 
-This saves you from having to explicitly load the fixture first.
-
-It also saves you from having to provide a reference directly to the fixture data.
+This saves you from having to explicitly load the fixture first like in Example #2.
 
 Example 2:
 
