@@ -3,9 +3,9 @@ Loads a single fixture by name.
 
 If extension is omitted Cypress will attempt to resolve the fixture's name by order of these extensions:
 
-1. json
-2. js
-3. coffee
+* `.json`
+* `.js`
+* `.coffee`
 
 ***
 
