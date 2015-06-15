@@ -93,6 +93,9 @@
 &nbsp;&nbsp;[- ng (model)](ng-model) <br>
 &nbsp;&nbsp;[- ng (repeater)](ng-repeater) <br>
 
+&nbsp;&nbsp;**Fixtures** <br>
+&nbsp;&nbsp;[- fixture](fixture) <br>
+
 &nbsp;&nbsp;**Local Storage** <br>
 &nbsp;&nbsp;[- clearLocalStorage](clearlocalstorage) <br>
 
