@@ -22,6 +22,8 @@ force | false | Forces click, disables error checking prior to click
 timeout | 4000 | Time to wait before timing out
 interval | 50 | Interval which to retry a click
 
+***
+
 ### Usage
 
 > Click the button
