@@ -35,7 +35,7 @@ cy.get("button").click()
 cy.click({force: true})
 ```
 
-This is useful when you just want a click simulated like a real click but want to disable the error checking that happens prior to a click.
+This is useful when you want the click issued no matter what. Forcing a click disables the error checking that happens prior to a click.
 
 Be careful with this method though because it allows the click to happen where it might actually be impossible for a real user to click.
 
