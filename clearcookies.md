@@ -20,4 +20,4 @@ cy
   .url().should("eq", "login")
 ```
 
-As you can see in the example above, when we first login we are probably given a `session cookie`. After invoking `cy.clearCookies` this would have cleared all the cookies, and upon navigating to a authorized page, our server should have redirected us back to login.
+In this example, when first login our server sends us back a `session cookie`. After invoking `cy.clearCookies` this would have cleared the session cookie, and upon navigating to a authorized page, our server should have redirected us back to login.
