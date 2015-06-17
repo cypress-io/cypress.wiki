@@ -1,6 +1,6 @@
 ### [cy.clearCookies()](#usage)
 
-Clears all of the cookies.
+Clears all of the browser cookies.
 
 Cypress automatically invokes this command **between** each test.
 
