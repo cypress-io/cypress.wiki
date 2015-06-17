@@ -2,9 +2,9 @@
 
 Clears all of the browser cookies.
 
-Cypress automatically invokes this command **between** each test.
+Cypress automatically invokes this command **between** each test to prevent state from building up.
 
-This command is only useful if you want to clear cookies within a single test.
+Therefore you won't need to invoke this command normally unless you're using it to clear cookies within a single test.
 
 ***
 
