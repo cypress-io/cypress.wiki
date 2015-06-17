@@ -42,7 +42,7 @@ cy.get("button").click()
 ```javascript
 // this will disable the built-in logic for ensuring 
 // the element is visible, and is physically clickable
-cy.click({force: true})
+cy.get("input[type=submit]").click({force: true})
 ```
 
 This is useful when you want the click issued no matter what. Forcing a click disables the error checking that happens prior to a click.
