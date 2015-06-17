@@ -1,3 +1,7 @@
+## 0.7.2 (06/17/2015)
+Bugfixes:
+- Removed factoring in the total time a test has been running when determining when its command timeout. This fixes a bug where commands down the chain would timeout earlier than their specified `{timeout: num}` option.
+
 ## 0.7.1 (06/16/2015)
 Bugfixes:
 - DOM commands which can retry now correctly support `{timeout: num}` options which will raise the timeout beyond the standard `commandTimeout` from `cypress.json`
