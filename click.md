@@ -10,6 +10,8 @@ Click will automatically wait and retry until the element becomes "clickable". I
 
 Cypress will scroll the element into view prior to attempting the click.
 
+***
+
 ### [cy.click( *options* )](#options-usage)
 
 Click supports these options:
