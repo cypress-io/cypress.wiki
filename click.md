@@ -19,7 +19,7 @@ Click supports these options:
 Option | Default | Notes
 --- | --- | --- 
 force | false | Forces click, disables error checking prior to click
-timeout | 4000 | Time to wait before timing out
+timeout | 4000 | Total time to retry the click
 interval | 50 | Interval which to retry a click
 
 ***
