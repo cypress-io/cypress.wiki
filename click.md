@@ -4,19 +4,25 @@ Clicks the current subject.
 
 Like all child commands, `click` returns the current subject for further chaining.
 
-Like all `action` commands, the subject must be visible in order to be clicked.
+Like all `action` commands, the DOM subject must be in a "clickable" state prior to the click event happening.
+
+Click will automatically wait and retry until the element becomes "clickable". It must be visible and not covered by another element.
+
+Cypress will scroll the element into view prior to attempting the click.
 
 ### [cy.click( *options* )](#options-usage)
 
-Pass DOM command options including `{force: true}` to change the click's behavior.
+Click supports these options:
+
+Option | Default | Notes
+--- | --- | --- 
+force | false | Forces click, disables error checking prior to click
+timeout | 4000 | Time to wait before timing out
+interval | 50 | Interval which to retry a click
 
 ### Usage
 
 > Click the button
-
-```html
-<button type="submit">Submit</button>
-```
 
 ```js
 // returns <button type="submit">Submit</button>
