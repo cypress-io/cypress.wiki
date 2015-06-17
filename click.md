@@ -8,7 +8,7 @@ Like all `action` commands, the subject must be visible in order to be clicked.
 
 ### [cy.click( *options* )](#options-usage)
 
-Pass DOM command options or `{force: true}` to change the click's behavior.
+Pass DOM command options including `{force: true}` to change the click's behavior.
 
 ### Usage
 
