@@ -54,6 +54,7 @@ Be careful with this option because it allows the click to happen where it might
 ### Notes
 
 > Event Simulation
+
 ```js
 // mousedown
 // mouseup
