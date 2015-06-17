@@ -30,7 +30,8 @@ cy.get("button").click()
 > Force a click
 
 ```javascript
-// this will disable the built-in logic for ensuring the element is visible, and is physically clickable
+// this will disable the built-in logic for ensuring 
+// the element is visible, and is physically clickable
 cy.click({force: true})
 ```
 
