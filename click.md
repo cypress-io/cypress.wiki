@@ -63,6 +63,8 @@ cy.get("input[type=submit]").click()
 // click
 ```
 
+***
+
 > Mousedown cancellation will not cause focus
 
 If the mousedown event has its default action prevented (`e.preventDefault()`) then the element will not receive focus (which matches the spec).
