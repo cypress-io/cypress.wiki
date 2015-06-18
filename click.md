@@ -70,5 +70,6 @@ If the mousedown event has its default action prevented (`e.preventDefault()`) t
 ***
 
 > Coordinates of a click
+
 Additionally the coordinates of the click will be recorded the exact moment the click happens. When hovering over the `click` command Cypress will display a red "hitbox" indicator visually showing you where the click event occurred on the page.
 
