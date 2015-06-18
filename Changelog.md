@@ -1,3 +1,9 @@
+## 0.7.4 (06/18/2015)
+Misc:
+- Attempting to `cy.click` a select element will now throw an error. The error guides you to using the `cy.select` command, as that is the command you should use to change a `<select>` value.
+- `cy.route` responses are now validated. If responses are `null` or `undefined` Cypress will throw a very specific error message.
+- Cypress will now display `cypress.json` parse errors when attempting to boot a project when there is a syntax error in `cypress.json`.
+
 ## 0.7.3 (06/17/2015)
 Features:
 - `cy.select` will now output a command log
