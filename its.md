@@ -57,7 +57,7 @@ cy
 
 ```js
 // as a slightly verbose approach
-cy.get("input").its("getKendoDropDownList").and(function(dropDownList){
+cy.get("input").its("getKendoDropDownList").then(function(dropDownList){
   // the return of $input.getKendoDropDownList() has now become the new subject
 
   // whatever the select method returns becomes the next subject after this
