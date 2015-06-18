@@ -53,14 +53,19 @@ Be careful with this option because it allows the click to happen where it might
 
 ### Notes
 
-> Event Simulation
+> Events which are fired
 
 ```js
+cy.get("input[type=submit]").click()
 // mousedown
+// focus
 // mouseup
 // click
-cy.get("input[type=submit]").click()
 ```
+
+> Mousedown cancellation will not cause focus
+
+If the mousedown event's has its default action prevented (`e.preventDefault()`) then the element will not receive focus (which matches the spec).
 
 ***
 
