@@ -2,6 +2,7 @@
 Features:
 - `cy.select` will now output a command log
 - `cy.select` will now have `click` / `focus` events fired on itself and the selected options (as per the spec)
+- `cy.select` is now inline with the other `Action` commands and will retry until the element naturally becomes selectable.
 
 Bugfixes:
 - `Action` command options are now property formatted, instead of saying `Object{4}` they will display the overridden default options - ie: `force`, `timeout`, `interval`.
