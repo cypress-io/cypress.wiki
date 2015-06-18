@@ -11,7 +11,7 @@ Features:
 - `cy.select` is now inline with the other `Action` commands and will retry until the element naturally becomes selectable.
 
 Bugfixes:
-- `Action` command options are now property formatted, instead of saying `Object{4}` they will display the overridden default options - ie: `force`, `timeout`, `interval`.
+- `Action` command options are now properly formatted, instead of saying `Object{4}` they will display the overridden default options - ie: `force`, `timeout`, `interval`.
 - Sending `{force: true}` to `Action` commands will no longer error out if the element is not visible. Forcing the action to take place now correctly removes all error checking prior to issuing the action and events.
 
 Misc:
