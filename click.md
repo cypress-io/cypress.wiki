@@ -67,11 +67,21 @@ The events are fired exactly to the spec, including the coordinates of where the
 
 At the moment, `mouseover` and `mouseout` events are not fired but this will be done soon.
 
+Additionally if the `mousedown` event causes the element to be removed from the DOM, the remaining events should continue to be fired, but to the resulting element left below the removed element.  This has also not been implemented but will be implemented at some point as well.
+
+***
+
+> Focus is given to the first focusable element
+
+Just like real browsers, clicking for example a `<span>` inside of a `<button>` will properly give the focus to the button, since that's what would happen in a real user scenario.
+
+However Cypress additionally handles situations where a child descendent is clicked inside of a focusable parent, but actually isn't visually inside the parent (per the CSS Object Model). In those cases if no focusable parent is found the window is given focus instead (which matches a real browser).
+
 ***
 
 > Mousedown cancellation will not cause focus
 
-If the mousedown event has its default action prevented (`e.preventDefault()`) then the element will not receive focus (which matches the spec).
+If the mousedown event has its default action prevented (`e.preventDefault()`) then the element will not receive focus as per the spec.
 
 ***
 
