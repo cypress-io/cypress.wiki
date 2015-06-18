@@ -1,3 +1,15 @@
+## 0.7.3 (06/17/2015)
+Features:
+- `cy.select` will now output a command log
+- `cy.select` will now have `click` / `focus` events fired on itself and the selected options (as per the spec)
+
+Bugfixes:
+- `Action` command options are now property formatted, instead of saying `Object{4}` they will display the overridden default options - ie: `force`, `timeout`, `interval`.
+- Sending `{force: true}` to `Action` commands will no longer error out if the element is not visible. Forcing the action to take place now correctly removes all error checking prior to issuing the action and events.
+
+Misc:
+- Removed stack traces on `AssertionErrors` in the console since those come from `chai` and are basically useless.
+
 ## 0.7.2 (06/17/2015)
 Bugfixes:
 - Removed factoring in the total time a test has been running when determining when its command timeout. This fixes a bug where commands down the chain would timeout earlier than their specified `{timeout: num}` option.
