@@ -1,6 +1,6 @@
 ### [cy.click()](#usage)
 
-Clicks the current subject.
+Clicks the current DOM subject.
 
 Like all child commands, `click` returns the current subject for further chaining.
 
