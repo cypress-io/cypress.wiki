@@ -46,7 +46,7 @@ Cypress will search for files called `admin` and resolve the first one in this o
 
 > Nesting
 
-You can next fixtures within folders and reference them by defining the route to the file:
+You can nest fixtures within folders and reference them by defining the route to the file:
 
 `{your project root}/tests/_fixtures/users/admin.json`
 
