@@ -44,6 +44,20 @@ Cypress will search for files called `admin` and resolve the first one in this o
 
 ### Notes
 
+> Nesting
+
+You can next fixtures within folders and reference them by defining the route to the file:
+
+`{your project root}/tests/_fixtures/users/admin.json`
+
+```js
+cy.fixture("users/admin.json")
+```
+
+
+
+***
+
 > Validation
 
 Cypress will automatically validate your fixtures. If your `.json`, `.js`, or `.coffee`  files contain syntax errors, they will automatically be sent to your client.
