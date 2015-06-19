@@ -1,7 +1,7 @@
 ## 0.7.5 (06/19/2015)
 Bugfixes:
 - `cy.click` now takes into account being covered by a fixed positioned element and will increase the window's scroll offset to account for this. There are still more improvements to be made before this is bulletproof though.
-- `cy.contains` could potentially resolve to a null subject if the matching content was split across multiple nested children elements. This has been fixed and contains will now return the first, deepest element which contains text potentially spread over multiple text nodes and/or children element.
+- `cy.contains` could potentially resolve to a null subject if the matching content was split across multiple nested children elements. This has been fixed and contains will now return the first, deepest element which contains text potentially spread over multiple text nodes and/or children elements.
 
 ## 0.7.4 (06/18/2015)
 Misc:
