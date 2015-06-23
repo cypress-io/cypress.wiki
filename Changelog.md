@@ -1,3 +1,7 @@
+## 0.7.6 (06/23/2015)
+Bugfixes:
+- Prevent infinite loop due to a trifecta of rare circumstances with `cy.click`. Clicking will now retry async after it attempts to scroll past the element covering up the desired clickable element. Fixes [#46](../issues/46).
+
 ## 0.7.5 (06/19/2015)
 Bugfixes:
 - `cy.click` now takes into account being covered by a fixed positioned element and will increase the window's scroll offset to account for this. There are still more improvements to be made before this is bulletproof though.
