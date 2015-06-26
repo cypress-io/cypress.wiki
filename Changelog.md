@@ -7,6 +7,9 @@ Features:
 - `cy.type` now accepts the following special character sequences: `{selectall}`, `{del}`, `{backspace}`, `{esc}`, `{{}`, `{enter}`, `{leftarrow}`, `{rightarrow}`
 - `cy.type` implements `cursor` and `selection` and `range` accurately like a real keyboard
 - `cy.type` now fires change events exactly like real browsers when `{enter}` is used
+- `cy.type` will fire `textInput` and `input` events exactly like a real browser.
+- `cy.type` now follows all of the spec in regards to `preventingDefault` on any event that would insert a character such as `keydown`, `keypress`, `textInput`
+- `cy.type` events should be `100%` identical to real browser `KeyboardEvents` including `charCode`, `which`, `keyCode`, `data`, etc
 - `input` events are now correctly fired when `cy.select` chooses an `<option>`
 
 Bugfixes:
