@@ -71,6 +71,68 @@ Additionally `change` events will be fired either when the `{enter}` key is pres
 
 ***
 
+> Event Cancellation
+
+Cypress respects all default browser behavior when events are cancelled.
+
+```javascript
+// prevent the key from being inserted
+// by canceling keydown, keypress, or textInput
+$("#username").on("keydown", function(e){
+  e.preventDefault()
+})
+
+// Cypress will not insert any characters if keydown, keypress, or textInput is cancelled
+// which matches the default behavior of browsers
+cy.get("#username").type("bob@gmail.com").should("have.value", "") // true
+```
+
+***
+
+> Event Firing
+
+The following rules have been implemented which match real browser behavior (and the spec)
+
+1. Cypress respects not firing subsequent events if previous ones were cancelled
+2. Cypress will fire `keypress` only if that key is supposed to actually fire `keypress`
+3. Cypress will fire `textInput` only if typing that key would have inserted an actual character
+4. Cypress will fire `input` only if typing that key modifies or changes the value of the element
+
+***
+
+> Default form submissions behavior
+
+Cypress automatically matches the spec and browser behavior when pressing the `{enter}` key when the input belongs to a `<form>`
+
+This behavior is defined here: [Form Implicit Submission](https://html.spec.whatwg.org/multipage/forms.html#implicit-submission)
+
+For instance the following will submit the form.
+
+```html
+<form action="/login">
+  <input id="username" />
+  <input id="password" />
+  <button type="submit">Log In</button>
+</form>
+```
+
+```javascript
+cy
+  .get("#username").type("bob@example.com")
+  .get("#password").type("pass{enter}")
+```
+
+Because there are multiple `inputs` and one `submit` button, Cypress submits the form (and fires submit events) as well as a synthetic `click` event to the `button`.
+
+Additionally Cypress handles these other situations as defined in the spec:
+
+1. Does not submit form if there are multiple inputs but no `submit` button as defined in the spec as `input[type=submit]` or `button[type!=button]`
+2. Does not submit form if the `submit` button is disabled.
+3. Submits form and fires a synthetic `click` event to the default button (which is the first child `submit` button from the form).
+4. Submits form but does not fire synthetic `click` if there is only 1 `input` but no `submit` button
+
+Naturally if the form's `submit` event is `preventedDefault` the form will not actually be submitted.
+
 ### Options Usage
 
 > Force a click to happen prior to type
