@@ -33,13 +33,7 @@ delay | 10 | Delay after each keypress
 
 ### Usage
 
-> Type into the textarea.
-
-```html
-<form>
-  <textarea rows="4" cols="50"></textarea>
-</form>
-```
+> Type into a textarea.
 
 ```js
 // issues all key-based events
