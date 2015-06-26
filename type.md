@@ -69,6 +69,8 @@ The following events will be fired based on what key was pressed identical to th
 
 Additionally `change` events will be fired either when the `{enter}` key is pressed (and the value has changed since the last focus event), or whenever the element loses focus. This should match the behavior of `Chrome` identically. 
 
+***
+
 ### Options Usage
 
 > Force a click to happen prior to click
