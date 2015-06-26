@@ -21,6 +21,7 @@ Features:
 - `change` events are now fired exactly how a browser does (when an input loses focus and its value has changed since its last focus event). You'll see these fire after you use `cy.blur` directly, or use another `action command` on another element.
 
 Bugfixes:
+- Using `cy.type` in an `input[type=number]` will no longer prepend the value. Fixes [#26](../issues/26).
 - `[contenteditable]` elements can now be focused and blurred
 - `aborting` during `click` / `dblclick` now correctly cancels remaining queued click/dblclick events
 
