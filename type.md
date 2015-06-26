@@ -60,6 +60,46 @@ Be careful with this option because it allows the type to happen where it might 
 
 ***
 
+### Known Issues
+
+> Native input[type=date,datetime,datetime-local,month,year,color]
+
+Special input types are not yet supported because browsers implement these outside of what Javascript has access to and they also depend on OS regional settings.  The fix however is relatively simple - Cypress will require you to type the final *formatted* value that the input will be set to - and then all will work.
+
+This will be fixed shortly.
+
+***
+
+> Tabbing does not work
+
+You may think `cy.get("input").type("foo{tab}")` works but it doesn't.  Tabbing will actually be implemented as a separate **action command** as `cy.tab` and support things like multiple tabs, tabbing in reverse, or tabbing **to** a specific element.
+
+This is being worked on currently and will be fixed shortly.
+
+***
+
+> Typing directly into the document
+
+Currently Cypress requires you type directly into an element, but there is a use case for just "typing" as a user would but not to a focused element. Your app may implement this for things such as keyboard shortcuts, where you bind to the `KeyboardEvents` on the document.
+
+This will be fixed shortly and you'll be able to do things like `cy.document().type("...")`
+
+***
+
+> Key Combinations do not work
+
+`cy.type` does not yet have the ability to specific key combinations like `CTRL + R` or `SHIFT + ALT + Q`.
+
+This will be upgraded sometime soon.
+
+***
+
+> Preventing mousedown does not prevent typing
+
+In a real browser preventing the mousedown on a form field will prevent it from receiving focus and thus prevent it from being able to be typed into. Currently Cypress does not factor this in, although it is relatively trivial to implement.
+
+***
+
 ### Notes
 
 > Mimics user behavior
