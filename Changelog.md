@@ -1,6 +1,8 @@
 ## 0.8.0 (06/26/2015)
 Summary: 
 - `cy.type` now implements all DOM events to simulate every aspect of typing on a real keyboard
+
+Upcoming:
 - `cy.tab` is coming soon
 - `cy.type` combo's like "CTRL/META/ALT+key" is coming soon
 - Using `cy.type` on the document (and not a specific element) is coming soon
