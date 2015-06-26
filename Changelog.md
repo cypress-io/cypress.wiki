@@ -1,6 +1,7 @@
 ## 0.8.0 (06/26/2015)
 Summary: 
 - `cy.type` now implements all DOM events to simulate every aspect of typing on a real keyboard
+- The [type docs have been updated to reflect these changes](type)
 
 Upcoming:
 - `cy.tab` is coming soon
