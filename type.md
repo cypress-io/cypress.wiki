@@ -114,7 +114,7 @@ cy.get("[contenteditable]").type("some text!")
 
 > Events that fire
 
-Cypress implements all events which `Chrome` fires as part of typing in a real keyboard. [Read the notes below](#notes) for more information.
+Cypress implements all events which `Chrome` fires as part of typing in a real keyboard. Read the section: **Simulated Events vs Native Events** below for more information.
 
 The following events will be fired based on what key was pressed identical to the event spec.
 
