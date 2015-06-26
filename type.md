@@ -68,6 +68,16 @@ Be careful with this option because it allows the type to happen where it might 
 
 ### Notes
 
+> Key Events Table
+
+Cypress will print out a table of key events which detail which key was pressed, its `which` character code, and the events that happened as a result of that key press.
+
+Events which were `defaultPrevented` may prevent other events from firing and those will show up as blank.  For instance, canceling `keydown` will not fire `keypress` or `textInput` or `input`, but will fire `keyup`.
+
+Additionally events which cause a `change` event to fire (such as typing `{enter}` will display that these caused a change event.
+
+***
+
 > Simulated Events vs Native Events
 
 When Cypress is running on your local computer, all events are simulated identically to real native events.
