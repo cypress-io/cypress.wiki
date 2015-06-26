@@ -70,9 +70,9 @@ Be careful with this option because it allows the type to happen where it might 
 
 > Key Events Table
 
-Cypress will print out a table of key events which detail which key was pressed, its `which` character code, and the events that happened as a result of that key press.
+Cypress will print out a table of key events which detail the keys that were pressed.  Each contain will contain the `which` character code, and the events that happened as a result of that key press.
 
-Events which were `defaultPrevented` may prevent other events from firing and those will show up as blank.  For instance, canceling `keydown` will not fire `keypress` or `textInput` or `input`, but will fire `keyup`.
+Events which were `defaultPrevented` may prevent other events from firing and those will show up as blank.  For instance, canceling `keydown` will not fire `keypress` or `textInput` or `input`, but will fire `keyup` (which matches the spec).
 
 Additionally events which cause a `change` event to fire (such as typing `{enter}` will display that these caused a change event.
 
