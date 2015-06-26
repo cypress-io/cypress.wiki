@@ -9,8 +9,8 @@ Text may include these special character sequences:
 Sequence | Notes
 --- | ---
 {{} | Types the literal `{` key
-{esc} | Types the Escape Key
-{enter} | Types the Enter Key
+{esc} | Types the Escape key
+{enter} | Types the Enter key
 {selectall} | Selects all text by creating a `selection range`
 {del} | Deletes character to the right of the cursor.
 {backspace} | Deletes character to the left of the cursor
