@@ -159,7 +159,7 @@ The following rules have been implemented which match real browser behavior (and
 
 ***
 
-> Default form submissions behavior
+> Implicit form submission behavior
 
 Cypress automatically matches the spec and browser behavior when pressing the `{enter}` key when the input belongs to a `<form>`
 
