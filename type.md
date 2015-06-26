@@ -20,7 +20,7 @@ Sequence | Notes
 
 ### [cy.type( *text*, *options* )](#options-usage)
 
-Click supports these options:
+Type supports these options:
 
 Option | Default | Notes
 --- | --- | --- 
@@ -46,6 +46,25 @@ delay | 10 | Delay after each keypress
 // and returns <textarea> for further chaining
 cy.get("textarea").type("Hello world")
 ```
+
+***
+
+### Options Usage
+
+> Force a click to happen prior to click
+
+```javascript
+// this will disable the built-in logic for ensuring 
+// the element is visible, and is physically clickable
+// prior to typing into it
+cy.get("input[type=text]").type("foobarbaz", {force: true})
+```
+
+Type issues a [`click`](click action command) prior to typing. Because of this, it is useful to force the click to happen. Forcing a click disables error checking prior to the click.
+
+Be careful with this option because it allows the type to happen where it might actually be impossible for a real user to type.
+
+***
 
 ### Notes
 
