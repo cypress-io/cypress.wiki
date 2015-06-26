@@ -67,7 +67,7 @@ The following events will be fired based on what key was pressed identical to th
 
 `beforeinput` is not fired even though it is in the spec because browsers have not adopted it.
 
-Additionally `change` events will be fired either when the `{enter}` key is pressed (and the value has changed since the last focus event), or whenever the element loses focus. This should match the behavior of `Chrome` identically. 
+Additionally `change` events will be fired either when the `{enter}` key is pressed (and the value has changed since the last focus event), or whenever the element loses focus. This matches the behavior of browsers.
 
 ***
 
