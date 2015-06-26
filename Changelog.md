@@ -6,6 +6,8 @@ Features:
 - `cy.type` now outputs "Key Events Table" which is a `console.table` of every key typed, the `charCode`, all events that fired, and whether any were `preventedDefault`
 - `cy.type` now accepts the following special character sequences: `{selectall}`, `{del}`, `{backspace}`, `{esc}`, `{{}`, `{enter}`, `{leftarrow}`, `{rightarrow}`
 - `cy.type` implements `cursor` and `selection` and `range` accurately like a real keyboard
+- `cy.type` now fires change events exactly like real browsers when `{enter}` is used
+- `input` events are now correctly fired when `cy.select` chooses an `<option>`
 
 Bugfixes:
 - `[contenteditable]` elements can now be focused and blurred
