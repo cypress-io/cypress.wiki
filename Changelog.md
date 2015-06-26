@@ -3,6 +3,7 @@ Summary:
 - `cy.type` now implements all DOM events to simulate every aspect of typing on a real keyboard
 - `cy.tab` is coming soon
 - `cy.type` combo's like "CTRL/META/ALT+key" is coming soon
+- Using `cy.type` on a document (and not a specific element) is coming soon
 
 Features:
 - `cy.type` now outputs "Key Events Table" which is a `console.table` of every key typed, the `charCode`, all events that fired, and whether any were `preventedDefault`
