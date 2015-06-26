@@ -36,12 +36,38 @@ delay | 10 | Delay after each keypress
 > Type into a textarea.
 
 ```js
-// issues all key-based events
+// issues all keyboard events
 // and returns <textarea> for further chaining
 cy.get("textarea").type("Hello world")
 ```
 
 ***
+
+> Mimics user behavior
+
+```javascript
+// each keypress is delayed 10ms by default
+// which simulates how a very fast user types!
+cy.get("[contenteditable]").type("some text!")
+```
+
+***
+
+> Events that fire
+
+Cypress implements all events which `Chrome` fires as part of typing in a real keyboard. [Read the notes below](#notes) for more information.
+
+The following events will be fired based on what key was pressed identical to the event spec.
+
+* keydown
+* keypress
+* textInput
+* input
+* keyup
+
+`beforeinput` is not fired even though it is in the spec because browsers have not adopted it.
+
+Additionally `change` events will be fired either when the `{enter}` key is pressed (and the value has changed since the last focus event), or whenever the element loses focus. This should match the behavior of `Chrome` identically. 
 
 ### Options Usage
 
