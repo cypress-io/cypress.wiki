@@ -1,8 +1,11 @@
 ## 0.8.0 (06/26/2015)
-Features:
+Summary: 
 - `cy.type` now implements all DOM events to simulate every aspect of typing on a real keyboard
+
+Features:
 - `cy.type` now outputs "Key Events Table" which is a `console.table` of every key typed, the `charCode`, all events that fired, and whether any were `preventedDefault`
 - `cy.type` now accepts the following special character sequences: `{selectall}`, `{del}`, `{backspace}`, `{esc}`, `{{}`, `{enter}`, `{leftarrow}`, `{rightarrow}`
+- `cy.type` implements `cursor` and `selection` and `range` accurately like a real keyboard
 
 Bugfixes:
 - `[contenteditable]` elements can now be focused and blurred
