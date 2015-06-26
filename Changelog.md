@@ -3,7 +3,7 @@ Summary:
 - `cy.type` now implements all DOM events to simulate every aspect of typing on a real keyboard
 - `cy.tab` is coming soon
 - `cy.type` combo's like "CTRL/META/ALT+key" is coming soon
-- Using `cy.type` on a document (and not a specific element) is coming soon
+- Using `cy.type` on the document (and not a specific element) is coming soon
 
 Features:
 - `cy.type` now outputs "Key Events Table" which is a `console.table` of every key typed, the `charCode`, all events that fired, and whether any were `preventedDefault`
@@ -13,10 +13,12 @@ Features:
 - `cy.type` will fire `textInput` and `input` events exactly like a real browser.
 - `cy.type` now follows all of the spec in regards to `preventingDefault` on any event that would insert a character such as `keydown`, `keypress`, `textInput`
 - `cy.type` events should be `100%` identical to real browser `KeyboardEvents` including `charCode`, `which`, `keyCode`, `data`, etc
+- `cy.type` now inserts a small delay `10ms` between each keystroke to simulate a real user typing
 - `input` events are now correctly fired when `cy.select` chooses an `<option>`
 
 Bugfixes:
 - `[contenteditable]` elements can now be focused and blurred
+- `aborting` during `click` / `dblclick` now correctly cancels remaining queued click/dblclick events
 
 Misc:
 - `console.groups` are now collapsed by default
