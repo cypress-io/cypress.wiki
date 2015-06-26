@@ -82,8 +82,8 @@ $("#username").on("keydown", function(e){
   e.preventDefault()
 })
 
-// Cypress will not insert any characters if keydown, keypress, or textInput is cancelled
-// which matches the default behavior of browsers
+// Cypress will not insert any characters if keydown, keypress, or textInput
+// is cancelled - which matches the default behavior of browsers
 cy.get("#username").type("bob@gmail.com").should("have.value", "") // true
 ```
 
