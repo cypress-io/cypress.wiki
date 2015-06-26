@@ -135,6 +135,8 @@ The spec defines the **submit** button as the first `input[type=submit]` or `but
 
 Of course if the form's `submit` event is `preventedDefault` the form will not actually be submitted.
 
+***
+
 ### Options Usage
 
 > Force a click to happen prior to type
