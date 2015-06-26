@@ -43,6 +43,25 @@ cy.get("textarea").type("Hello world")
 
 ***
 
+### Options Usage
+
+> Force a click to happen prior to type
+
+```javascript
+// this will disable the built-in logic for ensuring 
+// the element is visible, and is physically clickable
+// prior to typing into it
+cy.get("input[type=text]").type("foobarbaz", {force: true})
+```
+
+Type issues a [`click`](click action command) prior to typing. Because of this, it is useful to force the click to happen. Forcing a click disables error checking prior to the click.
+
+Be careful with this option because it allows the type to happen where it might actually be impossible for a real user to type.
+
+***
+
+### Notes
+
 > Mimics user behavior
 
 ```javascript
@@ -136,25 +155,6 @@ The spec defines the **submit** button as the first `input[type=submit]` or `but
 Of course if the form's `submit` event is `preventedDefault` the form will not actually be submitted.
 
 ***
-
-### Options Usage
-
-> Force a click to happen prior to type
-
-```javascript
-// this will disable the built-in logic for ensuring 
-// the element is visible, and is physically clickable
-// prior to typing into it
-cy.get("input[type=text]").type("foobarbaz", {force: true})
-```
-
-Type issues a [`click`](click action command) prior to typing. Because of this, it is useful to force the click to happen. Forcing a click disables error checking prior to the click.
-
-Be careful with this option because it allows the type to happen where it might actually be impossible for a real user to type.
-
-***
-
-### Notes
 
 > Key Events Table
 
