@@ -124,14 +124,16 @@ cy
 
 Because there are multiple `inputs` and one `submit` button, Cypress submits the form (and fires submit events) as well as a synthetic `click` event to the `button`.
 
-Additionally Cypress handles these other situations as defined in the spec:
+Additionally Cypress handles these 4 other situations as defined in the spec.
 
-1. Does not submit form if there are multiple inputs but no `submit` button as defined in the spec as `input[type=submit]` or `button[type!=button]`
+The spec defines the **submit** button as the first `input[type=submit]` or `button[type!=button]` from the form.
+
+1. Does not submit form if there are multiple inputs but no `submit` button.
 2. Does not submit form if the `submit` button is disabled.
-3. Submits form and fires a synthetic `click` event to the default button (which is the first child `submit` button from the form).
-4. Submits form but does not fire synthetic `click` if there is only 1 `input` but no `submit` button
+3. Submits form but does not fire synthetic `click` if there is only 1 `input` but no `submit` button
+4. Submits form and fires a synthetic `click` event to the `submit` when it exists.
 
-Naturally if the form's `submit` event is `preventedDefault` the form will not actually be submitted.
+Of course if the form's `submit` event is `preventedDefault` the form will not actually be submitted.
 
 ### Options Usage
 
