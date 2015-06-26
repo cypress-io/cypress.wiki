@@ -76,6 +76,8 @@ Events which were `defaultPrevented` may prevent other events from firing and th
 
 Additionally events which cause a `change` event to fire (such as typing `{enter}` will display that these caused a change event.
 
+![Cypress cy.type key events table](http://cl.ly/bnOS/cy-type-key-events-table.png)
+
 ***
 
 > Simulated Events vs Native Events
@@ -89,4 +91,3 @@ However, when Cypress is run in `cross browser mode`, Cypress uses the actual `O
 This strategy works well because when you are in development you are working in `Chrome`.  Using simulated events is extremely fast, the browser window does **NOT** need to be in focus, and because we simulate events identically to their native counterpart, your application code won't be able to tell the difference anyway. But what about when you run your Cypress tests in other browsers?
 
 Because browsers implement events differently it's important to ensure each browser fires it's native events as it's programmed to do. Therefore when you run Cypress in `cross browser mode` we use the operating system to control the keyboard. In doing so, each browser will fire their native events with no event simulation. 
-
