@@ -8,6 +8,9 @@ Bugfixes:
 
 Misc:
 - `console.groups` are now collapsed by default
+- `cy.type` now validates the chars and will throw on anything other than a string or finite number
+- `cy.type` now validates against empty strings
+- `cy.type` now throws on empty strings
 
 ## 0.7.6 (06/23/2015)
 Bugfixes:
