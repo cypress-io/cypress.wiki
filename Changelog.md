@@ -3,6 +3,9 @@ Features:
 - `cy.type` now implements all DOM events to simulate every aspect of typing on a real keyboard
 - `cy.type` now outputs "Key Events Table" which is a `console.table` of every key typed, the `charCode`, all events that fired, and whether any were `preventedDefault`
 
+Bugfixes:
+- `[contenteditable]` elements can now be focused and blurred
+
 Misc:
 - `console.groups` are now collapsed by default
 
