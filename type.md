@@ -73,7 +73,7 @@ Additionally `change` events will be fired either when the `{enter}` key is pres
 
 ### Options Usage
 
-> Force a click to happen prior to click
+> Force a click to happen prior to type
 
 ```javascript
 // this will disable the built-in logic for ensuring 
