@@ -12,10 +12,10 @@ Sequence | Notes
 {esc} | Types the Escape key
 {enter} | Types the Enter key
 {selectall} | Selects all text by creating a `selection range`
-{del} | Deletes character to the right of the cursor.
+{del} | Deletes character to the right of the cursor
 {backspace} | Deletes character to the left of the cursor
-{leftarrow} | Moves cursor left.
-{rightarrow} | Moves cursor right.
+{leftarrow} | Moves cursor left
+{rightarrow} | Moves cursor right
 ***
 
 ### [cy.type( *text*, *options* )](#options-usage)
