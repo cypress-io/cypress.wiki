@@ -54,7 +54,7 @@ cy.get("textarea").type("Hello world")
 cy.get("input[type=text]").type("foobarbaz", {force: true})
 ```
 
-Type issues a [`click`](click action command) prior to typing. Because of this, it is useful to force the click to happen. Forcing a click disables error checking prior to the click.
+Type issues a [`click`](click action command) prior to typing. Because of this, sometimes it is useful to force the click to happen. Forcing a click disables error checking prior to the click.
 
 Be careful with this option because it allows the type to happen where it might actually be impossible for a real user to type.
 
@@ -64,17 +64,17 @@ Be careful with this option because it allows the type to happen where it might 
 
 > Native input[type=date,datetime,datetime-local,month,year,color]
 
-Special input types are not yet supported because browsers implement these outside of what Javascript has access to and they also depend on OS regional settings.  The fix however is relatively simple - Cypress will require you to type the final *formatted* value that the input will be set to - and then all will work.
+Special input types are not yet supported because browsers implement these outside of what is accessible to JavaScript and they also depend on OS regional settings.  The fix however is relatively simple - Cypress will require you to type the final *formatted* value that the input will be set to - and then all will work.
 
-This will be fixed shortly.
+This will be implemented shortly.
 
 ***
 
-> Tabbing does not work
+> Typing tab key does not work
 
-You may think `cy.get("input").type("foo{tab}")` works but it doesn't.  Tabbing will actually be implemented as a separate **action command** as `cy.tab` and support things like multiple tabs, tabbing in reverse, or tabbing **to** a specific element.
+You may think `cy.get("input").type("foo{tab}")` works but it doesn't.  Tabbing will be implemented as a separate **action command** as `cy.tab` and support things like multiple tabs, tabbing in reverse, or tabbing **to** a specific element.
 
-This is being worked on currently and will be fixed shortly.
+This is being worked on currently.
 
 ***
 
@@ -82,21 +82,21 @@ This is being worked on currently and will be fixed shortly.
 
 Currently Cypress requires you type directly into an element, but there is a use case for just "typing" as a user would but not to a focused element. Your app may implement this for things such as keyboard shortcuts, where you bind to the `KeyboardEvents` on the document.
 
-This will be fixed shortly and you'll be able to do things like `cy.document().type("...")`
+This will be implemented shortly and you'll be able to do things like `cy.document().type("...")`
 
 ***
 
 > Key Combinations do not work
 
-`cy.type` does not yet have the ability to specific key combinations like `CTRL + R` or `SHIFT + ALT + Q`.
+`cy.type` does not yet have the ability to specify key combinations like `CTRL + R` or `SHIFT + ALT + Q`.
 
-This will be upgraded sometime soon.
+This will be implemented sometime soon.
 
 ***
 
 > Preventing mousedown does not prevent typing
 
-In a real browser preventing the mousedown on a form field will prevent it from receiving focus and thus prevent it from being able to be typed into. Currently Cypress does not factor this in, although it is relatively trivial to implement.
+In a real browser preventing the mousedown on a form field will prevent it from receiving focus and thus prevent it from being able to be typed into. Currently Cypress does not factor this in, although will be implemented soon.
 
 ***
 
@@ -114,7 +114,7 @@ cy.get("[contenteditable]").type("some text!")
 
 > Events that fire
 
-Cypress implements all events which `Chrome` fires as part of typing in a real keyboard. Read the section: **Simulated Events vs Native Events** below for more information.
+Cypress implements all events which Chrome fires as part of typing in a real keyboard. Read the section: **Simulated Events vs Native Events** below for more information.
 
 The following events will be fired based on what key was pressed identical to the event spec.
 
@@ -124,7 +124,7 @@ The following events will be fired based on what key was pressed identical to th
 * input
 * keyup
 
-`beforeinput` is not fired even though it is in the spec because browsers have not adopted it.
+`beforeinput` is not fired even though it is in the spec because no browser had adopted it.
 
 Additionally `change` events will be fired either when the `{enter}` key is pressed (and the value has changed since the last focus event), or whenever the element loses focus. This matches the behavior of browsers.
 
@@ -138,7 +138,7 @@ Cypress respects all default browser behavior when events are cancelled.
 // prevent the key from being inserted
 // by canceling keydown, keypress, or textInput
 $("#username").on("keydown", function(e){
-  e.preventDefault()
+  e.preventDefault();
 })
 
 // Cypress will not insert any characters if keydown, keypress, or textInput
@@ -150,18 +150,18 @@ cy.get("#username").type("bob@gmail.com").should("have.value", "") // true
 
 > Event Firing
 
-The following rules have been implemented which match real browser behavior (and the spec)
+The following rules have been implemented which match real browser behavior (and the spec):
 
-1. Cypress respects not firing subsequent events if previous ones were cancelled
-2. Cypress will fire `keypress` only if that key is supposed to actually fire `keypress`
-3. Cypress will fire `textInput` only if typing that key would have inserted an actual character
-4. Cypress will fire `input` only if typing that key modifies or changes the value of the element
+1. Cypress respects not firing subsequent events if previous ones were cancelled.
+2. Cypress will fire `keypress` only if that key is supposed to actually fire `keypress`.
+3. Cypress will fire `textInput` only if typing that key would have inserted an actual character.
+4. Cypress will fire `input` only if typing that key modifies or changes the value of the element.
 
 ***
 
 > Implicit form submission behavior
 
-Cypress automatically matches the spec and browser behavior when pressing the `{enter}` key when the input belongs to a `<form>`
+Cypress automatically matches the spec and browser behavior when pressing the `{enter}` key when the input belongs to a `<form>`.
 
 This behavior is defined here: [Form Implicit Submission](https://html.spec.whatwg.org/multipage/forms.html#implicit-submission)
 
@@ -178,14 +178,14 @@ For instance the following will submit the form.
 ```javascript
 cy
   .get("#username").type("bob@example.com")
-  .get("#password").type("pass{enter}")
+  .get("#password").type("password123{enter}")
 ```
 
 Because there are multiple `inputs` and one `submit` button, Cypress submits the form (and fires submit events) as well as a synthetic `click` event to the `button`.
 
-Additionally Cypress handles these 4 other situations as defined in the spec.
-
 The spec defines the **submit** button as the first `input[type=submit]` or `button[type!=button]` from the form.
+
+Additionally Cypress handles these 4 other situations as defined in the spec:
 
 1. Does not submit form if there are multiple inputs but no `submit` button.
 2. Does not submit form if the `submit` button is disabled.
@@ -198,7 +198,7 @@ Of course if the form's `submit` event is `preventedDefault` the form will not a
 
 > Key Events Table
 
-Cypress will print out a table of key events which detail the keys that were pressed.  Each contain will contain the `which` character code, and the events that happened as a result of that key press.
+Cypress will print out a table of key events which detail the keys that were pressed within the console.  Each will contain the `which` character code, and the events that happened as a result of that key press.
 
 Events which were `defaultPrevented` may prevent other events from firing and those will show up as blank.  For instance, canceling `keydown` will not fire `keypress` or `textInput` or `input`, but will fire `keyup` (which matches the spec).
 
