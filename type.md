@@ -212,11 +212,11 @@ Additionally events which cause a `change` event to fire (such as typing `{enter
 
 When Cypress is running on your local computer, all events are simulated identically to real native events.
 
-There should be no distinguishable difference between these simulated events and real native events. We chose to model these simulated events to match what `Chrome` fires. In other words, using `cy.type` should essentially match actually typing keys on your keyboard while in `Chrome`.
+There should be no distinguishable difference between these simulated events and real native events. We chose to model these simulated events to match what Chrome fires. In other words, using `cy.type` should essentially match actually typing keys on your keyboard while in Chrome.
 
 However, when Cypress is run in `cross browser mode`, Cypress uses the actual `OS keyboard` to type, and therefore the browser will fire all of its native events as you'd expect.
 
-This strategy works well because when you are in development you are working in `Chrome`.  Using simulated events is extremely fast, the browser window does **NOT** need to be in focus, and because we simulate events identically to their native counterpart, your application code won't be able to tell the difference anyway. But what about when you run your Cypress tests in other browsers?
+This strategy works well because when you are in development you are working in Chrome.  Using simulated events is extremely fast, the browser window does **NOT** need to be in focus, and because we simulate events identically to their native counterpart, your application code won't be able to tell the difference anyway. But what about when you run your Cypress tests in other browsers?
 
 Because browsers implement events differently it's important to ensure each browser fires it's native events as it's programmed to do. Therefore when you run Cypress in `cross browser mode` we use the operating system to control the keyboard. In doing so, each browser will fire their native events with no event simulation. 
 
