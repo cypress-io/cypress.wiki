@@ -1,3 +1,9 @@
+## 0.8.1 (06/30/2015)
+Bugfixes:
+- `cy.select` will now fire a `focus` event on the `<select>` even if the window isn't in focus
+- `cy.click` has been upgraded to be more intelligent about firing `focus` events, and now takes into account the previously focused element
+- `cy.type` and `cy.clear` will not issue `change` events or `focus` events unnecessary when chaining together multiple actions which do not change the element or cause it to lose focus. Fixes [#47](../issues/47).
+
 ## 0.8.0 (06/26/2015)
 Summary: 
 - `cy.type` now implements all DOM events to simulate every aspect of typing on a real keyboard
