@@ -54,7 +54,7 @@ cy.get("textarea").type("Hello world")
 cy.get("input[type=text]").type("foobarbaz", {force: true})
 ```
 
-Type issues a [`click`](click action command) prior to typing. Because of this, sometimes it is useful to force the click to happen. Forcing a click disables error checking prior to the click.
+Type issues a [`click`](click action command) prior to typing (if the element isn't currently focused). Because of this, sometimes it is useful to force the click to happen. Forcing a click disables error checking prior to the click.
 
 Be careful with this option because it allows the type to happen where it might actually be impossible for a real user to type.
 
