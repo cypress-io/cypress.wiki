@@ -2,7 +2,7 @@
 
 Types into the current DOM subject.
 
-Prior to typing, Cypress will issue a [click action command](click), which will cause the element to receive focus.
+Prior to typing, Cypress will issue a [click action command](click), which will cause the element to receive focus unless the element is already in focus.
 
 Text may include these special character sequences:
 
