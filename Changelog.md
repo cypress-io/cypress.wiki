@@ -1,3 +1,18 @@
+## 0.9.1 (07/03/2015)
+Features:
+- `cy.viewport` can now accept an `orientation` when providing a `preset`. Valid orientations are `landscape` and `portrait`
+
+Bugfixes:
+- The scaffolded `spec_helper.js` now correctly returns its object literal in the `onConsole` callback.
+- `cy.type` now correctly logs its message to the Command Log when provided options.
+- `cy.type` has been upgraded to handle situations where as it's typing, 3rd party code mutates the value either synchronously or asynchronously. The caret is automatically moved to the end position matching browser behavior.
+
+Misc:
+- Deprecated `Cypress.command`, instead use `Cypress.Log.command` to output a Command Log. Updated scaffolding on new projects to reflect this change.
+- `cy.contains` now outputs much more explicit error messages when given command options. Fixes [#49](../issues/49).
+- `cy.route` no longer validates `response` value when `{respond: false}` is passed in as options. Fixes [#48](../issues/48).
+- `cy.invoke` and `cy.its` will now log out the $el if it's a DOM object, which will now correctly highlight the $el during a command revert. Additionally if these commands have been called on a DOM object, their `onConsole` message will include the DOM objects.
+
 ## 0.9.0 (07/02/2015)
 Summary:
 - `cy.viewport` is a new command which will resize the viewport to a specified width and height. There is now a default `viewport` size of `1000x660`. See [viewport docs](https://github.com/cypress-io/cypress/wiki/viewport).
