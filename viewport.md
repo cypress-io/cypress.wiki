@@ -95,7 +95,7 @@ This is something Cypress will eventually do, which will match how Chrome's resp
 
 > Changing landscape vs portrait
 
-Current you cannot change between landscape and portrait, but this will most likely land in the next release patch.
+Currently you cannot change between landscape and portrait, but this will most likely land in the next release patch.
 
 ***
 
@@ -121,3 +121,11 @@ You can change these default dimensions by adding the following to your `cypress
   viewportHeight: 660
 }
 ```
+
+> Auto Scaling
+
+By default, if your screen is not large enough to display all of the current dimension's pixels, Cypress will scale and center your application to accommodate.
+
+Scaling the app should not affect any calculations or behavior of your application (in fact it won't even know it's being scaled).
+
+The upsides to this is that tests should consistently pass or fail regardless of each of your developers' screen sizes. Tests will also consistently run in `CI` because all of the viewports will be the same no matter what machine Cypress runs on.
