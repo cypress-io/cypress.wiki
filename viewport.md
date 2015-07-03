@@ -122,6 +122,8 @@ You can change these default dimensions by adding the following to your `cypress
 }
 ```
 
+***
+
 > Auto Scaling
 
 By default, if your screen is not large enough to display all of the current dimension's pixels, Cypress will scale and center your application to accommodate.
