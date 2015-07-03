@@ -33,7 +33,7 @@ Viewport supports the following presets (in pixels):
 > Resize the viewport to 1024x768
 
 ```js
-// returns null
+// the viewport will now be changed to 1024x768
 cy.viewport(1024, 768)
 ```
 
@@ -44,7 +44,7 @@ cy.viewport(1024, 768)
 > Resize the viewport to iPhone 6 width and height
 
 ```js
-// returns null
+// the viewport will now be changed to 1334x750
 cy.viewport("iphone-6")
 ```
 
