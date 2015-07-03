@@ -43,7 +43,7 @@ cy.viewport(1024, 768)
 > Resize the viewport to iPhone 6 width and height
 
 ```js
-// the viewport will now be changed to 1334x750
+// the viewport will now be changed to 414x736
 cy.viewport("iphone-6")
 ```
 
