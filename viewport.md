@@ -49,12 +49,37 @@ cy.viewport("iphone-6")
 
 ***
 
+### Known Problems
+
+> `devicePixelRatio` is not simulated
+
+This is something Cypress will eventually do, which will match how Chrome's responsive mobile browsing simulation works.
+
+> Changing landscape vs portrait
+
+Current you cannot change between landscape and portrait, but this will most likely land in the next release patch.
+
+***
+
 ### Notes
 
 
 > Cypress will restore the viewport for each command
 
+When hovering over each command, Cypress will automatically restore the viewport to the dimensions that existed when that command ran.
 
 ***
 
 > Default sizing
+
+By default, until you issue a `cy.viewport` command, Cypress will assume the width is: `1000px` and the height is `660px`.
+
+You can change these default dimensions by adding the following to your `cypress.json`
+
+```javascript
+// cypress.json 
+{
+  viewportWidth: 1000,
+  viewportHeight: 660
+}
+```
