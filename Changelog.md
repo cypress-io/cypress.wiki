@@ -1,6 +1,6 @@
 ## 0.9.0 (07/02/2015)
 Summary:
-- `cy.viewport` will resize the viewport to the specified width and height. There is now a default `viewport` size of `1000x660`. See [viewport docs](https://github.com/cypress-io/cypress/wiki/viewport).
+- `cy.viewport` is a new command which will resize the viewport to a specified width and height. There is now a default `viewport` size of `1000x660`. See [viewport docs](https://github.com/cypress-io/cypress/wiki/viewport).
 
 Features:
 - Your application's viewport dimensions will now automatically scale to fit regardless of your screen's size. This enables you to test resolutions larger than what your screen is capable of displaying. Additionally this fixes edge cases caused when there was a difference in viewports between users.
