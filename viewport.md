@@ -18,11 +18,11 @@ Viewport supports the following presets (in pixels):
 | macbook-13  | 1280  | 800    |
 | macbook-11  | 1366  | 768    |
 | ipad-2      | 1024  | 768    |
-| ipad-retina | 2048  | 1536   |
-| iphone-6+   | 1920  | 1080   |
-| iphone-6    | 1334  | 750    |
-| iphone-5    | 1136  | 640    |
-| iphone-4    | 960   | 640    |
+| ipad-mini   | 1024  | 768    |
+| iphone-6+   | 414   | 736    |
+| iphone-6    | 375   | 667    |
+| iphone-5    | 320   | 568    |
+| iphone-4    | 320   | 480    |
 | iphone-3    | 320   | 480    |
 
 ***
