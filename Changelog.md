@@ -1,3 +1,11 @@
+## 0.9.0 (07/02/2015)
+Summary:
+- `cy.viewport` will resize the viewport to the specified width and height. See [viewport docs](https://github.com/cypress-io/cypress/wiki/viewport).
+- viewport will automatically scale to fit the available test frame's width and height.
+
+Bugfixes:
+- scrollbars within the test frame will now display in the style of your application.
+
 ## 0.8.1 (06/30/2015)
 Bugfixes:
 - `cy.select` will now fire a `focus` event on the `<select>` even if the window isn't in focus
