@@ -38,6 +38,42 @@ cy.viewport(1024, 768)
 
 ***
 
+> Organize desktop vs mobile tests separately
+
+```javascript
+describe("Nav Menus", function(){
+  context("720p resolution", function(){
+    beforeEach(function(){
+      // run these tests in a desktop browser
+      // with a 720p monitor
+      cy.viewport(1280, 720)
+    })
+
+    it("displays full header", function(){
+      cy
+        .get("nav .desktop-menu", {visible: true})
+        .get("nav .mobile-menu", {visible: false})
+    })
+  
+  context("iphone-5 resolution", function(){
+    beforeEach(function(){
+      // run these tests in a mobile browser
+      // and ensure our responsive UI is correct
+      cy.viewport("iphone-5")
+    })
+
+    it("displays mobile menu on click", function(){
+      cy
+         .get("nav .desktop-menu", {visible: false})
+         .get("nav .mobile-menu", {visible: true}).find("i.hamburger").click()
+         .get("ul.slideout-menu", {visible: true})
+    })
+  })
+})
+```
+
+***
+
 ### Preset Usage
 
 > Resize the viewport to iPhone 6 width and height
