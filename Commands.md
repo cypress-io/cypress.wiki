@@ -528,6 +528,7 @@ cy
 ## DOM Events
 
 TODO:
+
 1. talk about simulated events vs native events
 2. when each type of event is used 
 3. event strategy
