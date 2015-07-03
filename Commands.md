@@ -3,7 +3,8 @@
 - [Subjects](#subjects)
 - [Chaining](#chaining)
 - [Options](#options)
-- [Events](#events)
+- [DOM Events](#dom_events)
+- [Page Events](#page_events)
 - [Customizing](#customizing)
 
 ## Async
