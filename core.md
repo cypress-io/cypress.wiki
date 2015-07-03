@@ -5,6 +5,7 @@
 - [Subjects](commands#subjects)
 - [Chaining](commands#chaining)
 - [Options](commands#options)
+- [DOM Events](commands#dom_events)
 - [Page Events](commands#page_events)
 - [Extending](commands#extending)
 
