@@ -2,7 +2,7 @@
 
 Resizes the viewport to the specified dimensions in pixels.
 
-This command is helpful for when you need to test your application in a specific width or height, such as responsive applications or applications utilizing media queries.
+This command is useful for when you need to test your application in a specific width or height, such as responsive applications or applications utilizing media queries.
 
 `viewport` returns null.
 
