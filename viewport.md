@@ -10,7 +10,7 @@ This command is useful for when you need to test your application in a specific 
 
 ### [cy.viewport( *preset* )](#preset-usage)
 
-Viewport supports the following presets (all width / height in pixels):
+Viewport supports the following presets (in pixels):
 
 | Preset name | width | height |
 | ----------- | ----- | ------ |
