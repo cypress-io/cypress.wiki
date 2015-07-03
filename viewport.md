@@ -8,7 +8,7 @@ This command is useful for when you need to test your application in a specific 
 
 ***
 
-### [cy.viewport( *preset* )](#preset-usage)
+### [cy.viewport( *preset*, *orientation* )](#preset-usage)
 
 Viewport supports the following presets (in pixels):
 
@@ -24,6 +24,10 @@ Viewport supports the following presets (in pixels):
 | iphone-5    | 320   | 568    |
 | iphone-4    | 320   | 480    |
 | iphone-3    | 320   | 480    |
+
+The **default orientation** is `portrait`.
+
+Pass `landscape` as the orientation to reverse the width/height.
 
 ***
 
@@ -81,6 +85,16 @@ describe("Nav Menus", function(){
 ```js
 // the viewport will now be changed to 414x736
 cy.viewport("iphone-6")
+```
+
+*** 
+
+> Change the orientation to landscape
+
+```js
+// the viewport will now be changed to 736x414
+// which simulates the user holding the phone sideways
+cy.viewport("iphone-6", "landscape")
 ```
 
 ***
