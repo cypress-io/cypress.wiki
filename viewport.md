@@ -55,6 +55,8 @@ cy.viewport("iphone-6")
 
 This is something Cypress will eventually do, which will match how Chrome's responsive mobile browsing simulation works.
 
+*** 
+
 > Changing landscape vs portrait
 
 Current you cannot change between landscape and portrait, but this will most likely land in the next release patch.
