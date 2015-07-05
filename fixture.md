@@ -6,6 +6,14 @@ If extension is omitted Cypress will attempt to resolve the fixture's name by or
 * `.json`
 * `.js`
 * `.coffee`
+* `.html`
+* `.txt`
+* `.png`
+* `.jpg`
+* `.jpeg`
+* `.gif`
+* `.tif`
+* `.tiff`
 
 ***
 
@@ -38,6 +46,18 @@ Cypress will search for files called `admin` and resolve the first one in this o
 
 ***
 
+> Image fixtures will be sent as `base64`
+
+```js
+cy.fixture("images/logo.png").then(function(logo){
+  // logo will be encoded as base64 
+  // and look something like this:
+  // aIJKnwxydrB10NVWqhlmmC+ZiWs7otHotSAAAOw==
+})
+```
+
+***
+
 ### Array Usage
 
 ***
@@ -53,8 +73,6 @@ You can nest fixtures within folders and reference them by defining the route to
 ```js
 cy.fixture("users/admin.json")
 ```
-
-
 
 ***
 
