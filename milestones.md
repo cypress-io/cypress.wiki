@@ -6,13 +6,6 @@
 - `cy.tab` command
 - typing into native `date`, `datetime`, `datetime-local`, `time`, `month`, `year` inputs
 
-#### Viewport
-- `cy.viewport` command to resize the viewport
-- auto scaling viewports to fit
-- viewport shortcuts for common mobile resolutions
-- default viewport size
-- displaying dynamic width/height/scale values
-
 #### Scrolling
 - misc improvements to scrolling logic
 - prevent always scrolling element to the top
