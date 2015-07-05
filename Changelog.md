@@ -1,3 +1,13 @@
+## 0.9.2 (07/04/2015)
+Features:
+- Added `About` page in desktop application annotating the current version.
+- `cy.fixture` now supports these additional extensions: `.html`, `.txt`, `.png`, `.jpg`, `.jpeg`, `.gif`, `.tif`, `.tiff`.
+- Image fixtures will be sent back as a `base64` string.
+- Html fixtures will be prettified and saved back over the original.
+
+Misc:
+- Added more tests around various areas of the desktop application and ID generator.
+
 ## 0.9.1 (07/03/2015)
 Features:
 - `cy.viewport` can now accept an `orientation` when providing a `preset`. Valid orientations are `landscape` and `portrait`
