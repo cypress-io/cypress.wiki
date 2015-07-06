@@ -78,8 +78,9 @@ cy.get("button").click("topRight")
 > Specify explicit coordinates relative to top left corner
 
 ```js
-// the click will be issued 15px from the left
-// and 40px from the top inside of the element
+// the click will be issued inside of the element
+// 15px from the left and
+// 40px from the top
 cy.get("button").click(15, 40)
 ```
 
