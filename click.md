@@ -10,9 +10,35 @@ Click will automatically wait and retry until the element becomes "clickable". I
 
 Cypress will scroll the element into view prior to attempting the click.
 
+By default the click will be issued at the exact center of the element. You can pass the `position` parameter to override this setting.
+
+***
+
+### [cy.click( *position* )](#position-usage)
+
+Clicks the element at the specified position. The `center` position is the default position.
+
+Position | Default | Notes
+--- | --- | --- 
+center | Yes | Clicks the exact center of the element
+topLeft | No | Clicks the top left corner of the element
+topRight | No | Clicks the top right corner of the element
+bottomLeft | No | Clicks the bottom left corner of the element
+bottomRight | No | Clicks the bottom right corner of the element
+
+***
+
+### [cy.click( *x*, *y* )](#coords-usage)
+
+You can pass a relative `x` and `y` coordinate which will issue the click from the `top left` corner of the element.
+
+Cypress will retry until `commandTimeout` is reached if the coordinates exceed the bounds of the element.
+
 ***
 
 ### [cy.click( *options* )](#options-usage)
+### [cy.click( *position*, *options* )](#options-usage)
+### [cy.click( *x*, *y*, *options* )](#options-usage)
 
 Click supports these options:
 
