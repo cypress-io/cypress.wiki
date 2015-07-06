@@ -5,6 +5,7 @@ Features:
 - The `url` will now automatically be restored when hovering over the Command Log to indicate the state of the URL at the time the command ran.
 - `cy.click` now accepts an optional: `position` argument (`center`, `topLeft`, `topRight`, `bottomLeft`, `bottomRight`). Center is still the default.
 - `cy.click` now accepts an optional `x` and `y` coordinate argument, which is relative to the top left corner of the element. Fixes [#50](../issues/50).
+- [Click docs have been updated](click) to reflect these changes.
 
 Bugfixes:
 - `onBeforeLoad` and `onLoad` callbacks to `cy.visit` are now invoked with `cy` as the context
