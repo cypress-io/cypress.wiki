@@ -1,3 +1,13 @@
+## 0.9.4 (07/06/2015)
+Features:
+- `cy.contains`, `cy.get`, and `traversal commands` will now all log out their last known `$el` on failure. This means the `$el` will be highlight during Command Log hovering, and will display in the console on click. This should make debugging failed DOM based commands much easier. Fixes [#52](../issues/52). 
+
+Bugfixes:
+- Fixed edge case with `cy.contains` and command options `visible` and `exist` where it would always fail even though the matched element was in the correct state.
+
+Misc:
+- `cy.contains` now throws when provided the command option: `length` because it will only ever return `1` element.
+
 ## 0.9.3 (07/06/2015)
 Features:
 - Proxied jQuery: `$` onto `cy` as `cy.$` and specific class methods: `Event`, `Deferred`, `ajax`, `get`, `getJSON`, `getScript`, `post`
