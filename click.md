@@ -34,6 +34,8 @@ You can pass a relative `x` and `y` coordinate which will issue the click from t
 
 Cypress will retry until `commandTimeout` is reached if the coordinates exceed the bounds of the element.
 
+`x` and `y` must both be `Numbers`. Currently you cannot use `%` based arguments. Open an issue if you'd like this functionality.
+
 ***
 
 ### [cy.click( *options* )](#options-usage)
