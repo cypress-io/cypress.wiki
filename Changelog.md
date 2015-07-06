@@ -1,3 +1,18 @@
+## 0.9.3 (07/06/2015)
+Features:
+- Proxied jQuery: `$` onto `cy` as `cy.$` and select class methods: `Event`, `Deferred`, `ajax`, `get`, `getJSON`, `getScript`, `post`
+- Proxied `moment` onto `cy` as `cy.moment`
+- The `url` will now automatically be restored when hovering over the Command Log to indicate the state of the URL at the time the command ran.
+- `cy.click` now accepts an optional: `position` argument (`center`, `topLeft`, `topRight`, `bottomLeft`, `bottomRight`). Center is still the default.
+- `cy.click` now accepts an optional `x` and `y` coordinate argument, which is relative to the top left corner of the element. Fixes [#50](../issues/50).
+
+Bugfixes:
+- `onBeforeLoad` and `onLoad` callbacks to `cy.visit` are now invoked with `cy` as the context
+- Cypress logo now displays in `About Page`
+
+Misc:
+- Internal refactoring to `Cypress.Mouse`
+
 ## 0.9.2 (07/04/2015)
 Features:
 - Added `About` page in desktop application annotating the current version.
