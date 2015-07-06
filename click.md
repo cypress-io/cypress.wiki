@@ -120,6 +120,22 @@ cy.get("button").click(5, 60, {force: true})
 
 ***
 
+### Known Issues
+
+> pointer-events: none
+
+Cypress does not currently factor in `pointer-events: none` in its clicking algorithm. Open an issue if you need this to be fixed.
+
+***
+
+> Element removal during `mousedown` or `mouseup`
+
+The spec states what should happen if the element is removed from the DOM during `mousedown` or `mouseup`, but Cypress is not currently factoring this in.
+
+This behavior will be added sometime in the near future. Open an issue if you need this to be fixed.
+
+***
+
 ### Notes
 
 > Events which are fired
