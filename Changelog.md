@@ -1,6 +1,6 @@
 ## 0.9.3 (07/06/2015)
 Features:
-- Proxied jQuery: `$` onto `cy` as `cy.$` and select class methods: `Event`, `Deferred`, `ajax`, `get`, `getJSON`, `getScript`, `post`
+- Proxied jQuery: `$` onto `cy` as `cy.$` and specific class methods: `Event`, `Deferred`, `ajax`, `get`, `getJSON`, `getScript`, `post`
 - Proxied `moment` onto `cy` as `cy.moment`
 - The `url` will now automatically be restored when hovering over the Command Log to indicate the state of the URL at the time the command ran.
 - `cy.click` now accepts an optional: `position` argument (`center`, `topLeft`, `topRight`, `bottomLeft`, `bottomRight`). Center is still the default.
