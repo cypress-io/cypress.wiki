@@ -28,7 +28,7 @@ bottomRight | No | Clicks the bottom right corner of the element
 
 ***
 
-### [cy.click( *x*, *y* )](#coords-usage)
+### [cy.click( *x*, *y* )](#coordinates-usage)
 
 You can pass a relative `x` and `y` coordinate which will issue the click from the `top left` corner of the element.
 
@@ -61,6 +61,30 @@ cy.get("button").click()
 
 ***
 
+### Position Usage
+
+> Specify a corner of the element to click
+
+```js
+// click is issued in the top right
+// corner of the element
+cy.get("button").click("topRight")
+```
+
+***
+
+### Coordinates Usage 
+
+> Specify explicit coordinates relative to top left corner
+
+```js
+// the click will be issued 15px from the left
+// and 40px from the top inside of the element
+cy.get("button").click(15, 40)
+```
+
+***
+
 ### Options Usage
 
 > Force a click
@@ -74,6 +98,22 @@ cy.get("input[type=submit]").click({force: true})
 This is useful when you want the click issued no matter what. Forcing a click disables the error checking that happens prior to a click.
 
 Be careful with this option because it allows the click to happen where it might actually be impossible for a real user to click.
+
+***
+
+> Force a click with position argument
+
+```js
+cy.get("button").click("bottomLeft", {force: true})
+```
+
+***
+
+> Force a click with relative coordinates
+
+```js
+cy.get("button").click(5, 60, {force: true})
+```
 
 ***
 
