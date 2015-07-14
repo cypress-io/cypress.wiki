@@ -1,3 +1,13 @@
+## 0.9.5 (07/14/2015)
+Upcoming:
+- Currently `0.10.0` is in development which will include CI, running all tests, perf / memory improvements, and a headless API
+
+Features:
+- `cy.click`, `cy.type`, `cy.clear`, `cy.select`, `cy.check`, `cy.uncheck` now will wait for the subject to automatically become visible instead of throwing immediately if the element is not in a visible state.
+
+Misc:
+- Swapped out ugly nonsense `refresh` icon to `square-o` to represent a test which has not run yet.
+
 ## 0.9.4 (07/06/2015)
 Features:
 - `cy.contains`, `cy.get`, and `traversal commands` will now all log out their last known `$el` on failure. This means the `$el` will be highlight during Command Log hovering, and will display in the console on click. This should make debugging failed DOM based commands much easier. Fixes [#52](../issues/52). 
