@@ -1,6 +1,6 @@
 ## 0.9.5 (07/14/2015)
 Upcoming:
-- Currently `0.10.0` is in development which will include CI, running all tests, perf / memory improvements, and a headless API
+- Currently `0.10.0` is in development which will include CI, running all tests, perf / memory improvements, and a headless API. No release date set, but seems on target for end of July.
 
 Features:
 - `cy.click`, `cy.type`, `cy.clear`, `cy.select`, `cy.check`, `cy.uncheck` now will wait for the subject to automatically become visible instead of throwing immediately if the element is not in a visible state.
