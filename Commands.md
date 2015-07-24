@@ -46,7 +46,7 @@ cy
   .click()
 ```
 
-The difference between the Cypress API and jQuery's API is that all commands are async. No command returns an actual assignable value. That is because every command is queued, ran, and retried until it resolves. Some commands may not resolve until several seconds after they are run. You can't assign AJAX requests to variables for the same reasons.
+The difference between the Cypress API and jQuery's API is that all commands are async. No command returns an actual assignable value. That is because every command is queued, ran, and retried until it resolves. Some commands may not resolve until several seconds after they are run.
 
 For instance you **cannot** do this:
 
