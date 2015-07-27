@@ -1,3 +1,8 @@
+## 0.9.6 (07/27/2015)
+Bugfixes:
+- Fixed server crash on improperly handled proxy error
+- Upgraded logic to redirect back to the Cypress client app on manual URL changes
+
 ## 0.9.5 (07/14/2015)
 Upcoming:
 - Currently `0.10.0` is in development which will include CI, running all tests, perf / memory improvements, and a headless API. No release date set, but seems on target for end of July.
