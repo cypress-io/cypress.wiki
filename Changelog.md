@@ -30,7 +30,7 @@ Misc:
 - Sinon object formatting during errors has been suppressed (when using spies/stubs) due to its horrendous performance when comparing deeply nested objects. This means you won't see the (mostly) useless error output but given Cypress debugging tools you can still inspect objects and figure out what went wrong.
 
 Upcoming:
-- Later this month Cypress will be open sourcing its driver
+- Later this month we will be open sourcing the Cypress Driver
 
 ## 0.9.6 (07/27/2015)
 Bugfixes:
