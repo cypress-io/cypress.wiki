@@ -9,7 +9,7 @@ Breaking Changes:
 - Due to security upgrades, adding projects in previous versions will no longer work. Upgrade and everything should be okay.
 
 Features:
-- The latest version of Cypress can be downloaded here: `http://download.cypress.io/latest`
+- The latest version of Cypress can be downloaded here: [http://download.cypress.io/latest](http://download.cypress.io/latest)
 - Cypress can alternatively be downloaded / installed / managed through the CLI utility.
 - Cypress can now be run headlessly through the terminal.
 - You can now run all of your tests inside of the GUI App.
