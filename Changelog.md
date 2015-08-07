@@ -4,6 +4,7 @@ Summary:
 - Because each operating system requires a specific build of Cypress - a new CLI tool has been created which abstracts away these differences and orchestrates the Desktop App regardless of which OS you are running.
 - This [CLI tool is now published on NPM](https://www.npmjs.com/package/cypress), though the documentation still needs to be written.
 - There is now a download service to access the latest version of Cypress and/or previous versions.
+- Cypress aims not to only make it easier to write tests, but after you build up a test harness, it will make it easy to dive into failed tests (that run in CI). This release paves the way for providing after-run results and allowing you to dive into those failures. 
 
 Breaking Changes:
 - Due to security upgrades, adding projects in previous versions will no longer work. Upgrade and everything should be okay.
