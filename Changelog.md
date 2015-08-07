@@ -1,4 +1,4 @@
-## 0.10.0 (07/06/2015)
+## 0.10.0 (08/06/2015)
 Summary:
 - Cypress is now able to run all the tests, run headlessly, and includes support for Linux and CI. Additionally, most of the functionality of the GUI Desktop App can now be accessed through command line arguments.
 - Because each operating system requires a specific build of Cypress - a new CLI tool has been created which abstracts away these differences and orchestrates the Desktop App regardless of which OS you are running.
