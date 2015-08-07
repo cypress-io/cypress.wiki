@@ -1,3 +1,10 @@
+## 0.10.1 (08/07/2015)
+Bugfixes:
+- Fixed missing dependency for CI
+
+Misc:
+- Cypress now logs out your project's API key on a failed CI run
+
 ## 0.10.0 (08/06/2015)
 Summary:
 - Cypress is now able to run all the tests, run headlessly, and includes support for Linux and CI. Additionally, most of the functionality of the GUI Desktop App can now be accessed through command line arguments.
