@@ -1,3 +1,12 @@
+## 0.10.2 (08/07/2015)
+Bugfixes:
+- Memory Optimizations in CI
+- Reduce noise in logs
+- Prevented external NODE_ENV mutations causing problems in CI
+
+Misc:
+- Better error tracing
+
 ## 0.10.1 (08/07/2015)
 Bugfixes:
 - Fixed missing dependency for CI
