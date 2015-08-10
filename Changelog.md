@@ -1,4 +1,4 @@
-## 0.10.2 (08/07/2015)
+## 0.10.2 (08/10/2015)
 Bugfixes:
 - Memory Optimizations in CI
 - Reduce noise in logs
