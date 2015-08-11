@@ -1,6 +1,6 @@
 ## 0.10.3 (08/10/2015)
 Bugfixes:
-- Cypress Errors in `hooks` (beforeEach, etc) will no longer cause Mocha to run its `end` event thus ending the entire run. In CI, this would cause the test suite to end early. Uncaught Mocha errors will however continue this behavior. Cypress does not yet have a "skipped" visual state for tests which were skipped, so at the moment it may look a little strange and unpredictable.
+- Cypress Errors in `hooks` (beforeEach, etc) will no longer cause Mocha to fire its `end` event thus ending the entire run. In CI, this would cause the test suite to end early. Uncaught Mocha errors will however continue this behavior. Cypress does not yet have a "skipped" visual state for tests which were skipped, so at the moment it may look a little strange and unpredictable.
 
 Misc:
 - Tweaked clicking algorithm to re-verify an elements visibility anytime the click is unable to be performed at the immediate moment. Previously this check only happened once at the beginning of the click, and now it is performed again as part of the regular click retry behavior.
