@@ -1,3 +1,7 @@
+## 0.10.4 (08/11/2015)
+Bugfixes:
+- The OSX Cypress App was not being properly signed (since 0.10.0) due to an oversight in our deployment process. This has been fixed now and additional checks have been added to ensure the deploy'd version is properly signed. Updating within the app was unaffected. This bug only affected fresh downloads from the internet.
+
 ## 0.10.3 (08/10/2015)
 Bugfixes:
 - Cypress Errors in `hooks` (beforeEach, etc) will no longer cause Mocha to fire its `end` event thus ending the entire run. In CI, this would cause the test suite to end early. Uncaught Mocha errors will however continue this behavior. Cypress does not yet have a "skipped" visual state for tests which were skipped, so at the moment it may look a little strange and unpredictable.
