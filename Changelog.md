@@ -1,7 +1,7 @@
 ## 0.10.4 (08/11/2015)
 Bugfixes:
 - The OSX Cypress App was not being properly signed (since 0.10.0) due to an oversight in our deployment process. This has been fixed now and additional checks have been added to ensure the deploy'd version is properly signed. Updating within the app was unaffected. This bug only affected fresh downloads from the internet.
-- Errors encountered when updating through the app should be fixed now.
+- Errors / crashes encountered when updating to newer versions through the app should be fixed now.
 
 ## 0.10.3 (08/10/2015)
 Bugfixes:
