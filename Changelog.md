@@ -4,7 +4,7 @@ Bugfixes:
 
 Misc:
 - Tweaked clicking algorithm to re-verify an elements visibility anytime the click retries its `retry` logic. Previously this check only happened once at the beginning of the click.
-- In CI, the window size has been changed from `1024x768` to `1280x720`.
+- In CI, the window size (not the viewport) has been changed from `1024x768` to `1280x720`. This will only affect `screenshot` artifacts which are taken automatically with `cy.screenshot` (coming soon) or whenever a test fails (also coming soon).
 
 ## 0.10.2 (08/10/2015)
 Bugfixes:
