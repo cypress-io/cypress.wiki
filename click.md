@@ -136,6 +136,18 @@ This behavior will be added sometime in the near future. Open an issue if you ne
 
 ***
 
+> Animations
+
+Unlike other testing frameworks (like `Selenium`) Cypress has built in logic for dealing with both CSS and JS animations. Cypress will detect an element is animating and will wait until an element reaches a clickable state. You will never deal with a situation where Cypress accidentally clicks the *wrong* element.
+
+However, with that said, we have noticed that time to time dealing with 3rd party plugins that animate using JS can sometimes be affected by how Cypress scrolls an element into view. Cypress (acting like a real user) will attempt to position the element onscreen, by scrolling whatever parent elements need to be scrolled (just like a real user) prior to making a click. This *may* have an adverse affect if a plugin is bound to the `scroll` event. The problem is that Cypress is so fast that there can sometimes be timing issues where 3rd party plugins may incorrectly calculate animations and sometimes even prevent an element from displaying altogether.
+
+At the end of the day, these situations are rare, but if you're having a fussy time getting an element to click, or experiencing seemingly *random* failures, you will save yourself hours of debugging and headache by simply issuing a `{force: true}` to the click, or by inserting a small delay prior to the click with `cy.wait(ms)`. It is almost never worth your time trying to debug finicky animation issues caused by 3rd party plugins.
+
+So far the only library we've seen cause issues is animating `Kendo Drop Downs`. By using `{force: true}` or inserting a small `wait` prior to a click, these issues completely go away.
+
+***
+
 ### Notes
 
 > Events which are fired
