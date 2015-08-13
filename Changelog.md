@@ -1,3 +1,14 @@
+## 0.10.5 (08/13/2015)
+Bugfixes:
+- Running a specific test won't open/close immediately when starting up (fixes weird flickering effect)
+- `cy.check` and `cy.uncheck` commands will now correctly "end" even if they were `noop` due to the element already being in a checked or unchecked state.
+
+Misc:
+- Currently running tests now display a spinner to indicate they are currently running
+- Optimized performance of command lists
+- Commands were were silenced with `{log: false}` will now always display in the Command Log if they were part of a replayed chain of commands due to an alias reference becoming stale. Previously they would not display which was very confusing.
+- `sinon.js` is no longer minified
+
 ## 0.10.4 (08/11/2015)
 Bugfixes:
 - The OSX Cypress App was not being properly signed (since 0.10.0) due to an oversight in our deployment process. This has been fixed now and additional checks have been added to ensure the deploy'd version is properly signed. Updating within the app was unaffected. This bug only affected fresh downloads from the internet.
