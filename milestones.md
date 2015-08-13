@@ -6,6 +6,13 @@
 - `cy.tab` command
 - typing into native `date`, `datetime`, `datetime-local`, `time`, `month`, `year` inputs
 
+#### ~~Viewport~~ (DONE)
+- ~~cy.viewport command to resize the viewport~~
+- ~~auto scaling viewports to fit~~
+- ~~viewport shortcuts for common mobile resolutions~~
+- ~~default viewport size~~
+- ~~displaying dynamic width/height/scale values~~
+
 #### Scrolling
 - misc improvements to scrolling logic
 - prevent always scrolling element to the top
@@ -20,7 +27,7 @@
 - recently opened tests
 - search + autocomplete tests
 
-#### CI
-- headlessly run Cypress
-- run all tests
-- support for TravisCI
+#### ~~CI~~ (DONE)
+- ~~headlessly run Cypress~~
+- ~~run all tests~~
+- ~~support for TravisCI~~
