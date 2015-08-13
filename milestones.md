@@ -31,3 +31,8 @@
 - ~~headlessly run Cypress~~
 - ~~run all tests~~
 - ~~support for TravisCI~~
+
+#### Examples
+- document TodoMVC tests
+- show examples working in CI
+- animated gifs showing usage
