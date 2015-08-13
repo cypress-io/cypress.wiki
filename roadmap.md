@@ -1,4 +1,4 @@
-## Milestones (WIP)
+## Roadmap
 
 #### Typing
 - typing into `cy.document`
