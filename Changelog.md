@@ -6,7 +6,7 @@ Bugfixes:
 Misc:
 - Currently running tests now display a spinner to indicate they are currently running
 - Optimized performance of command lists
-- Commands were were silenced with `{log: false}` will now always display in the Command Log if they were part of a replayed chain of commands due to an alias reference becoming stale. Previously they would not display which was very confusing.
+- Commands which were silenced with `{log: false}` will now always display in the Command Log if they were part of a replayed chain of commands due to an alias reference becoming stale. Previously they would not display which was very confusing.
 - `sinon.js` is no longer minified
 
 ## 0.10.4 (08/11/2015)
