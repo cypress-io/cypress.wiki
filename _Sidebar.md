@@ -1,5 +1,5 @@
 ###[Changelog](changelog) <br>
-###[Milestones](milestones) <br>
+###[Roadmap](roadmap) <br>
 ---
 ###[Why Cypress?](why)
 ###[Fundamentals](core)
