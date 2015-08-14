@@ -59,14 +59,9 @@
 * [continuous integration]
 
 ## Examples
-* [TodoMVC]
-* [angular phonecat]
-* [rails tutorial]
-* [ember demo]
-* [require.js]
-* [browserify]
-* [async (simple)]
-* [async (complex)]
+| App | Backend | JavaScript | CI | Reporter | Notes
+| ----|---------|--------------|----|---------|------
+| [React TodoMVC](https://github.com/cypress-io/examples-react-travis-ci) | Node | React | Travis CI | *default* | Compares TodoMVC vs Cypress
 
 ## Commands
 ##### Querying
