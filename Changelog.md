@@ -1,3 +1,10 @@
+## 0.10.6 (08/15/2015)
+Bugfixes:
+- Fixed edge case resulting in the proxy not correctly handling `POST` or `PUT` requests with a `JSON body`. These requests would just hang and eventually time out.
+
+Misc:
+- Project ID's can be programmatically set now.
+
 ## 0.10.5 (08/13/2015)
 Bugfixes:
 - Running a specific test won't open/close immediately when starting up (fixes weird flickering effect)
