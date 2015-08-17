@@ -1,3 +1,10 @@
+## 0.10.7 (08/16/2015)
+Features:
+- Port can now be specified as a CLI argument and will override any values stored in `cypress.json`
+
+Misc:
+- When running through the CLI, Cypress will now display an error if the server's port is currently in use. Previously this would not output an error and the process would just hang.
+
 ## 0.10.6 (08/15/2015)
 Bugfixes:
 - Fixed edge case where Cypress would not correctly handle `POST` or `PUT` requests with a `JSON body`. These requests would just hang and eventually time out.
