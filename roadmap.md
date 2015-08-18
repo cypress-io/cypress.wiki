@@ -36,3 +36,9 @@
 - document TodoMVC tests
 - show examples working in CI
 - animated gifs showing usage
+
+#### Unit Tests
+- plugin / hooks
+- preprocessing specs
+- configuration options
+- requirejs / browserify / webpack / etc
