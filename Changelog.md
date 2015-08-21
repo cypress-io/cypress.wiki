@@ -1,3 +1,8 @@
+## 0.10.8 (08/21/2015)
+Features:
+- Reporters in CI can now be specified
+- Added `teamcity` reporter
+
 ## 0.10.7 (08/16/2015)
 Features:
 - Port can now be specified as a CLI argument and will override any values stored in `cypress.json`
