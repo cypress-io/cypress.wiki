@@ -7,12 +7,13 @@
 ## Fundamentals
 
 ##### [Commands](commands)
-- [Async](commands#async)
-- [Subjects](commands#subjects)
-- [Chaining](commands#chaining)
-- [Options](commands#options)
-- [Events](commands#events)
-- [Extending](commands#extending)
+- [Async](commands##async)
+- [Subjects](commands##subjects)
+- [Chaining](commands##chaining)
+- [Options](commands##options)
+- [DOM Events](commands##dom-events)
+- [Page Events](commands##page-events)
+- [Customizing](commands##customizing)
 
 ##### [Assertions](assertions)
 - [Explicit](assertions#explicit)
