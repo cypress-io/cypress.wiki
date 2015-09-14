@@ -1,3 +1,11 @@
+## 0.11.1 (09/14/2015)
+Bugfixes:
+- Utilizing `cy.server` across multiple tests before a `cy.visit` now works correctly. As a side effect now Cypress will rebind both the `server` and all `routes` **whenever** the remote window is reloaded (for whatever reason) - even during a test itself. This means you can navigate between pages without ever having to restart the server or routes (they will automatically rebind) when the window loads. Fixes [#59](../issues/59).
+
+Misc:
+- Providing a "number-string" as in: `should("have.length", "1")` will no longer throw an error
+- Internal API changes for $Commands.
+
 ## 0.11.0 (09/13/2015)
 Note:
 - The API documentation has **not** yet been updated to reflect these changes below, but they're being updated right now.
