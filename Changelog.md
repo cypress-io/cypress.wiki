@@ -1,6 +1,6 @@
 ## 0.11.0 (09/13/2015)
 Note:
-- The documentation has **not** yet been updated to reflect these changes below, but they're being updated right now.
+- The API documentation has **not** yet been updated to reflect these changes below, but they're being updated right now.
 
 Summary:
 - This release marks a major change in the underlying algorithms used to prevent testing flake. It is a major goal of Cypress to combat and prevent **all** test flake. These algorithm changes go a long way towards making this a reality.
