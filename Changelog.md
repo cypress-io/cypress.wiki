@@ -33,7 +33,7 @@ Misc:
 - `cy.within` can now be silenced with `{log: false}`.
 
 Other News:
-- Cypress is currently seeking to raise a Series A. This will enable us to grow the team and speed up development but seeking it has come at a cost for current development speed. If you have any VC connections please [send them our way](brian@cypress.io).
+- Cypress is currently seeking to raise a Series A. This will enable us to grow the team and speed up development but seeking it has come at a cost for current development speed. If you have any VC connections please send them our way.
 
 Upcoming:
 - Lots of other misc bug fixes, especially related to `cy.server` and `cy.route`
