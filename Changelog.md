@@ -22,18 +22,18 @@ Bugfixes:
 - `Sinon's` formatting of failed `spy` or `stub` calls is horrendously non-performant and would sometimes choke the CPU for several seconds. This formatting has been completely removed and will be replaced by something less insane later on. At the moment you can still use the built in Cypress debugging (clicking on a command log, etc) to see what the actual values were. Fixes [#18](../issues/18).
 
 Misc:
-- The internal retry loop of Cypress now runs at `60fps`, instead of `20fps` previously.
-- Cypress overrides `chai's` default inspection function for DOM elements meaning instead of seeing `{ Object (0, length, ...) }` you'll now see the nice formatted Cypress stringified DOM element like: `<button#primary.btn-large>`
+- The internal retry loop of Cypress now runs at `60fps`, instead of `20fps`.
+- Cypress overrides chai's default inspection function for DOM elements meaning instead of seeing `{ Object (0, length, ...) }` you will now see the nicely formatted Cypress DOM element like: `<button#primary.btn-large>`.
 - Cypress now overrides chai's `match` chainer and provides a specific error message when a non `regex` value is provided. Fixes [#58](../issues/58).
 - Cypress now handles `length` and `exist` assertion chainers in a very specific way, providing a detailed message on failure, and automatically slices out any stale element references.
 - The `contain` assertion chainer from `chai-jquery` has been extended to match the same selector logic as `cy.contains` - meaning it now checks the `value` of `input[type=submit]`.
-- Tweaked the label for displaying the number of elements a command resolved with (now displays 0 differently than > 1)
-- Removed the `eventually` flag in assertions as now this is the default.
-- Deprecated all `Command Options` and you will see a very nice and simple error message explaining how to convert these to assertions.
-- `cy.within` can now be silenced with `{log: false}`
+- Tweaked the label for displaying the number of elements a command resolved with (now displays 0 differently than > 1).
+- Removed the `eventually` flag in assertions as now this is the default behavior on normal assertions.
+- Deprecated all *Command Options*. You will see a very nice and simple error message explaining how to convert these to assertions.
+- `cy.within` can now be silenced with `{log: false}`.
 
 Other News:
-- Cypress is currently seeking to raise a Series A. This will enable us to grow the team and speed up development but seeking it has come at a cost for current development speed. If you have any VC connections please send them our way.
+- Cypress is currently seeking to raise a Series A. This will enable us to grow the team and speed up development but seeking it has come at a cost for current development speed. If you have any VC connections please [send them our way](brian@cypress.io).
 
 Upcoming:
 - Lots of other misc bug fixes, especially related to `cy.server` and `cy.route`
