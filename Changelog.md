@@ -22,7 +22,7 @@ Bugfixes:
 - `Sinon's` formatting of failed `spy` or `stub` calls is horrendously non-performant and would sometimes choke the the CPU for several seconds. This formatting has been completely removed and will be replaced by something less insane later on. At the moment you can still use the built in Cypress debugging (clicking on a command log, etc) to see what the actual values were. Fixes [#18](../issues/18).
 
 Misc:
-- The internal retry loop of Cypress now runs at `60fps`, instead of `20fps` prreviously.
+- The internal retry loop of Cypress now runs at `60fps`, instead of `20fps` previously.
 - Cypress overrides `chai's` default inspection function for DOM elements meaning instead of seeing `{ Object (0, length, ...) }` you'll now see the nice formatted Cypress stringified DOM element like: `<button#primary.btn-large>`
 - Cypress now overrides chai's `match` chainer and provides a specific error message when a non `regex` value is provided. Fixes [#58](../issues/58).
 - Cypress now handles `length` and `exist` assertion chainers in a very specific way, providing a detailed message on failure, and automatically slices out any stale element references.
