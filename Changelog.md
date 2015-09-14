@@ -40,6 +40,9 @@ Upcoming:
 - Lots of other misc bug fixes, especially related to `cy.server` and `cy.route`
 - Dual snapshots (before / after) actions
 - XHR overhaul to support XHR's without having to mock them
+- `cy.spy`, `cy.stub`, `cy.clock` commands
+- `cy.request`, `cy.navigate` commands
+- `cy.spawn` command
 
 ## 0.10.8 (08/21/2015)
 Features:
