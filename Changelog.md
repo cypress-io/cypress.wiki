@@ -17,7 +17,7 @@ Features:
 
 Bugfixes:
 - Aliased commands now correctly output a command log again when they are replayed.
-- Assertions that involved an `{exp}` property are now longer incorrectly replaced with the `#{this}` subject.
+- Assertions that involved an `{exp}` property are no longer incorrectly substituted with the `#{this}` subject.
 - Removed special logic for `Angular` which tapped into its digest cycle for queueing commands. This had unpredictable results when there was an `interval` set, and is now superseded by the new queueing system anyway (which is more performant).
 - `Sinon's` formatting of failed `spy` or `stub` calls is horrendously non-performant and would sometimes choke the the CPU for several seconds. This formatting has been completely removed and will be replaced by something less insane later on. At the moment you can still use the built in Cypress debugging (clicking on a command log, etc) to see what the actual values were.
 
