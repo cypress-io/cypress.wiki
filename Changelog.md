@@ -36,12 +36,12 @@ Other News:
 - Cypress is currently seeking to raise a Series A. This will enable us to grow the team and speed up development but seeking it has come at a cost for current development speed. If you have any VC connections please send them our way.
 
 Upcoming:
-- Lots of other misc bug fixes, especially related to `cy.server` and `cy.route`
-- Dual snapshots (before / after) actions
-- XHR overhaul to support XHR's without having to mock them
-- `cy.spy`, `cy.stub`, `cy.clock` commands
-- `cy.request`, `cy.navigate` commands
-- `cy.spawn` command
+- Lots of other misc bug fixes, especially related to `cy.server` and `cy.route`.
+- Dual snapshots (before / after) actions.
+- XHR overhaul to support XHR's without having to mock them.
+- `cy.spy`, `cy.stub`, `cy.clock` commands.
+- `cy.request`, `cy.navigate` commands.
+- `cy.spawn` command.
 
 ## 0.10.8 (08/21/2015)
 Features:
