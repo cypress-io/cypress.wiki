@@ -32,10 +32,10 @@
 - ~~run all tests~~
 - ~~support for TravisCI~~
 
-#### Examples
-- document TodoMVC tests
-- show examples working in CI
-- animated gifs showing usage
+#### ~~Examples~~ (DONE)
+- ~~document TodoMVC tests~~
+- ~~show examples working in CI~~
+- ~~animated gifs showing usage~~
 
 #### Unit Tests
 - plugin / hooks
