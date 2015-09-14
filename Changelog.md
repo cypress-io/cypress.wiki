@@ -31,6 +31,7 @@ Misc:
 - Removed the `eventually` flag in assertions as now this is the default behavior on normal assertions.
 - Deprecated all *Command Options*. You will see a very nice and simple error message explaining how to convert these to assertions.
 - `cy.within` can now be silenced with `{log: false}`.
+- Many error messages have been rewritten to be much more fluent and easier to understand.
 
 Other News:
 - Cypress is currently seeking to raise a Series A. This will enable us to grow the team and speed up development but seeking it has come at a cost for current development speed. If you have any VC connections please send them our way.
