@@ -3,7 +3,7 @@ Note:
 - The API documentation has **not** yet been updated to reflect these changes below, but they're being updated right now.
 
 Summary:
-- This release marks a major change in the underlying algorithms used to prevent testing flake. It is a major goal of Cypress to combat and prevent **all** test flake. These algorithm changes go a long way towards making this a reality.
+- This release marks a major change in the underlying algorithms used to prevent testing flake. It is a major goal of Cypress to combat and prevent **all** test flake. These algorithm changes go a long way towards making this a reality, and have been months in the making.
 - Cypress can now predict upcoming assertions and modifies its behavior until the intended state has been reached.
 - Command options `exist` / `visible` / `length` have been deprecated, these were confusing and limiting, and the same result can now be achieved using regular assertions. The end result is much more robust, and much easier to explain.
 
