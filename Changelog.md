@@ -13,6 +13,7 @@ Features:
 - Aliasing custom commands now intelligently figures out where to apply the alias without being specified inside of the actual custom command
 - The algorithm for replaying aliased commands is now much more accurate, handles stale element references much better, and will not replay commands which have a side effect (like action commands). The end result is Cypress will now almost always find the desired element by determining the minimum number of re-queries and is not susceptible to stale element references.
 - Assertions which actually produced 2 assertions (under the hood) such as `should("have.attr", "href", "/users/1")` will now only log the 2nd assertion, unless the first fails.
+- Previously using `eventually.have.length` was impossible (and this would throw an error), but now this works as you'd expect with the default `should("have.length")`.
 
 Bugfixes:
 - Aliased commands now correctly output a command log again when they are replayed.
