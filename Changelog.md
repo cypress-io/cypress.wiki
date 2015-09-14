@@ -18,6 +18,8 @@ Features:
 Bugfixes:
 - Aliased commands now correctly output a command log again when they are replayed.
 - Assertions that involved an `{exp}` property are now longer incorrectly replaced with the `#{this}` subject.
+- Removed special logic for `Angular` which tapped into its digest cycle for queueing commands. This had unpredictable results when there was an `interval` set, and is now superseded by the new queueing system anyway (which is more performant).
+- `Sinon's` formatting of failed `spy` or `stub` calls is horrendously non-performant and would sometimes choke the the CPU for several seconds. This formatting has been completely removed and will be replaced by something less insane later on. At the moment you can still use the built in Cypress debugging (clicking on a command log, etc) to see what the actual values were.
 
 Misc:
 - The internal retry loop of Cypress now runs at `60fps`, instead of `20fps` prreviously.
@@ -29,10 +31,6 @@ Misc:
 - Removed the `eventually` flag in assertions as now this is the default.
 - Deprecated all `Command Options` and you will see a very nice and simple error message explaining how to convert these to assertions.
 - `cy.within` can now be silenced with `{log: false}`
-
-Bugfixes:
-- Removed special logic for `Angular` which tapped into its digest cycle for queueing commands. This had unpredictable results when there was an `interval` set, and is now superseded by the new queueing system anyway (which is more performant).
-- `Sinon's` formatting of failed `spy` or `stub` calls is horrendously non-performant and would sometimes choke the the CPU for several seconds. This formatting has been completely removed and will be replaced by something less insane later on. At the moment you can still use the built in Cypress debugging (clicking on a command log, etc) to see what the actual values were.
 
 Other News:
 - Cypress is currently seeking to raise a Series A. This will enable us to grow the team and speed up development but it's come at a cost for current development. If you have any VC connections please send them our way.
