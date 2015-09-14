@@ -1,3 +1,45 @@
+## 0.11.0 (09/13/2015)
+Note:
+- The documentation has **not** yet been updated to reflect these changes below, but they're being updated right now.
+
+Summary:
+- This release marks a major change in the underlying algorithms used to prevent testing flake. It is a major goal of Cypress to combat and prevent **all** test flake. These algorithm changes go a long way towards making this a reality.
+- Cypress can now predict upcoming assertions and modifies its behavior until the intended state has been reached.
+- Command options (exist / visible / length) have been deprecated, these were confusing and limiting, and the same result can now be achieved using regular assertions. The end result is much more robust, and much easier to explain.
+
+Features:
+- Commands which are usually preceded by assertions will now look downstream at those assertions and not resolve until their state passes all assertions. Previously this was **sort of** implemented using `Command Options` and the `eventually` flag, but now this is the default behavior. Command Options only worked on DOM-based subjects, and now this new assertion verification works on everything else (including URL-based commands, etc). What this means is that Cypress can predict what you are requesting and automatically modifies its behavior until this state is reached. This prevents test brittleness / random test flake. Additionally this removes ever having to use `cy.wait(Number)` (though this is still a valid command). As a side effect you will now see commands + their assertions in the spinning pending blue state. When assertions fail their associated command also fails at the same time. This visually represents the coupling between these two concepts.
+- Action commands will now insert an artificial delay after resolving to allow modern JS frameworks to *flush* their run loops. Snapshots are delayed until after the action, resulting in more accurate snapshots because JS frameworks would not process these DOM events until `N` milliseconds after they occurred. This has the unfortunate side effect of *decreasing* performance by about `5-10%` but the end result is that not only is it much easier to debug, but Cypress is naturally much less resilient to flake caused by modern JS frameworks. This change comes after collecting many data points and this was one of the easiest changes that helped to considerably reduce flake. For users that don't use the latest and greatest JS frameworks, this action delay can be reduced through `cypress.json` which may speed up large test suites.
+- Aliasing custom commands now intelligently figures out where to apply the alias without being specified inside of the actual custom command
+- The algorithm for replaying aliased commands is now much more accurate, handles stale element references much better, and will not replay commands which have a side effect (like action commands). The end result is Cypress will now almost always find the desired element by determining the minimum number of re-queries and is not susceptible to stale element references.
+- Assertions which actually produced 2 assertions (under the hood) such as `should("have.attr", "href", "/users/1")` will now only log the 2nd assertion, unless the first fails.
+
+Bugfixes:
+- Aliased commands now correctly output a command log again when they are replayed.
+- Assertions that involved an `{exp}` property are now longer incorrectly replaced with the `#{this}` subject.
+
+Misc:
+- The internal retry loop of Cypress now runs at `60fps`, instead of `20fps` prreviously.
+- Cypress overrides `chai's` default inspection function for DOM elements meaning instead of seeing `{ Object (0, length, ...) }` you'll now see the nice formatted Cypress stringified DOM element like: `<button#primary.btn-large>`
+- Cypress now overrides chai's `match` chainer and provides a specific error message when a non `regex` value is provided. Fixes [#58](../issues/58).
+- Cypress now handles `length` and `exist` assertion chainers in a very specific way, providing a detailed message on failure, and automatically slices out any stale element references.
+- The `contain` assertion chainer from `chai-jquery` has been extended to match the same selector logic as `cy.contains` - meaning it now checks the `value` of `input[type=submit]`.
+- Tweaked the label for displaying the number of elements a command resolved with (now displays 0 differently than > 1)
+- Removed the `eventually` flag in assertions as now this is the default.
+- Deprecated all `Command Options` and you will see a very nice and simple error message explaining how to convert these to assertions.
+- `cy.within` can now be silenced with `{log: false}`
+
+Bugfixes:
+- Removed special logic for `Angular` which tapped into its digest cycle for queueing commands. This had unpredictable results when there was an `interval` set, and is now superseded by the new queueing system anyway (which is more performant).
+
+Other News:
+- Cypress is currently seeking to raise a Series A. This will enable us to grow the team and speed up development but it's come at a cost for current development. If you have any VC connections please send them our way.
+
+Upcoming:
+- Lots of other misc bug fixes, especially related to `cy.server` and `cy.route`
+- Dual snapshots (before / after) actions
+- XHR overhaul to support XHR's without having to mock them
+
 ## 0.10.8 (08/21/2015)
 Features:
 - Reporters in CI can now be specified
