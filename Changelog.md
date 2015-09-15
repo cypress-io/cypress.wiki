@@ -1,3 +1,10 @@
+## 0.11.2 (09/14/2015)
+Bugfixes:
+- Prevented bug where the assertion message: `expected <x> element to exist` would log over and over again when Cypress retried querying for a DOM element
+
+Misc:
+- `cy.root` now outputs its subject when clicking on its command log. Fixes [#55](../issues/55).
+
 ## 0.11.1 (09/14/2015)
 Bugfixes:
 - Utilizing `cy.server` across multiple tests before a `cy.visit` now works correctly. As a side effect now Cypress will rebind both the `server` and all `routes` **whenever** the remote window is reloaded (for whatever reason) - even during a test itself. This means you can navigate between pages without ever having to restart the server or routes (they will automatically rebind) when the window loads. Fixes [#59](../issues/59).
