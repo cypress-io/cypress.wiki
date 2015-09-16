@@ -4,7 +4,7 @@
 - [FAQ](why#frequently-asked-questions)
 - [Screenshots](why#screenshots)
 
-## Fundamentals
+## Guides
 
 ##### [Commands](commands)
 - [Async](commands#async)
