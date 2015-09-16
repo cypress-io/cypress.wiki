@@ -1,4 +1,7 @@
 ## 0.11.3 (09/16/2015)
+FeatureS:
+- When XHR's are aborted Cypress will display the stack trace indicating where in your app the XHR was aborted. Additionally it will display as `(aborted)` in the command log.
+
 Bugfixes:
 - XHR's will no longer be ended early and display no status as if there was no response. Fixes [#63](../issues/63).
 - XHR's which are aborted no longer cause an `INVALID_STATE_ERR` to be thrown. Fixes [#62](../issues/62) and [#34](../issues/34).
