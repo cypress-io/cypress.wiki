@@ -3,7 +3,6 @@
 ---
 ###[Why Cypress?](why)
 ###[Fundamentals](core)
-###[Installation](getting_started)
 ###[Examples](examples)
 ---
 ###[Command API](commands)
