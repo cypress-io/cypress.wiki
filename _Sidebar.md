@@ -2,7 +2,7 @@
 ###[Roadmap](roadmap) <br>
 ---
 ###[Why Cypress?](why)
-###[Fundamentals](core)
+###[Guides](core)
 ###[Examples](examples)
 ---
 ###[Command API](commands)
