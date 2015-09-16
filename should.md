@@ -1,10 +1,8 @@
-> **note:** [`cy.should`](should) is a synonym of [`cy.and`](and)
+#### **New to Cypress?** [Read about assertions first.](assertions)
 
-Use `cy.should` to construct implicit assertions based on the current subject.
+***
 
-Make sure to [read all about assertions](assertions) first if this is unfamiliar.
-
-Also be sure to [read about 3rd party tools](tools) Cypress bundles in.
+`cy.should` enables you to make assertions about the current subject.
 
 ### [cy.should( *chainers* )](#chainers-usage)
 
