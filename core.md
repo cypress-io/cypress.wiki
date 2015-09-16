@@ -1,4 +1,4 @@
-## Fundamentals
+## Guides
 
 #### [Commands](commands)
 - [Async](commands#async)
