@@ -2,7 +2,7 @@
 
 ***
 
-`cy.should` enables you to make assertions about the current subject.
+`cy.should` makes assertions about the current subject.
 
 ### [cy.should( *chainers* )](#chainers-usage)
 
