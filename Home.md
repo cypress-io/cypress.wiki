@@ -49,16 +49,6 @@
 
 ##### [Debugging](debugging)
 
-## Installation
-* [desktop app]
-* [configuration]
-* [writing specs]
-  - browserify
-  - require.js
-  - snockets
-* [running tests]
-* [continuous integration]
-
 ## Examples
 | App | Server | JS | CI | Reporter | Notes
 | ----|---------|--------------|----|---------|------
