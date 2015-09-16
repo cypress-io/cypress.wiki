@@ -1,3 +1,9 @@
+## 0.11.3 (09/16/2015)
+Bugfixes:
+- XHR's will no longer be ended early and display no status as if there was no response. Fixes [#63](../issues/63).
+- XHR's which are aborted no longer cause an `INVALID_STATE_ERR` to be thrown. Fixes [#62](../issues/62) and [#34](../issues/34).
+- Cypress will no longer incorrectly revert to a previous test run's snapshot when tests are re-run.
+
 ## 0.11.2 (09/14/2015)
 Bugfixes:
 - Prevented bug where the assertion message: `expected <x> element to exist` would log over and over again when Cypress retried querying for a DOM element
