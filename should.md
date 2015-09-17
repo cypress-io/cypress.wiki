@@ -119,6 +119,14 @@ cy.get("#header a").should("have.attr", "href", "/users")
 
 > Verify length, content, and classes from multiple \<p\>
 
+Passing a function to `should` enables you to assert on arbitrary subjects.
+
+This gives you the opportunity to *massage* what you'd like to assert on.
+
+Just be sure **not** to include any code that has side effects in your callback function.
+
+The callback function will potentially be retried over and over again until no assertions within it throw.
+
 ```js
 cy
   .get("p")
@@ -142,6 +150,26 @@ cy
       "text-default"
     ])
   })
+```
+
+***
+
+> Using a callback function will not change the subject
+
+```js
+cy.get("button").should(function($button){
+  // whatever we return here is ignored
+  // as Cypress will always force the return
+  // value for future commands to be the same <button> subject
+
+  expect({foo: "bar"}).to.deep.eq({foo: "bar"})
+
+  // whatever the return value (if any) is ignored
+  return {foo: "bar"}
+}).then(function($button){
+  // $button === <button>
+  // the subject is unchanged no matter what was returned
+})
 ```
 
 ***
