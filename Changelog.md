@@ -1,7 +1,12 @@
 ## 0.11.4 (09/17/2015)
 Features:
 - `cy.should` now accepts a callback function which will be retried until it does not throw. The callback function will be retried in the exact same way as passing regular string-based chainers to `cy.should`. Having a callback function gives you an opportunity to *massage* the expected subject such as comparing multiple elements, creating an array of text or classes, etc.
+
+Deprecations:
 - `cy.wait(function)` has been deprecated and you can safely rename this command to `should`.
+
+Misc:
+- All of the docs surrounding [Assertions](../wiki/assertions), [cy.should](../wiki/should), and [cy.and](../wiki/and) have been updated to reflect the new API.
 
 ## 0.11.3 (09/16/2015)
 Features:
