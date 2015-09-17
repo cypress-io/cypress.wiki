@@ -111,13 +111,11 @@ In other words, instead of the `$a` being returned, in fact the href's **value**
 
 ***
 
-### Retry Support with Eventually
+### Automatic Retry Support
 
-You can easily cue Cypress to retry an assertion until it passes or times out.
+Cypress wont' resolve your commands until all of its assertions pass.
 
-Simply use the chainer: `eventually` before your assertion.
-
-> Retry until the assertion passes
+> Wait until the assertion passes
 
 ```js
 // Application Code
@@ -131,7 +129,7 @@ $("button").click(function(){
 ```
 
 ```js
-cy.get("button").click().should("eventually.have.class", "active")
+cy.get("button").click().should("have.class", "active")
 ```
 
 ***
