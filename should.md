@@ -136,7 +136,11 @@ cy
     })
 
     // call classes.get() to make this a plain array
-    expect(classes.get()).to.deep.eq(["text-primary", "text-danger", "text-default"])
+    expect(classes.get()).to.deep.eq([
+      "text-primary", 
+      "text-danger", 
+      "text-default"
+    ])
   })
 ```
 
