@@ -54,7 +54,7 @@ Explicit assertions are great when you want to perform custom logic prior to mak
 ```javascript
 cy
   .get("p")
-  .then(function($p){
+  .should(function($p){
     // return an array of texts from all of the p's
     var texts = $p.map(function(i, el){
       return cy.$(el).text()
@@ -190,7 +190,7 @@ cy.get("button").should("have.class", "active").and("be.visible")
 If we converted the above example to use an explicit subject, this is what it would look like:
 
 ```javascript
-cy.get("button").then(function($button){
+cy.get("button").should(function($button){
   expect($button).to.have.class("active")
   expect($button).to.be.visible
 })
@@ -198,7 +198,9 @@ cy.get("button").then(function($button){
 
 This example above may be more familiar to you if you've written tests in `JavaScript` before.
 
-However, using the explicit subject format has significant downsides which `cy.should` works around. Read about [resolving assertions](assertions#resolving-assertions) below to learn why.
+If you look closely, you'll see that we've passed a `callback function` to the `cy.should` method. This allows us to write arbitrary expectations inside of that callback function, yet still receive all of the wonderful benefits of `cy.should`. 
+
+Read about [resolving assertions](assertions#resolving-assertions) below to learn how `cy.should` works under the hood.
 
 ***
 
@@ -259,7 +261,7 @@ This enables you to accurately test the following situation:
 </script>
 ```
 
-The above app code could can be tested with the following implicit assertions:
+The above app code could can be tested with the following assertions:
 
 ```javascript
 cy
