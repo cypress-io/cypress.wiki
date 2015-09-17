@@ -159,7 +159,11 @@ $("button").click(function(){
 ```
 
 ```js
-cy.get("button").click().should("have.class", "active").and("not.have.class", "passive")
+cy
+  .get("button")
+    .click()
+    .should("have.class", "active")
+    .and("not.have.class", "passive")
 ```
 
 You can [read more about how Cypress resolves your assertions](assertions#resolving-assertions) here.
