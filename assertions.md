@@ -55,7 +55,7 @@ Explicit assertions are great when you want to perform custom logic prior to mak
 cy
   .get("p")
   .then(function($p){
-    // return an array of text from all of the p's
+    // return an array of texts from all of the p's
     var texts = $p.map(function(i, el){
       return cy.$(el).text()
     })
@@ -187,7 +187,7 @@ cy.get("button").should("have.class", "active").and("be.visible")
         subject           chainers     value         chainers
 ```
 
-If we converted the above example to use an explicit subject, this would be the equivalent:
+If we converted the above example to use an explicit subject, this is what it would look like:
 
 ```javascript
 cy.get("button").then(function($button){
@@ -196,7 +196,7 @@ cy.get("button").then(function($button){
 })
 ```
 
-This example above may be more familiar to you if you've written tests in `Javascript` before.
+This example above may be more familiar to you if you've written tests in `JavaScript` before.
 
 However, using the explicit subject format has significant downsides which `cy.should` works around. Read about [resolving assertions](assertions#resolving-assertions) below to learn why.
 
@@ -208,7 +208,7 @@ Knowing when and how to resolve assertions is extremely challenging, made even m
 
 Yet accurately resolving assertions is the key for preventing flaky and brittle tests.
 
-Cypress's API is built to accurately pass or fail every time. As part of this strategy, Cypress will automatically look downstream at assertions and modify its behavior based on the upcoming assertions.
+Cypress's API is built to consistently pass or fail every time. As part of this strategy, Cypress will automatically look downstream at assertions and modify its behavior based on the upcoming assertions.
 
 Internally Cypress will retry commands which are associated to assertions, and will not continue until **all** assertions pass.
 
@@ -218,14 +218,14 @@ What conditions should you specify? Anything that guarantees your app is in the 
 
 For instance, here are some typical scenarios:
 
-* Clicking a `<a>` and verifying the `url` is correct after you expect your server to redirect you
-* Focusing, then blurring on an `<input>` and expecting an error message with a specific class to be visible
-* Clicking a `<button>` and waiting for a modal to finish animating in
-* Typing into a `<form>` and verifying an element should not exist or simply not be visible
+* Clicking an `<a>` and verifying the `url` is correct after you expect your server to redirect.
+* Focusing, then blurring on an `<input>` and expecting an error message with a specific class to be visible.
+* Clicking a `<button>` and waiting for a modal to animate in.
+* Typing into a `<form>` and verifying an element should not exist or not be visible.
 
 Every command that comes before a `cy.should` will not resolve until **all** of its associated assertions pass.
 
-This enables you to accurate test the following situation:
+This enables you to accurately test the following situation:
 
 ```html
 <!-- Our App Code -->
@@ -259,7 +259,7 @@ This enables you to accurate test the following situation:
 </script>
 ```
 
-The above app code could be simply tested below:
+The above app code could can be tested with the following implicit assertions:
 
 ```javascript
 cy
@@ -270,9 +270,9 @@ cy
     .and("contain", "First Name is required!")
 ```
 
-Our tests' code is insulated from flaky failures because it is not coupled to any specific timing mechanism. If you look closely our application code is even written in such a way that introduces randomness - yet Cypress will pass 100% of the time, without wasting any time with explicit wait calls. The moment all 3 of the assertions pass, Cypress will resolve.
+Our tests' code is insulated from flaky failures because it is not coupled to any specific timing mechanism. If you look closely, our application code is written in such a way that introduces random wait times - yet Cypress will pass 100% of the time, without any explicit `wait` calls. The moment all 3 of the assertions pass, Cypress will resolve.
 
-In modern JS frameworks, and in many common web-based actions, there is usually an *indeterminate* amount of time between an action and a side effect.
+In modern JS frameworks, and in many common web-based actions, there is usually an *indeterminate* amount of time between an action and a side effect such as:
 
 * Network Requests
 * Redirects
