@@ -24,20 +24,20 @@ There are two ways to write an assertion within Cypress.
 
 #### Implicit Subjects with `cy.should`
 
-This is the preferred and most common way of making an assertion.
+This is the preferred way of making an assertion.
 
-The subject of the assertion is inferred from the last command, which is why this is called an `implicit subject`.
+The subject of the assertion is inferred from the last Cypress command, which is why this is called an `implicit subject`.
 
 ```javascript
 // the implicit subject here is the <button>
 cy.get("button").should("have.class", "active")
 ```
 
-#### Specific Subjects with `expect` or `assert`
+#### Explicit Subjects with `expect` or `assert`
 
 Using `expect` or `assert` allows you to pass in a specific subject when making an assertion.
 
-These assertions are more common when writing unit tests, but you can also use them when writing integration tests.
+These assertions are more commonly used when writing unit tests, but can also be used when writing integration tests.
 
 ```javascript
 // the explicit subject here is the boolean: true
