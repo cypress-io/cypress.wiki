@@ -178,6 +178,16 @@ A [list of these](assertions#available-assertions) can be found here.
 
 ***
 
+> How do I know which assertions change the subject and which keep it the same?
+
+The chainers that come from [Chai](tools#chai) or [Chai-jQuery](tools#chai-jquery) will always document what they return.
+
+Alternatively it is very easy to use Cypress itself to figure this out.
+
+You can [read more about debugging assertions](assertions#debugging-assertions) here.
+
+***
+
 ### Related
 1. [and](and)
 2. [Assertions](assertions)
