@@ -163,6 +163,8 @@ $("button").click(function(){
 cy.get("button").click().should("have.class", "active")
 ```
 
+You can [read more about how Cypress resolves your assertions](assertions#resolving-assertions) here.
+
 ***
 
 ### Notes
