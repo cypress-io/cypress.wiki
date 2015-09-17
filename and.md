@@ -1,20 +1,16 @@
-> **note:** [`cy.and`](and) is an synonym of [`cy.should`](should)
-
-`cy.and` exists because it grammatically flows better when chaining together multiple assertions.
-
-Take this **explicit** assertion for example in raw `chai`.
-
-```js
-expect({foo: "bar"}).to.have.property("foo").and.eq("bar")
-```
-
-Cypress adds the `and` method to reproduce this same assertion behavior.
-
-It works well when the subject is changed by an assertion, but also when the subject remains the same.
+#### **New to Cypress?** [Read about assertions first.](assertions)
 
 ***
 
-> Chain assertions together about the same subject
+`cy.and` makes assertions about the current subject.
+
+When chaining multiple assertions together, `cy.and` reads very well.
+
+`cy.and` is identical to [`cy.should`](should).
+
+***
+
+## Chaining Assertions
 
 ```js
 cy.get("button").should("have.class", "active").and("not.be.disabled")
@@ -22,9 +18,10 @@ cy.get("button").should("have.class", "active").and("not.be.disabled")
 
 ***
 
-> Chain assertions together when the subject changes
+## Asserting On Subject Changes
 
 ```html
+<!-- App Code -->
 <ul>
   <li>
     <a href="users/123/edit">Edit User</a>
@@ -33,12 +30,44 @@ cy.get("button").should("have.class", "active").and("not.be.disabled")
 ```
 
 ```js
-// 'have.attr' changes the subject to the return of the 'href' attribute
-// which returns the string: 'users/123/edit' which match using a regex
-cy.get("a").should("have.attr", "href").and("match", /users\/\d+\/edit/)
+cy
+  // subject is now <a>
+  .get("a")
+
+  // assert <a> contains text: "Edit User"
+  // subject is still the <a>
+  .should("contain", "Edit User")
+
+  // assert subject has 'href' attribute
+  // subject now changes to return value from the 'href' attribute
+  .and("have.attr", "href")
+
+  // assert that the string returned from 'href'
+  // matches the RegExp /users/
+  // the subject is still the same string
+  .and("match", /users/)
+
+  // assert that the string does not
+  // have a '#' character within it
+  .and("not.include", "#")
 ```
+
+***
+
+## Notes
+
+If you've worked in `Chai` before, you will recognize that `cy.and` matches the same fluent assertion syntax.
+
+Take this *explicit* assertion for example:
+
+```js
+expect({foo: "bar"}).to.have.property("foo").and.eq("bar")
+```
+
+`cy.and` reproduces this same assertion behavior.
 
 ***
 
 ### Related
 1. [should](should)
+2. [Assertions](assertions)

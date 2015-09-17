@@ -97,17 +97,45 @@ cy.get("button").should("have.id", "new-user").then(function($button){
 cy.get("#header a").should("have.attr", "href", "/users")
 ```
 
-Internally Cypress constructed the following explicit assertion:
+### Multiple Assertions
+
+> Chaining multiple assertions
+
+Cypress makes it easy to chain assertions together.
+
+In this example we use `and` which is identical to `should`.
 
 ```js
-cy.get("#header a").then(function($a){
-  expect($a).to.have.attr("href", "/users")
-})
+// our subject is not changed by our first assertion,
+// so we can continue to use DOM based assertions
+cy.get("option:first").should("be.selected").and("have.value", "Metallica")
 ```
+***
 
-Keep in mind these methods will internally change the chai subject, which Cypress inherits.
+> Assertions which change the subject
 
-In other words, instead of the `$a` being returned, in fact the href's **value** is what is returned.
+Sometimes using a specific chainer will automatically change the assertion subject. Cypress will follow this new subject.
+
+For instance in `chai`, the method [`have.property("...")`](http://chaijs.com/api/bdd/) will automatically change the subject.
+
+Additionally in [`Chai-jQuery`](https://github.com/chaijs/chai-jquery#attrname-value), the methods: `attr`, `prop`, `css`, and `data` also change the subject.
+
+This allows you to utilize other `chainer` methods such as `match` when making assertions about values.
+
+```js
+// in this example our subject was changed to the string 'sans-serif' because
+// have.css("font-family") internally changed the assertion subject
+// which overrode what we normally return
+cy
+  // subject is <body>
+  .get("body")
+
+  // subject changes to the string return value of 'font-family'
+  .should("have.css", "font-family")
+
+  // use match to assert the string matches a regular expression
+  .and("match", /sans-serif/)
+```
 
 ***
 
@@ -136,132 +164,17 @@ cy.get("button").click().should("have.class", "active")
 
 ### Notes
 
-The `chainers` that `cy.should` accepts come from a variety of places. These are the language chain getter methods that [chai](http://chaijs.com/api/bdd/) introduces in their API.
+> How do I know what assertions and which chainers I can use?
 
-Additionally they come from [chai-jquery](https://github.com/chaijs/chai-jquery).
+The `chainers` that `cy.should` accepts come from:
 
-Finally, Cypress adds its own `eventually` chainer which will automatically [retry an assertion](#retry-support-with-eventually).
+* Chai
+* Chai-jQuery
 
-List of chainers:
-
-**[Chai](http://chaijs.com/api/bdd/)**
-- to
-- be
-- been
-- is
-- that
-- which
-- and
-- has
-- have
-- with
-- at
-- of
-- same
-- not
-- deep
-- any
-- all
-- a / an
-- include / contain / includes / contains
-- ok
-- true
-- false
-- null
-- undefined
-- exist
-- empty
-- arguments / Arguments
-- equal / equals / eq / deep.equal
-- eql / eqls
-- above / gt / greaterThan
-- least / gte
-- below / lt / lessThan
-- most / lte
-- within
-- instanceof / instanceOf
-- property / deep.property
-- ownProperty / haveOwnProperty
-- length / lengthOf
-- match
-- string
-- keys / key
-- throw / throws / Throw
-- respondTo
-- itself
-- satisfy
-- closeTo
-- members
-- change / changes / Change
-- increase / increases / Increase
-- decrease / decreases / Decrease
-
-**[Chai-jQuery](https://github.com/chaijs/chai-jquery)**
-- attr
-- prop
-- css
-- data
-- class
-- id
-- html
-- text
-- value
-- visible
-- hidden
-- selected
-- checked
-- enabled
-- disabled
-- empty
-- exist
-- match
-- contain
-- descendents
-
-**[Cypress](#retry-support-with-eventually)**
-- eventually
-
-***
-
-> Use these chainers as strings
-
-When utilizing these chainers you write them as `strings`. Cypress automatically splits the strings by `.` via a `reduce` to chain them all together.
-
-In other words, Cypress isn't doing an eval. Therefore passing anything that isn't a valid chainer will result in an explicit error message.
-
-***
-
-> Chaining multiple assertions
-
-Cypress makes it easy to chain assertions together. Just be wary that your assertion does not change the subject.
-
-In this example we use `and` which is the alias of `should`. Both of these methods are identical, and work well together.
-
-```js
-// our subject is not changed by our first assertion, therefore we can use
-// continue to assert against it
-cy.get("option:first").should("be.selected").and("have.value", "Metallica")
-```
-***
-
-> Assertions may change the subject
-
-Sometimes using a specific chainer will automatically change the assertion subject. Cypress will follow this new subject. If `chai` internally changes the subject, then that is what is returned.
-
-For instance in `chai`, the method [`have.property("...")`](http://chaijs.com/api/bdd/) will automatically change the subject.
-
-Additionally in [`jquery-chai`](https://github.com/chaijs/chai-jquery#attrname-value), the methods: `attr`, `prop`, `css`, and `data` also change the subject.
-
-As long as you're aware of the internal subject changing, you can still continue to chain assertions.
-
-```js
-// in this example our subject was changed to the string 'sans-serif' because
-// have.css("font-family") internally changed the assertion subject
-// which overrode what we normally return
-cy.get("body").should("have.css", "font-family").and("match", /sans-serif/)
-```
+A [list of these](assertions#available-assertions) can be found here.
 
 ***
 
 ### Related
 1. [and](and)
+2. [Assertions](assertions)
