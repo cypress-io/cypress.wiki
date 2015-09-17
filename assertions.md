@@ -26,7 +26,7 @@ There are two ways to write an assertion within Cypress.
 
 This is the preferred and most common way of making an assertion.
 
-The subject of the assertion is inferred from the last passed command, which is why this is called an `implicit subject`.
+The subject of the assertion is inferred from the last command, which is why this is called an `implicit subject`.
 
 ```javascript
 // the implicit subject here is the <button>
