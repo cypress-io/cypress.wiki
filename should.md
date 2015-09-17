@@ -117,7 +117,7 @@ cy.get("#header a").should("have.attr", "href", "/users")
 
 ### Function Usage
 
-> Verify length, content, and classes from <p>
+> Verify length, content, and classes from multiple \<p\>
 
 ```js
 cy
@@ -126,8 +126,8 @@ cy
     // should have found 3 elements
     expect($p).to.have.length(3)
 
-    // make sure the first contains this content
-    expect($p.first()).to.contain("text from a bunch of p's")
+    // make sure the first contains this text content
+    expect($p.first()).to.contain("text from the first p")
 
     // use jquery's map to grab all of their classes
     // jquery's map returns a new jquery object
