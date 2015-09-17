@@ -58,7 +58,7 @@ cy
     // return an array of texts from all of the p's
     var texts = $p.map(function(i, el){
       return cy.$(el).text()
-    })
+    }).get()
 
     // array should have length of 3
     expect(texts).to.have.length(3)
