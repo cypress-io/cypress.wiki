@@ -4,12 +4,6 @@ Wait a specific amount of `ms` before resolving and continuing onto the next com
 
 ***
 
-### [cy.wait( *function* )](#function-usage)
-
-run the function until it does not throw
-
-***
-
 ### [cy.wait( *alias* )](#alias-usage)
 
 wait until the `nth` request matches this route alias
@@ -21,17 +15,6 @@ wait until the `nth` request matches this route alias
 ```js
 // wait 500ms before resolving
 cy.wait(500)
-```
-
-***
-
-### Function Usage
-
-```js
-cy.get(".collapse-target").wait(function($target) {
-  expect($target).not.to.have.class("collapsing")
-  expect($target).to.have.class("collapsed")
-})
 ```
 
 ***
