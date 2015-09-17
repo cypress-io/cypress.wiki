@@ -1,5 +1,10 @@
+## 0.11.4 (09/17/2015)
+Features:
+- `cy.should` now accepts a callback function which will be retried until it does not throw. The callback function will be retried in the exact same way as passing regular string-based chainers to `cy.should`. Having a callback function gives you an opportunity to *massage* the expected subject such as comparing multiple elements, creating an array of text or classes, etc.
+- `cy.wait(function)` has been deprecated and you can safely rename this command to `should`.
+
 ## 0.11.3 (09/16/2015)
-FeatureS:
+Features:
 - When XHR's are aborted Cypress will display the stack trace indicating where in your app the XHR was aborted. Additionally it will display as `(aborted)` in the command log.
 
 Bugfixes:
@@ -24,7 +29,7 @@ Misc:
 
 ## 0.11.0 (09/13/2015)
 Note:
-- The API documentation has **not** yet been updated to reflect these changes below, but they're being updated right now.
+- The API documentation **has** been updated to reflect these changes below.
 
 Summary:
 - This release marks a major change in the underlying algorithms used to prevent testing flake. It is a major goal of Cypress to combat and prevent **all** test flake. These algorithm changes go a long way towards making this a reality, and have been months in the making.
