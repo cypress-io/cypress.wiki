@@ -127,8 +127,7 @@ This allows you to utilize other `chainer` methods such as `match` when making a
 
 ```js
 // in this example our subject was changed to the string 'sans-serif' because
-// have.css("font-family") internally changed the assertion subject
-// which overrode what we normally return
+// have.css("font-family") returned a string instead of the <body> element
 cy
   // subject is <body>
   .get("body")
@@ -154,13 +153,13 @@ $("button").click(function(){
   $button = $(this)
 
   setTimeout(function(){
-    $button.addClass("active")
+    $button.removeClass("passive").addClass("active")
   }, 1000)
 })
 ```
 
 ```js
-cy.get("button").click().should("have.class", "active")
+cy.get("button").click().should("have.class", "active").and("not.have.class", "passive")
 ```
 
 You can [read more about how Cypress resolves your assertions](assertions#resolving-assertions) here.
