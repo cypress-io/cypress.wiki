@@ -41,6 +41,22 @@ cy.get("input").should("have.attr", "name", "firstName")
 
 ***
 
+### [cy.should( *function* )](#function-usage)
+
+Pass a function which can have any number of explicit assertions within it.
+
+Does not change the subject. Whatever is passed to the function is what is returned.
+
+```js
+cy.get("p").should(function($p){
+  expect($p.eq(0)).to.contain("text from the 1st p")
+  expect($p.eq(1)).to.contain("text from the 2nd p")
+  expect($p.eq(2)).to.contain("text from the 3rd p")
+})
+```
+
+***
+
 ### Chainers Usage
 
 > Assert the checkbox is disabled
@@ -95,6 +111,33 @@ cy.get("button").should("have.id", "new-user").then(function($button){
 
 ```js
 cy.get("#header a").should("have.attr", "href", "/users")
+```
+
+***
+
+### Function Usage
+
+> Verify length, content, and classes from <p>
+
+```js
+cy
+  .get("p")
+  .should(function($p){
+    // should have found 3 elements
+    expect($p).to.have.length(3)
+
+    // make sure the first contains this content
+    expect($p.first()).to.contain("text from a bunch of p's")
+
+    // use jquery's map to grab all of their classes
+    // jquery's map returns a new jquery object
+    var classes = $p.map(function(i, el){
+      return cy.$(el).attr("class")
+    })
+
+    // call classes.get() to make this a plain array
+    expect(classes.get()).to.deep.eq(["text-primary", "text-danger", "text-default"])
+  })
 ```
 
 ***
