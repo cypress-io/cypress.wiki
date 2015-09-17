@@ -16,9 +16,11 @@
 - [Customizing](commands#customizing)
 
 ##### [Assertions](assertions)
-- [Explicit](assertions#explicit)
-- [Implicit](assertions#implicit)
-- [Customizing](assertions#customizing)
+- [Writing an Assertion](assertions#writing-an-assertion)
+- [Available Assertions](assertions#available-assertions)
+- [Resolving Assertions](assertions#resolving-assertions)
+- [Debugging Assertions](assertions#debugging-assertions)
+- [Common Assertions](assertions#common-assertions)
 
 ##### [Server](xhr)
 - [Strategy](xhr#strategy)
