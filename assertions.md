@@ -58,7 +58,11 @@ cy
     // return an array of texts from all of the p's
     var texts = $p.map(function(i, el){
       return cy.$(el).text()
-    }).get()
+    })
+
+    // jquery map returns jquery object
+    // and .get() convert this to simple array
+    var texts = texts.get()
 
     // array should have length of 3
     expect(texts).to.have.length(3)
