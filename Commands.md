@@ -177,7 +177,9 @@ cy
 
 ## Options
 
-All commands which interact with the DOM support options. The key to testing even the most complex and sophisticated application state is understanding when to use these options.
+This is being rewritten per the latest API updates.
+
+<!-- All commands which interact with the DOM support options. The key to testing even the most complex and sophisticated application state is understanding when to use these options.
 
 Option | Default | Accepts
 --- | --- | ---
@@ -523,14 +525,14 @@ cy
 
   // do not resolve until li's length is 2
   .get("ul").find("li", {length: 2})
-```
+``` -->
 
 ## DOM Events
 
 TODO:
 
 1. talk about simulated events vs native events
-2. when each type of event is used 
+2. when each type of event is used
 3. event strategy
 4. known issues
 
@@ -550,6 +552,6 @@ For instance Cypress will log out the following:
 
 Cypress comes with its own API for creating custom commands. In fact, the same public methods *you* have access to are the same ones we used to create all of the built in commands. In other words, there's nothing special or different about ours or yours. You can customize every aspect of commands, not only their behavior, but also their display in the Command Log.
 
-This allows you to build up specific commands for your application which take their own custom arguments, and perform their own custom behavior. 
+This allows you to build up specific commands for your application which take their own custom arguments, and perform their own custom behavior.
 
 For example, the first custom command you'll probably create is the canonical `login` command. This typically would navigate the user to your `/login` url, fill out a username / password combination, submit the form, and then assert that the dashboard page comes up (or whatever happens upon successful login).
