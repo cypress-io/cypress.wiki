@@ -202,7 +202,7 @@ cy.get("button").should(function($button){
 
 This example above may be more familiar to you if you've written tests in `JavaScript` before.
 
-If you look closely, you'll see that we've passed a `callback function` to the `cy.should` method. This allows us to write arbitrary expectations inside of that callback function, yet still receive all of the wonderful benefits of `cy.should`. 
+If you look closely, you'll see that we've passed a `callback function` to the `cy.should` method. This allows us to write arbitrary expectations inside of that callback function, yet still receive all of the wonderful benefits of `cy.should`.
 
 Read about [resolving assertions](assertions#resolving-assertions) below to learn how `cy.should` works under the hood.
 
@@ -309,6 +309,7 @@ Cypress makes it easy to test and make assertions about all of these.
 - Element non-existance
 - Element text / content
 - Element Visibility
+- Counting number of elements
 - Animations and Transitions
 - Classes and Properties
 - Request URL
