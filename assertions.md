@@ -1,204 +1,314 @@
-TODO:
- 1. add screenshots for assertions.
- 2. describe how multiple assertions are recommended now since they're obvious in the log
- 3. talk about the 3rd party tools
-
 ### Assertions
-- [Explicit](#explicit)
-- [Implicit](#implicit)
-- [Customizing](#customizing)
+- [Writing an Assertion](#writing-an-assertion)
+- [Available Assertions](#available-assertions)
+- [Resolving Assertions](#resolving-assertions)
+- [Debugging Assertions](#debugging-assertions)
+- [Common Assertions](#common-assertions)
 
 Assertions verify an expectation.
 
-Cypress emphasizes assertions in the Command Log and attempts to make failed assertions easy to debug.
+Cypress comes bundled with the following tools:
 
-Under the hood Cypress has automatically bundled [Chai](tools#chai).
+* [Chai](tools#chai)
+* [Chai-jQuery](tools#chai-jquery)
+* [Chai-Sinon](tools#sinon-chai)
 
-Chai by default has **3** interfaces: `expect`, `assert`, and `should`.
+These libraries allow you to make assertions and verify your app works as expected.
 
-Cypress automatically makes [expect](http://chaijs.com/api/bdd/) and [assert](http://chaijs.com/api/assert/) available in your tests, however `should` is overloaded by Cypress as part of its Command API and is thus not available.
+## Writing an Assertion
 
-Chai's methods are extended by several 3rd party modules, which are automatically included. You can [read all about these additional tools here](tools).
+There are two ways to write an assertion within Cypress.
 
-## Explicit
+1. Using `cy.should`
+2. Using `expect` or `assert`
 
-An explicit assertion is an assertion that is written utilizing Chai's `expect` or `assert`. There is no magic to these assertions. Whatever you assert inside or outside of Cypress is identical.
+#### Implicit Subjects with `cy.should`
 
-***
+This is the preferred and most common way of making an assertion.
 
-> Chai `expect` is globally available
+The subject of the assertion is inferred from the last passed command, which is why this is called an `implicit subject`.
 
-```js
+```javascript
+// the implicit subject here is the <button>
+cy.get("button").should("have.class", "active")
+```
+
+#### Specific Subjects with `expect` or `assert`
+
+Using `expect` or `assert` allows you to pass in a specific subject when making an assertion.
+
+These assertions are more common when writing unit tests, but you can also use them when writing integration tests.
+
+```javascript
+// the explicit subject here is the boolean: true
 expect(true).to.be.true // passes
 ```
 
-***
-
-> Chai `assert` is globally available too
-
-```js
+```javascript
+// assert is also available
 assert.isTrue(true, "true should be true") // passes
-
 ```
 
-***
+Explicit assertions are great when you want to perform custom logic prior to making the assertion.
 
-> Combining commands + assertions
-
-In almost all JavaScript testing tools, this is the norm of what you would see.
-
-```js
-cy.get("input").then(function($input){
-  expect($input).to.have.attr("name", "firstName")
-})
-```
-
-In this example we have written an explicit assertion. The subject of the last command, the `<input>`, is yielded and our `expect` method operates on this DOM object.
-
-When writing **unit tests** in Cypress, you'll mostly use this method of writing assertions.
-
-There's nothing wrong with this example, but it's very verbose.
-
-When writing **functional** / **integration** tests it will almost always make more sense to use [implicit](#implicit) assertions.
-
-***
-
-> Writing multiple assertions
-
-One useful example of writing **explicit** assertions is when you need to assert multiple things about the same subject.
-
-In this example, we assert 3 different things on 3 different objects, all originating from the `xhr` subject.
-
-```js
+```javascript
 cy
-  .server()
-  .route("PUT", /users/, {...}).as("putUser")
-  .get("form").submit()
-  .wait("@putUser").then(function(xhr){
-    expect(xhr.url).to.match(/users/)
-    expect(xhr.requestJSON).to.deep.eq({name: "Brian", age: 29})
-    expect(xhr.getRequestHeader("X-Token")).to.eq("abc-123-456-defg")
+  .get("p")
+  .then(function($p){
+    // return an array of text from all of the p's
+    var texts = $p.map(function(i, el){
+      return cy.$(el).text()
+    })
+
+    // array should have length of 3
+    expect(texts).to.have.length(3)
+
+    // set this specific subject
+    expect(texts).to.deep.eq([
+      "Some text from first p",
+      "More text from second p",
+      "And even more text from third p"
+    ])
+})
+```
+
+***
+
+### Available Assertions
+
+An assertion is comprised of a subject, chainer methods, and an optional value.
+
+```javascript
+expect({foo: "bar"}).to.have.property("foo")
+           ↲              ↲             ↲
+        subject        chainers       value
+```
+
+The following chainers are available for your use:
+
+#### [Chai](http://chaijs.com/api/bdd/)
+- to
+- be
+- been
+- is
+- that
+- which
+- and
+- has
+- have
+- with
+- at
+- of
+- same
+- not
+- deep
+- any
+- all
+- a / an
+- include / contain / includes / contains
+- ok
+- true
+- false
+- null
+- undefined
+- exist
+- empty
+- arguments / Arguments
+- equal / equals / eq / deep.equal
+- eql / eqls
+- above / gt / greaterThan
+- least / gte
+- below / lt / lessThan
+- most / lte
+- within
+- instanceof / instanceOf
+- property / deep.property
+- ownProperty / haveOwnProperty
+- length / lengthOf
+- match
+- string
+- keys / key
+- throw / throws
+- respondTo
+- itself
+- satisfy
+- closeTo
+- members
+- change / changes
+- increase / increases
+- decrease / decreases
+
+#### [Chai-jQuery](https://github.com/chaijs/chai-jquery)
+
+Additionally these chainers are added when asserting about a DOM object.
+
+- attr
+- prop
+- css
+- data
+- class
+- id
+- html
+- text
+- value
+- visible
+- hidden
+- selected
+- checked
+- enabled
+- disabled
+- empty
+- exist
+- match
+- contain
+- descendents
+
+You will commonly use these chainers after using DOM commands like: [`cy.get`](get), [`cy.contains`](contains), etc.
+
+#### Using Chainers with `cy.should`
+
+When utilizing `cy.should`, instead of writing chainers as properties and methods, they are instead transformed into a string argument.
+
+If we convert the previous example to use `cy.should`, it would look like:
+
+```javascript
+cy.wrap({foo: "bar"}).should("have.property", "foo")
+           ↲                      ↲             ↲
+        subject                chainers       value
+```
+
+The chainers are shifted and become the first argument to `cy.should`, with values simply being passed in as additional arguments.
+
+```javascript
+// we can additionally continue to chain and add
+// multiple assertions about our <button> subject
+cy.get("button").should("have.class", "active").and("be.visible")
+          ↲                  ↲           ↲              ↲
+        subject           chainers     value         chainers
+```
+
+If we converted the above example to use an explicit subject, this would be the equivalent:
+
+```javascript
+cy.get("button").then(function($button){
+  expect($button).to.have.class("active")
+  expect($button).to.be.visible
+})
+```
+
+This example above may be more familiar to you if you've written tests in `Javascript` before.
+
+However, using the explicit subject format has significant downsides which `cy.should` works around. Read about [resolving assertions](assertions#resolving-assertions) below to learn why.
+
+***
+
+### Resolving Assertions
+
+Knowing when and how to resolve assertions is extremely challenging, made even more difficult by modern JS frameworks.
+
+Yet accurately resolving assertions is the key for preventing flaky and brittle tests.
+
+Cypress's API is built to accurately pass or fail every time. As part of this strategy, Cypress will automatically look downstream at assertions and modify its behavior based on the upcoming assertions.
+
+Internally Cypress will retry commands which are associated to assertions, and will not continue until **all** assertions pass.
+
+In this way, think of assertions as **guards**. This enables you (the developer) to specify conditions that must be resolved prior to moving on.
+
+What conditions should you specify? Anything that guarantees your app is in the correct state.
+
+For instance, here are some typical scenarios:
+
+* Clicking a `<a>` and verifying the `url` is correct after you expect your server to redirect you
+* Focusing, then blurring on an `<input>` and expecting an error message with a specific class to be visible
+* Clicking a `<button>` and waiting for a modal to finish animating in
+* Typing into a `<form>` and verifying an element should not exist or simply not be visible
+
+Every command that comes before a `cy.should` will not resolve until **all** of its associated assertions pass.
+
+This enables you to accurate test the following situation:
+
+```html
+<!-- Our App Code -->
+<form>
+  <div>
+    <input name="fullName" placeholder="What is your name?" />
+  </div>
+  <span id="error" style="display: none;"></span>
+</form>
+
+<script type="text/javascript">
+  function waitRandomlyThen(fn){
+    setTimeout(fn, Math.random() * 3000)
+  }
+
+  $("form").submit(function(e){
+    e.preventDefault()
+
+    waitRandomlyThen(function(){
+      $("#error").show()
+    })
+
+    waitRandomlyThen(function(){
+      $("#error").addClass("danger")
+    })
+
+    waitRandomlyThen(function(){
+      $("#error").text("First Name is required!")
+    })
   })
+</script>
 ```
 
-## Implicit
+The above app code could be simply tested below:
 
-The highly preferred way of writing assertions is to implicitly chain these on top of other commands.
+```javascript
+cy
+  .get("form").submit()
+  .get("#error")
+    .should("be.visible")
+    .and("have.class", "danger")
+    .and("contain", "First Name is required!")
+```
 
-All implicit assertions utilize the `should` method. This method comes from Cypress, and is **not** the `chai.should` method.
+Our tests' code is insulated from flaky failures because it is not coupled to any specific timing mechanism. If you look closely our application code is even written in such a way that introduces randomness - yet Cypress will pass 100% of the time, without wasting any time with explicit wait calls. The moment all 3 of the assertions pass, Cypress will resolve.
 
-Under the hood, Cypress will construct the assertion identically to the explicit variety.
+In modern JS frameworks, and in many common web-based actions, there is usually an *indeterminate* amount of time between an action and a side effect.
+
+* Network Requests
+* Redirects
+* Form Submissions
+* AJAX Requests
+* Websockets
+* Page Navigation
+* setTimeout's
+* DOM Events
+
+Cypress makes it easy to test and make assertions about all of these.
 
 ***
 
-> Implicit assertions are less verbose and more readable
+### Debugging Assertions
 
-```js
-// have.attr comes from chai-jquery
-cy.get("input").should("have.attr", "name", "firstName")
-```
-
-This is 100% identical to writing:
-
-```js
-cy.get("input").then(function($input){
-  expect($input).to.have.attr("name", "firstName")
-})
-```
-
-The `should` method will automatically operate on the current subject. The first argument to `should` represents the method getters you would write in chai. All other arguments are passed to the method getters.
-
-You can [read more about should](should) in detail.
+- When assertions fail
+- Determining Subject Changes
+- Clicking on an assertion for more information
+- Inspecting Objects
+- Making multiple assertions
 
 ***
 
-> Retry support via `eventually`
+### Common Assertions
 
-Cypress automatically supports retrying assertions until they pass or time out.
-
-You can [read more about eventually](should#retry-support-with-eventually) in detail.
-
-```js
-// after we click the button assert that the button should
-// eventually have the '.active' class
-cy.get("button").should("eventually.have.class", "active")
-```
-
-***
-
-> Implicit commands without an assertion
-
-Cypress allows you to additionally omit an assertion where commands automatically guarantee you a given state.
-
-For instance, given a DOM element, you may want to assert that it contains specific `text` content.
-
-You may write this:
-
-```js
-// this assertion is unnecessary
-cy.get("#header").should("contain", "Hello, John Doe!")
-```
-This is the same thing as writing:
-
-```js
-// same as above, but much more verbose
-cy.get("#header").then(function($header){
-  expect($header).to.contain("Hello, John Doe!")
-})
-```
-
-There's nothing wrong with this example. You've written an assertion and you will see this assertion printed out to the Command Log.
-
-However, its unnecessary.
-
-The `cy.contains` command already does this, and will **only** resolve when an element is matched with the specific text content. Additionally utilizing Cypress commands gives you the added benefit of retry capability, and highly focused and accurate error messages.
-
-You can remove the implicit assertion and just write:
-
-```js
-// much better, no explicit assertion
-cy.get("#header").contains("Hello, John Doe!")
-```
-
-Additionally you won't see an assertion in the Command Log, which reduces noise.
-
-```js
-// this assertion is also unnecessary
-cy.get("button[type=submit]").should("not.be.visible")
-```
-
-This is unnecessary as well. All DOM commands support the same [command options](commands#options).
-
-```js
-// much better, use command options
-cy.get("button[type=submit]", {visible: false})
-```
-
-Using command options gives you many benefits over an implicit assertion, such as retry capabilities.
-
-***
-
-> Errors are more obvious
-
-Writing implicit assertions will automatically provide you a specific error message when using an incorrect chai chainer getter method.
-
-```js
-expect({foo: "foo"}).to.deel.eq({foo: "foo"}) // undefined is not a function
-```
-
-In this example we mistyped the chainer getter method: `deep` when we typed `deel`. Normally we would have to additionally debug `undefined is not a function` to figure out what went wrong.
-
-Alternatively using an implicit assertion makes this immediately obvious.
-
-```js
-cy.get("button").should("not.have.clas", "active") 
-// The chainer: 'clas' was not found. Building implicit assertion failed.
-```
-
-## Customizing
-
-Cypress formats assertions to prominently indicate expected values, actual values, and messages.
-
-It does this by bolding these values in the Command Log.
-
-Additionally clicking any assertion will print out the raw JavaScript objects or values. This allows you to inspect them in your console and/or work with them. This makes debugging complex object structures much easier.
+- Element existence
+- Element non-existance
+- Element text / content
+- Element Visibility
+- Animations and Transitions
+- Classes and Properties
+- Request URL
+- Request Headers
+- Request Body
+- Counting number of requests
+- Verifying an object deep equals another object
+- Matching a property with regular expression
+- Matching the URL with a regular expression
