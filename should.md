@@ -11,7 +11,7 @@ Implicitly assert about the current subject.
 Returns the existing current subject.
 
 ```js
-cy.get("button[type=submit]").should("not.be.disabled")
+cy.get("button[type='submit']").should("not.be.disabled")
 ```
 ***
 
@@ -143,7 +143,7 @@ cy
 
 ### Automatic Retry Support
 
-Cypress wont' resolve your commands until all of its assertions pass.
+Cypress won't resolve your commands until all of its assertions pass.
 
 > Wait until the assertion passes
 
@@ -153,7 +153,7 @@ $("button").click(function(){
   $button = $(this)
 
   setTimeout(function(){
-    $button.removeClass("passive").addClass("active")
+    $button.removeClass("inactive").addClass("active")
   }, 1000)
 })
 ```
@@ -163,7 +163,7 @@ cy
   .get("button")
     .click()
     .should("have.class", "active")
-    .and("not.have.class", "passive")
+    .and("not.have.class", "inactive")
 ```
 
 You can [read more about how Cypress resolves your assertions](assertions#resolving-assertions) here.
@@ -172,7 +172,7 @@ You can [read more about how Cypress resolves your assertions](assertions#resolv
 
 ### Notes
 
-> How do I know what assertions and which chainers I can use?
+> How do I know what assertions and chainers I can use?
 
 The `chainers` that `cy.should` accepts come from:
 
