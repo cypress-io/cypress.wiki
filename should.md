@@ -97,6 +97,8 @@ cy.get("button").should("have.id", "new-user").then(function($button){
 cy.get("#header a").should("have.attr", "href", "/users")
 ```
 
+***
+
 ### Multiple Assertions
 
 > Chaining multiple assertions
@@ -110,6 +112,7 @@ In this example we use `and` which is identical to `should`.
 // so we can continue to use DOM based assertions
 cy.get("option:first").should("be.selected").and("have.value", "Metallica")
 ```
+
 ***
 
 > Assertions which change the subject
