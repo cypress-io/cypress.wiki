@@ -10,6 +10,6 @@ cy.get("[type='checkbox']").check()
 ```
 
 ```js
-cy.get("[name='saveUserName']").check()
+cy.get("#saveUserName").check()
 ```
 ***
