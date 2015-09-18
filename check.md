@@ -13,3 +13,6 @@ cy.get("[type='checkbox']").check()
 cy.get("#saveUserName").check()
 ```
 ***
+
+### Related
+1. [uncheck](uncheck)
