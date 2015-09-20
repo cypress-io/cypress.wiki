@@ -7,14 +7,6 @@ If Cypress does not find any matching element(s), it will continue to retry unti
 
 ***
 
-### [cy.get( *selector*, *options*)](#selector-options-usage)
-Pass in an options object to specify the conditions of the element.
-- `visible`  **Default:** null
-- `exist`    **Default:** true
-- `length`   **Default:** null
-
-***
-
 ### [cy.get( *alias* )](#alias-usage)
 Alternatively, pass in an '@' character to find an [aliased](aliasing) element.
 
@@ -67,11 +59,6 @@ cy.get("form").within(function(){
 ```
 
 ***
-
-### Selector Options Usage
-All DOM based commands support the same options. These options control the existence, visibility, and length of elements which is an extremely powerful way to control the state of your application.
-
-For more advanced examples and suggested use-case, [you can read more about command options here](commands#options).
 
 > Specify that an element should be visible
 
