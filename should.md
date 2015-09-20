@@ -45,7 +45,7 @@ cy.get("input").should("have.attr", "name", "firstName")
 
 Pass a function which can have any number of explicit assertions within it.
 
-Does not change the subject. Whatever is passed to the function is what is returned.
+Does not change the subject. Whatever was passed to the function is what is returned.
 
 ```js
 cy.get("p").should(function($p){
