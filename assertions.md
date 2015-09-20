@@ -1,4 +1,4 @@
-## Assertions
+### Assertions
 - [Writing an Assertion](#writing-an-assertion)
 - [Available Assertions](#available-assertions)
 - [Resolving Assertions](#resolving-assertions)
