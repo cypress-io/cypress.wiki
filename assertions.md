@@ -76,9 +76,7 @@ cy
 })
 ```
 
-***
-
-### Available Assertions
+## Available Assertions
 
 An assertion is comprised of a subject, chainer methods, and an optional value.
 
@@ -206,9 +204,7 @@ If you look closely, you'll see that we've passed a `callback function` to the `
 
 Read about [resolving assertions](assertions#resolving-assertions) below to learn how `cy.should` works under the hood.
 
-***
-
-### Resolving Assertions
+## Resolving Assertions
 
 Knowing when and how to resolve assertions is extremely challenging, made even more difficult by modern JS frameworks.
 
@@ -291,9 +287,7 @@ In modern JS frameworks, and in many common web-based actions, there is usually 
 
 Cypress makes it easy to test and make assertions about all of these.
 
-***
-
-### Debugging Assertions
+## Debugging Assertions
 
 - When assertions fail
 - Determining Subject Changes
@@ -301,9 +295,7 @@ Cypress makes it easy to test and make assertions about all of these.
 - Inspecting Objects
 - Making multiple assertions
 
-***
-
-### Common Assertions
+## Common Assertions
 
 - Element existence
 - Element non-existance
