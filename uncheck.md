@@ -3,10 +3,10 @@
 
 ### [cy.uncheck()](#regular-usage)
 
-Unchecks the checkbox. Triggers events associated with uncheck.
+Unchecks a checkbox.
 
 ```js
-cy.get("[type='checkbox']").uncheck()
+cy.get(":checkbox").uncheck()
 ```
 
 ```js
