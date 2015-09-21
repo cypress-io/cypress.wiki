@@ -7,6 +7,8 @@
 
 Assertions verify an expectation.
 
+![assertions](https://cloud.githubusercontent.com/assets/1268976/10002810/3102a8a6-6077-11e5-85bf-5f8666bcb1a8.png)
+
 Cypress comes bundled with the following tools:
 
 * [Chai](tools#chai)
