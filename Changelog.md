@@ -43,7 +43,7 @@ Bugfixes:
 
 Misc:
 - Providing a "number-string" as in: `should("have.length", "1")` will no longer throw an error
-- Internal API changes for $Commands.
+- Internal API changes for `$Commands`.
 
 ## 0.11.0 (09/13/2015)
 Note:
