@@ -236,8 +236,8 @@ This enables you to accurately test the following situation:
 <form>
   <div>
     <input name="fullName" placeholder="What is your name?" />
+    <span id="error" style="display: none;"></span>
   </div>
-  <span id="error" style="display: none;"></span>
 </form>
 
 <script type="text/javascript">
@@ -253,11 +253,11 @@ This enables you to accurately test the following situation:
     })
 
     waitRandomlyThen(function(){
-      $("#error").addClass("danger")
+      $("#error").addClass("alert-danger")
     })
 
     waitRandomlyThen(function(){
-      $("#error").text("First Name is required!")
+      $("#error").html("Your <strong>name</strong> is required.")
     })
   })
 </script>
@@ -270,8 +270,8 @@ cy
   .get("form").submit()
   .get("#error")
     .should("be.visible")
-    .and("have.class", "danger")
-    .and("contain", "First Name is required!")
+    .and("have.class", "alert-danger")
+    .and("contain", "Your name is required.")
 ```
 ![assertions](https://cloud.githubusercontent.com/assets/1268976/10004440/b1c53294-607f-11e5-8d7d-3f5694a1fb1a.gif)
 
