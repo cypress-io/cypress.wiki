@@ -5,7 +5,7 @@ Features:
 
 Bugfixes:
 - Cypress now forces the initial `cy.visit` not to be cached by the browser. This was incorrectly being cached which meant when you changed the `cy.visit` it would not actually go out and fetch the new contents. Previously you had to check `Disable Cache` in the `Network Tab` inside of Chrome to prevent this bug. Unfortunately this has a significant performance drawback. If you use a `cy.visit` before each test you will notice a degrade in performance because this request is no longer cached. This is a temporary problem until Cypress implements a more sophisticated caching strategy which optimizes these concerns. There is a lot to improve in this arena but it will take more time before it's implemented.
-- `cy.should` will no longer throw an error when it used as a `parent command` and it has a callback function signature, and that callback function throws outside of an assertion. Instead now it logs correctly, handles the error, and displays this error for you.
+- `cy.should` will no longer throw an error when it is used as a `parent command` and has a callback function signature, and that callback function throws outside of an assertion. Instead now it logs correctly, handles the error, and displays this error for you.
 
 Misc:
 - Many additional tests added to the multi-os deployment process.
