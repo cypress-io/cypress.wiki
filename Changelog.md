@@ -1,3 +1,16 @@
+## 0.11.6 (09/25/2015)
+Bugfixes:
+- Viewport is now properly restored to the default width / height after on subsequent runs. Previously it would retain the last viewport sized used until there was a new viewport command.
+- `cy.should("contain", "...")` now correctly escapes quotes and single quotes.
+- Assertion messages are no longer truncated, and instead will scale down by reducing the `font-size` and `line-height` after they exceed `110` characters. So you'll now always see the full assertion message.
+- Fixed some scenarios assertions would not be logged as a child command.
+- Assertions based around the `window` or `document` object no longer cause `chai` to bomb on formatting their object structures (due to cyclic references) and instead now will show up as `<window>` and `<document>`
+
+Misc:
+- `cy.window` now logs out to the `Command Log` and additionally verifies upcoming assertions.
+- `cy.document` now logs out to the `Command Log` and additionally verifies upcoming assertions.
+- Removed `numElements` label on assertions which indicated the number of elements found if > 1. This was annoying and redundant since the linked command already had this number.
+
 ## 0.11.5 (09/20/2015)
 Features:
 - The `Linux` version of Cypress now works correctly for GUI Desktop versions (tested on Ubuntu Desktop). Previously it would only work headlessly in server versions. The `tray` used in OSX does not work with the `Linux`, so in `Linux` we just use a standard window + menu. 
