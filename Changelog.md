@@ -1,3 +1,8 @@
+## 0.11.7 (09/25/2015)
+Bugfixes:
+- The debug window now works again.
+- Changed `Linux` build strategy which fixes not saving the internal `.cy cache`. Also fixes not being able to update from the GUI. Fixes [#66](../issues/66). 
+
 ## 0.11.6 (09/25/2015)
 Bugfixes:
 - Viewport is now properly restored to the default width / height after on subsequent runs. Previously it would retain the last viewport sized used until there was a new viewport command.
