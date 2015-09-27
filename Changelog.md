@@ -1,3 +1,10 @@
+## 0.11.8 (09/25/2015)
+Features:
+- Added `cy.request` command which can issue XHR requests. The request is generated outside of the browser, and bypasses all CORS restrictions. Great for talking to an API for seeding, querying, building, etc.
+
+Bugfixes:
+- Prevented edge case with `cy.fixture` where it would not be able to be cancelled without throwing an unhandled rejection error.
+
 ## 0.11.7 (09/25/2015)
 Bugfixes:
 - The debug window now works again.
