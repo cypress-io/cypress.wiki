@@ -107,14 +107,15 @@
 * [blur](blur)
 
 ##### Location (URL)
+* [hash](hash)
 * [location](location)
 * [url](url)
-* [hash](hash)
 
 ##### XHR / AJAX
-* [server](server)
-* [respond](respond)
 * [route](route)
+* [request](request)
+* [respond](respond)
+* [server](server)
 
 ##### Spies / Stubs / Mocks
 * [spy](spy)
