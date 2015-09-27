@@ -36,6 +36,6 @@ body | null | The Request Body to send along with the request
 headers | null | Any additional headers to send. Accepts an object literal.
 cookies | false | Whether to send the current browser cookies. Can also accept an object literal.
 gzip | true | Whether to accept the `gzip` encoding. 
-failOnStatus | true | By default Cypress will fail on any response code other than 2xx.
+failOnStatus | true | By default Cypress will fail on any response code other than `2xx`.
 
 
