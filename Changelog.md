@@ -15,7 +15,7 @@ Bugfixes:
 - Viewport is now properly restored to the default width / height after on subsequent runs. Previously it would retain the last viewport sized used until there was a new viewport command.
 - `cy.should("contain", "...")` now correctly escapes quotes and single quotes.
 - Assertion messages are no longer truncated, and instead will scale down by reducing the `font-size` and `line-height` after they exceed `110` characters. So you'll now always see the full assertion message.
-- Fixed some scenarios assertions would not be logged as a child command.
+- Fixed some scenarios where assertions would not be logged as a child command.
 - Assertions based around the `window` or `document` object no longer cause `chai` to bomb on formatting their object structures (due to cyclic references) and instead now will show up as `<window>` and `<document>`
 
 Misc:
