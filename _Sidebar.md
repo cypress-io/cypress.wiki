@@ -120,5 +120,5 @@
 &nbsp;&nbsp;**Utilities** <br>
 &nbsp;&nbsp;[- cy._](underscore) <br>
 &nbsp;&nbsp;[- cy.$](jquery) <br>
-&nbsp;&nbsp;[- Promise](promise) <br>
-&nbsp;&nbsp;[- moment](moment) <br>
+&nbsp;&nbsp;[- cy.Promise](promise) <br>
+&nbsp;&nbsp;[- cy.moment](moment) <br>
