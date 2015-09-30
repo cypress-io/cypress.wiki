@@ -117,3 +117,8 @@
 &nbsp;&nbsp;[- options](options) <br>
 &nbsp;&nbsp;[- wrap](wrap) <br>
 
+&nbsp;&nbsp;**Utilities** <br>
+&nbsp;&nbsp;[- _ (Underscore)](underscore) <br>
+&nbsp;&nbsp;[- $ (jQuery)](jquery) <br>
+&nbsp;&nbsp;[- Promise (Bluebird)](bluebird) <br>
+&nbsp;&nbsp;[- moment (moment.js)](moment) <br>
