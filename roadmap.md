@@ -37,7 +37,7 @@
 - ~~show examples working in CI~~
 - ~~animated gifs showing usage~~
 
-#### Unit Tests
+#### Unit Testing
 - plugin / hooks
 - preprocessing specs
 - configuration options
