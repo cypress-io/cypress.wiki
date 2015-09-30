@@ -18,3 +18,5 @@ This is a great way to **synchronously** query for elements when debugging from 
 * `cy.$.getScript`
 * `cy.$.post`
 
+**Note**
+> Looking to make an XHR request in your test scripts? Use [`cy.request`](request)
