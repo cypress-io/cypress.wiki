@@ -75,6 +75,34 @@ cy.request("http://dev.local/users").then(function(response){
 
 ***
 
+### Method and URL Usage
+
+> Send a DELETE request
+
+```js
+// send a JSON body to create some users
+cy.request("DELETE", "http://localhost:8888/users")
+```
+
+***
+
+### Method and URL and Body Usage
+
+> Send a POST request with a JSON body
+
+```js
+// the Accepts header is automatically set based
+// on the type of body you supply
+cy
+  .request("POST", "http://localhost:8888/users/admin", {name: "Brian"})
+  .then(function(response){
+    // response.body would automatically be serialized into JSON
+    expect(response.body).to.deep.eq({name: "Brian"}) // true
+})
+```
+
+***
+
 ### Notes
 
 > Why don't I see the XHR in the **Network Tab** of the Chrome Dev Tools?
