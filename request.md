@@ -130,8 +130,8 @@ cy
 If you provide a non fully qualified domain name Cypress will make its best guess which host you want the request to go to.
 
 ```js
-// after you visit somewhere Cypress will assume this is the host
 cy
+  // after you visit somewhere Cypress will assume this is the host
   .visit("http://localhost:8080/app")
   .request("users/1.json") // <-- url is http://localhost:8080/users/1.json
 ```
