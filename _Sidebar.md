@@ -118,7 +118,7 @@
 &nbsp;&nbsp;[- wrap](wrap) <br>
 
 &nbsp;&nbsp;**Utilities** <br>
-&nbsp;&nbsp;[- _](underscore) <br>
-&nbsp;&nbsp;[- $](jquery) <br>
+&nbsp;&nbsp;[- cy._](underscore) <br>
+&nbsp;&nbsp;[- cy.$](jquery) <br>
 &nbsp;&nbsp;[- Promise](promise) <br>
 &nbsp;&nbsp;[- moment](moment) <br>
