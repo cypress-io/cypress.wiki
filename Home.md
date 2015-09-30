@@ -165,3 +165,9 @@
 * [eval](eval)
 * [options](options)
 * [wrap](wrap)
+
+##### Utilities
+* [cy._](underscore)
+* [cy.$](jquery)
+* [cy.Promise](promise)
+* [cy.moment](moment)
