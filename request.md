@@ -16,7 +16,7 @@ Makes a request using the provided method to the url.
 
 ### [cy.request( *method*, *url*, *body* )](#method-and-url-and-body-usage)
 
-Additionally pass in the request `body` as a `String` or `Object Literal`. Cypress will automatically set the `Content-Type` based on the body.
+Additionally pass in the request `body` as a `String` or `Object Literal`. Cypress will automatically set the `Accepts` request header and serialize the response body by its `Content-Type`.
 
 ***
 
