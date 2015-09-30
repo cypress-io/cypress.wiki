@@ -1,4 +1,4 @@
-Cypress automatically proxies `Underscore` and exposes it as `cy._`.
+Cypress automatically proxies `Underscore` and exposes it as `cy._`
 
 ### [cy._.method()](#usage)
 
