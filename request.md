@@ -91,7 +91,7 @@ cy.request("DELETE", "http://localhost:8888/users")
 > Send a POST request with a JSON body
 
 ```js
-// the Accepts header is automatically set based
+// the Accepts Request Header is automatically set based
 // on the type of body you supply
 cy
   .request("POST", "http://localhost:8888/users/admin", {name: "Brian"})
