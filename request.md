@@ -105,7 +105,7 @@ If you provide a non fully qualified domain name Cypress will make its best gues
 // after you visit somewhere Cypress will assume this is the host
 cy
   .visit("http://localhost:8080/app")
-  .request("users/1.json") <-- makes the request to http://localhost:8080/users/1.json
+  .request("users/1.json") // <-- url is http://localhost:8080/users/1.json
 ```
 
 If you make the `cy.request` prior to visiting a page, Cypress will use the host configured in the `baseUrl` property inside of `cypress.json`.
@@ -119,7 +119,7 @@ If you make the `cy.request` prior to visiting a page, Cypress will use the host
 
 ```js
 // inside of your tests
-cy.request("seed/admin") <-- request is made to http://localhost:1234/seed/admin
+cy.request("seed/admin") //<-- url is http://localhost:1234/seed/admin
 ```
 
 If Cypress cannot determine the host it will throw an explicit error.
