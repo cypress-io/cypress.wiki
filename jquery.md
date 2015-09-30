@@ -1,6 +1,6 @@
 Cypress automatically proxies `jQuery` and exposes it as `cy.$`
 
-### [cy._.$( **selector** )](#selector-usage)
+### [cy.$( **selector** )](#selector-usage)
 
 Calling `cy.$("button")` will automatically query for elements in your `remote window`. In other words Cypress automatically sets the `document` to be whatever you've currently navigated to via `cy.visit`.
 
@@ -18,5 +18,4 @@ This is a great way to **synchronously** query for elements when debugging from 
 * `cy.$.getScript`
 * `cy.$.post`
 
-**Note**
-> Looking to make an XHR request in your test scripts? Use [`cy.request`](request)
+> **Note:** Looking to make an XHR request in your test scripts? Use [`cy.request`](request)
