@@ -118,7 +118,7 @@
 &nbsp;&nbsp;[- wrap](wrap) <br>
 
 &nbsp;&nbsp;**Utilities** <br>
-&nbsp;&nbsp;[- _ (Underscore)](underscore) <br>
-&nbsp;&nbsp;[- $ (jQuery)](jquery) <br>
-&nbsp;&nbsp;[- Promise (Bluebird)](bluebird) <br>
-&nbsp;&nbsp;[- moment (moment.js)](moment) <br>
+&nbsp;&nbsp;[- cy._](underscore) <br>
+&nbsp;&nbsp;[- cy.$](jquery) <br>
+&nbsp;&nbsp;[- cy.Promise](promise) <br>
+&nbsp;&nbsp;[- cy.moment](moment) <br>
