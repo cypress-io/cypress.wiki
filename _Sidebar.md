@@ -68,8 +68,7 @@
 &nbsp;&nbsp;[- respond](respond) <br>
 &nbsp;&nbsp;[- server](server) <br>
 
-&nbsp;&nbsp;**Spies / Stubs / Mocks** <br>
-&nbsp;&nbsp;[- mock](mock) <br>
+&nbsp;&nbsp;**Spies / Stubs** <br>
 &nbsp;&nbsp;[- spy](spy) <br>
 &nbsp;&nbsp;[- stub](stub) <br>
 
