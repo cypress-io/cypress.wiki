@@ -11,9 +11,12 @@ Call any valid Underscore method with `cy._`
 > Use _.each
 
 ```js
+// set local reference to underscore
+var _ = cy._
+
 cy.get("li").then(function($li){
   // use the _.each function
-  cy._.each($li.get(), function(el, i){
+  _.each($li.get(), function(el, i){
 
     // use cy.$(...) to wrap the DOM element
     // into a jQuery object
