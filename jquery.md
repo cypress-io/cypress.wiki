@@ -1,0 +1,20 @@
+Cypress automatically proxies `jQuery` and exposes it as `cy.$`
+
+### [cy._.$( **selector** )](#selector-usage)
+
+Calling `cy.$("button")` will automatically query for elements in your `remote window`. In other words Cypress automatically sets the `document` to be whatever you've currently navigated to via `cy.visit`.
+
+This is a great way to **synchronously** query for elements when debugging from Chrome Dev Tools.
+
+***
+
+### Other proxied jQuery methods
+
+* `cy.$.Event`
+* `cy.$.Deferred`
+* `cy.$.ajax`
+* `cy.$.get`
+* `cy.$.getJSON`
+* `cy.$.getScript`
+* `cy.$.post`
+
