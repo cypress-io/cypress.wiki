@@ -75,3 +75,51 @@ cy.request("http://dev.local/users").then(function(response){
 
 ***
 
+### Notes
+
+> Why don't I see the XHR in the **Network Tab** of the Chrome Dev Tools?
+
+Cypress does not actually make this request out of the browser. So you will not see the request inside of the Chrome Dev Tools.
+
+***
+
+> CORS is bypassed
+
+Normally when the browser detects a cross-origin XHR request it will send an `OPTIONS` preflight check to ensure server allows cross-origin requests. `cy.request` bypasses CORS entirely.
+
+```js
+// we can make requests to any external server, no problem.
+cy
+  .request("https://www.google.com/webhp?#q=how+is+cypress+so+awesome")
+    .its("body")
+    .should("include", "cypress is awesome because it bypasses CORS") // true
+```
+
+***
+
+> Rules for resolving a relative request url
+
+If you provide a non fully qualified domain name Cypress will make its best guess which host you want the request to go to.
+
+```js
+// after you visit somewhere Cypress will assume this is the host
+cy
+  .visit("http://localhost:8080/app")
+  .request("users/1.json") <-- makes the request to http://localhost:8080/users/1.json
+```
+
+If you make the `cy.request` prior to visiting a page, Cypress will use the host configured in the `baseUrl` property inside of `cypress.json`.
+
+```js
+// cypress.json
+{
+  baseUrl: "http://localhost:1234"
+}
+```
+
+```js
+// inside of your tests
+cy.request("seed/admin") <-- request is made to http://localhost:1234/seed/admin
+```
+
+If Cypress cannot determine the host it will throw an explicit error.
