@@ -78,7 +78,6 @@
 &nbsp;&nbsp;[- window](window) <br>
 
 &nbsp;&nbsp;**Waiting** <br>
-&nbsp;&nbsp;[- until](until) <br>
 &nbsp;&nbsp;[- wait](wait) <br>
 
 &nbsp;&nbsp;**Aliasing** <br>
