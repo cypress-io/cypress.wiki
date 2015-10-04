@@ -157,7 +157,7 @@
 
 ##### Debugging
 * [debug](debug)
-* [inspect](inspect)
+* [pause](pause)
 
 ##### Misc
 * [focused](focused)
