@@ -121,3 +121,4 @@
 &nbsp;&nbsp;[- cy.$](jquery) <br>
 &nbsp;&nbsp;[- cy.Promise](promise) <br>
 &nbsp;&nbsp;[- cy.moment](moment) <br>
+&nbsp;&nbsp;[- cy.Blob](blob) <br>
