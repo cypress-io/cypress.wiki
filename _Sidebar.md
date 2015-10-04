@@ -17,15 +17,15 @@
 &nbsp;&nbsp;[- navigate](navigate) <br>
 &nbsp;&nbsp;[- visit](visit) <br>
 
+&nbsp;&nbsp;**Assertions** <br>
+&nbsp;&nbsp;[- and](and) <br>
+&nbsp;&nbsp;[- should](should) <br>
+
 &nbsp;&nbsp;**Connectors** <br>
 &nbsp;&nbsp;[- then](then) <br>
 &nbsp;&nbsp;[- its](its) <br>
 &nbsp;&nbsp;[- invoke](invoke) <br>
 &nbsp;&nbsp;[- spread](spread) <br>
-
-&nbsp;&nbsp;**Assertions** <br>
-&nbsp;&nbsp;[- and](and) <br>
-&nbsp;&nbsp;[- should](should) <br>
 
 &nbsp;&nbsp;**DOM Traversal** <br>
 &nbsp;&nbsp;[- children](children) <br>
