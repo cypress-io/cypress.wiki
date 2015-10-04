@@ -171,3 +171,4 @@
 * [cy.$](jquery)
 * [cy.Promise](promise)
 * [cy.moment](moment)
+* [cy.Blob](blob)
