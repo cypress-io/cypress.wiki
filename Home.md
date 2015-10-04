@@ -120,7 +120,6 @@
 ##### Spies / Stubs / Mocks
 * [spy](spy)
 * [stub](stub)
-* [mock](mock)
 
 ##### Window
 * [window](window)
