@@ -3,7 +3,7 @@ Cypress proxies the [`Blob Utilities`](https://github.com/nolanlawson/blob-util)
 Use `cy.Blob` to convert `base64` strings to `blob` objects. Useful for testing uploads.
 
 ```js
-// maybe test that the span contains formatted text for today
+// programmatically upload the logo
 cy
   .fixture("images/logo.png").as("logo")
   .get("input[type=file]").then(function($input){
