@@ -1,3 +1,15 @@
+## 0.11.10 (10/04/2015)
+Features:
+- `cy.blur` now accepts `{force: true}` which removes error checking such as validating the element is currently in focus
+
+Bugfixes:
+- `cy.pause` is now noop when Cypress is running headlessly in `cypress run` or `cypress ci`
+
+Misc:
+- Removed `cy.inspect` command
+- Added Cypress logo to nav
+- CSS changes
+
 ## 0.11.9 (10/03/2015)
 Features:
 - Added `.zip` as acceptable fixture extension. Content is sent back as `base64`.
