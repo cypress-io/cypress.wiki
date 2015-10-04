@@ -14,6 +14,7 @@ If extension is omitted Cypress will attempt to resolve the fixture's name by or
 * `.gif`
 * `.tif`
 * `.tiff`
+* `.zip`
 
 ***
 
