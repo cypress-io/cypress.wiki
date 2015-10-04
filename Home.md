@@ -67,15 +67,15 @@
 * [visit](visit)
 * [navigate](navigate)
 
+##### Assertions
+* [and](and)
+* [should](should)
+
 ##### Connectors
 * [then](then)
 * [its](its)
 * [invoke](invoke)
 * [spread](spread)
-
-##### Assertions
-* [and](and)
-* [should](should)
 
 ##### DOM Traversal
 * [children](children)
@@ -129,7 +129,6 @@
 
 ##### Waiting
 * [wait](wait)
-* [until](until)
 
 ##### Aliasing
 * [as](as)
