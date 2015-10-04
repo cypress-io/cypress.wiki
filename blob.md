@@ -1,4 +1,4 @@
-Cypress proxies the [`Blob Utilities`](https://github.com/nolanlawson/blob-util) library and exposes it as `cy.Blob`.
+Cypress proxies a [`Blob Utilities`](https://github.com/nolanlawson/blob-util) library and exposes it as `cy.Blob`.
 
 Use `cy.Blob` to convert `base64` strings to `blob` objects. Useful for testing uploads.
 
