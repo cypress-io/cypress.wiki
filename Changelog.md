@@ -1,3 +1,14 @@
+## 0.11.11 (10/04/2015)
+Bugfixes:
+- Snapshots of `cy.type` and `cy.select` are no longer incorrect due to taking snapshot too early. Fixes [#22](../issues/22).
+- Passing `{force: true}` to `cy.blur` now logs correctly in the Command Log
+
+Misc:
+- Added delays on some tooltips
+- The URL will now highlight in a yellow background during a revert DOM snapshot
+- Moved snapshot message to be affixed to the bottom of the remote app in preparation for cycling through multiple snapshots
+- Cleaned up the URL by removing some unused content
+
 ## 0.11.10 (10/04/2015)
 Features:
 - `cy.blur` now accepts `{force: true}` which removes error checking such as validating the element is currently in focus
