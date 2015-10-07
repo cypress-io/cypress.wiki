@@ -1,7 +1,7 @@
 ## 0.11.12 (10/07/2015)
 Features:
 - Snapshots can now be named and a command can have multiple snapshots
-- Multiple snapshots are now cycled through automatically on hover
+- Multiple snapshots are now cycled automatically on hover, and the name of the snapshot is displayed.
 - Most of the action commands now take multiple snapshots (giving you a precise look at an action prior to it happening, and then after wards)
 
 Bugfixes:
