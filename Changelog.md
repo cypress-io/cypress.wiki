@@ -1,3 +1,10 @@
+## 0.11.13 (10/08/2015)
+Bugfixes:
+- Prevent rejected promise from causing error about invalid API key during a CI run
+
+Misc:
+- Better error handling of rejected promises
+
 ## 0.11.12 (10/07/2015)
 Features:
 - Snapshots can now be named and a command can have multiple snapshots
