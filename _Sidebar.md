@@ -106,7 +106,7 @@
 
 &nbsp;&nbsp;**Debugging** <br>
 &nbsp;&nbsp;[- debug](debug) <br>
-&nbsp;&nbsp;[- inspect](inspect) <br>
+&nbsp;&nbsp;[- pause](pause) <br>
 
 &nbsp;&nbsp;**Misc** <br>
 &nbsp;&nbsp;[- end](end) <br>
