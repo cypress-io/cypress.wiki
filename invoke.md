@@ -1,3 +1,3 @@
-### invoke
+`cy.invoke` invokes functions on the current subject.
 
-> **note:** *`cy.invoke()` is an alias of [`cy.its()`](its).  They're 100% identical.  `cy.invoke()` verbally flows better when calling methods which don't linguistically match up.*
+`cy.invoke` is identical to [`cy.its`](its), which reads better when calling regular properties which are not functions
