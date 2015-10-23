@@ -18,7 +18,7 @@ Features:
 - Removed sending `sinon` on every `cy.visit`.
 
 Bugfixes:
-- Routes no longer display as duplicated in between test runs when `cy.server` is started prior to a `cy.visit`.
+- Routes no longer display as duplicated in between test runs when `cy.server` is started prior to a `cy.visit` and you cause a full page refresh which caused all routes to be re-bound.
 - Any issues related to `requestJSON` or `responseJSON` being duplicated are now fixed.
 - Fully Qualified XHR's are now correctly transparently rewritten to prevent CORS problems.
 - `cy.route` - `onRequest` and `onResponse` callbacks are now called with `cy` as the context.
