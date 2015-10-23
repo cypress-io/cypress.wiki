@@ -43,12 +43,13 @@ cy.get("ul li").its("length").should("eq", 3)
 > Functions are automatically invoked
 
 ```js
+// force a hidden div to be 'display: block'
+// so we can interact with its children elements
 cy
-  .get("input")
-    .type("cypress")
-    .type(" is")
-    .type(" great")
-  .its("val").should("eq", "cypress is great")
+  .get("div.container").should("be.hidden") // true
+  .invoke("show") // call the jquery method 'show' on the 'div.container'
+    .should("be.visible") // true
+    .find("input").type("cypress is great") 
 ```
 
 ***
