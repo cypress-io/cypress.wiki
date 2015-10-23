@@ -1,5 +1,3 @@
-> **note:** *`cy.its()` is an synonym of [`cy.invoke()`](invoke).  They're 100% identical.  `cy.its()` grammatically works better when used in an implicit assertion.*
-
 `cy.its` calls properties on the current subject.
 
 `cy.its` is identical to [`cy.invoke`](invoke), which reads better when invoking function properties.
