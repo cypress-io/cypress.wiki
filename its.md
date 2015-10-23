@@ -2,7 +2,7 @@
 
 `cy.its` is identical to [`cy.invoke`](invoke), which reads better when invoking function properties.
 
-### [cy.its( *propertyName* )](#property-name-usage)
+### [cy.its( *propertyName* )](#usage)
 
 Calls a property on the current subject and returns that new value.
 
@@ -12,7 +12,7 @@ cy.wrap({foo: "bar"}).its("foo").should("eq", "bar") // true
 
 ***
 
-### Property Name Usage
+### Usage
 
 > Call the `length` property on the current subject
 
