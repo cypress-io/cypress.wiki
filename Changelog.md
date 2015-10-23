@@ -26,6 +26,10 @@ Misc:
 - All `ng` based commands now log out to the Command Log
 - The built in XHR response delay has been removed since now all requests really go over the HTTP stack, which inherently has its own delay
 
+Almost there:
+- Support for the native `fetch` object
+- Configuration to automatically force Cypress to wait for outstanding XHR's (like it does for other Page Events). This would mean when testing more traditional apps without XHR stubbing, commands would automatically wait until all outstanding XHR's complete. The internal retry loop needs to be rewritten to make this possible, but the XHR architecture is now there.
+
 ## 0.11.13 (10/08/2015)
 Bugfixes:
 - Prevent rejected promise from causing error about invalid API key during a CI run
