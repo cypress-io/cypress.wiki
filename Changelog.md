@@ -15,6 +15,7 @@ Features:
 - The `onConsole` information related to an XHR has been updated to make it easier to understand why a route was or wasn't stubbed, and its associated request + response headers.
 - Response headers on XHR stubs will now automatically set their `Content-Type` based on the stub response. Previously this would always set to `application/json`, but now if you force a response to be text or html, the `Content-Type` response header will be set appropriately.
 - You can now force other additional response headers to be sent on stubbed XHRs.
+- XHR's now snapshot twice - when the request is made, and when the response is returned.
 - Removed sending `sinon` on every `cy.visit`.
 
 Bugfixes:
