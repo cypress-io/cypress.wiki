@@ -6,13 +6,33 @@ This works the same way as underscore's `invoke` function.
 
 ### [cy.invoke( *functionName* )](#function-usage)
 
-`cy.invoke("val")` can also be used to invoke functions on the subject.  The return value from this function will then become the next subject.
+Invokes the function on the subject and returns that new value.
+
+```js
+var fn = function(){
+  return "bar"
+}
+
+cy.wrap({foo: fn}).invoke("foo").should("eq", "bar") // true
+```
 
 ***
 
 ### [cy.invoke( *functionName*, \**arguments* )](#function-with-arguments-usage)
 
-`cy.invoke("attr", "class")` will forward any additional arguments to the function call.  There are no limits to the number of arguments.
+Invokes the function and forwards any additional arguments to the function call. There are no limits to the number of arguments.
+
+```js
+var fn = function(a, b, c){
+  return a + b + c
+}
+
+cy
+  .wrap({sum: fn})
+  .invoke("sum", 2, 4, 6)
+    .should("be.gt", 10)
+    .and("be.lt", 20) // true
+```
 
 ***
 
