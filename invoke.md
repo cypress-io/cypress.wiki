@@ -30,7 +30,7 @@ var fn = function(a, b, c){
 cy
   .wrap({sum: fn})
   .invoke("sum", 2, 4, 6)
-    .should("be.gt", 10)
+    .should("be.gt", 10) // true
     .and("be.lt", 20) // true
 ```
 
