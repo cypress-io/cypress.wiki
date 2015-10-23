@@ -26,5 +26,12 @@ cy
 
 ***
 
+### Errors
+* can not start a sequence of commands
+* may only be called on existing subject
+* undefined properties or functions will throw
+
+***
+
 ### Related
 1. [invoke](invoke)
