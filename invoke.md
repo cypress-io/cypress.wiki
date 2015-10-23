@@ -71,7 +71,7 @@ cy
   .get("input")
     .invoke("getKendoDropDownList")
     .invoke("select", "apples")
-  .its("val").should("match", /apple/")
+  .its("val").should("match", /apple/)
 ```
 
 ***
