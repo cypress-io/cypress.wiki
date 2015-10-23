@@ -1,5 +1,9 @@
 > **note:** *`cy.its()` is an synonym of [`cy.invoke()`](invoke).  They're 100% identical.  `cy.its()` grammatically works better when used in an implicit assertion.*
 
+`cy.its` calls properties on the current subject.
+
+`cy.its` is identical to [`cy.invoke`](invoke), which reads better when invoking function properties.
+
 ### [cy.its( *propertyName* )](#property-name-usage)
 
 `cy.its("length")` is a convenience method for returning a property's value from the current subject.  The return value will then become the next subject.
