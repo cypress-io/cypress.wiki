@@ -1,5 +1,7 @@
 `cy.invoke` invokes functions on the current subject.
 
+This works the same way as underscore's `invoke` function.
+
 `cy.invoke` is identical to [`cy.its`](its), which reads better when calling regular properties which are not functions.
 
 ### [cy.invoke( *functionName* )](#function-usage)
@@ -16,7 +18,7 @@
 
 ### Function Usage
 
-> Functions are automatically invoked
+> Properties which are functions are invoked
 
 ```js
 // force a hidden div to be 'display: block'
