@@ -4,7 +4,11 @@
 
 ### [cy.its( *propertyName* )](#property-name-usage)
 
-`cy.its("length")` is a convenience method for returning a property's value from the current subject.  The return value will then become the next subject.
+Calls a property on the current subject and returns that new value.
+
+```js
+cy.wrap({foo: "bar"}).its("foo").should("eq", "bar") // true
+```
 
 ***
 
