@@ -1,3 +1,31 @@
+## 0.12.0 (10/23/2015)
+Summary:
+- XHR handling has been rewritten to be much more flexible, extensible, and future-proof.
+
+Features:
+- All XHR's (regardless of whether they are stubbed or not) are now logged in the Command Log. Stubbed XHR's display as "XHR Stub" vs vanilla "XHR".
+- Stubbed XHR's will now show up in the `Network Tab` in Dev Tools. In other words they will *really* go out and you'll be able to inspect them as you'd expect all other regular XHRs.
+- Regular XHR's can now be aliased and waited on without actually being stubbed by passing `{stub: false}` to the `cy.route`
+- XHR's will continue to work correctly even *after* a test ends. Previously due to replacing the entire XHR object your application would not work correctly once a server was started.
+- Servers can now be disabled in the middle of a test. Previously once a server was started all XHR's would be stubbed.
+- You can now disable the force sending of `404` to all XHR's which are not stubbed. This allows you to mix and match, enabling some requests to be stubbed, while others to hit your server and respond normally.
+- The default XHR configuration can now be overwritten in a single area.
+- Many new configuration options are available for controlling how XHR's are stubbed.
+- XHR's now include an `Initiator` stack regardless of whether they're stubbed. The `Initiator` stack includes the stack which caused the XHR to be created + sent.
+- The `onConsole` information related to an XHR has been updated to make it easier to understand why a route was or wasn't stubbed, and its associated request + response headers.
+- Removed sending `sinon` on every `cy.visit`.
+
+Bugfixes:
+- Routes no longer display as duplicated in between test runs when `cy.server` is started prior to a `cy.visit`.
+- Any issues related to `requestJSON` or `responseJSON` being duplicated are now fixed.
+- Fully Qualified XHR's are now correctly transparently rewritten to prevent CORS problems.
+- `cy.route` - `onRequest` and `onResponse` callbacks are now called with `cy` as the context.
+- Whitelisting assets which should never be stubbed has been improved. Now `.jsx` templates pass-through correctly.
+
+Misc:
+- All `ng` based commands now log out to the Command Log
+- The built in XHR response delay has been removed since now all requests really go over the HTTP stack, which inherently has its own delay
+
 ## 0.11.13 (10/08/2015)
 Bugfixes:
 - Prevent rejected promise from causing error about invalid API key during a CI run
