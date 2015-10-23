@@ -6,7 +6,7 @@ Features:
 - All XHR's (regardless of whether they are stubbed or not) are now logged in the Command Log. Stubbed XHR's display as "XHR Stub" vs vanilla "XHR".
 - Stubbed XHR's will now show up in the `Network Tab` in Dev Tools. In other words they will *really* go out and you'll be able to inspect them as you'd expect all other regular XHRs.
 - Regular XHR's can now be aliased and waited on without actually being stubbed by passing `{stub: false}` to the `cy.route`
-- XHR's will continue to work correctly even *after* a test ends. Previously due to replacing the entire XHR object your application would not work correctly once a server was started.
+- XHR's will continue to work correctly even *after* a test ends. In previous versions, due to replacing the entire XHR object your application would not work correctly after a test ended, preventing you from just "navigating around" and working with your app.
 - Servers can now be disabled in the middle of a test. Previously once a server was started all XHR's would be stubbed.
 - You can now disable the force sending of `404` to all XHR's which are not stubbed. This allows you to mix and match, enabling some requests to be stubbed, while others to hit your server and respond normally.
 - The default XHR configuration can now be overwritten in a single area.
