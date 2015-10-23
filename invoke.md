@@ -4,13 +4,13 @@
 
 ### [cy.invoke( *functionName* )](#function-usage)
 
-`cy.its("val")` can also be used to invoke functions on the subject.  The return value from this function will then become the next subject.
+`cy.invoke("val")` can also be used to invoke functions on the subject.  The return value from this function will then become the next subject.
 
 ***
 
-### [cy.its( *functionName*, \**arguments* )](#function-with-arguments-usage)
+### [cy.invoke( *functionName*, \**arguments* )](#function-with-arguments-usage)
 
-`cy.its("attr", "class")` will forward any additional arguments to the function call.  There are no limits to the number of arguments.
+`cy.invoke("attr", "class")` will forward any additional arguments to the function call.  There are no limits to the number of arguments.
 
 ***
 
@@ -34,7 +34,7 @@ cy
 
 ```js
 // as a slightly verbose approach
-cy.get("input").its("getKendoDropDownList").then(function(dropDownList){
+cy.get("input").invoke("getKendoDropDownList").then(function(dropDownList){
   // the return of $input.getKendoDropDownList() has now become the new subject
 
   // whatever the select method returns becomes the next subject after this
@@ -42,14 +42,14 @@ cy.get("input").its("getKendoDropDownList").then(function(dropDownList){
 })
 ```
 
-`cy.its()` compliments `cy.invoke()` and should be used interchangeably.  We can rewrite the previous example in a more terse way and add an assertion.
+We can rewrite the previous example in a more terse way and add an assertion.
 
 ```js
 cy
   .get("input")
     .invoke("getKendoDropDownList")
     .invoke("select", "apples")
-  .its("val").should("eq", "apples")
+  .its("val").should("match", /apple/")
 ```
 
 ***
@@ -59,32 +59,7 @@ cy
 > Arguments are automatically forwarded to the function
 
 ```js
-cy.get("button").click().its("attr", "class").should("not.eq", "enabled")
-```
-
-This is the same as the following explicit assertion:
-
-```js
-cy.get("button").click().then(function($button){
-  expect($button.attr("class")).not.to.eq("enabled")
-})
-```
-
-Additionally the same as jQuery-chai assertions:
-
-```js
-cy.get("button").click().then(function($button){
-  expect($button).not.to.have.class("enabled")
-})
-```
-
-***
-
-> Don't use `cy.its()` unless necessary <br>
-> This is the most terse way of writing the previous examples
-
-```js
-cy.get("button").click().should("not.have.class", "enabled")
+cy.get("button").click().its("attr", "ng-show").should("not.include", "myValue")
 ```
 
 ***
