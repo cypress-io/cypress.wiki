@@ -2,7 +2,7 @@
 
 This works the same way as underscore's `invoke` function.
 
-`cy.invoke` is identical to [`cy.its`](its), which reads better when calling regular properties which are not functions.
+`cy.invoke` is identical to [`cy.its`](its). `cy.its` reads better when calling regular properties which are not functions.
 
 ### [cy.invoke( *functionName* )](#function-usage)
 
