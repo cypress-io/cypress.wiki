@@ -1,4 +1,4 @@
-`cy.invoke` invokes functions on the current subject.
+`cy.invoke` invokes properties which are functions on the current subject.
 
 This works the same way as underscore's `invoke` function.
 
