@@ -81,7 +81,7 @@ cy
 > Arguments are automatically forwarded to the function
 
 ```js
-cy.get("button").click().invoke("attr", "ng-show").should("not.include", "myValue")
+cy.get("button").click().invoke("attr", "ng-show").should("include", "myValue")
 ```
 
 ***
