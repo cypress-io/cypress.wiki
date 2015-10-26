@@ -10,6 +10,7 @@ Breaking Changes:
 
 Deprecations:
 - Accessing `requestJSON` or `responseJSON` on XHR objects is deprecated, and will be removed in the next version. Accessing those properties will throw a warning which explains how to rewrite these.
+- `cy.respond` is *temporarily* deprecated because the semantics of how this work is completely different and will require more work (mentioned later on) before this can be re-enabled again.
 
 Features:
 - All XHR's (regardless of whether they are stubbed or not) are now logged in the Command Log. Stubbed XHR's display as "XHR Stub" vs vanilla "XHR".
