@@ -31,7 +31,7 @@ Features:
 
 Bugfixes:
 - Routes no longer display as duplicated in between test runs when `cy.server` is started prior to a `cy.visit` and you cause a full page refresh which caused all routes to be re-bound.
-- Any issues related to `requestJSON` or `responseJSON` being duplicated are now fixed.
+- Any issues related to `requestJSON` or `responseJSON` being duplicated are now fixed. Fixes [#65](../issues/65).
 - Fully Qualified XHR's which should be proxied are now correctly transparently rewritten to prevent CORS problems.
 - `cy.route` - `onRequest` and `onResponse` callbacks are now called with `cy` as the context.
 - Whitelisting assets which should never be stubbed has been improved. Now `.jsx` templates pass-through correctly.
