@@ -37,7 +37,7 @@ Bugfixes:
 
 Misc:
 - All `ng` based commands now log out to the Command Log
-- The built in XHR response delay has been removed since now all requests really go over the HTTP stack, which inherently has its own delay. You can still optionally force responses to be delayed by a set amount.
+- The built in XHR response delay has been removed since now all requests really go over the HTTP stack, which inherently has its own delay. You can still optionally force responses to be delayed additionally by a set amount.
 
 Almost there:
 - Support for the native `fetch` object
