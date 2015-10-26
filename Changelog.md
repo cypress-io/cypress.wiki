@@ -1,6 +1,14 @@
 ## 0.12.0 (10/23/2015)
+> **NOTE:** The API Docs have not yet been updated to reflect these changes.
+
 Summary:
 - XHR handling has been rewritten to be much more flexible, extensible, and future-proof.
+
+Breaking Changes:
+- The object you receive after waiting on an XHR alias is now different. Previously this was a `FakeXMLHttpRequest` object which came from `sinon`. Now it is a special `XMLHttpRequest` object which comes from Cypress. You may need to rewrite some of your assertions but we've tried to keep the signatures as close as possible.
+
+Deprecations:
+- Accessing `requestJSON` or `responseJSON` on XHR objects is deprecated, and will be removed in the next version. Accessing those properties will throw a warning which explains how to rewrite these.
 
 Features:
 - All XHR's (regardless of whether they are stubbed or not) are now logged in the Command Log. Stubbed XHR's display as "XHR Stub" vs vanilla "XHR".
@@ -17,6 +25,7 @@ Features:
 - You can now force other additional response headers to be sent on stubbed XHRs.
 - XHR's now snapshot twice - when the request is made, and when the response is returned.
 - Removed sending `sinon` on every `cy.visit`.
+- The XHR object which is returned you to via `cy.wait("@xhrAlias")` is now much aligned and more consistent with other return values such as `cy.request`. It should be much easier to work with by providing you `request body`, `request headers`, `response body` and `response headers`.
 
 Bugfixes:
 - Routes no longer display as duplicated in between test runs when `cy.server` is started prior to a `cy.visit` and you cause a full page refresh which caused all routes to be re-bound.
