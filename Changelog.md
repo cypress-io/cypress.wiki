@@ -24,6 +24,7 @@ Bugfixes:
 - Fully Qualified XHR's are now correctly transparently rewritten to prevent CORS problems.
 - `cy.route` - `onRequest` and `onResponse` callbacks are now called with `cy` as the context.
 - Whitelisting assets which should never be stubbed has been improved. Now `.jsx` templates pass-through correctly.
+- CORS Network Errors are now correctly caught.
 
 Misc:
 - All `ng` based commands now log out to the Command Log
