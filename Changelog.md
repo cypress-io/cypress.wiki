@@ -180,9 +180,6 @@ Misc:
 - Internal API changes for `$Commands`.
 
 ## 0.11.0 (09/13/2015)
-Note:
-- The API documentation **has** been updated to reflect these changes below.
-
 Summary:
 - This release marks a major change in the underlying algorithms used to prevent testing flake. It is a major goal of Cypress to combat and prevent **all** test flake. These algorithm changes go a long way towards making this a reality, and have been months in the making.
 - Cypress can now predict upcoming assertions and modifies its behavior until the intended state has been reached.
