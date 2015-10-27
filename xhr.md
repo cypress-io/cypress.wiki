@@ -1,4 +1,4 @@
-### Server
+### AJAX / XHR
 - [Strategy](#strategy)
 - [Routing](#routing)
 - [Responding](#responding)
