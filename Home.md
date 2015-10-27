@@ -22,7 +22,7 @@
 - [Debugging Assertions](assertions#debugging-assertions)
 - [Common Assertions](assertions#common-assertions)
 
-##### [Server](xhr)
+##### [AJAX / XHR](xhr)
 - [Strategy](xhr#strategy)
 - [Routing](xhr#routing)
 - [Responding](xhr#responding)
