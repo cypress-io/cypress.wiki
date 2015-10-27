@@ -29,7 +29,6 @@ Pass in an object containing the following key/values.
 |`headers`|     {}|
 |`contentType`| "application/json"|
 |`delay`|       (inherited from `cy.server` **delay** option)|
-|`respond`|     (inherited from `cy.server` **respond** option)|
 |`onRequest`|   function(){}|
 |`onResponse`|   function(){}|
 
@@ -141,33 +140,6 @@ cy
       // response comes back
     }
   })
-```
-
-***
-
-> Controlling when and if responses happen
-
-You can individually control when and if requests are responded to.
-
-By default your routes will inherit the `cy.server` **respond** setting, which is true by default.
-
-In this example, our server will respond to all other requests after `10ms`, but any requests that match the `authentication` url will **NOT** be automatically responded to.
-
-This is extremely useful for testing how your UI performs while a request is in flight, prior to it being responded to.
-
-You can control [when your pending requests are responded to](respond).
-
-```js
-cy
-  .server()
-  .route({
-    url: /authentication/,
-    response: {},
-    respond: false
-  })
-  .login("username", "password")
-  .get("#loading-message").contains("Loading...")
-  .respond()
 ```
 
 ***
