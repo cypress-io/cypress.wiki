@@ -183,4 +183,3 @@ If you pass a string instead of an object, it is passed on as is without being t
 
 ### Related
 1. [server](server)
-2. [respond](respond)
