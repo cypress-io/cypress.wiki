@@ -18,8 +18,11 @@
 
 #### [AJAX / XHR](xhr)
 - [Strategy](xhr#strategy)
-- [Routing](xhr#routing)
-- [Responding](xhr#responding)
+- [Requests](xhr#requests)
+- [Responses](xhr#responses)
+- [Fixtures](xhr#fixtures)
+- [Waiting](xhr#waiting)
+- [Assertions](xhr#assertions)
 
 #### [Aliasing](aliasing)
 - [DOM Elements](aliasing#elements)
