@@ -45,7 +45,7 @@
 
 #### XHR's
 - automatically wait for XHR requests
-- XHR assertions without mocking
-- logging all XHR's, not just mocks
+- ~~XHR assertions without mocking~~
+- ~~logging all XHR's, not just mocks~~
 - `window.fetch` support
-- enable XHR's to leave browser for debugging
+- ~~enable XHR's to leave browser for debugging~~
