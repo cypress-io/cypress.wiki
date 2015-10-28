@@ -180,9 +180,9 @@ Whether or not you choose to stub responses, Cypress enables you to declarativel
 ```js
 cy
   .server()
-  .route(/dashboard/, "fixture/dashboard").as("getDashboard")
+  .route(/dashboard/,  "fixture/dashboard").as("getDashboard")
   .route(/activities/, "fixture/activities").as("getActivities")
-  .route(/messages/, "fixture/messages").as("getMessages")
+  .route(/messages/,   "fixture/messages").as("getMessages")
 
   // visit the dashboard, which should make requests which match
   // the three routes above
@@ -191,7 +191,7 @@ cy
   // pass an array of Route Aliases which forces Cypress to wait
   // until it sees a response for each request that matches
   // each of these aliases
-  .wait(["@getDashboard", "@getActivities", "getMessages"])
+  .wait(["@getDashboard", "@getActivities", "@getMessages"])
 ```
 
 Declaratively waiting for responses unlocks many advantages:
