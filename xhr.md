@@ -34,7 +34,7 @@ You can also mix and match within the same test by choosing to stub certain requ
 
 Let's investigate both strategies, why you'd use one vs the other, and why you should regularly use both.
 
-### 1. Don't Stub Responses
+### Option #1: Don't Stub Responses
 
 Requests which aren't stubbed means they will actually reach your server.
 
@@ -67,7 +67,7 @@ If you are writing a traditional server-side application where most of the respo
 - Great for the *critical paths* of your application
 - Helpful to have one test around the *happy path* of a feature
 
-### 2. Stub Responses
+### Option #2: Stub Responses
 
 Stubbing responses enables you to control every aspect of the response, including the response body, the status, headers, or even network delay.
 
