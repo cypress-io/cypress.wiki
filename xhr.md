@@ -141,7 +141,7 @@ Each `cy.route` you provide will automatically route those requests to specific 
 
 When you start a server and providing a routing table, Cypress will display this as a new Instrument Panel in your log.
 
-<!-- picture of the routing table -->
+![Routing Table](https://cloud.githubusercontent.com/assets/1268976/10780221/91743ab8-7d11-11e5-9fe1-8bcbdf5e344c.png)
 
 Once you start a server with `cy.server`, all requests will be controllable for the remainder of the test. When a new test runs, Cypress will restore the default behavior and remove all routing + stubbing.
 
