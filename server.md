@@ -24,17 +24,17 @@ method | GET | Default method to match against requests
 status | 200 | Default response Status code
 headers | null | Default response Headers
 response | null | Default response Body
-onRequest | null | Default function callback when a request is sent
-onResponse | null | Default function callback when a response is returned
+onRequest | null | Default callback function when a request is sent
+onResponse | null | Default callback function when a response is returned
 stub | true | Whether cy.routes should stub responses
 
 And these options control the behavior of the server affecting all requests.
 
 Option | Default | Notes
 --- | --- | ---
-enable | true | Pass `false` to disable all routes within a single test
+enable | true | Pass `false` to disable existing route stubs
 force404 | true | Forces requests which don't match your routes to be sent back `404`.
-whitelist | function | A function which whitelists requests from ever being logged or stubbed. By default this matches against asset-like requests such as `.js`, `.jsx`, `.html`, `.css`, etc
+whitelist | function | Default callback function which whitelists requests from ever being logged or stubbed. By default this matches against asset-like requests such as `.js`, `.jsx`, `.html`, `.css`, etc
 
 ***
 
@@ -54,6 +54,41 @@ By default after starting a server:
 ***
 
 ## Options Usage
+
+#### Change the defaults for upcoming `cy.route` commands
+
+By default `cy.route` inherits its options from `cy.server`. Passing any of the following options will be inherited:
+
+- delay
+- method
+- status
+- headers
+- response
+- onRequest
+- onResponse
+- stub
+
+```js
+cy
+  .server({
+    method: "POST",
+    delay: 1000,
+    status: 422,
+    response: {}
+  })
+
+  // our route command will now inherit its options
+  // from the server. anything we pass specifically
+  // will override the defaults.
+  //
+  // in this example our matching requests will
+  // be delayed 1000ms and have a status of 422
+  // but its response be what we set below
+  .route(/users/, {errors: "Name cannot be blank"})
+
+```
+
+***
 
 #### Change the default delay for all routes
 
@@ -180,6 +215,36 @@ xhr.send()
 ***
 
 #### Change the default whitelisting
+
+By default Cypress comes with a `whitelist` function which will filter out any requests which are for static assets like `.html`, `.js`, `.jsx`, `.css`.
+
+Any request that passes the `whitelist` will be ignored - it will not be logged nor will it be stubbed in any way (even if it matches a specific `cy.route`).
+
+The idea is that we never went to interfere with static assets which are fetched via AJAX.
+
+The default function is:
+
+```js
+var whitelist = function(xhr){
+  // this function receives the xhr object in question and
+  // will whitelist if its a GET that appears to be a static resource
+  xhr.method === "GET" && /\.(jsx?|html|css)$/.test(xhr.url)
+}
+```
+
+You can of course override this function with your own specific logic.
+
+```js
+cy.server({
+  whitelist: function(xhr){
+    // specify your own function that should return
+    // truthy if you want this xhr to be ignored,
+    // not logged, and not stubbed.
+  }
+})
+```
+
+If you would like to change the default option for **ALL** `cy.server` you [can change this option permanently](#permanently-override-default-server-options).
 
 ***
 
