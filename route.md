@@ -1,6 +1,6 @@
-Use `cy.route` to automatically route requests to responses.
+#### **New to Cypress?** [Read about XHR strategy first.](xhr)
 
-Make sure to [read all about server strategy](xhr) first.
+Use `cy.route` to route responses to matching requests.
 
 ### [cy.route( *url*, *response* )](#url-and-response-usage)
 
