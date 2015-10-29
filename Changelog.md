@@ -1,3 +1,10 @@
+## 0.12.1 (10/28/2015)
+Bugfixes:
+- `cy.route` will no longer throw that a response is needed when using `cy.server({stub: false})`
+- Applying server defaults to `Cypress.Server.defaults({})` now [works as documented](https://github.com/cypress-io/cypress/wiki/server#permanantly-override-default-server-options)
+- `onRequest` and `onResponse` can now be correctly set as permanent server defaults
+- XHR `URL` is now decoded to make assertions easier. Fixes [#75](../issues/75).
+
 ## 0.12.0 (10/23/2015)
 > **NOTE:** The API Docs have not yet been updated to reflect these changes.
 
