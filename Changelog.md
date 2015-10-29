@@ -6,7 +6,7 @@ Bugfixes:
 - XHR `URL` is now decoded to make assertions easier. Fixes [#75](../issues/75).
 
 ## 0.12.0 (10/23/2015)
-> **NOTE:** The API Docs have not yet been updated to reflect these changes.
+> **NOTE:** The API Docs have been partially updated to reflect these changes.
 
 Summary:
 - XHR handling has been rewritten to be much more flexible, extensible, and future-proof.
