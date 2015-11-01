@@ -1,4 +1,4 @@
-### Aliasing
+## Aliasing
 - [DOM Elements](#elements)
 - [Routes](#routes)
 - [Objects](#objects)
