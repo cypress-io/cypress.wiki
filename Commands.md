@@ -1,4 +1,4 @@
-### Commands
+## Commands
 - [Async](#async)
 - [Subjects](#subjects)
 - [Chaining](#chaining)
