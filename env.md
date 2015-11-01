@@ -8,14 +8,28 @@
 
 Returns all of your environment variables as an object literal.
 
-### [Cypress.env( *key* )(#key-usage)
+***
+
+### [Cypress.env( *key* )](#key-usage)
 
 Returns the value of a single environment variable by its key.
 
-### [Cypress.env( *key*, *value*)(#key-value-usage)
+***
+
+### [Cypress.env( *key*, *value*)](#key-value-usage)
 
 Sets an environment variable for a specific key.
 
-### [Cypress.env( *object* )(#object-usage)
+***
+
+### [Cypress.env( *object* )](#object-usage)
 
 Sets multiple environment variables.
+
+***
+
+## Notes
+
+#### Why did you use `Cypress.env` instead of `cy.env`?
+
+Methods on `cy` are local and specific to a single test. Side effects from `cy` methods are restored between each test. We chose to use `Cypress` because changes to your environment variables take effect for the remainder of **ALL** tests. Therefore these are global changes, not local ones.
