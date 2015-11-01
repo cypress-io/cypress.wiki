@@ -1,4 +1,4 @@
-### Environment Variables
+## Environment Variables
 - [Use Case](#use-case)
 - [Setting Env Vars](#setting-env-vars)
 
