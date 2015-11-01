@@ -30,7 +30,7 @@ Sets multiple environment variables.
 
 ***
 
-### No Arguments Usage
+## No Arguments Usage
 
 ```js
 // cypress.json
@@ -48,7 +48,7 @@ Cypress.env() // => {foo: "bar", baz: "quux"}
 
 ***
 
-### Key Usage
+## Key Usage
 
 ```js
 // cypress.json
@@ -67,7 +67,7 @@ Cypress.env("baz") // => quux
 
 ***
 
-### Key Value Usage
+## Key Value Usage
 
 Cypress allows you to change the values of your environment variables from within your tests.
 
@@ -91,7 +91,7 @@ Cypress.env("host") // => http://server.dev.local
 
 ***
 
-### Object Usage
+## Object Usage
 
 You can set multiple values by passing an object literal.
 
