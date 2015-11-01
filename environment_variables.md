@@ -37,7 +37,7 @@ There are 4 different ways to set environment variables. Each has a slightly dif
 
 To summarize you can:
 - set in `cypress.json`
-- set in `cypress.env.json`
+- create a `cypress.env.json`
 - export as `CYPRESS_*`
 - pass in the CLI as `--env`
 
@@ -73,7 +73,7 @@ Cypress.env("some") // => "value"
 **Downsides**
 - Only works for values which should be the same on across all machines
 
-### Option #2: Set in `cypress.env.json`
+### Option #2: Create a `cypress.env.json`
 
 You can create your own `cypress.env.json`, which Cypress will automatically check for. Values in here will overwrite conflicting values in `cypress.json`.
 
