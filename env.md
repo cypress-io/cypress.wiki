@@ -18,7 +18,7 @@ Returns the value of a single environment variable by its key.
 
 ***
 
-### [Cypress.env( *key*, *value*)](#key-value-usage)
+### [Cypress.env( *key*, *value* )](#key-value-usage)
 
 Sets an environment variable for a specific key.
 
