@@ -4,7 +4,7 @@
 
 `Cypress.env` allows you to `get` and `set` your environment variables.
 
-This document covers the API for consuming your environment variables. The [Environment Variable Guide](environment_variables) explains the 4 ways you can set them outside of your tests.
+This document covers the API for consuming your environment variables *in your tests*. The [Environment Variable](environment_variables) guide explains the 4 ways you can set them *outside of your tests*.
 
 ### [Cypress.env()](#no-arguments-usage)
 
@@ -30,6 +30,92 @@ Sets multiple environment variables.
 
 ***
 
+### No Arguments Usage
+
+```js
+// cypress.json
+{
+  "env": {
+    "foo": "bar",
+    "baz": "quux"
+  }
+}
+```
+
+```js
+Cypress.env() // => {foo: "bar", baz: "quux"}
+```
+
+***
+
+### Key Usage
+
+```js
+// cypress.json
+{
+  "env": {
+    "foo": "bar",
+    "baz": "quux"
+  }
+}
+```
+
+```js
+Cypress.env("foo") // => bar
+Cypress.env("baz") // => quux
+```
+
+***
+
+### Key Value Usage
+
+Cypress allows you to change the values of your environment variables from within your tests.
+
+> **Note:** Any value you change will be permanently changed for the remainder of your tests.
+
+```js
+// cypress.json
+{
+  "env": {
+    "foo": "bar",
+    "baz": "quux"
+  }
+}
+```
+
+```js
+Cypress.env("host", "http://server.dev.local")
+
+Cypress.env("host") // => http://server.dev.local
+```
+
+***
+
+### Object Usage
+
+You can set multiple values by passing an object literal.
+
+```js
+// cypress.json
+{
+  "env": {
+    "foo": "bar",
+    "baz": "quux"
+  }
+}
+```
+
+```js
+Cypress.env({
+  host: "http://server.dev.local",
+  foo: "foo"
+})
+
+Cypress.env() // => {foo: "foo", baz: "quux", host: "http://server.dev.local"}
+```
+
+***
+
 ## Notes
 
 #### Why did you use `Cypress.env` instead of `cy.env`?
@@ -37,3 +123,11 @@ Sets multiple environment variables.
 As a rule of thumb anything you call from `Cypress` affects global state. Anything you call from `cy` affects local state.
 
 Methods on `cy` are local and specific to a single test. Side effects from `cy` methods are restored between each test. We chose to use `Cypress` because changes to your environment variables take effect for the remainder of **ALL** tests.
+
+***
+
+#### Can I pass in environment variables from the command line?
+
+Yes. You can do that and much more.
+
+The [Environment Variables](environment_variables) guide explains the 4 ways you can set environment variables for your tests.
