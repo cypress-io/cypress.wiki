@@ -37,6 +37,10 @@
 - [Hooks](aliasing#hooks)
 - [Properties](aliasing#properties)
 
+#### [Environment Variables](environment_variables)
+- [Use Case](environment_variables#use-case)
+- [Setting Env Vars](environment_variables#setting-env-vars)
+
 ##### [Tools](tools)
 - [Mocha](tools#mocha)
 - [Chai](tools#chai)

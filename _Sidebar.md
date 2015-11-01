@@ -121,3 +121,6 @@
 &nbsp;&nbsp;[- cy.Promise](promise) <br>
 &nbsp;&nbsp;[- cy.moment](moment) <br>
 &nbsp;&nbsp;[- cy.Blob](blob) <br>
+
+&nbsp;&nbsp;**Environment Variables** <br>
+&nbsp;&nbsp;[- Cypress.env](env) <br>
