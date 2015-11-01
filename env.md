@@ -4,6 +4,8 @@
 
 `Cypress.env` allows you to `get` and `set` your environment variables.
 
+This document covers the API for consuming your environment variables. The [Environment Variable Guide](environment_variables) explains the 4 ways you can set them outside of your tests.
+
 ### [Cypress.env()](#no-arguments-usage)
 
 Returns all of your environment variables as an object literal.
