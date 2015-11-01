@@ -32,7 +32,7 @@ Sets multiple environment variables.
 
 ## No Arguments Usage
 
-Get access to all of set environment variables.
+Get all environment variables.
 
 ```js
 // cypress.json
