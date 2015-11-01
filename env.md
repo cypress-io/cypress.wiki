@@ -32,6 +32,6 @@ Sets multiple environment variables.
 
 #### Why did you use `Cypress.env` instead of `cy.env`?
 
-Methods on `cy` are local and specific to a single test. Side effects from `cy` methods are restored between each test. We chose to use `Cypress` because changes to your environment variables take effect for the remainder of **ALL** tests. Therefore these are global changes, not local ones.
-
 As a rule of thumb anything you call from `Cypress` affects global state. Anything you call from `cy` affects local state.
+
+Methods on `cy` are local and specific to a single test. Side effects from `cy` methods are restored between each test. We chose to use `Cypress` because changes to your environment variables take effect for the remainder of **ALL** tests. Therefore these are global changes, not local ones.
