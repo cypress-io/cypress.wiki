@@ -1,4 +1,4 @@
-### Tools
+## Tools
 - [Mocha](#mocha)
 - [Chai](#chai)
 - [Chai-jQuery](#chai-jquery)
