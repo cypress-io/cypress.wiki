@@ -32,6 +32,8 @@ Sets multiple environment variables.
 
 ## No Arguments Usage
 
+Get access to all of set environment variables.
+
 ```js
 // cypress.json
 {
@@ -49,6 +51,8 @@ Cypress.env() // => {foo: "bar", baz: "quux"}
 ***
 
 ## Key Usage
+
+Return just a single environment variable value.
 
 ```js
 // cypress.json
