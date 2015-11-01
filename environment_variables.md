@@ -77,7 +77,7 @@ Cypress.env("some") // => "value"
 
 You can create your own `cypress.env.json`, which Cypress will automatically check for. Values in here will overwrite conflicting values in `cypress.json`.
 
-This strategy is useful because if you add `cypress.env.json` to your `.gitignore` file the values in here can be different for each developer machine.
+This strategy is useful because if you add `cypress.env.json` to your `.gitignore` file, the values in here can be different for each developer machine.
 
 ```js
 // cypress.env.json
