@@ -1,4 +1,4 @@
-### AJAX / XHR
+## AJAX / XHR
 - [Strategy](#strategy)
 - [Requests](#requests)
 - [Responses](#responses)
