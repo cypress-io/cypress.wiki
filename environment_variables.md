@@ -153,8 +153,8 @@ cypress run --env host=brian.dev.local,api_server=http://localhost:8888/api/v1
 ```js
 // in your test files
 
-Cypress.env()             // => {HOST: "brian.dev.local", api_server: "http://localhost:8888/api/v1"}
-Cypress.env("HOST")       // => "brian.dev.local"
+Cypress.env()             // => {host: "brian.dev.local", api_server: "http://localhost:8888/api/v1"}
+Cypress.env("host")       // => "brian.dev.local"
 Cypress.env("api_server") // => "http://localhost:8888/api/v1/"
 ```
 
