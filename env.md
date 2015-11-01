@@ -130,6 +130,12 @@ Methods on `cy` are local and specific to a single test. Side effects from `cy` 
 
 ***
 
+#### Why would I ever need to use environment variables?
+
+The [Environment Variables](environment_variables) guide explains common use cases.
+
+***
+
 #### Can I pass in environment variables from the command line?
 
 Yes. You can do that and much more.
