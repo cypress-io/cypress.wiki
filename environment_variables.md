@@ -2,7 +2,7 @@
 - [Use Case](#use-case)
 - [Setting Env Vars](#setting-env-vars)
 
-Cypress gives you 4 flexible ways of setting and using environment variables.
+Cypress gives you 4 flexible ways of setting environment variables.
 
 When your tests are running, you can use the [`Cypress.env()`](env) function to access the values of your environment variables.
 
