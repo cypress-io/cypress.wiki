@@ -1,5 +1,7 @@
 #### **New to Cypress?** [Read about XHR strategy first.](xhr)
 
+***
+
 Use `cy.route` to route responses to matching requests.
 
 ### [cy.route( *url*, *response* )](#url-and-response-usage)
@@ -20,7 +22,7 @@ Set a route matching the `method` and `url` with the supplied `response`.
 
 Pass in an object containing the following key/values.
 
-| Option | Default | 
+| Option | Default |
 | ------ | ------- |
 |`method`|      "GET"|
 |`url`|         null|

@@ -1,5 +1,7 @@
 #### **New to Cypress?** [Read about XHR strategy first.](xhr)
 
+***
+
 Use `cy.server` to control the behavior of requests and responses.
 
 ### [cy.server()](#default-usage)
