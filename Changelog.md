@@ -1,3 +1,11 @@
+## 0.12.2 (11/01/2015)
+Features:
+- There is now a `cy.cmd` and `cy.command` method which enables you to invoke commands by their string name. This is in most useful when using *namespaced* custom commands. So `Cypress.addCustomCommand("dashboard.setSlider", function(){...})` can be accessed by `cy.cmd("dashboard.setSlider", arg1, arg2)`. (Docs have not been written yet).
+- `Environment Variable` support has been added and can be accessed in your tests with `Cypress.env`. The docs have been written [here](../wiki/environment_variables) and [here](../wiki/env).
+
+Misc:
+- The `URL` property on all XHR's is now completely decoded, even on URL's which were originally encoded. The reason is for easier assertions and debugging. This `URL` property is specific to Cypress and does not actually affect the underlying XHR.
+
 ## 0.12.1 (10/28/2015)
 Bugfixes:
 - `cy.route` will no longer throw that a response is needed when using `cy.server({stub: false})`
