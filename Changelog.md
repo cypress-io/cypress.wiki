@@ -1,6 +1,6 @@
 ## 0.12.2 (11/01/2015)
 Features:
-- There is now a `cy.cmd` and `cy.command` method which enables you to invoke commands by their string name. This is in most useful when using *namespaced* custom commands. So `Cypress.addParentCommand("dashboard.setSlider", ...)` can be accessed by `cy.cmd("dashboard.setSlider", arg1, arg2)`. (Docs have not been written yet).
+- There is now a `cy.cmd` and `cy.command` method which enables you to invoke commands by their string name. This is most useful when using *namespaced* custom commands. So `Cypress.addParentCommand("dashboard.setSlider", ...)` can be accessed by `cy.cmd("dashboard.setSlider", arg1, arg2)`. (Docs have not been written yet).
 - `Environment Variable` support has been added and can be accessed in your tests with `Cypress.env`. The docs have been written [here](../wiki/environment_variables) and [here](../wiki/env).
 
 Misc:
