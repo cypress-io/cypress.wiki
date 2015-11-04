@@ -1,3 +1,8 @@
+## 0.12.3 (11/01/2015)
+Bugfixes
+- Prevent `cy.pause` from actually pausing when running headlessly
+- Fix for `cy.request` SSL issues when host certificates were self signed
+
 ## 0.12.2 (11/01/2015)
 Features:
 - There is now a `cy.cmd` and `cy.command` method which enables you to invoke commands by their string name. This is most useful when using *namespaced* custom commands. So `Cypress.addParentCommand("dashboard.setSlider", ...)` can be accessed by `cy.cmd("dashboard.setSlider", arg1, arg2)`. (Docs have not been written yet).
