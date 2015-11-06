@@ -1,4 +1,4 @@
-## 0.12.3 (11/01/2015)
+## 0.12.3 (11/04/2015)
 Bugfixes
 - Prevent `cy.pause` from actually pausing when running headlessly
 - Fix for `cy.request` SSL issues when host certificates were self signed
