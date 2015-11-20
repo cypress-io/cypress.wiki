@@ -7,7 +7,7 @@ Bugfixes:
 Misc:
 - `alerts` are automatically accepted now and a message logs to the console
 - Added retina favicon. Fixes [#83](../issues/83).
-- Removed nested `cypress` object in the `cypress.json`. Existing `cypress.json` files are transparently rewritten on the next server boot, so can check in the modified `cypress.json` and all will be well. Fixes [#82](../issues/82).
+- Removed nested `cypress` object in the `cypress.json`. Existing `cypress.json` files are transparently rewritten on the next server boot, so you can check in the modified `cypress.json` and all will be well. Fixes [#82](../issues/82).
 - Improved performance of formatting fixtures
 
 ## 0.12.3 (11/04/2015)
