@@ -187,9 +187,9 @@
 * [Cypress.addDualCommand](custom_commands#add-dual-command)
 
 ##### Cookie Management
-* [Cypress.Cookies.get](cookies#get)
-* [Cypress.Cookies.set](cookies#set)
-* [Cypress.Cookies.remove](cookies#remove)
-* [Cypress.Cookies.debug](cookies#debug)
-* [Cypress.Cookies.preserveOnce](cookies#preserveOnce)
-* [Cypress.Cookies.defaults](cookies#defaults)
+* [Cypress.Cookies.get](cookies#get-usage)
+* [Cypress.Cookies.set](cookies#set-usage)
+* [Cypress.Cookies.remove](cookies#remove-usage)
+* [Cypress.Cookies.debug](cookies#debug-usage)
+* [Cypress.Cookies.preserveOnce](cookies#preserve-usage)
+* [Cypress.Cookies.defaults](cookies#defaults-usage)

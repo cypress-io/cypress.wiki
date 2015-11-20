@@ -131,9 +131,9 @@
 &nbsp;&nbsp;[- Cypress.addDualCommand](custom_commands#add-dual-command) <br>
 
 &nbsp;&nbsp;**Cookie Management** <br>
-&nbsp;&nbsp;[- Cypress.Cookies.get](cookies#get) <br>
-&nbsp;&nbsp;[- Cypress.Cookies.set](cookies#set) <br>
-&nbsp;&nbsp;[- Cypress.Cookies.remove](cookies#remove) <br>
-&nbsp;&nbsp;[- Cypress.Cookies.debug](cookies#debug) <br>
-&nbsp;&nbsp;[- Cypress.Cookies.preserveOnce](cookies#preserveOnce) <br>
-&nbsp;&nbsp;[- Cypress.Cookies.defaults](cookies#defaults) <br>
+&nbsp;&nbsp;[- Cypress.Cookies.get](cookies#get-usage) <br>
+&nbsp;&nbsp;[- Cypress.Cookies.set](cookies#set-usage) <br>
+&nbsp;&nbsp;[- Cypress.Cookies.remove](cookies#remove-usage) <br>
+&nbsp;&nbsp;[- Cypress.Cookies.debug](cookies#debug-usage) <br>
+&nbsp;&nbsp;[- Cypress.Cookies.preserveOnce](cookies#preserve-usage) <br>
+&nbsp;&nbsp;[- Cypress.Cookies.defaults](cookies#defaults-usage) <br>
