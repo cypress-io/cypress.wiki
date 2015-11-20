@@ -1,4 +1,7 @@
 ## 0.12.4 (11/19/2015)
+Features:
+- There is a new `Cypress.Cookies` interface which enables you to `get`, `set`, and even `preserve` cookies throughout your test. Useful to preserve cookie-based sessions between your tests. Documentation will be written soon.
+
 Bugfixes:
 - Removed problematic `content-security-policy` headers
 - Fixed situation where Cypress was not injected correctly when `<head>` tag had attributes
