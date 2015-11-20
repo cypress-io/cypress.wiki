@@ -177,3 +177,19 @@
 * [cy.Promise](promise)
 * [cy.moment](moment)
 * [cy.Blob](blob)
+
+##### Environment Variables
+* [Cypress.env](env)
+
+##### Custom Commands
+* [Cypress.addParentCommand](custom_commands#add-parent-command)
+* [Cypress.addChildCommand](custom_commands#add-child-command)
+* [Cypress.addDualCommand](custom_commands#add-dual-command)
+
+##### Cookie Management
+* [Cypress.Cookies.get](cookies#get)
+* [Cypress.Cookies.set](cookies#set)
+* [Cypress.Cookies.remove](cookies#remove)
+* [Cypress.Cookies.debug](cookies#debug)
+* [Cypress.Cookies.preserveOnce](cookies#preserveOnce)
+* [Cypress.Cookies.defaults](cookies#defaults)
