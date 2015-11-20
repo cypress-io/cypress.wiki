@@ -91,7 +91,7 @@ Cypress.Cookies.set("remember_token", "foobarbaz")
 
 Cypress.Cookies.remove("remember_token")
 
-// => Cypress.Cookies.remove name:foo
+// => Cypress.Cookies.remove name:remember_token
 ```
 
 Debugging will be turned on until you explictly turn it back off.
