@@ -129,3 +129,11 @@
 &nbsp;&nbsp;[- Cypress.addParentCommand](custom_commands#add-parent-command) <br>
 &nbsp;&nbsp;[- Cypress.addChildCommand](custom_commands#add-child-command) <br>
 &nbsp;&nbsp;[- Cypress.addDualCommand](custom_commands#add-dual-command) <br>
+
+&nbsp;&nbsp;**Cookie Management** <br>
+&nbsp;&nbsp;[- Cypress.Cookies.get](cookies#get) <br>
+&nbsp;&nbsp;[- Cypress.Cookies.set](cookies#set) <br>
+&nbsp;&nbsp;[- Cypress.Cookies.remove](cookies#remove) <br>
+&nbsp;&nbsp;[- Cypress.Cookies.debug](cookies#debug) <br>
+&nbsp;&nbsp;[- Cypress.Cookies.preserveOnce](cookies#preserveOnce) <br>
+&nbsp;&nbsp;[- Cypress.Cookies.defaults](cookies#defaults) <br>
