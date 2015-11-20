@@ -273,7 +273,7 @@ cy
 
 ## Notes
 
-#### Permanantly override default server options
+#### Permanently override default server options
 
 Any configuration you pass to `cy.server` will only persist until the end of the test. If you find yourself passing the same configuration to each `cy.server`, then you might want to permanently change the default options for all `cy.server` instances.
 
