@@ -1,3 +1,14 @@
+## 0.12.5 (11/22/2015)
+Features:
+- Errors reading / writing `cypress.json` on project add are now displayed inline
+
+Bugfixes:
+- Prevent app crashing when `cypress.json` could not be read or written to when adding a project
+
+Misc:
+- App crashes now send a full stack trace (instead of 10 line truncation)
+- Better error handling + error messages when trying to read / write from `cypress.json`
+
 ## 0.12.4 (11/19/2015)
 Features:
 - There is a new `Cypress.Cookies` interface which enables you to `get`, `set`, and even `preserve` cookies throughout your test. Useful to preserve cookie-based sessions between your tests. [Documentation is written here](../wiki/cookies).
