@@ -5,6 +5,12 @@
 
 ## Who is Cypress For?
 
+Cypress is best for testing any application that runs in a browser. It's especially useful for JavaScript code, but it is also able to test server-generated Web pages.
+
+Cypress is great for teams looking for an alternative to their current testing frameworks as it utilizes frameworks and assertion libraries they are already familiar with including Mocha and Sinon.
+
+Cypress is best used as a complimentary tool during everyday development. Being able to see tests in the browser as they run allows for true test-driven development. The access to the dev tools, console, and elements panel during testing also make it ideal for use while building web applications.
+
 ## Installing Cypress
 
 The steps below will take you all the way through installing Cypress.
