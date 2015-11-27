@@ -16,7 +16,7 @@
 - [Definitions](writing-your-first-test#definitions)
 
 ##### [Configuration](configuration)
-- [Default Configuration](configuration#default-configuration)
+- [Configuration Options](configuration#configuration-options)
 
 ##### [Commands](commands)
 - [Async](commands#async)
