@@ -4,7 +4,7 @@
 - [FAQ](why#frequently-asked-questions)
 - [Screenshots](why#screenshots)
 
-## Guides
+## Fundamentals
 
 ##### [Getting Started](getting-started)
 - [Who is Cypress For?](getting-started#who-is-cypress-for)
@@ -17,6 +17,8 @@
 
 ##### [Configuration](configuration)
 - [Configuration Options](configuration#configuration-options)
+
+## Guides
 
 ##### [Commands](commands)
 - [Async](commands#async)
