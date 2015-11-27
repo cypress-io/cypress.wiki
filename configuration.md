@@ -1,7 +1,7 @@
 ## Configuration
-- [Default Configuration](#default-configuration)
+- [Configuration Options](#configuration-options)
 
-## Default Configuration
+## Configuration Options
 
 Every project has a `cypress.json` file with configuration options including:
 
@@ -14,3 +14,4 @@ Every project has a `cypress.json` file with configuration options including:
 | rootFolder | | |
 | viewportWidth | | |
 | viewportHeight | | |
+| env | | |
