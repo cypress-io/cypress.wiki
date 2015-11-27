@@ -65,3 +65,4 @@ your-project-directory/cypress.json
 This file contains your unique `projectId`, and any specific Cypress configuration you add.
 
 It is okay to commit this file to `git`.
+
