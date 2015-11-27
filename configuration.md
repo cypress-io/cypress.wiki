@@ -6,7 +6,7 @@
 Every project has a `cypress.json` file with configuration variables including:
 
 | Option | Default | Notes |
------------------------------
+| -------| -------- | ----------- |
 | projectId | | |
 | testFolder | | |
 | fixturesFolder | | |
