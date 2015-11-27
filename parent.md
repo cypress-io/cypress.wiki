@@ -21,7 +21,7 @@ cy.get("li.active").parent().should("have.class", "nav")
 > Get the parent of the active `li`
 
 ```js
-cy.get("li.active").parent(".nav)
+cy.get("li.active").parent(".nav")
 ```
 
 ### Command Log
