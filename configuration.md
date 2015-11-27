@@ -3,7 +3,7 @@
 
 ## Default Configuration
 
-Every project has a `cypress.json` file with configuration variables including:
+Every project has a `cypress.json` file with configuration options including:
 
 | Option | Default | Notes |
 | -------| -------- | ----------- |
