@@ -14,13 +14,21 @@ While Cypress allows for configuration of where your test files can be located, 
 
 There are certain terms you should be familiar with to help you follow this guide before writing your first test.
 
+In your test file:
+
 <dl>
-  <dt><strong>Lower cost</strong></dt>
-  <dd>The new version of this product costs significantly less than the
-      previous one!</dd>
-  <dt><strong>Easier to use</strong></dt>
-  <dd>We've changed the product so that it's much easier to use!</dd>
-  <dt><strong>Safe for kids</strong></dt>
-  <dd>You can leave your kids alone in a room with this product and they
-      won't get hurt (not a guarantee).</dd>
+  <dt><strong>Test</strong></dt>
+  <dd>...</dd>
+  <dt><strong>Command</strong></dt>
+  <dd>...</dd>
+  <dt><strong>Assertion</strong></dt>
+  <dd>...</dd>
+</dl>
+
+In Cypress' Test Runner:
+<dl>
+  <dt><strong>Command Log</strong></dt>
+  <dd>...</dd>
+  <dt><strong>Instrument Panel</strong></dt>
+  <dd>...</dd>
 </dl>
