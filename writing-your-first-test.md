@@ -23,6 +23,10 @@ There are certain terms you should be familiar with to help you follow this guid
   <dd>...</dd>
   <dt><strong>Command</strong></dt>
   <dd>...</dd>
+  <dt><strong>Parent Command</strong></dt>
+  <dd>...</dd>
+  <dt><strong>Subject Command</strong></dt>
+  <dd>...</dd>
   <dt><strong>Assertion</strong></dt>
   <dd>...</dd>
 </dl>
