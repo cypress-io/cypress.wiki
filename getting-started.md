@@ -5,7 +5,7 @@
 
 ## Who is Cypress For?
 
-## Installing Cypress Desktop Application
+## Installing Cypress
 
 The steps below will take you all the way through installing Cypress.
 
@@ -15,7 +15,7 @@ If you get stuck, here is more help:
 
 * [Gitter Channel](https://gitter.im/cypress-io/cypress)
 
-### 1. Install Cypress
+### 1. Install Cypress Desktop Application
 
 #### From the command line
 
