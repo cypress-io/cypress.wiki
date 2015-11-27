@@ -1,10 +1,8 @@
-### parent
-
-#### [cy.parent()](#usage)
+### [cy.parent()](#usage)
 
 Get the parent of each element in the current set of matched elements.
 
-#### [cy.parent( *selector* )](#selector-usage)
+### [cy.parent( *selector* )](#selector-usage)
 
 Get the parent of each element in the current set of matched elements filtered by selector.
 
