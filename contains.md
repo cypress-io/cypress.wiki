@@ -331,8 +331,13 @@ cy
 
 ***
 
-### contains Errors
+### Command Log
 
+<img width="536" alt="screen shot 2015-11-27 at 1 43 22 pm" src="https://cloud.githubusercontent.com/assets/1271364/11446973/009ac32c-950d-11e5-9eaa-09f8b8ddf086.png">
+
+When clicking on the `contains` command within the command log, the console outputs the following:
+
+<img width="477" alt="screen shot 2015-11-27 at 1 43 50 pm" src="https://cloud.githubusercontent.com/assets/1271364/11446977/04b31be4-950d-11e5-811e-4fd83d364d00.png">
 ***
 
 ### Related
