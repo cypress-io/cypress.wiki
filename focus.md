@@ -10,23 +10,17 @@ If there is currently an `activeElement` (a different element currently with foc
 
 ### Usage
 
-> Focus on the current subject.
-
 ```html
 <textarea name="comment"></textarea>
 ```
+> Focus on the current subject.
 
 ```js
-// causes focus event on the <textarea>
-// and returns the <textarea> for further chaining
+// returns the <textarea> for further chaining
 cy.get("[name='comment']").focus()
 ```
 
 > Focus, type, and blur the current subject.
-
-```html
-<textarea name="comment"></textarea>
-```
 
 ```js
 // returns the <textarea> for further chaining
