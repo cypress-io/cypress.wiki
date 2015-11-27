@@ -2,7 +2,7 @@
 
 #### [cy.find( *selector* )](#find-selector-usage)
 
-Gets the descendants of the each element in the current set of matched elements within the parent selector.
+Gets the descendants of the each element in the current set of matched elements within the selector.
 
 ##### find Selector Usage
 
