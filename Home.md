@@ -6,6 +6,9 @@
 
 ## Guides
 
+##### [Getting Started](getting-started)
+- [System Requirements](getting-started#system-requirements)
+
 ##### [Commands](commands)
 - [Async](commands#async)
 - [Subjects](commands#subjects)
