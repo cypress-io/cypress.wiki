@@ -52,3 +52,18 @@ cy.get("ul.level-2").children()
 // returns [<p class="selected">Hello Again</p>, <div class="selected">And Again</div>]
 cy.get("div").children(".selected")
 ```
+
+### Command Log
+
+<img width="536" alt="screen shot 2015-11-27 at 1 43 22 pm" src="https://cloud.githubusercontent.com/assets/1271364/11446973/009ac32c-950d-11e5-9eaa-09f8b8ddf086.png">
+
+When clicking on the `children` command within the command log, the console outputs the following:
+
+<img width="477" alt="screen shot 2015-11-27 at 1 43 50 pm" src="https://cloud.githubusercontent.com/assets/1271364/11446977/04b31be4-950d-11e5-811e-4fd83d364d00.png">
+***
+
+### Related
+1. [parent](parent)
+2. [parents](parents)
+3. [next](next)
+4. [siblings](siblings)
