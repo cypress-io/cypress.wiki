@@ -1,14 +1,12 @@
-### children
-
-#### [cy.children()](#children-usage)
+### [cy.children()](#usage)
 
 Get the children of each element in the set of matched elements, optionally filtered by a selector.
 
-#### [cy.children( *selector* )](#children-selector-usage)
+### [cy.children( *selector* )](#selector-usage)
 
 The `.children()` method optionally accepts a selector expression. If the selector is supplied, the elements will be filtered by testing whether they match it.
 
-##### children Usage
+### Usage
 
 ```html
 <ul class="level-1">
@@ -39,7 +37,7 @@ The `.children()` method optionally accepts a selector expression. If the select
 cy.get("ul.level-2").children()
 ```
 
-##### children Selector Usage
+### Selector Usage
 
 ```html
 <div>
