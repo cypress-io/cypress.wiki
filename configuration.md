@@ -12,7 +12,7 @@ Every project has a `cypress.json` file with configuration options including:
 | fixturesFolder | | |
 | supportFolder | | |
 | rootFolder | | |
-| viewportWidth | | |
-| viewportHeight | | |
+| viewportWidth | 1000 | |
+| viewportHeight | 660 | |
 | env | | |
 | baseUrl | | |
