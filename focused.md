@@ -24,3 +24,10 @@ cy.focused().should("have.attr", "name", "email")
 
 ### Command Log
 
+When clicking on the `focused` command within the command log, the following attributes will be printed to the console:
+
+| Attr | Description |
+| ---- | ----------- |
+| Command | The command issued (focused) |
+| Returned | The DOM element returned |
+| Elements | Number of elements returned |
