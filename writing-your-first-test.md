@@ -14,7 +14,7 @@ While Cypress allows for configuration of where your test files can be located, 
 
 There are certain terms you should be familiar with to help you follow this guide before writing your first test.
 
-In your test file:
+##### In your test file:
 
 <dl>
   <dt><strong>Test</strong></dt>
@@ -25,7 +25,8 @@ In your test file:
   <dd>...</dd>
 </dl>
 
-In Cypress' Test Runner:
+##### In Cypress' Test Runner:
+
 <dl>
   <dt><strong>Command Log</strong></dt>
   <dd>...</dd>
