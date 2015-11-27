@@ -1,5 +1,23 @@
-### focused
+### [cy.focused()](#basic-usage)
+Returns the current element that is focused.
 
-#### [cy.focused()](#focused-usage)
+If Cypress does not find any element with focus, it will return `null`.
 
-Returns the currently focused element.
+***
+
+### Basic Usage
+
+> Find the element that is focused.
+
+```js
+cy.focused()
+```
+
+
+> Find the element that is focused and make an assertion on element.
+
+```js
+cy.focused().should("have.attr", "name", "email")
+```
+
+***
