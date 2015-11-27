@@ -1,14 +1,12 @@
-### next
-
-#### [cy.next()](#next-non-selector-usage)
+### [cy.next()](#usage)
 
 Get the immediately following sibling of each element in the set of matched elements. If a selector is provided, it retrieves the next sibling only if it matches that selector.
 
-#### [cy.next( *selector* )](#next-selector-usage)
+### [cy.next( *selector* )](#selector-usage)
 
 Get the immediately following sibling of each element in the set of matched elements. If a selector is provided, it retrieves the next sibling only if it matches that selector.
 
-##### next Non Selector Usage
+### Usage
 
 > Find the element next to `.second`
 
@@ -25,7 +23,7 @@ Get the immediately following sibling of each element in the set of matched elem
 cy.get(".second").next()
 ```
 
-##### next Selector Usage
+### Selector Usage
 
 > Find the very next sibling of each li. Keep only the ones with a class `selected`.
 
