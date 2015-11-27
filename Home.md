@@ -7,7 +7,7 @@
 ## Guides
 
 ##### [Getting Started](getting-started)
-- [System Requirements](getting-started#system-requirements)
+##### [Writing your First Test](writing-your-first-test)
 
 ##### [Commands](commands)
 - [Async](commands#async)
