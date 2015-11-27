@@ -1,5 +1,5 @@
-#### [cy.closest( *selector* )](#usage)
+### [cy.closest( *selector* )](#usage)
 
 For each element in the set, get the first element that matches the selector by testing the element itself and traversing up through its ancestors in the DOM tree.
 
-##### Usage
+### Usage
