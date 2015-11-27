@@ -15,6 +15,9 @@
 - [Recommended file structure](writing-your-first-test#recommended-file-structure)
 - [Definitions](writing-your-first-test#definitions)
 
+##### [Configuration](configuration)
+- [Default Configuration](configuration#default-configuration)
+
 ##### [Commands](commands)
 - [Async](commands#async)
 - [Subjects](commands#subjects)
