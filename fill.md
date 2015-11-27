@@ -1,3 +1,1 @@
-### fill
-
-#### [cy.fill()](#fill-usage)
+**NOT IMPLEMENTED**
