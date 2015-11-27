@@ -121,7 +121,6 @@ it("disables on click", function(){
 
 ***
 
-### More about Aliasing
 For a detailed explanation of aliasing, [read more about aliasing here](aliasing).
 
 ### Command Log
