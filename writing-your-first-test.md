@@ -19,6 +19,8 @@ There are certain terms you should be familiar with to help you follow this guid
 <dl>
   <dt><strong>Test</strong></dt>
   <dd>...</dd>
+  <dt><strong>Test Suite</strong></dt>
+  <dd>...</dd>
   <dt><strong>Command</strong></dt>
   <dd>...</dd>
   <dt><strong>Assertion</strong></dt>
@@ -33,3 +35,4 @@ There are certain terms you should be familiar with to help you follow this guid
   <dt><strong>Instrument Panel</strong></dt>
   <dd>...</dd>
 </dl>
+
