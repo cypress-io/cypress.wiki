@@ -1,9 +1,7 @@
-### siblings
-
-#### [cy.siblings()](#siblings-usage)
+### [cy.siblings()](#usage)
 
 Get the siblings of each element in the set of matched elements.
 
-#### [cy.siblings( *selector* )](#siblings-selector-usage)
+### [cy.siblings( *selector* )](#selector-usage)
 
 Get the siblings of each element in the set of matched elements filtered by a selector.
