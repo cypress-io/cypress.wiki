@@ -18,5 +18,5 @@ Under the hood this is actually a shortcut for writing:
 
 ```js
 // clears the existing value first before typing
-cy.get("input[name=firstName]").clear().type("Brian")
+cy.get("input[name=firstName]").clear().type("Jane Lane")
 ```
