@@ -187,35 +187,6 @@ cy.get("#main").contains("Jane Lane")
 
 ***
 
-### Text Options
-All DOM based commands support the same options. These options control the existence and visibility of elements which is an extremely powerful way to control the state of your application.
-
-For more advanced examples and suggested use-case, [you can read more about command options here](commands#options).
-
-> Specify that an element containing the text should be visible
-
-```js
-cy.contains("Jane Lane", {visible: true})
-```
-
-***
-
-> Specify that an element containing the text should not be visible
-
-```js
-cy.contains("John Doe", {visible: false})
-```
-
-***
-
-> Specific that an element should not contain the text
-
-```js
-cy.contains("404: some error message", {exist: false})
-```
-
-***
-
 ### Selector and Text Usage
 
 > Specify a selector to return a specific element
