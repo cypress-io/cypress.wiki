@@ -38,7 +38,7 @@ cy.get("input:first").blur({force: true})
 
 <img width="524" alt="screen shot 2015-11-27 at 1 37 36 pm" src="https://cloud.githubusercontent.com/assets/1271364/11446921/58a14e34-950c-11e5-85ba-633b7ed5d7f1.png">
 
-When clicking on the `focus` command within the command log, the console outputs the following:
+When clicking on the `blur` command within the command log, the console outputs the following:
 
 <img width="525" alt="screen shot 2015-11-27 at 1 37 53 pm" src="https://cloud.githubusercontent.com/assets/1271364/11446923/5c44a2ca-950c-11e5-8080-0dc108bc4959.png">
 
