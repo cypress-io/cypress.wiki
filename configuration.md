@@ -15,3 +15,4 @@ Every project has a `cypress.json` file with configuration options including:
 | viewportWidth | | |
 | viewportHeight | | |
 | env | | |
+| baseUrl | | |
