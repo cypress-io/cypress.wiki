@@ -1,9 +1,8 @@
-
-`cy.uncheck` unchecks the current subject.
-
-### [cy.uncheck()](#regular-usage)
+### [cy.uncheck()](#usage)
 
 Unchecks a checkbox.
+
+### Usage
 
 ```js
 cy.get(":checkbox").uncheck()
