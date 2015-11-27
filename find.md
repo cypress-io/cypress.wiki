@@ -6,7 +6,7 @@ Gets the descendants of the each element in the current set of matched elements 
 
 ##### find Selector Usage
 
-> Get first li within parent
+> Get li's within parent
 
 ```html
 <ul id="parent">
