@@ -1,11 +1,11 @@
-### [cy.focused()](#basic-usage)
+### [cy.focused()](#usage)
 Returns the current element that is focused.
 
 If Cypress does not find any element with focus, it will return `null`.
 
 ***
 
-### Basic Usage
+### Usage
 
 > Find the element that is focused.
 
