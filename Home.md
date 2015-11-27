@@ -7,7 +7,13 @@
 ## Guides
 
 ##### [Getting Started](getting-started)
+- [Who is Cypress For?](getting-started#who-is-cypress-for)
+- [Install Cypress](getting-started#install-cypress)
+- [Add Project to Cypress](getting-started#add-project-to-cypress)
+
 ##### [Writing your First Test](writing-your-first-test)
+- [Recommended file structure](writing-your-first-test#recommended-file-structure)
+- [Definitions](writing-your-first-test#definitions)
 
 ##### [Commands](commands)
 - [Async](commands#async)
