@@ -1,9 +1,8 @@
-
-`cy.check` checks the current subject.
-
-### [cy.check()](#regular-usage)
+### [cy.check()](#usage)
 
 Checks the checkbox. Triggers events associated with check.
+
+### Usage
 
 ```js
 cy.get("[type='checkbox']").check()
