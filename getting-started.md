@@ -5,7 +5,7 @@
 
 ## Who is Cypress For?
 
-## Installing Cypress
+## Installing Cypress Desktop Application
 
 The steps below will take you all the way through installing Cypress.
 
