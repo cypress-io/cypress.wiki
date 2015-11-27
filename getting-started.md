@@ -15,7 +15,7 @@ If you get stuck, here is more help:
 
 * [Gitter Channel](https://gitter.im/cypress-io/cypress)
 
-## 1. Install Cypress
+### 1. Install Cypress
 
 #### From the command line
 
@@ -33,7 +33,7 @@ cypress install
 
 You can download Cypress directly [here.](http://download.cypress.io/latest)
 
-## 2. Add the project to Cypress
+### 2. Add the project to Cypress
 
 * Open the Cypress App -- just double click the app here: `/Applications/Cypress.app`.
 * Authorize GitHub access to your account (**Note: this requires direct authorization from the Cypress team during Beta to allow your account email.**)
