@@ -10,9 +10,6 @@ If there is currently an `activeElement` (a different element currently with foc
 
 ### Usage
 
-```html
-<textarea name="comment"></textarea>
-```
 > Focus on the current subject.
 
 ```js
