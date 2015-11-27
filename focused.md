@@ -21,3 +21,6 @@ cy.focused().should("have.attr", "name", "email")
 ```
 
 ***
+
+### Command Log
+
