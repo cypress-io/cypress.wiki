@@ -13,7 +13,6 @@ If there is currently an `activeElement` (a different element currently with foc
 > Focus on the current subject.
 
 ```js
-// returns the <textarea> for further chaining
 cy.get("[name='comment']").focus()
 ```
 
