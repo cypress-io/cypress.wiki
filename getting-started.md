@@ -20,6 +20,9 @@ If you get stuck, here is more help:
 #### From the command line
 
 ```bash
+## install the Cypress CLI tool
+npm install -g cypress
+
 ## install the Desktop Cypress app
 cypress install
 ```
