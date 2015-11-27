@@ -1,10 +1,8 @@
-### first
-
-#### [cy.first()](#first-usage)
+### [cy.first()](#usage)
 
 Reduce the set of matched elements to the first in the set. This method does not accept any arguments.
 
-##### first Usage
+### Usage
 ```html
 <ul>
   <li class="one">list item 1</li>
