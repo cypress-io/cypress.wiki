@@ -4,12 +4,12 @@
 - [FAQ](why#frequently-asked-questions)
 - [Screenshots](why#screenshots)
 
-## Fundamentals
+## Getting Started(getting-started)
 
-##### [Getting Started](getting-started)
-- [Who is Cypress For?](getting-started#who-is-cypress-for)
-- [Install Cypress](getting-started#install-cypress)
-- [Add Project to Cypress](getting-started#add-project-to-cypress)
+##### [Installation](installation)
+- [Who is Cypress For?](installation#who-is-cypress-for)
+- [Install Cypress](installation#install-cypress)
+- [Add Project to Cypress](installation#add-project-to-cypress)
 
 ##### [Writing your First Test](writing-your-first-test)
 - [Recommended file structure](writing-your-first-test#recommended-file-structure)
