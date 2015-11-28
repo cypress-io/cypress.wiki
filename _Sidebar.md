@@ -84,10 +84,6 @@
 &nbsp;&nbsp;**Aliasing** <br>
 &nbsp;&nbsp;[- as](as) <br>
 
-&nbsp;&nbsp;**Alerts / Confirms** <br>
-&nbsp;&nbsp;[- alert](alert) <br>
-&nbsp;&nbsp;[- confirm](confirm) <br>
-
 &nbsp;&nbsp;**Angular** <br>
 &nbsp;&nbsp;[- ng (binding)](ng-binding) <br>
 &nbsp;&nbsp;[- ng (model)](ng-model) <br>
