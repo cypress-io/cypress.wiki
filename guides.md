@@ -54,6 +54,7 @@
 #### [Continuous Integration](continuous-integration)
 - [Requirements](continuous-integration#requirements)
 - [Supported Services](continuous-integration#supported-services)
+- [Running in CI](continuous-integration#running-in-ci)
 - [Examples](continuous-integration#examples)
 
 #### [Troubleshooting](troubleshooting)
