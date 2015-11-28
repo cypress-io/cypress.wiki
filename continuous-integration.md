@@ -81,6 +81,12 @@ Instead of hard-coding your secret key into a configuration file, you can opt to
 
 Set the name of the environment variable to `CYPRESS_CI_KEY` and paste your secret key as the value.
 
+#### Specifying a version of Cypress
+
+You can specify a specific version of Cypress to use in CI by setting an Environment Variable: `CYPRESS_VERSION`.
+
+As long as a previous version was not removed (due to security issues) this will work.
+
 ## Examples
 
 We are working on publicizing more examples but you can see a fully working project in TravisCI here:
