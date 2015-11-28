@@ -155,10 +155,6 @@
 ##### Aliasing
 * [as](as)
 
-##### Alerts / Confirms
-* [alert](alert)
-* [confirm](confirm)
-
 ##### Angular
 * [ng (model)](ng_model)
 * [ng (repeater)](ng_repeater)
