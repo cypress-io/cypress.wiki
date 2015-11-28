@@ -43,6 +43,8 @@ To summarize you can:
 
 Don't feel obligated to pick just one method. It is common to use one strategy for local development but another when running in CI.
 
+***
+
 ### Option #1: Set in `cypress.json`
 
 Any key/value you set in your `cypress.json` under the `env` key will become an environment variable.
@@ -72,6 +74,8 @@ Cypress.env("some") // => "value"
 
 **Downsides**
 - Only works for values which should be the same on across all machines
+
+***
 
 ### Option #2: Create a `cypress.env.json`
 
@@ -105,6 +109,8 @@ Cypress.env("api_server") // => "http://localhost:8888/api/v1/"
 - Another file you have to deal with
 - Overkill for 1 or 2 environment variables
 
+***
+
 ### Option #3: Export as `CYPRESS_*`
 
 Any environment variable on your machine which starts with either `CYPRESS_` or `cypress_` will automatically be added and made available to you.
@@ -135,6 +141,8 @@ Cypress.env("api_server") // => "http://localhost:8888/api/v1/"
 
 **Downsides**
 - Not as obvious where values come from vs the other methods
+
+***
 
 ### Option #4: Pass in from the CLI as `--env`
 
