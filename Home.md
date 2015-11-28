@@ -183,8 +183,6 @@
 ##### Misc
 * [focused](focused)
 * [end](end)
-* [eval](eval)
-* [options](options)
 * [wrap](wrap)
 
 ##### Utilities
