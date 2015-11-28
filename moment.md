@@ -1,6 +1,12 @@
 Cypress automatically proxies [`moment.js`](http://momentjs.com/) and exposes it as `cy.moment`.
 
+### [cy.moment()](#usage)
+
 Use `cy.moment` to help format or parse dates.
+
+***
+
+### Usage
 
 ```js
 var todaysDate = cy.moment().format("MMM DD, YYYY")
