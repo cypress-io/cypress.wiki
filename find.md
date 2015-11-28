@@ -1,10 +1,8 @@
-### find
-
-#### [cy.find( *selector* )](#find-selector-usage)
+### [cy.find( *selector* )](#selector-usage)
 
 Gets the descendants of the each element in the current set of matched elements within the selector.
 
-##### find Selector Usage
+### Selector Usage
 
 > Get li's within parent
 
