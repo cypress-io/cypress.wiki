@@ -5,6 +5,7 @@
 - [Sinon](#sinon)
 - [Sinon-Chai](#sinon-chai)
 - [Sinon-As-Promised](#sinon-as-promised)
+- [Utilities](#utilities)
 
 Cypress bundles together a familiar set of tools and builds heavily on them. Much of the Cypress API is rooted in the path these tools have paved.
 
@@ -55,3 +56,13 @@ When working with `stubs` or `spies` you'll regularly want to use those when wri
 [Sinon-As-Promised docs](https://github.com/bendrucker/sinon-as-promised)
 
 `sinon-as-promised` gives you the ability to stub methods which return `Promises`. To fulfill the async contract of these methods, you'll use `sinon-as-promised` to force these methods to easily `resolve` or `reject` at your discretion.
+
+## Utilities
+
+Cypress also bundles the following other tools on the `cy` object. These can be used anywhere inside of your tests.
+
+- [cy._](underscore)  (Underscore)
+- [cy.$](jquery) (jQuery)
+- [cy.Promise](promise) (Bluebird)
+- [cy.moment](moment) (moment.js)
+- [cy.Blob](blob) (blob utils)
