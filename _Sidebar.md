@@ -113,7 +113,6 @@
 &nbsp;&nbsp;[- end](end) <br>
 &nbsp;&nbsp;[- eval](eval) <br>
 &nbsp;&nbsp;[- focused](focused) <br>
-&nbsp;&nbsp;[- options](options) <br>
 &nbsp;&nbsp;[- wrap](wrap) <br>
 
 &nbsp;&nbsp;**Utilities** <br>
