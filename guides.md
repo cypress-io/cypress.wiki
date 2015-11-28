@@ -50,4 +50,7 @@
 - [Routing Responses](fixtures#routing-responses)
 - [Organizing](fixtures#organizing)
 
+#### [Troubleshooting](troubleshooting)
+- [Installation](troubleshooting#installation)
+
 #### [Debugging](debugging)
