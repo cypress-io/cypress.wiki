@@ -67,7 +67,7 @@ cy.visit("dashboard")
 
 This is highly recommended. Simply configure `baseUrl` in the `cypress.json` file to prevent repeating yourself in every single `cy.visit(...)`.
 
-Read more about [`configuration`](configuration) here.
+Read more about [`configuration`](getting-started#configuration) here.
 
 ***
 
