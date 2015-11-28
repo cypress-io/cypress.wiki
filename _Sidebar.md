@@ -111,7 +111,6 @@
 
 &nbsp;&nbsp;**Misc** <br>
 &nbsp;&nbsp;[- end](end) <br>
-&nbsp;&nbsp;[- eval](eval) <br>
 &nbsp;&nbsp;[- focused](focused) <br>
 &nbsp;&nbsp;[- wrap](wrap) <br>
 
