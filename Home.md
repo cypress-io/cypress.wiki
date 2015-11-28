@@ -63,6 +63,11 @@
 - [Routing Responses](fixtures#routing-responses)
 - [Organizing](fixtures#organizing)
 
+##### [Continuous Integration](continuous-integration)
+- [Requirements](continuous-integration#requirements)
+- [Supported Services](continuous-integration#supported-services)
+- [Examples](continuous-integration#examples)
+
 ##### [Troubleshooting](troubleshooting)
 - [Installation](troubleshooting#installation)
 
