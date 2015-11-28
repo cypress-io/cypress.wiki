@@ -1,34 +1,29 @@
 ## Getting Started
-- [Who is Cypress For?](#who-is-cypress-for)
-- [Install Cypress](#install-cypress)
-- [Add Project to Cypress](#add-project-to-cypress)
+- [System Requirements](#system-requirements)
+- [Installing](#installing)
+- [Adding Projects](#adding-projects)
+- [Writing Tests](#writing-tests)
+- [Configuration](#configuration)
 
-## Who is Cypress For?
+## System Requirements
 
-Cypress is best for testing any application that runs in a browser. It's especially useful for JavaScript code, but it is also able to test server-generated Web pages.
+Cypress comes packaged as a standard desktop application. This desktop application is the equivalent replacement of `Selenium Server` and must be running for Cypress to work correctly.
 
-Cypress is great for teams looking for an alternative to their current testing frameworks as it utilizes frameworks and assertion libraries they are already familiar with including Mocha and Sinon.
+> **Note:** Not to worry, you will do all your work and programming in the **browser**, not the desktop application.
 
-Cypress is best used as a complimentary tool during everyday development. Being able to see tests in the browser as they run allows for true test-driven development. The access to the dev tools, console, and elements panel during testing also make it ideal for use while building web applications.
-
-## Install Cypress
-
-The steps below will take you all the way through installing Cypress.
-
-#### System Requirements
-
-Cypress' desktop application can be installed in the following operating systems:
+The desktop application can be installed in the following operating systems:
 
 | Operating System |
 ------
 | Linux |
 | OSX |
+| [Windows *(not yet working)*](https://github.com/cypress-io/cypress/issues/74) |
 
-It is assumed you have nothing installed except for `node` + `git`.
+There are no depedencies to install the Desktop Application, although if you want to [use Cypress from the Command Line](https://github.com/cypress-io/cypress-cli) you'll need to have `node` installed.
 
-If you get stuck, here is more help:
-
-* [Gitter Channel](https://gitter.im/cypress-io/cypress)
+You can install Cypress one of two ways:
+* From the command Line
+* By direct download
 
 #### From the command line
 
@@ -42,7 +37,7 @@ cypress install
 
 ![cypress-install](https://cloud.githubusercontent.com/assets/1268976/9279271/5c3826ba-4284-11e5-969b-91b0c27a8dee.gif)
 
-#### Alternative direct download
+#### Direct Download
 
 You can download Cypress directly [here.](http://download.cypress.io/latest)
 
@@ -66,3 +61,22 @@ This file contains your unique `projectId`, and any specific Cypress configurati
 
 It is okay to commit this file to `git`.
 
+## Writing Tests
+
+## Configuration
+
+Every project has a `cypress.json` file with configuration options including:
+
+Option | Default | Notes
+----- | ---- | ----
+baseUrl | null | Prefixes [`cy.visit`](https://github.com/cypress-io/cypress/wiki/visit) with a base url.
+commandTimeout | 4000 | Time to wait until normal commands time out
+visitTimeout | 30000 | Time to wait until [`cy.visit`](https://github.com/cypress-io/cypress/wiki/visit) times out
+requestTimeout | 20000 | Time to wait until [`cy.request`](https://github.com/cypress-io/cypress/wiki/request) times out
+testFolder | `/tests` | Where Cypress will look for test files
+fixturesFolder | `/tests/_fixtures` | Where Cypress will look for fixture files
+supportFolder | `/tests/_support` | Where Cypress will auto load support files
+viewportWidth | 1000 | Initial width in pixels for [`cy.viewport`](https://github.com/cypress-io/cypress/wiki/viewport)
+viewportHeight | 660 | Initial hidth in pixels for  [`cy.viewport`](https://github.com/cypress-io/cypress/wiki/viewport)
+port | 2020 | Port to run Cypress on
+env | `{}` | [Environment Variables](https://github.com/cypress-io/cypress/wiki/environment_variables)
