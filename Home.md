@@ -5,18 +5,11 @@
 - [Screenshots](why#screenshots)
 
 ## Getting Started
-
-##### [Installation](installation)
-- [Who is Cypress For?](installation#who-is-cypress-for)
-- [Install Cypress](installation#install-cypress)
-- [Add Project to Cypress](installation#add-project-to-cypress)
-
-##### [Writing your First Test](writing-your-first-test)
-- [Recommended file structure](writing-your-first-test#recommended-file-structure)
-- [Definitions](writing-your-first-test#definitions)
-
-##### [Configuration](configuration)
-- [Configuration Options](configuration#configuration-options)
+- [System Requirements](getting-started#system-requirements)
+- [Installing](getting-started#installing)
+- [Adding Projects](getting-started#adding-projects)
+- [Writing Tests](getting-started#writing-tests)
+- [Configuration](getting-started#configuration)
 
 ## Guides
 
