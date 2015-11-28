@@ -9,6 +9,7 @@
 - [Installing](getting-started#installing)
 - [Adding Projects](getting-started#adding-projects)
 - [Writing Tests](getting-started#writing-tests)
+- [Command Line](getting-started#command-line)
 - [Configuration](getting-started#configuration)
 
 ## Guides
