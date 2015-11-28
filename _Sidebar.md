@@ -1,7 +1,8 @@
 ###[Changelog](changelog) <br>
 ###[Roadmap](roadmap) <br>
----
 ###[Why Cypress?](why)
+---
+###[Getting Started)(getting_started)
 ###[Guides](guides)
 ###[Examples](examples)
 ---
