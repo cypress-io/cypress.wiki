@@ -4,7 +4,7 @@
 - [FAQ](why#frequently-asked-questions)
 - [Screenshots](why#screenshots)
 
-## Getting Started(getting-started)
+## Getting Started
 
 ##### [Installation](installation)
 - [Who is Cypress For?](installation#who-is-cypress-for)
