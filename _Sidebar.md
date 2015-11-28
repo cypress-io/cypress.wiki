@@ -2,7 +2,7 @@
 ###[Roadmap](roadmap) <br>
 ###[Why Cypress?](why)
 ---
-###[Getting Started](getting_started)
+###[Getting Started](getting-started)
 ###[Guides](guides)
 ###[Examples](examples)
 ---
