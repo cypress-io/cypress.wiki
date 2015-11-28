@@ -21,7 +21,9 @@ The desktop application can be installed in the following operating systems:
 
 There are no depedencies to install the Desktop Application, although if you want to [use Cypress from the Command Line](https://github.com/cypress-io/cypress-cli) you'll need to have `node` installed.
 
-You can install Cypress one of two ways:
+## Installing
+
+You can install Cypress:
 * From the command Line
 * By direct download
 
@@ -41,7 +43,11 @@ cypress install
 
 You can download Cypress directly [here.](http://download.cypress.io/latest)
 
-## Add Project to Cypress
+#### I got an error installing
+
+The vast majority of the time Cypress will just install correctly. But if you're on linux you [might have to install some other dependencies](troubleshooting#installation).
+
+## Adding Projects
 
 * Open the Cypress App -- just double click the app here: `/Applications/Cypress.app`.
 * Authorize GitHub access to your account (**Note: this requires direct authorization from the Cypress team during Beta to allow your account email.**)
@@ -54,7 +60,7 @@ You can download Cypress directly [here.](http://download.cypress.io/latest)
 After adding your project to Cypress, Cypress will generate a `cypress.json` file here:
 
 ```
-your-project-directory/cypress.json
+/cypress.json
 ```
 
 This file contains your unique `projectId`, and any specific Cypress configuration you add.
@@ -63,20 +69,50 @@ It is okay to commit this file to `git`.
 
 ## Writing Tests
 
+After adding your project, Cypress will automatically scaffold out a suggested folder structure. By default it will create:
+
+```
+/tests
+/tests/_fixtures
+/tests/_support
+```
+
+> **Note:** You can modify this configuration in your `cypress.json`.
+
+#### Test Files
+
+Test files may be written as either `.js` or `.coffee` files.
+
+To get started, simply create a new file: `tests/app_spec.js`
+
+Cypress will now list this spec file inside of Cypress, and will run the tests within it.
+
+#### How to write tests
+
+Cypress is built on top of [`Mocha`](tools#mocha) and uses its `bdd` interface. Therefore tests you write in Cypress will adhere to this style.
+
+If you're familiar with writing tests in JavaScript, then writing tests in Cypress will be a breeze.
+
+We are working on an introduction video, and many new example repos for you to look at.
+
+Currently you can [check out the examples here](examples).
+
+<!-- talk about how to require dependencies like with unit tests -->
+
 ## Configuration
 
 Every project has a `cypress.json` file with configuration options including:
 
 Option | Default | Notes
 ----- | ---- | ----
-baseUrl | null | Prefixes [`cy.visit`](https://github.com/cypress-io/cypress/wiki/visit) with a base url.
+baseUrl | null | Prefixes [`cy.visit`](visit) with a base url.
 commandTimeout | 4000 | Time to wait until normal commands time out
-visitTimeout | 30000 | Time to wait until [`cy.visit`](https://github.com/cypress-io/cypress/wiki/visit) times out
-requestTimeout | 20000 | Time to wait until [`cy.request`](https://github.com/cypress-io/cypress/wiki/request) times out
+visitTimeout | 30000 | Time to wait until [`cy.visit`](visit) times out
+requestTimeout | 20000 | Time to wait until [`cy.request`](request) times out
 testFolder | `/tests` | Where Cypress will look for test files
 fixturesFolder | `/tests/_fixtures` | Where Cypress will look for fixture files
 supportFolder | `/tests/_support` | Where Cypress will auto load support files
-viewportWidth | 1000 | Initial width in pixels for [`cy.viewport`](https://github.com/cypress-io/cypress/wiki/viewport)
-viewportHeight | 660 | Initial hidth in pixels for  [`cy.viewport`](https://github.com/cypress-io/cypress/wiki/viewport)
+viewportWidth | 1000 | Initial width in pixels for [`cy.viewport`](viewport)
+viewportHeight | 660 | Initial hidth in pixels for  [`cy.viewport`](viewport)
 port | 2020 | Port to run Cypress on
-env | `{}` | [Environment Variables](https://github.com/cypress-io/cypress/wiki/environment_variables)
+env | `{}` | [Environment Variables](environment_variables)
