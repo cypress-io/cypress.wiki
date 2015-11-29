@@ -27,6 +27,8 @@ Get the immediately following sibling of each element in the set of matched elem
 cy.get(".second").next()
 ```
 
+***
+
 ### Selector Usage
 
 #### Find the very next sibling of each li. Keep only the ones with a class `selected`.
@@ -64,4 +66,4 @@ When clicking on `next` within the command log, the console outputs the followin
 ***
 
 ### Related
-1. [prev]([prev)
+1. [prev](prev)
