@@ -1,16 +1,18 @@
 
-`cy.debug` enables you to step through Cypress code and examine its state to help track down bugs.
+`cy.debug` will call `debugger` in JavaScript. Make sure you have your Chrome Dev Tools open.
 
 ### [cy.debug()](#usage)
 
 ```js
-cy.debug().get("button[type='submit']")
+cy.get("button[type='submit']").debug()
 ```
 ***
 
-### Usage
+## Usage
 
 ```js
+// Cypress will log out the current subject and other 
+// useful debugging information to your console
 cy.get("a").debug().should("have.attr", "href").and("match", /dashboard/)
 ```
 
