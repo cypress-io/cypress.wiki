@@ -66,7 +66,6 @@
 &nbsp;&nbsp;**XHR / AJAX** <br>
 &nbsp;&nbsp;[- route](route) <br>
 &nbsp;&nbsp;[- request](request) <br>
-&nbsp;&nbsp;[- respond](respond) <br>
 &nbsp;&nbsp;[- server](server) <br>
 
 &nbsp;&nbsp;**Spies / Stubs** <br>
