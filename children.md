@@ -55,6 +55,12 @@ cy.get("div").children(".selected")
 
 ### Command Log
 
+```js
+cy.get("[name='comment']").focus()
+```
+
+The commands above will display in the command log as:
+
 <img width="521" alt="screen shot 2015-11-27 at 1 52 26 pm" src="https://cloud.githubusercontent.com/assets/1271364/11447069/2b0f8a7e-950e-11e5-96b5-9d82d9fdddec.png">
 
 When clicking on the `children` command within the command log, the console outputs the following:
