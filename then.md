@@ -1,4 +1,4 @@
-#### [cy.then( *function* )](#usage)
+### [cy.then( *function* )](#usage)
 
 `cy.then()` will yield you the current subject as the first argument.  Be sure to read about [commands](commands) in detail if this sounds unfamiliar.
 
