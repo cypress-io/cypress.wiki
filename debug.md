@@ -1,7 +1,7 @@
 
 `cy.debug` will call `debugger` in JavaScript. 
 
-Make sure you have your Chrome Dev Tools open.
+Make sure you have your Chrome Dev Tools open for this to hit the breakpoint.
 
 ### [cy.debug()](#usage)
 
