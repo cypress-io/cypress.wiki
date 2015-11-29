@@ -66,4 +66,4 @@ When clicking on `next` within the command log, the console outputs the followin
 ***
 
 ### Related
-1. [prev](prev)
+1. [window](window)
