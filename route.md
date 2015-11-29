@@ -38,7 +38,7 @@ Pass in an object containing the following key/values.
 
 ### Url and Response Usage
 
-> Url as a string
+#### Url as a string
 
 ```js
 cy
@@ -48,7 +48,7 @@ cy
 
 ***
 
-> Url as a regex
+#### Url as a regex
 
 ```js
 cy
@@ -58,7 +58,7 @@ cy
 
 ***
 
-> Matching requests and routes
+#### Matching requests and routes
 
 Any request that matches the `method` and `url` of a route will be responded to based on the configuration of that route.
 
@@ -102,7 +102,7 @@ All of these responses were **automatically** responded to after `10ms` which is
 
 ### Method, Url, and Response Usage
 
-> Specify the method
+#### Specify the method
 
 ```js
 cy
@@ -146,7 +146,7 @@ cy
 
 ***
 
-> Setting a delay for one specific route
+#### Setting a delay for one specific route
 
 You can optionally pass in a delay option which will cause a delay (in ms) to the response for matched requests. The example below will cause the response to be delayed by 3 secs.
 
@@ -163,7 +163,7 @@ cy.route({
 
 ### Notes
 
-> Requests which don't match a route
+#### Requests which don't match a route
 
 By default, **all** requests which do not match a route will automatically be handed back:
 
@@ -173,7 +173,7 @@ By default, **all** requests which do not match a route will automatically be ha
 
 ***
 
-> Responses are automatically JSON.stringify()
+#### Responses are automatically JSON.stringify()
 
 By default, passing an `object literal` as the `response` will go through `JSON.stringify()` before being handed off as the actual response.
 
@@ -183,5 +183,27 @@ If you pass a string instead of an object, it is passed on as is without being t
 
 ***
 
+### Command Log
+
+```js
+cy
+  .route(/^\/company/, "fixture:company").as("companyGet")
+  .route(/^\/roles/, "fixture:roles").as("rolesGet")
+  .route(/^\/users\/\d+$/, "fixture:user").as("userGet")
+```
+
+The commands above will display in the command log as:
+
+<img width="572" alt="screen shot 2015-11-29 at 1 46 13 pm" src="https://cloud.githubusercontent.com/assets/1271364/11459211/b3750226-969f-11e5-993e-4ddf2e6912cd.png">
+
+Additionally, the defined routes will display in the Routes instrument panel:
+
+<img width="530" alt="screen shot 2015-11-29 at 1 49 33 pm" src="https://cloud.githubusercontent.com/assets/1271364/11459236/1bbc4d76-96a0-11e5-84e8-4dd2a28a4a4b.png">
+
+When clicking on `XHR Stub` within the command log, the console outputs the following:
+
+<img width="707" alt="screen shot 2015-11-29 at 1 46 48 pm" src="https://cloud.githubusercontent.com/assets/1271364/11459213/b6d22d40-969f-11e5-89cc-f7dde92f99d9.png">
+
+***
 ### Related
 1. [server](server)
