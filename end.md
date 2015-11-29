@@ -2,9 +2,13 @@
 
 Ends the Cypress command chain and returns `null`. This is equivalent to the jQuery `end()` method.
 
+***
+
 ### [cy.within(function() {cy.end()})](#within-usage)
 
 Ends the Cypress command chain of the current within context
+
+***
 
 ### Usage
 
@@ -28,6 +32,8 @@ cy
       .find(".item") // sets current scope to .item within .list within #wrapper
         .end()       // resets scope to the topmost root scope
 ```
+
+***
 
 ### Within Usage
 
