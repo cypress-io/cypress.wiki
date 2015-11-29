@@ -8,7 +8,7 @@ Get the parent of each element in the current set of matched elements filtered b
 
 ### Usage
 
-> Get the parent of the active `li`
+#### Get the parent of the active `li`
 
 ```js
 cy.get("li.active").parent().should("have.class", "nav")
@@ -16,13 +16,19 @@ cy.get("li.active").parent().should("have.class", "nav")
 
 ### Selector Usage
 
-> Get the parent with class `nav` of the active `li`
+#### Get the parent with class `nav` of the active `li`
 
 ```js
 cy.get("li.active").parent(".nav")
 ```
 
 ### Command Log
+
+```js
+cy.get("li.active").parent().should("have.class", "nav")
+```
+
+The commands above will display in the command log as:
 
 <img width="531" alt="screen shot 2015-11-27 at 1 58 32 pm" src="https://cloud.githubusercontent.com/assets/1271364/11447127/0d9ab5a8-950f-11e5-90ae-c317dd83aa65.png">
 
