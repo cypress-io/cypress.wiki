@@ -1,4 +1,4 @@
-#### **New to Cypress?** [Read about Aliasing first.](aliases)
+#### **New to Cypress?** [Read about Aliasing first.](aliasing)
 
 ***
 
