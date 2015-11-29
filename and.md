@@ -77,7 +77,7 @@ expect({foo: "bar"}).to.have.property("foo").and.eq("bar")
     .and("not.be.disabled")
 ```
 
-The above assertion will display in the command log as:
+The commands above will display in the command log as:
 
 <img width="530" alt="screen shot 2015-11-29 at 12 16 46 pm" src="https://cloud.githubusercontent.com/assets/1271364/11458700/36d1e646-9693-11e5-8771-158230530fdc.png">
 
