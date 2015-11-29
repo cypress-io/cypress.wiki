@@ -33,7 +33,7 @@ delay | 10 | Delay after each keypress
 
 ### Usage
 
-> Type into a textarea.
+#### Type into a textarea.
 
 ```js
 // issues all keyboard events
@@ -45,7 +45,7 @@ cy.get("textarea").type("Hello world")
 
 ### Options Usage
 
-> Force a click to happen prior to type
+#### Force a click to happen prior to type
 
 ```javascript
 // this will disable the built-in logic for ensuring 
@@ -62,7 +62,7 @@ Be careful with this option because it allows the type to happen where it might 
 
 ### Known Issues
 
-> Native input[type=date,datetime,datetime-local,month,year,color]
+### Native input[type=date,datetime,datetime-local,month,year,color]
 
 Special input types are not yet supported because browsers implement these outside of what is accessible to JavaScript and they also depend on OS regional settings.  The fix however is relatively simple - Cypress will require you to type the final *formatted* value that the input will be set to - and then all will work.
 
@@ -70,7 +70,7 @@ This will be implemented shortly.
 
 ***
 
-> Typing tab key does not work
+#### Typing tab key does not work
 
 You may think `cy.get("input").type("foo{tab}")` works but it doesn't.  Tabbing will be implemented as a separate **action command** as `cy.tab` and support things like multiple tabs, tabbing in reverse, or tabbing **to** a specific element.
 
@@ -78,7 +78,7 @@ This is being worked on currently.
 
 ***
 
-> Typing directly into the document
+#### Typing directly into the document
 
 Currently Cypress requires you type directly into an element, but there is a use case for just "typing" as a user would but not to a focused element. Your app may implement this for things such as keyboard shortcuts, where you bind to the `KeyboardEvents` on the document.
 
@@ -86,7 +86,7 @@ This will be implemented shortly and you'll be able to do things like `cy.docume
 
 ***
 
-> Key Combinations do not work
+#### Key Combinations do not work
 
 `cy.type` does not yet have the ability to specify key combinations like `CTRL + R` or `SHIFT + ALT + Q`.
 
@@ -94,7 +94,7 @@ This will be implemented sometime soon.
 
 ***
 
-> Preventing mousedown does not prevent typing
+#### Preventing mousedown does not prevent typing
 
 In a real browser preventing the mousedown on a form field will prevent it from receiving focus and thus prevent it from being able to be typed into. Currently Cypress does not factor this in, although will be implemented soon.
 
@@ -102,7 +102,7 @@ In a real browser preventing the mousedown on a form field will prevent it from 
 
 ### Notes
 
-> Mimics user behavior
+#### Mimics user behavior
 
 ```javascript
 // each keypress is delayed 10ms by default
@@ -112,7 +112,7 @@ cy.get("[contenteditable]").type("some text!")
 
 ***
 
-> Events that fire
+#### Events that fire
 
 Cypress implements all events which Chrome fires as part of typing in a real keyboard. Read the section: **Simulated Events vs Native Events** below for more information.
 
@@ -130,7 +130,7 @@ Additionally `change` events will be fired either when the `{enter}` key is pres
 
 ***
 
-> Event Cancellation
+#### Event Cancellation
 
 Cypress respects all default browser behavior when events are cancelled.
 
@@ -148,7 +148,7 @@ cy.get("#username").type("bob@gmail.com").should("have.value", "") // true
 
 ***
 
-> Event Firing
+#### Event Firing
 
 The following rules have been implemented which match real browser behavior (and the spec):
 
@@ -159,7 +159,7 @@ The following rules have been implemented which match real browser behavior (and
 
 ***
 
-> Implicit form submission behavior
+#### Implicit form submission behavior
 
 Cypress automatically matches the spec and browser behavior when pressing the `{enter}` key when the input belongs to a `<form>`.
 
@@ -196,7 +196,7 @@ Of course if the form's `submit` event is `preventedDefault` the form will not a
 
 ***
 
-> Key Events Table
+#### Key Events Table
 
 Cypress will print out a table of key events which detail the keys that were pressed within the console.  Each will contain the `which` character code, and the events that happened as a result of that key press.
 
@@ -208,7 +208,7 @@ Additionally events which cause a `change` event to fire (such as typing `{enter
 
 ***
 
-> Simulated Events vs Native Events
+#### Simulated Events vs Native Events
 
 When Cypress is running on your local computer, all events are simulated identically to real native events.
 
