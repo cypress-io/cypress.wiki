@@ -4,15 +4,7 @@ Ends the Cypress command chain and returns `null`. This is equivalent to the jQu
 
 ***
 
-### [cy.within(function() {cy.end()})](#within-usage)
-
-Ends the Cypress command chain of the current within context
-
-***
-
-### Usage
-
-#### End command chain
+## Usage
 
 ```html
 <div id="wrapper">
