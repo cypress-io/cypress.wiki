@@ -1,12 +1,14 @@
-### end
-
-#### [cy.end()](#end-usage)
+### [cy.end()](#usage)
 
 Ends the Cypress command chain and returns `null`. This is equivalent to the jQuery `end()` method.
 
-##### end Usage
+### [cy.within(function() {cy.end()})](#within-usage)
 
-> End command chain
+Ends the Cypress command chain of the current within context
+
+### Usage
+
+#### End command chain
 
 ```html
 <div id="wrapper">
@@ -27,6 +29,16 @@ cy
         .end()       // resets scope to the topmost root scope
 ```
 
-##### ends Within Usage
+### Within Usage
 
-> Ends command chain up to the within scope
+#### Ends command chain up to the within the form
+
+```javascript
+cy.get("form").within(function() {
+  cy
+    .get("input").first().should("be.enabled")
+    .get("input").last().should("be.enabled")
+    .end()
+})
+
+```
