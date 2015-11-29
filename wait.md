@@ -12,9 +12,8 @@ wait until the `nth` request matches this route alias
 
 ## Number Usage
 
-#### Wait 500ms before resolving
-
 ```js
+// Wait 500ms before resolving
 cy.wait(500)
 ```
 
@@ -22,19 +21,13 @@ cy.wait(500)
 
 ## Alias Usage
 
-#### Wait for the route aliased as `putAccount` to respond.
-
 ```js
+// Wait for the route aliased as `getAccount` to respond.
 cy
-  .route({
-    method: "PUT",
-    url: /^\/accounts\/\d+/,
-    response: {},
-  }).as("putAccount")
-
-cy
-  .get("form").submit()
-  .wait("@putAccount")
+  .server()
+  .route(/accounts\/d+/).as("getAccount")
+  .visit("/accounts/123")
+  .wait("@getAccount")
 ```
 
 ***
@@ -43,8 +36,10 @@ cy
 
 ```js
 cy
-  .route("PUT", /^\/users\/\d+/, "fixture:user").as("userPut")
-  .get("form").submit().wait("@userPut")
+  .server()
+  .route("PUT", /users/, {}).as("userPut")
+  .get("form").submit()
+  .wait("@userPut")
     .its("url").should("contain", "users")
 ```
 
