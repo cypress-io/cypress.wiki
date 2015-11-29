@@ -6,9 +6,12 @@ Get document element
 
 ### Usage
 
+```javascript
 cy.document().then(function(document) {
   // work with document element
 });
+```
+
 ***
 
 ### Command Log
