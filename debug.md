@@ -18,5 +18,5 @@ cy.get("a").debug().should("have.attr", "href").and("match", /dashboard/)
 
 ***
 
-### Related
+## Related
 1. [pause](pause)
