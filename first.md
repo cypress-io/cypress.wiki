@@ -2,7 +2,12 @@
 
 Reduce the set of matched elements to the first in the set. This method does not accept any arguments.
 
+***
+
 ### Usage
+
+#### Get the first list item in a list.
+
 ```html
 <ul>
   <li class="one">list item 1</li>
@@ -16,6 +21,8 @@ Reduce the set of matched elements to the first in the set. This method does not
 // returns <li class="one"></li>
 cy.get("ul").first()
 ```
+
+***
 
 ### Command Log
 
