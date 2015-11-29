@@ -268,6 +268,14 @@ You can [read more about debugging assertions](assertions#debugging-assertions) 
 
 ***
 
+### Command Log
+
+<img width="525" alt="screen shot 2015-11-29 at 12 08 35 pm" src="https://cloud.githubusercontent.com/assets/1271364/11458632/04e5da58-9692-11e5-870d-8f9e274192d1.png">
+
+When clicking on `assert` within the command log, the console outputs the following:
+
+<img width="768" alt="screen shot 2015-11-29 at 12 08 45 pm" src="https://cloud.githubusercontent.com/assets/1271364/11458633/08a7b238-9692-11e5-9d5d-620122436bc0.png">
+
 ### Related
 1. [and](and)
 2. [Assertions](assertions)
