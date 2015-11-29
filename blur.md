@@ -21,8 +21,7 @@ force | false | Forces blur, disables error checking prior to blur
 #### Blur the comment input.
 
 ```js
-// causes the blur event to fire on the <textarea>
-// and returns the same <textarea> for further chaining
+// returns the same <textarea> for further chaining
 cy.get("[name='comment']").type("Nice Product!").blur()
 ```
 
@@ -31,8 +30,7 @@ cy.get("[name='comment']").type("Nice Product!").blur()
 #### Blur the first input ignoring whether the input is currently focused.
 
 ```js
-// forces blur event to fire whether or not
-// the element is currently focused
+// returns the same <input> for further chaining
 cy.get("input:first").blur({force: true})
 ```
 
