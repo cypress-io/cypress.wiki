@@ -59,7 +59,7 @@ cy.get("p").should(function($p){
 
 ### Chainers Usage
 
-> Assert the checkbox is disabled
+#### Assert the checkbox is disabled
 
 ```js
 cy.get(":checkbox").should("be.disabled")
@@ -67,7 +67,7 @@ cy.get(":checkbox").should("be.disabled")
 
 ***
 
-> The current subject is returned
+#### The current subject is returned
 
 ```js
 cy.get("option:first").should("be.selected").then(function($option)){
@@ -79,7 +79,7 @@ cy.get("option:first").should("be.selected").then(function($option)){
 
 ### Chainers with Value Usage
 
-> Assert the class is 'form-horizontal'
+#### Assert the class is 'form-horizontal'
 
 ```js
 cy.get("form").should("have.class", "form-horizontal")
@@ -87,7 +87,7 @@ cy.get("form").should("have.class", "form-horizontal")
 
 ***
 
-> Assert the value is not 'foo'
+#### Assert the value is not 'foo'
 
 ```js
 cy.get("input").should("not.have.value", "foo")
@@ -95,7 +95,7 @@ cy.get("input").should("not.have.value", "foo")
 
 ***
 
-> The current subject is returned
+#### The current subject is returned
 
 ```js
 cy.get("button").should("have.id", "new-user").then(function($button){
@@ -107,7 +107,7 @@ cy.get("button").should("have.id", "new-user").then(function($button){
 
 ### Chainers with Method and Value Usage
 
-> Assert the href is equal to '/users'
+#### Assert the href is equal to '/users'
 
 ```js
 cy.get("#header a").should("have.attr", "href", "/users")
@@ -117,7 +117,7 @@ cy.get("#header a").should("have.attr", "href", "/users")
 
 ### Function Usage
 
-> Verify length, content, and classes from multiple \<p\>
+#### Verify length, content, and classes from multiple \<p\>
 
 Passing a function to `should` enables you to assert on arbitrary subjects.
 
@@ -154,7 +154,7 @@ cy
 
 ***
 
-> Using a callback function will not change the subject
+#### Using a callback function will not change the subject
 
 ```js
 cy.get("button").should(function($button){
@@ -176,7 +176,7 @@ cy.get("button").should(function($button){
 
 ### Multiple Assertions
 
-> Chaining multiple assertions
+#### Chaining multiple assertions
 
 Cypress makes it easy to chain assertions together.
 
@@ -190,7 +190,7 @@ cy.get("option:first").should("be.selected").and("have.value", "Metallica")
 
 ***
 
-> Assertions which change the subject
+#### Assertions which change the subject
 
 Sometimes using a specific chainer will automatically change the assertion subject. Cypress will follow this new subject.
 
@@ -220,7 +220,7 @@ cy
 
 Cypress won't resolve your commands until all of its assertions pass.
 
-> Wait until the assertion passes
+#### Wait until the assertion passes
 
 ```js
 // Application Code
@@ -247,7 +247,7 @@ You can [read more about how Cypress resolves your assertions](assertions#resolv
 
 ### Notes
 
-> How do I know what assertions and chainers I can use?
+#### How do I know what assertions and chainers I can use?
 
 The `chainers` that `cy.should` accepts come from:
 
@@ -258,7 +258,7 @@ A [list of these](assertions#available-assertions) can be found here.
 
 ***
 
-> How do I know which assertions change the subject and which keep it the same?
+#### How do I know which assertions change the subject and which keep it the same?
 
 The chainers that come from [Chai](tools#chai) or [Chai-jQuery](tools#chai-jquery) will always document what they return.
 
