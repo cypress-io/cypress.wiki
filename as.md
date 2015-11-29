@@ -1,3 +1,7 @@
+#### **New to Cypress?** [Read about XHR strategy first.](xhr)
+
+***
+
 ### [cy.as( *text* )](#usage)
 
 Create an alias to be used later.
