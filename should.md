@@ -270,6 +270,15 @@ You can [read more about debugging assertions](assertions#debugging-assertions) 
 
 ### Command Log
 
+```js
+//
+  .find("input[type='checkbox']")
+    .should("be.checked")
+    .and("not.be.disabled")
+```
+
+The commands above will display in the command log as:
+
 <img width="525" alt="screen shot 2015-11-29 at 12 08 35 pm" src="https://cloud.githubusercontent.com/assets/1271364/11458632/04e5da58-9692-11e5-870d-8f9e274192d1.png">
 
 When clicking on `assert` within the command log, the console outputs the following:
