@@ -46,7 +46,7 @@ failOnStatus | true | By default Cypress will fail on any response code other th
 
 ### URL Usage
 
-> Make a GET request
+#### Make a GET request
 
 ```js
 // make a request to seed the database prior to running each test
@@ -57,7 +57,7 @@ beforeEach(function(){
 
 ***
 
-> Sets the subject to the XHR's response
+#### Sets the subject to the XHR's response
 
 ```js
 // the response object is an object literal
@@ -67,7 +67,7 @@ cy.request("http://dev.local/users").then(function(response){
   // { 
   //   status: 200, 
   //   headers: {...}, 
-  //   body: [{id: 1, name: "Brian"}, {id: 2, name: "Jennifer"}],
+  //   body: [{id: 1, name: "Jane"}, {id: 2, name: "LeeAnn"}],
   //   duration: 28 
   // {
 })
@@ -77,7 +77,7 @@ cy.request("http://dev.local/users").then(function(response){
 
 ### Method and URL Usage
 
-> Send a DELETE request
+#### Send a DELETE request
 
 ```js
 // send a JSON body to create some users
@@ -88,16 +88,16 @@ cy.request("DELETE", "http://localhost:8888/users")
 
 ### Method and URL and Body Usage
 
-> Send a POST request with a JSON body
+#### Send a POST request with a JSON body
 
 ```js
 // the Accepts Request Header is automatically set based
 // on the type of body you supply
 cy
-  .request("POST", "http://localhost:8888/users/admin", {name: "Brian"})
+  .request("POST", "http://localhost:8888/users/admin", {name: "Jane"})
   .then(function(response){
     // response.body would automatically be serialized into JSON
-    expect(response.body).to.deep.eq({name: "Brian"}) // true
+    expect(response.body).to.deep.eq({name: "Jane"}) // true
 })
 ```
 
@@ -105,13 +105,13 @@ cy
 
 ### Notes
 
-> Why don't I see the XHR in the **Network Tab** of the Chrome Dev Tools?
+#### Why don't I see the XHR in the **Network Tab** of the Chrome Dev Tools?
 
 Cypress does not actually make this request out of the browser. So you will not see the request inside of the Chrome Dev Tools.
 
 ***
 
-> CORS is bypassed
+#### CORS is bypassed
 
 Normally when the browser detects a cross-origin XHR request it will send an `OPTIONS` preflight check to ensure server allows cross-origin requests. `cy.request` bypasses CORS entirely.
 
@@ -125,7 +125,7 @@ cy
 
 ***
 
-> Rules for resolving a relative request url
+#### Rules for resolving a relative request url
 
 If you provide a non fully qualified domain name Cypress will make its best guess which host you want the request to go to.
 
@@ -151,3 +151,8 @@ cy.request("seed/admin") //<-- url is http://localhost:1234/seed/admin
 ```
 
 If Cypress cannot determine the host it will throw an explicit error.
+
+***
+
+### Related
+1. [respond](respond)
