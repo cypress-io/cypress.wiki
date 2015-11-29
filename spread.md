@@ -1,1 +1,5 @@
-spread
+### [cy.spead()](#usage)
+
+***
+
+### Usage
