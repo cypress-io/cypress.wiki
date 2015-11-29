@@ -12,3 +12,8 @@ cy
   .pause()
   .get("button").should("not.be.disabled")
 ```
+
+***
+
+### Related
+1. [debug](debug)
