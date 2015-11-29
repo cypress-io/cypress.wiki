@@ -8,7 +8,7 @@ If no `#` character is present, an empty string will be returned.
 
 ### Usage
 
-> Assert the hash is `#/users/1`
+#### Assert the hash is `#/users/1`
 
 Given this remote URL:
 `http://localhost:8000/app/#/users/1`
@@ -21,7 +21,7 @@ cy.hash().should("eq", "#/users/1") // => true
 
 ***
 
-> Assert the hash matches via regex
+#### Assert the hash matches via regex
 
 ```html
 <ul id="users">
@@ -43,7 +43,7 @@ cy
 
 ### Notes
 
-> Hash is a shortcut for `cy.location().hash`
+#### Hash is a shortcut for `cy.location().hash`
 
 These 3 assertions are all the same.
 
