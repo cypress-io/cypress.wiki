@@ -44,6 +44,8 @@ When clicking on the `parent` command within the command log, the console output
 
 <img width="440" alt="screen shot 2015-11-27 at 1 58 44 pm" src="https://cloud.githubusercontent.com/assets/1271364/11447130/11b22c02-950f-11e5-9b82-cc3b2ff8548e.png">
 
+***
+
 ### Related
 1. [parents](parents)
 2. [children](children)
