@@ -34,9 +34,7 @@ cy
 
 cy
   .get("form").submit()
-  .wait("@putAccount").its("requestJSON")
-    .should("have.property", "teamIds")
-    .and("deep.eq", [1, 2])
+  .wait("@putAccount")
 ```
 
 ***
