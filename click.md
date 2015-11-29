@@ -186,3 +186,25 @@ If the mousedown event has its default action prevented (`e.preventDefault()`) t
 
 Additionally the coordinates of the click will be recorded the exact moment the click happens. When hovering over the `click` command Cypress will display a red "hitbox" indicator visually showing you where the click event occurred on the page.
 
+***
+
+### Command Log
+
+```js
+cy.get("form").find("button").contains("Create User").click()
+```
+
+The commands above will display in the command log as:
+
+<img width="590" alt="screen shot 2015-11-29 at 1 07 27 pm" src="https://cloud.githubusercontent.com/assets/1271364/11458988/3cd5bae8-969a-11e5-9938-40a553402992.png">
+
+When clicking on `click` within the command log, the console outputs the following:
+
+<img width="759" alt="screen shot 2015-11-29 at 1 07 49 pm" src="https://cloud.githubusercontent.com/assets/1271364/11458989/4036493c-969a-11e5-8f98-377dfce1f2c1.png">
+
+***
+
+### Related
+1. [dblclick](dblclick)
+2. [check](check)
+3. [select](select)
