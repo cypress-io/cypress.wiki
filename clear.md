@@ -1,6 +1,6 @@
 ### [cy.clear()](#usage)
 
-Clears a value of an `<input />` or `<textarea>`.
+Clears a value of an `<input>` or `<textarea>`.
 
 Under the hood this is actually a shortcut for writing:
 
