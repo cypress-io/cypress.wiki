@@ -14,7 +14,7 @@ cy.wrap({foo: "bar"}).its("foo").should("eq", "bar") // true
 
 ### Usage
 
-> Call the `length` property on the current subject
+#### Call the `length` property on the current subject
 
 ```js
 cy
@@ -35,3 +35,5 @@ cy
 
 ### Related
 1. [invoke](invoke)
+2. [wrap](wrap)
+3. [then](then)
