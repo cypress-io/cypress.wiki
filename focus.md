@@ -28,7 +28,6 @@ cy.get("[name='comment']").focus().type("Nice Product!").blur()
 ### Command Log
 
 ```js
-//
 cy.get("[name='comment']").focus()
 ```
 
