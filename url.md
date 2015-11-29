@@ -6,7 +6,7 @@ Returns the current URL as a string.
 
 ### Usage
 
-> Assert the URL is `http://localhost:8000/users/1/edit`
+#### Assert the URL is `http://localhost:8000/users/1/edit`
 
 ```js
 // clicking the anchor causes the browser to follow the link
@@ -17,7 +17,7 @@ cy
 
 ***
 
-> URL is a shortcut for `cy.location().href`
+#### URL is a shortcut for `cy.location().href`
 
 `cy.url()` uses `href` under the hood.
 
@@ -31,7 +31,7 @@ cy.location().its("href")
 
 ### Notes
 
-> Why is this command called `url` instead of `href`?
+#### Why is this command called `url` instead of `href`?
 
 Given this remote URL:
 
@@ -55,6 +55,21 @@ But you may be wondering where the `url` property comes from.  Per the `window.l
 
 ***
 
+### Command Log
+
+```js
+cy.url().should("contain", "#users/new")
+```
+
+The commands above will display in the command log as:
+
+<img width="583" alt="screen shot 2015-11-29 at 1 42 40 pm" src="https://cloud.githubusercontent.com/assets/1271364/11459196/20645888-969f-11e5-973a-6a4a98339b15.png">
+
+When clicking on `url` within the command log, the console outputs the following:
+
+<img width="440" alt="screen shot 2015-11-29 at 1 42 52 pm" src="https://cloud.githubusercontent.com/assets/1271364/11459197/229e2552-969f-11e5-80a9-eeaf3221a178.png">
+
+***
 ### Related
 1. [hash](hash)
 1. [location](location)
