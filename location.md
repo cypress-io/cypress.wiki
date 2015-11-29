@@ -25,7 +25,7 @@ toString | function | http://localhost:8000/app/index.html?q=brian#/users/123/ed
 
 ### Usage
 
-> Test a redirect works
+#### Test that a redirect works
 
 ```js
 // we should be redirected to the login page
@@ -36,7 +36,7 @@ cy
 
 ***
 
-> Test searching for a user
+#### Test searching for a user
 
 ```js
 // we can yield the location subject and work with
@@ -54,7 +54,7 @@ cy
 
 ### Notes
 
-> Do not use `window.location`
+#### Do not use `window.location`
 
 Let's examine the following scenario:
 
@@ -84,6 +84,21 @@ In Cypress, the object we returned is a plain object, and changing or affecting 
 
 ***
 
+### Command Log
+
+```js
+cy.location().its("href").should("contain", "#users/new")
+```
+
+The commands above will display in the command log as:
+
+<img width="581" alt="screen shot 2015-11-29 at 1 39 13 pm" src="https://cloud.githubusercontent.com/assets/1271364/11459185/b2bca74a-969e-11e5-85b5-3d154efd57a7.png">
+
+When clicking on `location` within the command log, the console outputs the following:
+
+<img width="818" alt="screen shot 2015-11-29 at 1 39 30 pm" src="https://cloud.githubusercontent.com/assets/1271364/11459186/b6766bc8-969e-11e5-85b4-d9a1c67e6ef2.png">
+
+***
 ### Related
 1. [hash](hash)
 1. [url](url)
