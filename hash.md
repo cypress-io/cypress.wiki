@@ -6,7 +6,7 @@ If no `#` character is present, an empty string will be returned.
 
 ***
 
-### Usage
+## Usage
 
 #### Assert the hash is `#/users/1`
 
@@ -41,7 +41,7 @@ cy
 
 ***
 
-### Notes
+## Notes
 
 #### Hash is a shortcut for `cy.location().hash`
 
@@ -62,7 +62,7 @@ cy.hash().should("eq", "#/users/1")
 
 ***
 
-### Command Log
+## Command Log
 
 ```js
 cy.hash().should("eq", "#users/new")
@@ -78,6 +78,8 @@ When clicking on `hash` within the command log, the console outputs the followin
 
 
 ***
-### Related
+
+## Related
+
 1. [location](location)
-1. [url](url)
+2. [url](url)
