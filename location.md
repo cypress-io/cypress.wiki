@@ -4,7 +4,9 @@ Returns an object literal which matches the `window.location` spec.
 
 Given a remote URL of:
 
-`http://localhost:8000/app/index.html?q=brian#/users/123/edit`
+```
+http://localhost:8000/app/index.html?q=brian#/users/123/edit
+```
 
 An object would be returned with the following properties:
 
