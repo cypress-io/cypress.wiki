@@ -25,7 +25,7 @@ Loads an array of multiple fixtures by name.
 
 ### Single Fixture Usage
 
-> Load the `users.json` fixture
+#### Load the `users.json` fixture
 
 ```js
 cy.fixture("users.json")
@@ -33,7 +33,7 @@ cy.fixture("users.json")
 
 ***
 
-> Omit the extension
+#### Omit the extension
 
 ```js
 cy.fixture("admin")
@@ -47,7 +47,7 @@ Cypress will search for files called `admin` and resolve the first one in this o
 
 ***
 
-> Image fixtures will be sent as `base64`
+#### Image fixtures will be sent as `base64`
 
 ```js
 cy.fixture("images/logo.png").then(function(logo){
@@ -65,7 +65,7 @@ cy.fixture("images/logo.png").then(function(logo){
 
 ### Notes
 
-> Nesting
+#### Nesting
 
 You can nest fixtures within folders and reference them by defining the route to the file:
 
@@ -77,19 +77,19 @@ cy.fixture("users/admin.json")
 
 ***
 
-> Validation
+#### Validation
 
 Cypress will automatically validate your fixtures. If your `.json`, `.js`, or `.coffee`  files contain syntax errors, they will automatically be sent to your client.
 
 ***
 
-> Formatting
+#### Formatting
 
 Cypress will additionally automatically rewrite and format your fixture files. That means you can paste in a single line of `json` for instance, and the next time Cypress serves this fixture, it will format / indent the `json` which makes it easier to read and debug.
 
 ***
 
-> Usage with `cy.route()`
+#### Usage with `cy.route()`
 
 Fixtures can be referenced directly by the special keywords: `fixture:` and `fx:`.
 
