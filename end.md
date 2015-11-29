@@ -8,16 +8,6 @@ Ends the Cypress command chain and returns `null`. This is equivalent to the jQu
 
 #### End command chain
 
-```html
-<div id="wrapper">
-  <ul class="list">
-    <li class="item"></li>
-    <li></li>
-    <li></li>
-  </ul>
-</div>
-```
-
 ```js
 // returns null
 cy
@@ -25,7 +15,15 @@ cy
     .find(".list")   // sets current scope to .list within #wrapper
       .find(".item") // sets current scope to .item within .list within #wrapper
         .end()       // resets scope to the topmost root scope
-    .find("form")    // finds off of current scope #wrapper
+```
+
+#### End command chain
+
+```js
+// returns null
+cy
+  .contains("User: Jennifer").click().end()
+  .contains("User: Brian").click()
 ```
 
 ***
