@@ -43,7 +43,7 @@ cy.get("li").eq(-2).contains("sphynx") // true
 ### Command Log
 
 ```js
-cy.get(".left-nav.nav").find("li").eq(3)
+cy.get(".left-nav.nav").find(">li").eq(3)
 ```
 
 The commands above will display in the command log as:
