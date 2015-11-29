@@ -8,7 +8,7 @@ Create an alias to be used later.
 
 #### Alias a route, then later wait for that route using `@alias`
 
-```js
+```javascript
 cy
   .route("PUT", /^\/users\/\d+/, "fixture:user").as("userPut")
     .get("form").submit().wait("@userPut")
@@ -20,7 +20,7 @@ cy
 
 ### Command Log
 
-```js
+```javascript
 cy
   .route(/^\/company/, "fixture:company").as("companyGet")
   .route(/^\/roles/, "fixture:roles").as("rolesGet")
