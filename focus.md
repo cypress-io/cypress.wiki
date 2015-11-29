@@ -27,6 +27,12 @@ cy.get("[name='comment']").focus().type("Nice Product!").blur()
 
 ### Command Log
 
+```js
+//
+cy.get("[name='comment']").focus()
+```
+
+The commands above will display in the command log as:
 <img width="524" alt="screen shot 2015-11-27 at 1 32 37 pm" src="https://cloud.githubusercontent.com/assets/1271364/11446856/6c2c36f4-950b-11e5-89c6-9bf14a448b23.png">
 
 When clicking on the `focus` command within the command log, the console outputs the following:
