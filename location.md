@@ -25,7 +25,7 @@ toString | function | http://localhost:8000/app/index.html?q=brian#/users/123/ed
 
 ***
 
-### Usage
+## Usage
 
 #### Test that a redirect works
 
@@ -54,7 +54,7 @@ cy
 
 ***
 
-### Notes
+## Notes
 
 #### Do not use `window.location`
 
@@ -86,7 +86,7 @@ In Cypress, the object we returned is a plain object, and changing or affecting 
 
 ***
 
-### Command Log
+## Command Log
 
 ```js
 cy.location().its("href").should("contain", "#users/new")
@@ -101,6 +101,8 @@ When clicking on `location` within the command log, the console outputs the foll
 <img width="818" alt="screen shot 2015-11-29 at 1 39 30 pm" src="https://cloud.githubusercontent.com/assets/1271364/11459186/b6766bc8-969e-11e5-85b4-d9a1c67e6ef2.png">
 
 ***
-### Related
+
+## Related
+
 1. [hash](hash)
-1. [url](url)
+2. [url](url)
