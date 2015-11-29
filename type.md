@@ -221,3 +221,24 @@ This strategy works well because when you are in development you are working in 
 Because browsers implement events differently it's important to ensure each browser fires it's native events as it's programmed to do. Therefore when you run Cypress in `cross browser mode` we use the operating system to control the keyboard. In doing so, each browser will fire their native events with no event simulation. 
 
 In other words, you get the best of both worlds: simulated when its practical to do so, and native when it needs to run across browsers.
+
+***
+
+### Command Log
+
+```js
+cy.get("input[name=firstName]").type("Jane Lane")
+```
+
+The commands above will display in the command log as:
+
+<img width="584" alt="screen shot 2015-11-29 at 1 25 51 pm" src="https://cloud.githubusercontent.com/assets/1271364/11459104/ee20613e-969c-11e5-8c78-e78b39d9ec46.png">
+
+When clicking on `type` within the command log, the console outputs the following:
+
+<img width="637" alt="screen shot 2015-11-29 at 1 26 24 pm" src="https://cloud.githubusercontent.com/assets/1271364/11459106/f14f3308-969c-11e5-8352-f96744bbd713.png">
+
+***
+
+### Related
+1. [clear](clear)
