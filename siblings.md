@@ -10,7 +10,7 @@ Get the siblings of each element in the set of matched elements filtered by a se
 
 ***
 
-### Usage
+## Usage
 
 #### Get the siblings of each li.
 
@@ -30,7 +30,7 @@ cy.get(".active").siblings()
 
 ***
 
-### Selector Usage
+## Selector Usage
 
 #### Get siblings of element with class `active`.
 
@@ -41,7 +41,7 @@ cy.get("li").siblings(".active")
 
 ***
 
-### Command Log
+## Command Log
 
 ```js
 cy.get(".left-nav").find("li.active").siblings()
@@ -57,5 +57,5 @@ When clicking on `siblings` within the command log, the console outputs the foll
 
 ***
 
-### Related
+## Related
 1. [prev]([prev)
