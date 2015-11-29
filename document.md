@@ -1,9 +1,14 @@
 ### [cy.document()](#usage)
 
+Get document element
+
 ***
 
 ### Usage
 
+cy.document().then(function(document) {
+  // work with document element
+});
 ***
 
 ### Command Log
