@@ -55,7 +55,7 @@ interval | 50 | Interval which to retry a click
 
 ### Usage
 
-> Click the button
+#### Click the button
 
 ```js
 // returns <button type="submit">Submit</button>
@@ -66,11 +66,10 @@ cy.get("button").click()
 
 ### Position Usage
 
-> Specify a corner of the element to click
+#### Specify a corner of the element to click
 
 ```js
-// click is issued in the top right
-// corner of the element
+// click is issued in the top right corner of the element
 cy.get("button").click("topRight")
 ```
 
@@ -78,7 +77,7 @@ cy.get("button").click("topRight")
 
 ### Coordinates Usage 
 
-> Specify explicit coordinates relative to top left corner
+#### Specify explicit coordinates relative to top left corner
 
 ```js
 // the click will be issued inside of the element
@@ -91,7 +90,7 @@ cy.get("button").click(15, 40)
 
 ### Options Usage
 
-> Force a click
+#### Force a click regardless of visibility or other elements in front of element
 
 ```javascript
 // this will disable the built-in logic for ensuring 
@@ -105,7 +104,7 @@ Be careful with this option because it allows the click to happen where it might
 
 ***
 
-> Force a click with position argument
+#### Force a click with position argument
 
 ```js
 cy.get("button").click("bottomLeft", {force: true})
@@ -113,7 +112,7 @@ cy.get("button").click("bottomLeft", {force: true})
 
 ***
 
-> Force a click with relative coordinates
+#### Force a click with relative coordinates
 
 ```js
 cy.get("button").click(5, 60, {force: true})
@@ -123,13 +122,13 @@ cy.get("button").click(5, 60, {force: true})
 
 ### Known Issues
 
-> pointer-events: none
+#### pointer-events: none
 
 Cypress does not currently factor in `pointer-events: none` in its clicking algorithm. Open an issue if you need this to be fixed.
 
 ***
 
-> Element removal during `mousedown` or `mouseup`
+#### Element removal during `mousedown` or `mouseup`
 
 The spec states what should happen if the element is removed from the DOM during `mousedown` or `mouseup`, but Cypress is not currently factoring this in.
 
@@ -137,21 +136,21 @@ This behavior will be added sometime in the near future. Open an issue if you ne
 
 ***
 
-> Animations
+#### Animations
 
-Unlike other testing frameworks (like `Selenium`) Cypress has built in logic for dealing with both CSS and JS animations. Cypress will detect an element is animating and will wait until an element reaches a clickable state. You will never deal with a situation where Cypress accidentally clicks the *wrong* element.
+Unlike other testing frameworks (like `Selenium`) Cypress has built in logic for dealing with both CSS and JavaScript animations. Cypress will detect if an element is animating and will wait until an element reaches a clickable state. You will never deal with a situation where Cypress accidentally clicks the *wrong* element.
 
-However, with that said, we have noticed that time to time dealing with 3rd party plugins that animate using JS can sometimes be affected by how Cypress scrolls an element into view. Cypress (acting like a real user) will attempt to position the element onscreen, by scrolling whatever parent elements need to be scrolled (just like a real user) prior to making a click. This *may* have an adverse affect if a plugin is bound to the `scroll` event. The problem is that Cypress is so fast that there can sometimes be timing issues where 3rd party plugins may incorrectly calculate animations and sometimes even prevent an element from displaying altogether.
+However, with that said, we have noticed from time to time, dealing with 3rd party plugins that animate using JavaScript can sometimes be affected by how Cypress scrolls an element into view. Cypress (acting like a real user) will attempt to position the element onscreen, by scrolling whatever parent elements need to be scrolled (just like a real user) prior to making a click. This *may* have an adverse affect if a 3rd party plugin is bound to the `scroll` event. The problem is that Cypress is so fast that there can sometimes be timing issues where 3rd party plugins incorrectly calculate animations and sometimes even prevent an element from displaying altogether.
 
-At the end of the day, these situations are rare, but if you're having a fussy time getting an element to click, or experiencing seemingly *random* failures, you will save yourself hours of debugging and headache by simply issuing a `{force: true}` to the click, or by inserting a small delay prior to the click with `cy.wait(ms)`. It is almost never worth your time trying to debug finicky animation issues caused by 3rd party plugins.
+At the end of the day, these situations are rare, but if you're having a difficult time getting an element to click, or experiencing seemingly *random* failures, you will save yourself hours of debugging and headache by simply issuing a `{force: true}` to the click, or by inserting a small delay prior to the click with `[cy.wait(ms)](wait)`. It is almost never worth your time trying to debug finicky animation issues caused by 3rd party plugins.
 
-So far the only library we've seen cause issues is animating `Kendo Drop Downs`. By using `{force: true}` or inserting a small `wait` prior to a click, these issues completely go away.
+So far the only library we've seen cause issues with is animating KendoUI's `dropdownlist`. By using `{force: true}` or inserting a small `wait` prior to a click, these issues completely go away.
 
 ***
 
 ### Notes
 
-> Events which are fired
+#### Events which are fired
 
 ```js
 cy.get("input[type=submit]").click()
@@ -161,7 +160,7 @@ cy.get("input[type=submit]").click()
 // click
 ```
 
-The events are fired exactly to the spec, including the coordinates of where the event took place.
+The events are fired exactly to spec, including the coordinates of where the event took place.
 
 At the moment, `mouseover` and `mouseout` events are not fired but this will be done soon.
 
@@ -169,21 +168,21 @@ Additionally if the `mousedown` event causes the element to be removed from the 
 
 ***
 
-> Focus is given to the first focusable element
+#### Focus is given to the first focusable element
 
-Just like real browsers, clicking for example a `<span>` inside of a `<button>` will properly give the focus to the button, since that's what would happen in a real user scenario.
+Just like real browsers, clicking a `<span>`, for example, inside of a `<button>` will properly give the focus to the button, since that's what would happen in a real user scenario.
 
-However Cypress additionally handles situations where a child descendent is clicked inside of a focusable parent, but actually isn't visually inside the parent (per the CSS Object Model). In those cases if no focusable parent is found the window is given focus instead (which matches a real browser).
+However, Cypress additionally handles situations where a child descendent is clicked inside of a focusable parent, but actually isn't visually inside the parent (per the CSS Object Model). In those cases if no focusable parent is found the window is given focus instead (which matches a real browser).
 
 ***
 
-> Mousedown cancellation will not cause focus
+#### Mousedown cancellation will not cause focus
 
 If the mousedown event has its default action prevented (`e.preventDefault()`) then the element will not receive focus as per the spec.
 
 ***
 
-> Coordinates of a click
+#### Coordinates of a click
 
 Additionally the coordinates of the click will be recorded the exact moment the click happens. When hovering over the `click` command Cypress will display a red "hitbox" indicator visually showing you where the click event occurred on the page.
 
