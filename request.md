@@ -155,4 +155,4 @@ If Cypress cannot determine the host it will throw an explicit error.
 ***
 
 ### Related
-1. [respond](respond)
+1. [server](server)
