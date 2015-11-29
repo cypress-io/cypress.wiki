@@ -6,6 +6,8 @@ Ends the Cypress command chain and returns `null`. This is equivalent to the jQu
 
 ## Usage
 
+#### End command chain
+
 ```html
 <div id="wrapper">
   <ul class="list">
@@ -23,24 +25,10 @@ cy
     .find(".list")   // sets current scope to .list within #wrapper
       .find(".item") // sets current scope to .item within .list within #wrapper
         .end()       // resets scope to the topmost root scope
+    .find("form")    // finds off of current scope #wrapper
 ```
 
 ***
 
-### Within Usage
-
-#### Ends command chain up to the within the form
-
-```javascript
-cy.get("form").within(function() {
-  cy
-    .get("input").first().should("be.enabled")
-    .get("input").last().should("be.enabled")
-    .end()
-})
-
-```
-
 ### Related
-1. [within](within)
-2. [root](root)
+1. [root](root)
