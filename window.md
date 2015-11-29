@@ -4,7 +4,7 @@ Returns the global window object of the remote application you've visited.
 
 ***
 
-### Usage
+## Usage
 
 > Returns the remote window object
 
@@ -14,12 +14,12 @@ cy
   .window().then(function(win){
     // win is the remote window
     // of the page at: http://localhost:8080/app
-  }) 
+  })
 ```
 
 ***
 
-### Command Log
+## Command Log
 
 ```js
 cy.window()
@@ -35,5 +35,5 @@ When clicking on `window` within the command log, the console outputs the follow
 
 ***
 
-### Related
+## Related
 1. [document](document)

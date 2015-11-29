@@ -4,7 +4,7 @@ Reduce the set of matched elements to the first in the set. This method does not
 
 ***
 
-### Usage
+## Usage
 
 #### Get the first list item in a list.
 
@@ -24,7 +24,7 @@ cy.get("ul").first()
 
 ***
 
-### Command Log
+## Command Log
 
 ```js
 cy.get("form").find("input").first()
@@ -40,5 +40,5 @@ When clicking on `first` within the command log, the console outputs the followi
 
 ***
 
-### Related
+## Related
 1. [last](last)

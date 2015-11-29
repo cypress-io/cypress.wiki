@@ -14,7 +14,7 @@ Internally Cypress keeps a cache of all aliased elements.  If the element curren
 
 ***
 
-### Selector Usage
+## Selector Usage
 
 > Find the element with an id of `main`
 
@@ -92,7 +92,7 @@ cy.get("ul>li", {length: 5})
 
 ***
 
-### Alias Usage
+## Alias Usage
 
 > Retrieve existing `todos` elements
 
@@ -123,7 +123,7 @@ it("disables on click", function(){
 
 For a detailed explanation of aliasing, [read more about aliasing here](aliasing).
 
-### Command Log
+## Command Log
 
 <img width="524" alt="screen shot 2015-11-27 at 1 24 20 pm" src="https://cloud.githubusercontent.com/assets/1271364/11446808/5d2f2180-950a-11e5-8645-4f0f14321f86.png">
 
@@ -131,7 +131,8 @@ When clicking on the `get` command within the command log, the console outputs t
 
 <img width="543" alt="screen shot 2015-11-27 at 1 24 45 pm" src="https://cloud.githubusercontent.com/assets/1271364/11446809/61a6f4f4-950a-11e5-9b23-a9efa1fbccfc.png">
 
-### Related
+## Related
+
 1. [contains](contains)
 2. [within](within)
 3. [find](find)

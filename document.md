@@ -4,7 +4,7 @@ Get document element
 
 ***
 
-### Usage
+## Usage
 
 ```javascript
 cy.document().then(function(document) {
@@ -14,7 +14,7 @@ cy.document().then(function(document) {
 
 ***
 
-### Command Log
+## Command Log
 
 ```js
 cy.document()
@@ -30,5 +30,5 @@ When clicking on `document` within the command log, the console outputs the foll
 
 ***
 
-### Related
+## Related
 1. [window](window)

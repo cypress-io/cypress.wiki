@@ -8,7 +8,7 @@ Therefore you won't need to invoke this command normally unless you're using it 
 
 ***
 
-### Usage
+## Usage
 
 > Clear cookies after logging in
 

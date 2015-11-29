@@ -6,7 +6,7 @@ Follows all of the rules of form submission per the w3c spec.
 
 ***
 
-### Usage
+## Usage
 
 #### Submit a form
 
@@ -25,7 +25,7 @@ cy.get("#contact").submit()
 
 ***
 
-### Command Log
+## Command Log
 
 ```js
 cy.route("POST", /users/, "fixture:user").as("userSuccess")
@@ -42,5 +42,5 @@ When clicking on `submit` within the command log, the console outputs the follow
 
 ***
 
-### Related
+## Related
 1. [click](click)

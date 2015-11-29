@@ -6,7 +6,7 @@ Use `cy.Blob` to convert `base64` strings to `blob` objects. Useful for testing 
 
 ***
 
-### Usage
+## Usage
 
 ```js
 // programmatically upload the logo

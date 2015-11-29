@@ -10,7 +10,7 @@ Get the immediately following sibling of each element in the set of matched elem
 
 ***
 
-### Usage
+## Usage
 
 #### Find the element next to `.second`
 
@@ -29,7 +29,7 @@ cy.get(".second").next()
 
 ***
 
-### Selector Usage
+## Selector Usage
 
 #### Find the very next sibling of each li. Keep only the ones with a class `selected`.
 
@@ -49,7 +49,7 @@ cy.get("li").next(".selected")
 
 ***
 
-### Command Log
+## Command Log
 
 ```js
 cy.get(".left-nav").find("li.active").next()
@@ -65,5 +65,5 @@ When clicking on `next` within the command log, the console outputs the followin
 
 ***
 
-### Related
+## Related
 1. [prev](prev)

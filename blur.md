@@ -11,12 +11,12 @@ Returns the existing subject.
 Blur supports these options:
 
 Option | Default | Notes
---- | --- | --- 
+--- | --- | ---
 force | false | Forces blur, disables error checking prior to blur
 
 ***
 
-### Usage
+## Usage
 
 #### Blur the comment input.
 
@@ -25,7 +25,7 @@ force | false | Forces blur, disables error checking prior to blur
 cy.get("[name='comment']").type("Nice Product!").blur()
 ```
 
-### Options Usage
+## Options Usage
 
 #### Blur the first input ignoring whether the input is currently focused.
 
@@ -36,7 +36,7 @@ cy.get("input:first").blur({force: true})
 
 ***
 
-### Command Log
+## Command Log
 
 ```js
 cy.get("[name='comment']").type("Nice Product!").blur()
@@ -52,6 +52,6 @@ When clicking on the `blur` command within the command log, the console outputs 
 
 ***
 
-### Related
+## Related
 1. [focused](focused)
 2. [focus](focus)

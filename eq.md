@@ -5,7 +5,7 @@ Reduce the set of matched elements to the one at the specified index.
 ### [cy.eq( *indexFromEnd* )](#index-from-end-usage)
 Providing a negative number indicates a position starting from the end of the set, rather than the beginning
 
-### Index Usage
+## Index Usage
 
 > Find the 2nd element within the elements
 
@@ -23,7 +23,7 @@ Providing a negative number indicates a position starting from the end of the se
 cy.get("li").eq(1).contains("siamese") // true
 ```
 
-### Index Form End Usage
+## Index Form End Usage
 > Find the 2nd from the last element within the elements
 
 ```html
@@ -40,7 +40,7 @@ cy.get("li").eq(1).contains("siamese") // true
 cy.get("li").eq(-2).contains("sphynx") // true
 ```
 
-### Command Log
+## Command Log
 
 ```js
 cy.get(".left-nav.nav").find(">li").eq(3)
@@ -54,6 +54,6 @@ When clicking on the `eq` command within the command log, the console outputs th
 
 <img width="569" alt="screen shot 2015-11-27 at 2 12 03 pm" src="https://cloud.githubusercontent.com/assets/1271364/11447234/e594ce52-9510-11e5-8794-712a7dbeae55.png">
 
-### Related
+## Related
 1. [first](first)
 2. [last](last)

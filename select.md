@@ -10,7 +10,7 @@ Selects an option within a `<select>` element based on the value of the option.
 
 ***
 
-### Text Usage
+## Text Usage
 
 #### Select the option with the text `apples`
 
@@ -28,7 +28,7 @@ cy.get("select").select("apples")
 
 ***
 
-### Value Usage
+## Value Usage
 
 #### Select the option with the value "456"
 
@@ -46,7 +46,7 @@ cy.get("select").select("456")
 
 ***
 
-### Command Log
+## Command Log
 
 ```js
 cy.get("select").select("Homer Simpson")
@@ -62,5 +62,5 @@ When clicking on `select` within the command log, the console outputs the follow
 
 ***
 
-### Related
+## Related
 1. [click](click)

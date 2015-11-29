@@ -36,7 +36,7 @@ Pass in an object containing the following key/values.
 
 ***
 
-### Url and Response Usage
+## Url and Response Usage
 
 #### Url as a string
 
@@ -100,7 +100,7 @@ All of these responses were **automatically** responded to after `10ms` which is
 
 ***
 
-### Method, Url, and Response Usage
+## Method, Url, and Response Usage
 
 #### Specify the method
 
@@ -115,7 +115,7 @@ cy
 
 ***
 
-### Options Usage
+## Options Usage
 
 ```js
 cy
@@ -161,7 +161,7 @@ cy.route({
 
 ***
 
-### Notes
+## Notes
 
 #### Requests which don't match a route
 
@@ -183,7 +183,7 @@ If you pass a string instead of an object, it is passed on as is without being t
 
 ***
 
-### Command Log
+## Command Log
 
 ```js
 cy
@@ -205,5 +205,5 @@ When clicking on `XHR Stub` within the command log, the console outputs the foll
 <img width="707" alt="screen shot 2015-11-29 at 1 46 48 pm" src="https://cloud.githubusercontent.com/assets/1271364/11459213/b6d22d40-969f-11e5-89cc-f7dde92f99d9.png">
 
 ***
-### Related
+## Related
 1. [server](server)

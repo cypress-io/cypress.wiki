@@ -4,7 +4,7 @@ Reduce the set of matched elements to those that match the selector.
 
 ***
 
-### Selector Usage
+## Selector Usage
 
 > Filter the current subject to the element with class `active`.
 
@@ -14,7 +14,7 @@ cy.get(".left-nav>.nav").find(">li").filter(".active")
 
 ***
 
-### Command Log
+## Command Log
 
 ```js
 cy.get(".left-nav>.nav").find(">li").filter(".active")
@@ -28,5 +28,5 @@ When clicking on the `filter` command within the command log, the console output
 
 <img width="503" alt="screen shot 2015-11-27 at 2 16 09 pm" src="https://cloud.githubusercontent.com/assets/1271364/11447266/74b643a4-9511-11e5-8b42-6f6dfbdfb2a8.png">
 
-### Related
+## Related
 1. [not](not)

@@ -6,7 +6,7 @@ Instantiate a new bluebird promise.
 
 ***
 
-### Usage
+## Usage
 
 Use `cy.Promise` to create promises. Cypress is promise aware so if you return a promise from inside of commands like `cy.then`, Cypress will not continue until those promises resolve.
 

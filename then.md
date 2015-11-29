@@ -1,4 +1,4 @@
-#### [cy.then( *function* )](#then-usage)
+#### [cy.then( *function* )](#usage)
 
 `cy.then()` will yield you the current subject as the first argument.  Be sure to read about [commands](commands) in detail if this sounds unfamiliar.
 
@@ -10,7 +10,7 @@ Just like `Promises`, you can return any compatible `thenable` (anything that ha
 
 ***
 
-##### then Usage
+## Usage
 
 > The element `input` is yielded
 
@@ -103,7 +103,8 @@ cy.get("form").then(function($form){
 })
 ```
 
-##### Related
+## Related
+
 1. [its](its)
 2. [invoke](invoke)
 3. [wait](wait)

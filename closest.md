@@ -2,7 +2,7 @@
 
 For each element in the set, get the first element that matches the selector by testing the element itself and traversing up through its ancestors in the DOM tree.
 
-### Selector Usage
+## Selector Usage
 
 > Find the closest element of subject with class `nav`
 
@@ -10,7 +10,7 @@ For each element in the set, get the first element that matches the selector by 
 cy.get("li.active").closest(".nav")
 ```
 
-### Command Log
+## Command Log
 
 ```js
 cy.get("li.active").closest(".nav")
@@ -24,6 +24,6 @@ When clicking on the `closest` command within the command log, the console outpu
 
 <img width="478" alt="screen shot 2015-11-27 at 2 07 46 pm" src="https://cloud.githubusercontent.com/assets/1271364/11447201/535515c4-9510-11e5-9cf5-088bf21f34ac.png">
 
-### Related
+## Related
 1. [parents](parents)
 2. [next](next)

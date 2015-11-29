@@ -2,7 +2,7 @@
 
 Clears all data in local storage.
 
-##### Usage
+## Usage
 
 > Clear Local Storage
 

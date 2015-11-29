@@ -68,7 +68,7 @@ expect({foo: "bar"}).to.have.property("foo").and.eq("bar")
 
 ***
 
-### Command Log
+## Command Log
 
 ```js
 //
@@ -87,6 +87,6 @@ When clicking on `assert` within the command log, the console outputs the follow
 
 ***
 
-### Related
+## Related
 1. [should](should)
 2. [Assertions](assertions)

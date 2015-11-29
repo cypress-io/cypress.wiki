@@ -31,7 +31,7 @@ Pass `landscape` as the orientation to reverse the width/height.
 
 ***
 
-### Usage
+## Usage
 
 > Resize the viewport to 1024x768
 
@@ -58,7 +58,7 @@ describe("Nav Menus", function(){
         .get("nav .desktop-menu", {visible: true})
         .get("nav .mobile-menu", {visible: false})
     })
-  
+
   context("iphone-5 resolution", function(){
     beforeEach(function(){
       // run these tests in a mobile browser
@@ -78,7 +78,7 @@ describe("Nav Menus", function(){
 
 ***
 
-### Preset Usage
+## Preset Usage
 
 > Resize the viewport to iPhone 6 width and height
 
@@ -87,7 +87,7 @@ describe("Nav Menus", function(){
 cy.viewport("iphone-6")
 ```
 
-*** 
+***
 
 > Change the orientation to landscape
 
@@ -99,7 +99,7 @@ cy.viewport("iphone-6", "landscape")
 
 ***
 
-### Known Problems
+## Known Issues
 
 > `devicePixelRatio` is not simulated
 
@@ -107,7 +107,7 @@ This is something Cypress will eventually do, which will match how Chrome's resp
 
 ***
 
-### Notes
+## Notes
 
 
 > Cypress will restore the viewport for each command
@@ -123,7 +123,7 @@ By default, until you issue a `cy.viewport` command, Cypress will assume the wid
 You can change these default dimensions by adding the following to your `cypress.json`
 
 ```javascript
-// cypress.json 
+// cypress.json
 {
   viewportWidth: 1000,
   viewportHeight: 660

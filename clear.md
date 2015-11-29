@@ -10,7 +10,7 @@ Under the hood this is actually a shortcut for writing:
 
 ***
 
-### Usage
+## Usage
 
 #### Clear the input and type a new value.
 
@@ -25,7 +25,7 @@ cy.get("input[name=firstName]").clear().type("Jane Lane")
 
 ***
 
-### Command Log
+## Command Log
 
 ```js
 cy.get("input[name=firstName]").clear().type("Jane Lane")
@@ -41,5 +41,5 @@ When clicking on `clear` within the command log, the console outputs the followi
 
 ***
 
-### Related
+## Related
 1. [type]([type)

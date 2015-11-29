@@ -57,7 +57,7 @@ cy.get("p").should(function($p){
 
 ***
 
-### Chainers Usage
+## Chainers Usage
 
 #### Assert the checkbox is disabled
 
@@ -77,7 +77,7 @@ cy.get("option:first").should("be.selected").then(function($option)){
 
 ***
 
-### Chainers with Value Usage
+## Chainers with Value Usage
 
 #### Assert the class is 'form-horizontal'
 
@@ -105,7 +105,7 @@ cy.get("button").should("have.id", "new-user").then(function($button){
 
 ***
 
-### Chainers with Method and Value Usage
+## Chainers with Method and Value Usage
 
 #### Assert the href is equal to '/users'
 
@@ -115,7 +115,7 @@ cy.get("#header a").should("have.attr", "href", "/users")
 
 ***
 
-### Function Usage
+## Function Usage
 
 #### Verify length, content, and classes from multiple \<p\>
 
@@ -145,8 +145,8 @@ cy
 
     // call classes.get() to make this a plain array
     expect(classes.get()).to.deep.eq([
-      "text-primary", 
-      "text-danger", 
+      "text-primary",
+      "text-danger",
       "text-default"
     ])
   })
@@ -174,7 +174,7 @@ cy.get("button").should(function($button){
 
 ***
 
-### Multiple Assertions
+## Multiple Assertions
 
 #### Chaining multiple assertions
 
@@ -216,7 +216,7 @@ cy
 
 ***
 
-### Automatic Retry Support
+## Automatic Retry Support
 
 Cypress won't resolve your commands until all of its assertions pass.
 
@@ -245,7 +245,7 @@ You can [read more about how Cypress resolves your assertions](assertions#resolv
 
 ***
 
-### Notes
+## Notes
 
 #### How do I know what assertions and chainers I can use?
 
@@ -268,7 +268,7 @@ You can [read more about debugging assertions](assertions#debugging-assertions) 
 
 ***
 
-### Command Log
+## Command Log
 
 ```js
 //
@@ -286,6 +286,7 @@ When clicking on `assert` within the command log, the console outputs the follow
 
 <img width="768" alt="screen shot 2015-11-29 at 12 08 45 pm" src="https://cloud.githubusercontent.com/assets/1271364/11458633/08a7b238-9692-11e5-9d5d-620122436bc0.png">
 
-### Related
+## Related
+
 1. [and](and)
 2. [Assertions](assertions)

@@ -23,7 +23,7 @@ Sequence | Notes
 Type supports these options:
 
 Option | Default | Notes
---- | --- | --- 
+--- | --- | ---
 force | false | Forces click, disables error checking prior to click
 timeout | 4000 | Total time to retry the click
 interval | 16 | Interval which to retry a click
@@ -31,7 +31,7 @@ delay | 10 | Delay after each keypress
 
 ***
 
-### Usage
+## Usage
 
 #### Type into a textarea.
 
@@ -43,12 +43,12 @@ cy.get("textarea").type("Hello world")
 
 ***
 
-### Options Usage
+## Options Usage
 
 #### Force a click to happen prior to type
 
 ```javascript
-// this will disable the built-in logic for ensuring 
+// this will disable the built-in logic for ensuring
 // the element is visible, and is physically clickable
 // prior to typing into it
 cy.get("input[type=text]").type("foobarbaz", {force: true})
@@ -60,9 +60,9 @@ Be careful with this option because it allows the type to happen where it might 
 
 ***
 
-### Known Issues
+## Known Issues
 
-### Native input[type=date,datetime,datetime-local,month,year,color]
+#### Native input[type=date,datetime,datetime-local,month,year,color]
 
 Special input types are not yet supported because browsers implement these outside of what is accessible to JavaScript and they also depend on OS regional settings.  The fix however is relatively simple - Cypress will require you to type the final *formatted* value that the input will be set to - and then all will work.
 
@@ -100,7 +100,7 @@ In a real browser preventing the mousedown on a form field will prevent it from 
 
 ***
 
-### Notes
+## Notes
 
 #### Mimics user behavior
 
@@ -218,13 +218,13 @@ However, when Cypress is run in `cross browser mode`, Cypress uses the actual `O
 
 This strategy works well because when you are in development you are working in Chrome.  Using simulated events is extremely fast, the browser window does **NOT** need to be in focus, and because we simulate events identically to their native counterpart, your application code won't be able to tell the difference anyway. But what about when you run your Cypress tests in other browsers?
 
-Because browsers implement events differently it's important to ensure each browser fires it's native events as it's programmed to do. Therefore when you run Cypress in `cross browser mode` we use the operating system to control the keyboard. In doing so, each browser will fire their native events with no event simulation. 
+Because browsers implement events differently it's important to ensure each browser fires it's native events as it's programmed to do. Therefore when you run Cypress in `cross browser mode` we use the operating system to control the keyboard. In doing so, each browser will fire their native events with no event simulation.
 
 In other words, you get the best of both worlds: simulated when its practical to do so, and native when it needs to run across browsers.
 
 ***
 
-### Command Log
+## Command Log
 
 ```js
 cy.get("input[name=firstName]").type("Jane Lane")
@@ -240,5 +240,5 @@ When clicking on `type` within the command log, the console outputs the followin
 
 ***
 
-### Related
+## Related
 1. [clear](clear)

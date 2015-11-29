@@ -6,7 +6,7 @@ Call any valid Underscore method with `cy._`
 
 ***
 
-### Usage
+## Usage
 
 > Use _.each
 

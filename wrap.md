@@ -2,7 +2,7 @@
 
 ***
 
-### Usage
+## Usage
 
 Invokes the function on the subject in wrap and returns that new value.
 
@@ -16,6 +16,6 @@ cy.wrap({foo: fn}).invoke("foo").should("eq", "bar") // true
 
 ***
 
-### Related
+## Related
 1. [invoke](invoke)
 2. [then](then)

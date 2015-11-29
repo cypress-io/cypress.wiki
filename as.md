@@ -8,7 +8,7 @@ Create an alias to be used later.
 
 ***
 
-### Usage
+## Usage
 
 #### Alias a route, then later wait for that route using `@alias`
 
@@ -22,7 +22,7 @@ cy
 
 ***
 
-### Command Log
+## Command Log
 
 ```javascript
 cy
@@ -39,6 +39,6 @@ Aliases of routes display in the routes instrument panel:
 
 ***
 
-### Related
+## Related
 1. [wait](wait)
 2. [get](get)

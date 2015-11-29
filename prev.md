@@ -10,7 +10,7 @@ Get the immediately preceding sibling of each element in the set of matched elem
 
 ***
 
-### Usage
+## Usage
 ```html
 <ul>
   <li>list item 1</li>
@@ -28,7 +28,7 @@ cy.get(".third-item").prev()
 
 ***
 
-### Selector Usage
+## Selector Usage
 
 ```html
 <ul>
@@ -47,7 +47,7 @@ cy.get("li").prev(".third-item")
 
 ***
 
-### Command Log
+## Command Log
 
 ```js
 cy.get(".left-nav").find("li.active").prev()
@@ -63,5 +63,5 @@ When clicking on `prev` within the command log, the console outputs the followin
 
 ***
 
-### Related
+## Related
 1. [next]([next)

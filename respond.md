@@ -1,8 +1,8 @@
 ### [cy.respond()](#usage)
 
-### Usage
+## Usage
 
 ***
 
-### Related
+## Related
 1. [request](request)

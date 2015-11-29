@@ -36,7 +36,7 @@ cy
 
 ***
 
-### Function Usage
+## Function Usage
 
 #### Properties which are functions are invoked
 
@@ -47,7 +47,7 @@ cy
   .get("div.container").should("be.hidden") // true
   .invoke("show") // call the jquery method 'show' on the 'div.container'
     .should("be.visible") // true
-    .find("input").type("cypress is great") 
+    .find("input").type("cypress is great")
 ```
 
 ***
@@ -76,7 +76,7 @@ cy
 
 ***
 
-### Function with Arguments Usage
+## Function with Arguments Usage
 
 #### Arguments are automatically forwarded to the function
 
@@ -86,14 +86,8 @@ cy.get("form").invoke("attr", "ng-show").should("not.include", "myValue")
 
 ***
 
-### Errors
-* can not start a sequence of commands
-* may only be called on existing subject
-* undefined properties or functions will throw
+## Related
 
-***
-
-### Related
 1. [its](its)
 2. [wrap](wrap)
 3. [then](then)

@@ -8,7 +8,7 @@ If there is currently an `activeElement` (a different element currently with foc
 
 ***
 
-### Usage
+## Usage
 
 #### Focus on the current subject.
 
@@ -25,7 +25,7 @@ cy.get("[name='comment']").focus().type("Nice Product!").blur()
 
 ***
 
-### Command Log
+## Command Log
 
 ```js
 cy.get("[name='comment']").focus()
@@ -41,6 +41,6 @@ When clicking on the `focus` command within the command log, the console outputs
 
 ***
 
-### Related
+## Related
 1. [focused](focused)
 2. [blur](blur)

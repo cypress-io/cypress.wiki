@@ -31,7 +31,7 @@ Cypress will make a `GET` request to the provided url with the provided body.
 You can additionally specify the following options:
 
 Option | Default | Notes
---- | --- | --- 
+--- | --- | ---
 timeout | 20000 | Total time to wait for a response
 log | true | Whether to log the request in the Command Log
 url | null | The URL to make the request
@@ -39,12 +39,12 @@ method | `GET` | The HTTP method to use when making the request
 body | null | The Request Body to send along with the request
 headers | null | Any additional headers to send. Accepts an object literal.
 cookies | false | Whether to send the current browser cookies. Can also accept an object literal.
-gzip | true | Whether to accept the `gzip` encoding. 
+gzip | true | Whether to accept the `gzip` encoding.
 failOnStatus | true | By default Cypress will fail on any response code other than `2xx`.
 
 ***
 
-### URL Usage
+## URL Usage
 
 #### Make a GET request
 
@@ -64,18 +64,18 @@ beforeEach(function(){
 // containing status, body, headers, and duration
 cy.request("http://dev.local/users").then(function(response){
   // subject is now this response object
-  // { 
-  //   status: 200, 
-  //   headers: {...}, 
+  // {
+  //   status: 200,
+  //   headers: {...},
   //   body: [{id: 1, name: "Jane"}, {id: 2, name: "LeeAnn"}],
-  //   duration: 28 
+  //   duration: 28
   // {
 })
 ```
 
 ***
 
-### Method and URL Usage
+## Method and URL Usage
 
 #### Send a DELETE request
 
@@ -86,7 +86,7 @@ cy.request("DELETE", "http://localhost:8888/users")
 
 ***
 
-### Method and URL and Body Usage
+## Method and URL and Body Usage
 
 #### Send a POST request with a JSON body
 
@@ -103,7 +103,7 @@ cy
 
 ***
 
-### Notes
+## Notes
 
 #### Why don't I see the XHR in the **Network Tab** of the Chrome Dev Tools?
 
@@ -154,5 +154,5 @@ If Cypress cannot determine the host it will throw an explicit error.
 
 ***
 
-### Related
+## Related
 1. [server](server)

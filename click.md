@@ -19,7 +19,7 @@ By default the click will be issued at the exact center of the element. You can 
 Clicks the element at the specified position. The `center` position is the default position.
 
 Position | Default | Notes
---- | --- | --- 
+--- | --- | ---
 center | Yes | Clicks the exact center of the element
 topLeft | No | Clicks the top left corner of the element
 topRight | No | Clicks the top right corner of the element
@@ -45,7 +45,7 @@ Cypress will retry until `commandTimeout` is reached if the coordinates exceed t
 Click supports these options:
 
 Option | Default | Notes
---- | --- | --- 
+--- | --- | ---
 force | false | Forces click, disables error checking prior to click
 multiple | false | Enables serially clicking multiple elements
 timeout | 4000 | Total time to retry the click
@@ -53,7 +53,7 @@ interval | 50 | Interval which to retry a click
 
 ***
 
-### Usage
+## Usage
 
 #### Click the button
 
@@ -64,7 +64,7 @@ cy.get("button").click()
 
 ***
 
-### Position Usage
+## Position Usage
 
 #### Specify a corner of the element to click
 
@@ -75,7 +75,7 @@ cy.get("button").click("topRight")
 
 ***
 
-### Coordinates Usage 
+## Coordinates Usage
 
 #### Specify explicit coordinates relative to top left corner
 
@@ -88,12 +88,12 @@ cy.get("button").click(15, 40)
 
 ***
 
-### Options Usage
+## Options Usage
 
 #### Force a click regardless of visibility or other elements in front of element
 
 ```javascript
-// this will disable the built-in logic for ensuring 
+// this will disable the built-in logic for ensuring
 // the element is visible, and is physically clickable
 cy.get("input[type=submit]").click({force: true})
 ```
@@ -120,7 +120,7 @@ cy.get("button").click(5, 60, {force: true})
 
 ***
 
-### Known Issues
+## Known Issues
 
 #### pointer-events: none
 
@@ -148,7 +148,7 @@ So far the only library we've seen cause issues with is animating KendoUI's `dro
 
 ***
 
-### Notes
+## Notes
 
 #### Events which are fired
 
@@ -188,7 +188,7 @@ Additionally the coordinates of the click will be recorded the exact moment the 
 
 ***
 
-### Command Log
+## Command Log
 
 ```js
 cy.get("form").find("button").contains("Create User").click()
@@ -204,7 +204,7 @@ When clicking on `click` within the command log, the console outputs the followi
 
 ***
 
-### Related
+## Related
 1. [dblclick](dblclick)
 2. [check](check)
 3. [select](select)

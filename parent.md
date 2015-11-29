@@ -10,7 +10,7 @@ Get the parent of each element in the current set of matched elements filtered b
 
 ***
 
-### Usage
+## Usage
 
 #### Get the parent of the active `li`
 
@@ -20,7 +20,7 @@ cy.get("li.active").parent().should("have.class", "nav")
 
 ***
 
-### Selector Usage
+## Selector Usage
 
 #### Get the parent with class `nav` of the active `li`
 
@@ -30,7 +30,7 @@ cy.get("li.active").parent(".nav")
 
 ***
 
-### Command Log
+## Command Log
 
 ```js
 cy.get("li.active").parent().should("have.class", "nav")
@@ -46,6 +46,6 @@ When clicking on the `parent` command within the command log, the console output
 
 ***
 
-### Related
+## Related
 1. [parents](parents)
 2. [children](children)

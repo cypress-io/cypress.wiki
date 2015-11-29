@@ -15,7 +15,7 @@ Visit optionally accepts an `options` object:
 
 ***
 
-### Usage
+## Usage
 
 > Visit a local server running on http://localhost:8000
 
@@ -71,7 +71,7 @@ Read more about [`configuration`](getting-started#configuration) here.
 
 ***
 
-### Options Usage
+## Options Usage
 
 > Change the default timeout
 
@@ -115,7 +115,7 @@ cy.visit("http://localhost:3000/#/users", {
 
 ***
 
-### Notes
+## Notes
 
 > Visit will always yield the remote page's window object when it resolves
 
@@ -191,5 +191,5 @@ Cypress will automatically apply the server + routes to the very next `visit` an
 
 ***
 
-### Related
+## Related
 1. [navigate](navigate)

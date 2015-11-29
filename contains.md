@@ -22,7 +22,7 @@ Using a selector allows you to return more *shallow* elements in the tree which 
 
 ***
 
-### Text Usage
+## Text Usage
 
 > Find the deepest element containing the text `apples`
 
@@ -187,7 +187,7 @@ cy.get("#main").contains("Jane Lane")
 
 ***
 
-### Selector and Text Usage
+## Selector and Text Usage
 
 > Specify a selector to return a specific element
 
@@ -218,7 +218,7 @@ cy.contains("ul", "apples")
 
 ***
 
-### Notes
+## Notes
 
 `cy.contains` is a dual command.  This means it can act as both a `parent` and a `child` command.  Read more about [`commands`](commands) if this is unfamiliar.
 
@@ -302,7 +302,7 @@ cy
 
 ***
 
-### Command Log
+## Command Log
 
 <img width="536" alt="screen shot 2015-11-27 at 1 43 22 pm" src="https://cloud.githubusercontent.com/assets/1271364/11446973/009ac32c-950d-11e5-9eaa-09f8b8ddf086.png">
 
@@ -311,7 +311,7 @@ When clicking on the `contains` command within the command log, the console outp
 <img width="477" alt="screen shot 2015-11-27 at 1 43 50 pm" src="https://cloud.githubusercontent.com/assets/1271364/11446977/04b31be4-950d-11e5-811e-4fd83d364d00.png">
 ***
 
-### Related
+## Related
 1. [get](get)
 2. [within](within)
 3. [root](root)

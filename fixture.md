@@ -23,7 +23,7 @@ Loads an array of multiple fixtures by name.
 
 ***
 
-### Single Fixture Usage
+## Single Fixture Usage
 
 #### Load the `users.json` fixture
 
@@ -51,7 +51,7 @@ Cypress will search for files called `admin` and resolve the first one in this o
 
 ```js
 cy.fixture("images/logo.png").then(function(logo){
-  // logo will be encoded as base64 
+  // logo will be encoded as base64
   // and look something like this:
   // aIJKnwxydrB10NVWqhlmmC+ZiWs7otHotSAAAOw==
 })
@@ -59,11 +59,11 @@ cy.fixture("images/logo.png").then(function(logo){
 
 ***
 
-### Array Usage
+## Array Usage
 
 ***
 
-### Notes
+## Notes
 
 #### Nesting
 
@@ -89,7 +89,7 @@ Cypress will additionally automatically rewrite and format your fixture files. T
 
 ***
 
-#### Usage with `cy.route()`
+## Usage with `cy.route()`
 
 Fixtures can be referenced directly by the special keywords: `fixture:` and `fx:`.
 
@@ -136,6 +136,7 @@ This is useful when asserting about values in the fixture object, or perhaps cha
 
 ***
 
-### More about Fixtures
+## More about Fixtures
+
 For a detailed explanation of when and why to use fixtures, [read more about fixtures here](fixtures).
 

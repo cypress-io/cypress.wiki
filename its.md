@@ -12,7 +12,7 @@ cy.wrap({foo: "bar"}).its("foo").should("eq", "bar") // true
 
 ***
 
-### Usage
+## Usage
 
 #### Call the `length` property on the current subject
 
@@ -26,14 +26,7 @@ cy
 
 ***
 
-### Errors
-* can not start a sequence of commands
-* may only be called on existing subject
-* undefined properties or functions will throw
-
-***
-
-### Related
+## Related
 1. [invoke](invoke)
 2. [wrap](wrap)
 3. [then](then)

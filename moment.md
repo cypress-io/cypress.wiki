@@ -6,7 +6,7 @@ Use `cy.moment` to help format or parse dates.
 
 ***
 
-### Usage
+## Usage
 
 ```js
 var todaysDate = cy.moment().format("MMM DD, YYYY")

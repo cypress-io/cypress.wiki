@@ -10,7 +10,7 @@ wait until the `nth` request matches this route alias
 
 ***
 
-### Number Usage
+## Number Usage
 
 #### Wait 500ms before resolving
 
@@ -20,7 +20,7 @@ cy.wait(500)
 
 ***
 
-### Alias Usage
+## Alias Usage
 
 #### Wait for the route aliased as `putAccount` to respond.
 
@@ -39,7 +39,7 @@ cy
 
 ***
 
-### Command Log
+## Command Log
 
 ```js
 cy
@@ -58,6 +58,6 @@ When clicking on `wait` within the command log, the console outputs the followin
 
 ***
 
-### Related
+## Related
 1. [route](route)
 2. [as](as)

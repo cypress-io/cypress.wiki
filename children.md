@@ -6,7 +6,7 @@ Get the children of each element in the set of matched elements, optionally filt
 
 The `.children()` method optionally accepts a selector expression. If the selector is supplied, the elements will be filtered by testing whether they match it.
 
-### Usage
+## Usage
 
 ```html
 <ul class="level-1">
@@ -30,14 +30,14 @@ The `.children()` method optionally accepts a selector expression. If the select
 
 ```js
 // returns [
-//  <li class="item-a"></li>, 
-//  <li class="item-b"></li>, 
+//  <li class="item-a"></li>,
+//  <li class="item-b"></li>,
 //  <li class="item-c"></li>
 // ]
 cy.get("ul.level-2").children()
 ```
 
-### Selector Usage
+## Selector Usage
 
 ```html
 <div>
@@ -53,7 +53,7 @@ cy.get("ul.level-2").children()
 cy.get("div").children(".selected")
 ```
 
-### Command Log
+## Command Log
 
 ```js
 cy.get(".left-nav>.nav").children().should("have.length", 8)
@@ -67,7 +67,7 @@ When clicking on the `children` command within the command log, the console outp
 
 <img width="542" alt="screen shot 2015-11-27 at 1 52 41 pm" src="https://cloud.githubusercontent.com/assets/1271364/11447071/2e9252bc-950e-11e5-9a32-e5860da89160.png">
 
-### Related
+## Related
 1. [parent](parent)
 2. [parents](parents)
 3. [next](next)
