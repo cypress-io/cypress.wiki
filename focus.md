@@ -10,13 +10,13 @@ If there is currently an `activeElement` (a different element currently with foc
 
 ### Usage
 
-> Focus on the current subject.
+#### Focus on the current subject.
 
 ```js
 cy.get("[name='comment']").focus()
 ```
 
-> Focus, type, and blur the current subject.
+#### Focus, type, and blur the current subject.
 
 ```js
 // returns the <textarea> for further chaining
@@ -38,6 +38,8 @@ The commands above will display in the command log as:
 When clicking on the `focus` command within the command log, the console outputs the following:
 
 <img width="526" alt="screen shot 2015-11-27 at 1 33 00 pm" src="https://cloud.githubusercontent.com/assets/1271364/11446857/703fa6c2-950b-11e5-9686-ce6b558cfd92.png">
+
+***
 
 ### Related
 1. [focused](focused)
