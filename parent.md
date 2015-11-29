@@ -2,9 +2,13 @@
 
 Get the parent of each element in the current set of matched elements.
 
+***
+
 ### [cy.parent( *selector* )](#selector-usage)
 
 Get the parent of each element in the current set of matched elements filtered by selector.
+
+***
 
 ### Usage
 
@@ -14,6 +18,8 @@ Get the parent of each element in the current set of matched elements filtered b
 cy.get("li.active").parent().should("have.class", "nav")
 ```
 
+***
+
 ### Selector Usage
 
 #### Get the parent with class `nav` of the active `li`
@@ -21,6 +27,8 @@ cy.get("li.active").parent().should("have.class", "nav")
 ```js
 cy.get("li.active").parent(".nav")
 ```
+
+***
 
 ### Command Log
 
