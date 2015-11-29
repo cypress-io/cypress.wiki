@@ -39,7 +39,7 @@ cy.get("input:first").blur({force: true})
 ### Command Log
 
 ```js
-cy.get(".left-nav").find("li.active").next()
+cy.get("[name='comment']").type("Nice Product!").blur()
 ```
 
 The commands above will display in the command log as:
