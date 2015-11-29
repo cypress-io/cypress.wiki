@@ -5,15 +5,17 @@ If Cypress does not find any element with focus, it will return `null`.
 
 ***
 
-### Usage
+## Usage
 
-#### Find the element that is focused.
+#### Return the element that is focused.
 
 ```js
 cy.focused()
 ```
 
-#### Find the element that is focused and make an assertion on element.
+***
+
+#### Make an assertion on the focused element.
 
 ```js
 cy.focused().should("have.attr", "name", "email")
