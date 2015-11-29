@@ -17,10 +17,7 @@ cy.get(".left-nav>.nav").find(">li").filter(".active")
 ### Command Log
 
 ```js
-//
-  .find("input[type='checkbox']")
-    .should("be.checked")
-    .and("not.be.disabled")
+cy.get(".left-nav>.nav").find(">li").filter(".active")
 ```
 
 The commands above will display in the command log as:
