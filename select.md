@@ -44,6 +44,8 @@ cy.get("select").select("apples")
 cy.get("select").select("456")
 ```
 
+***
+
 ### Command Log
 
 ```js
@@ -61,4 +63,4 @@ When clicking on `select` within the command log, the console outputs the follow
 ***
 
 ### Related
-1. [prev](prev)
+1. [click](click)
