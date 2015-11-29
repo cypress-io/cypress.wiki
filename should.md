@@ -272,9 +272,10 @@ You can [read more about debugging assertions](assertions#debugging-assertions) 
 
 ```js
 //
-  .find("input[type='checkbox']")
-    .should("be.checked")
-    .and("not.be.disabled")
+cy
+  .get(".left-nav>.nav")
+    .children()
+      .should("have.length", 8)
 ```
 
 The commands above will display in the command log as:
