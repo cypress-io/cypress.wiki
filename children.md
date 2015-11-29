@@ -56,7 +56,7 @@ cy.get("div").children(".selected")
 ### Command Log
 
 ```js
-cy.get("[name='comment']").focus()
+cy.get(".left-nav>.nav").children().should("have.length", 8)
 ```
 
 The commands above will display in the command log as:
