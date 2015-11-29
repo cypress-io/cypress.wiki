@@ -4,7 +4,7 @@
 
 ***
 
-### Usage
+## Usage
 
 ```js
 cy
@@ -15,5 +15,5 @@ cy
 
 ***
 
-### Related
+## Related
 1. [debug](debug)
