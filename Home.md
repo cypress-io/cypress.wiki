@@ -56,6 +56,7 @@
 - [Sinon](tools#sinon)
 - [Sinon-Chai](tools#sinon-chai)
 - [Sinon-As-Promised](tools#sinon-as-promised)
+- [Utilities](tools#utilities)
 
 ##### [Fixtures](fixtures)
 - [What are Fixtures](fixtures#what-are-fixtures)
