@@ -6,9 +6,9 @@ Ends the Cypress command chain and returns `null`. This is equivalent to the jQu
 
 ## Usage
 
-#### End command chain
-
 ```js
+// cy.end is useful when you want to end a chain of commands 
+// and force Cypress to re-query from the root element
 cy
   .contains("User: Jennifer").click().end() // ends the current chain and returns null
 
