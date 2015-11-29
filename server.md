@@ -318,12 +318,6 @@ You can [read more about XHR strategy here](xhr).
 
 ***
 
-### Command Log
-
-`cy.server()` does not display in the command log.
-
-***
-
 ## Related
 1. [route](route)
 2. [wait](wait)
