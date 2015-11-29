@@ -1,4 +1,4 @@
-#### **New to Cypress?** [Read about XHR strategy first.](xhr)
+#### **New to Cypress?** [Read about Aliasing first.](aliases)
 
 ***
 
