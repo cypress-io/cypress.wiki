@@ -12,7 +12,7 @@ Under the hood this is actually a shortcut for writing:
 
 ### Usage
 
-> Clear the input and type a new value.
+#### Clear the input and type a new value.
 
 ```html
 <input name="firstName" value="John Doe" />
