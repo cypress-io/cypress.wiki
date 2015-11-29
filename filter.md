@@ -16,6 +16,15 @@ cy.get(".left-nav>.nav").find(">li").filter(".active")
 
 ### Command Log
 
+```js
+//
+  .find("input[type='checkbox']")
+    .should("be.checked")
+    .and("not.be.disabled")
+```
+
+The commands above will display in the command log as:
+
 <img width="522" alt="screen shot 2015-11-27 at 2 15 53 pm" src="https://cloud.githubusercontent.com/assets/1271364/11447263/7176e824-9511-11e5-93cc-fa10b3b94482.png">
 
 When clicking on the `filter` command within the command log, the console outputs the following:
