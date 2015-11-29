@@ -42,6 +42,12 @@ cy.get("li").eq(-2).contains("sphynx") // true
 
 ### Command Log
 
+```js
+cy.get("li.active").closest(".nav")
+```
+
+The commands above will display in the command log as:
+
 <img width="532" alt="screen shot 2015-11-27 at 2 11 47 pm" src="https://cloud.githubusercontent.com/assets/1271364/11447231/e225e1f2-9510-11e5-8615-4a5b42ef71c1.png">
 
 When clicking on the `eq` command within the command log, the console outputs the following:
