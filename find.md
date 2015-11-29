@@ -20,6 +20,13 @@ cy.get("#parent").find("li")
 
 ### Command Log
 
+
+```js
+cy.get(".left-nav>.nav").find(">li").filter(".active")
+```
+
+The commands above will display in the command log as:
+
 <img width="522" alt="screen shot 2015-11-27 at 2 19 38 pm" src="https://cloud.githubusercontent.com/assets/1271364/11447309/f6a9be4a-9511-11e5-84a5-a111215bf1e6.png">
 
 When clicking on the `find` command within the command log, the console outputs the following:
