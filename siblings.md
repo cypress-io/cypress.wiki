@@ -2,13 +2,17 @@
 
 Get the siblings of each element in the set of matched elements.
 
+***
+
 ### [cy.siblings( *selector* )](#selector-usage)
 
 Get the siblings of each element in the set of matched elements filtered by a selector.
 
+***
+
 ### Usage
 
-> Get the siblings of each li.
+#### Get the siblings of each li.
 
 ```html
 <ul>
@@ -24,9 +28,11 @@ Get the siblings of each element in the set of matched elements filtered by a se
 cy.get(".active").siblings()
 ```
 
+***
+
 ### Selector Usage
 
-> Get siblings of element with class `active`.
+#### Get siblings of element with class `active`.
 
 ```js
 // returns <li class="active">Services</li>
