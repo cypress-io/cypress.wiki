@@ -22,7 +22,7 @@ cy.get("#parent").find("li")
 
 
 ```js
-cy.get(".left-nav>.nav").find(">li").filter(".active")
+cy.get(".left-nav>.nav").find(">li")
 ```
 
 The commands above will display in the command log as:
