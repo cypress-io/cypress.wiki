@@ -18,7 +18,7 @@ cy.focused()
 #### Make an assertion on the focused element.
 
 ```js
-cy.focused().should("have.attr", "name", "email")
+cy.focused().should("have.attr", "name", "num")
 ```
 
 ***
