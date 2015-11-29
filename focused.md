@@ -23,7 +23,7 @@ cy.focused().should("have.attr", "name", "num")
 
 ***
 
-### Command Log
+## Command Log
 
 <img width="523" alt="screen shot 2015-11-27 at 1 01 51 pm" src="https://cloud.githubusercontent.com/assets/1271364/11446780/f71fb350-9509-11e5-963a-a6940fbc63b6.png">
 
@@ -33,6 +33,6 @@ When clicking on the `focused` command within the command log, the console outpu
 
 ***
 
-### Related
+## Related
 1. [focus](focus)
 2. [blur](blur)
