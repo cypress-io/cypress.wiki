@@ -50,6 +50,8 @@ When clicking on the `blur` command within the command log, the console outputs 
 
 <img width="525" alt="screen shot 2015-11-27 at 1 37 53 pm" src="https://cloud.githubusercontent.com/assets/1271364/11446923/5c44a2ca-950c-11e5-8080-0dc108bc4959.png">
 
+***
+
 ### Related
 1. [focused](focused)
 2. [focus](focus)
