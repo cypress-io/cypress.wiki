@@ -38,7 +38,7 @@ cy
 
 ### Function Usage
 
-> Properties which are functions are invoked
+#### Properties which are functions are invoked
 
 ```js
 // force a hidden div to be 'display: block'
@@ -52,7 +52,7 @@ cy
 
 ***
 
-> Useful for 3rd party plugins
+#### Useful for 3rd party plugins
 
 ```js
 // as a slightly verbose approach
@@ -78,7 +78,7 @@ cy
 
 ### Function with Arguments Usage
 
-> Arguments are automatically forwarded to the function
+#### Arguments are automatically forwarded to the function
 
 ```js
 cy.get("form").invoke("attr", "ng-show").should("not.include", "myValue")
