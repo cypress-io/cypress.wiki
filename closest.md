@@ -12,6 +12,12 @@ cy.get("li.active").closest(".nav")
 
 ### Command Log
 
+```js
+cy.get("li.active").closest(".nav")
+```
+
+The commands above will display in the command log as:
+
 <img width="530" alt="screen shot 2015-11-27 at 2 07 28 pm" src="https://cloud.githubusercontent.com/assets/1271364/11447200/500fe9ca-9510-11e5-8c77-8afb8325d937.png">
 
 When clicking on the `closest` command within the command log, the console outputs the following:
