@@ -230,7 +230,7 @@ The default function is:
 var whitelist = function(xhr){
   // this function receives the xhr object in question and
   // will whitelist if its a GET that appears to be a static resource
-  xhr.method === "GET" && /\.(jsx?|html|css)$/.test(xhr.url)
+  xhr.method === "GET" && /\.(jsx?|html|css)(\?.*)?$/.test(xhr.url)
 }
 ```
 
