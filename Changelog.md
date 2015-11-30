@@ -1,6 +1,6 @@
 ## 0.12.6 (11/29/2015)
 Features:
-- There are now [Getting Started](../wiki/getting_started) docs including configuration options for `cypress.json`
+- There are now [Getting Started](../wiki/getting-started) docs including configuration options for `cypress.json`
 - Cypress now silently restarts the server whenever it detects a change to `cypress.json` - meaning you no longer have to manually reboot the server for changes to be picked up.
 - There is a new `Cypress.config` interface - akin to `Cypress.env` which provides access to configuration values.
 
