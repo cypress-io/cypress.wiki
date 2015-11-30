@@ -1,3 +1,9 @@
+## 0.12.7 (11/30/2015)
+Bugfixes:
+- Prevent passing `{multiple: true}` incorrectly showing up in Command Log. Fixes [#88](../issues/88).
+- Properly whitelist resource like XHR's which have query params such as jquery's `{cache: false}` option.
+- Correctly take into account `<base>` tag on XHR's. Fixes [#89](../issues/89).
+
 ## 0.12.6 (11/29/2015)
 Features:
 - There are now [Getting Started](../wiki/getting-started) docs including configuration options for `cypress.json`
