@@ -76,9 +76,7 @@
 ##### [Debugging](debugging)
 
 ## Examples
-| App | Server | JS | CI | Reporter | Notes
-| ----|---------|--------------|----|---------|------
-| [React TodoMVC](https://github.com/cypress-io/examples-react-travis-ci) | Node | React | Travis CI | *default* | Compares TodoMVC vs Cypress
+- [React TodoMVC](https://github.com/cypress-io/examples-react-travis-ci)
 
 ## Errors
 - [Sorry, there's something wrong with this file](errors#sorry-theres-something-wrong-with-this-file)
