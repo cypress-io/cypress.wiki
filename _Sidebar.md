@@ -5,6 +5,7 @@
 ###[Getting Started](getting-started)
 ###[Guides](guides)
 ###[Examples](examples)
+###[Errors](errors)
 ---
 ###[Command API](commands)
 
