@@ -3,7 +3,7 @@
 
 ## Sorry, there's something wrong with this file
 
-![screen shot 2015-12-01 at 12 29 06 pm](https://cloud.githubusercontent.com/assets/1268976/11508502/2ca65d56-9827-11e5-88c8-4bc2cc17fab8.png)
+![screen shot 2015-12-01 at 12 29 06 pm](https://cloud.githubusercontent.com/assets/1268976/11508539/553573ba-9827-11e5-956b-e849b95e806c.png)
 
 This message means that Cypress was unable to read or find any tests in the specified file.
 
