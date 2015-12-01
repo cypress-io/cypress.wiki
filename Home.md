@@ -80,6 +80,9 @@
 | ----|---------|--------------|----|---------|------
 | [React TodoMVC](https://github.com/cypress-io/examples-react-travis-ci) | Node | React | Travis CI | *default* | Compares TodoMVC vs Cypress
 
+## Errors
+- [Sorry, there's something wrong with this file](errors#sorry-theres-something-wrong-with-this-file)
+
 ## Commands
 ##### Querying
 * [get](get)
