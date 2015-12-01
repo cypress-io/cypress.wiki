@@ -1,3 +1,5 @@
+Use `cy.viewport` to control the screen size of your application.
+
 ### [cy.viewport( *width*, *height* )](#usage)
 
 Resizes the viewport to the specified dimensions in pixels.
