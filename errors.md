@@ -1,6 +1,6 @@
 ## Errors
 - [Sorry, there's something wrong with this file](#sorry-theres-something-wrong-with-this-file)
-- [Cypress cannot run commands outside a running test](#cypress-cannot-run-commands-outside-a-running-test)
+- [Cypress cannot execute commands outside a running test](#cypress-cannot-execute-commands-outside-a-running-test)
 
 ## Sorry, there's something wrong with this file
 
@@ -19,7 +19,7 @@ You'll also get this message if you've just created an empty file, and have not 
 
 *TODO: we should not display this message if the file is empty, and instead provide a more accurate error message*
 
-## Cypress cannot run commands outside a running test
+## Cypress cannot execute commands outside a running test
 
 This message means you tried to execute one or more Cypress commands outside of a currently running test. Cypress has to be able to associate commands to a specific test, which is why this is an error.
 
