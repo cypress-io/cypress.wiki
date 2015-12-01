@@ -1,4 +1,7 @@
 ## Errors
+
+Errors which require additional explanation are listed here.
+
 - [Sorry, there's something wrong with this file](#sorry-theres-something-wrong-with-this-file)
 - [Cypress cannot execute commands outside a running test](#cypress-cannot-execute-commands-outside-a-running-test)
 
