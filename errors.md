@@ -21,6 +21,8 @@ You'll also get this message if you've just created an empty file, and have not 
 
 ## Cypress cannot execute commands outside a running test
 
+![screen shot 2015-12-01 at 12 45 55 pm](https://cloud.githubusercontent.com/assets/1268976/11508983/8563b478-9829-11e5-85ef-3a7c73b8857d.png)
+
 This message means you tried to execute one or more Cypress commands outside of a currently running test. Cypress has to be able to associate commands to a specific test, which is why this is an error.
 
 Typically this happens accidentally, such as the following situation.
