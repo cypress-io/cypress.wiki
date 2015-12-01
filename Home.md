@@ -82,6 +82,7 @@
 
 ## Errors
 - [Sorry, there's something wrong with this file](errors#sorry-theres-something-wrong-with-this-file)
+- [Cypress cannot run commands outside a running test](errors#cypress-cannot-run-commands-outside-a-running-test)
 
 ## Commands
 ##### Querying
