@@ -58,3 +58,5 @@ Simply move those Cypress commands into an `it(...)` and everything will be ok.
 If you are purposefully writing commands outside of a test then you are doing something really weird and its almost certainly wrong. There is a better way to accomplish whatever you're trying to do. Read through the [Example Repos](examples), open an issue if you have a question, or [come talk to someone in Gitter](https://gitter.im/cypress-io/cypress).
 
 ## cy.method() failed because the element you are chaining off of has become detached or removed from the dom
+
+WIP
