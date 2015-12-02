@@ -4,7 +4,7 @@ Errors which require additional explanation are listed here.
 
 - [Sorry, there's something wrong with this file](#sorry-theres-something-wrong-with-this-file)
 - [Cypress cannot execute commands outside a running test](#cypress-cannot-execute-commands-outside-a-running-test)
-- [cy.method() failed because the element you are chaining off of has become detached or removed from the dom](#cy.method-failed-because-the-element-you-are-chaining-off-of-has-become-detached-or-removed-from-the-dom)
+- [cy.method() failed because the element you are chaining off of has become detached or removed from the dom](#cymethod-failed-because-the-element-you-are-chaining-off-of-has-become-detached-or-removed-from-the-dom)
 
 ## Sorry, there's something wrong with this file
 
