@@ -3,7 +3,7 @@
 - [Installing](#installing)
 - [Adding Projects](#adding-projects)
 - [Writing Tests](#writing-tests)
-- [Command Line](#command-line)
+- [Command Line Tools](#command-line-tools)
 - [Configuration](#configuration)
 
 ## System Requirements
@@ -100,7 +100,7 @@ Currently you can [check out the examples here](examples).
 
 <!-- talk about how to require dependencies like with unit tests -->
 
-## Command Line
+## Command Line Tools
 
 Cypress can also be orchestrated headlessly from the command line. You can use the [CLI tools](https://github.com/cypress-io/cypress-cli) to do things like:
 
