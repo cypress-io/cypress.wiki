@@ -7,7 +7,7 @@
 - [Options](commands#options)
 - [DOM Events](commands#dom-events)
 - [Page Events](commands#page-events)
-- [Extending](commands#extending)
+- [Customizing](commands#customizing)
 
 #### [Assertions](assertions)
 - [Writing an Assertion](assertions#writing-an-assertion)
