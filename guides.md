@@ -1,6 +1,6 @@
 ## Guides
 
-#### [Commands](commands)
+### [Commands](commands)
 - [Async](commands#async)
 - [Subjects](commands#subjects)
 - [Chaining](commands#chaining)
@@ -9,14 +9,14 @@
 - [Page Events](commands#page-events)
 - [Customizing](commands#customizing)
 
-#### [Assertions](assertions)
+### [Assertions](assertions)
 - [Writing an Assertion](assertions#writing-an-assertion)
 - [Available Assertions](assertions#available-assertions)
 - [Resolving Assertions](assertions#resolving-assertions)
 - [Debugging Assertions](assertions#debugging-assertions)
 - [Common Assertions](assertions#common-assertions)
 
-#### [AJAX / XHR](xhr)
+### [AJAX / XHR](xhr)
 - [Strategy](xhr#strategy)
 - [Requests](xhr#requests)
 - [Responses](xhr#responses)
@@ -24,18 +24,18 @@
 - [Waiting](xhr#waiting)
 - [Assertions](xhr#assertions)
 
-#### [Aliasing](aliasing)
+### [Aliasing](aliasing)
 - [DOM Elements](aliasing#elements)
 - [Routes](aliasing#routes)
 - [Objects](aliasing#objects)
 - [Hooks](aliasing#hooks)
 - [Properties](aliasing#properties)
 
-#### [Environment Variables](environment_variables)
+### [Environment Variables](environment_variables)
 - [Use Case](environment_variables#use-case)
 - [Setting Env Vars](environment_variables#setting-env-vars)
 
-#### [Tools](tools)
+### [Tools](tools)
 - [Mocha](tools#mocha)
 - [Chai](tools#chai)
 - [Chai-jQuery](tools#chai-jquery)
@@ -44,20 +44,20 @@
 - [Sinon-As-Promised](tools#sinon-as-promised)
 - [Utilities](tools#utilities)
 
-#### [Fixtures](fixtures)
+### [Fixtures](fixtures)
 - [What are fixtures](fixtures#what-are-fixtures)
 - [Supported Formats](fixtures#supported-formats)
 - [Fixtures vs Factories](fixtures#fixtures-vs-factories)
 - [Routing Responses](fixtures#routing-responses)
 - [Organizing](fixtures#organizing)
 
-#### [Continuous Integration](continuous-integration)
+### [Continuous Integration](continuous-integration)
 - [Requirements](continuous-integration#requirements)
 - [Supported Services](continuous-integration#supported-services)
 - [Running in CI](continuous-integration#running-in-ci)
 - [Examples](continuous-integration#examples)
 
-#### [Troubleshooting](troubleshooting)
+### [Troubleshooting](troubleshooting)
 - [Installation](troubleshooting#installation)
 
-#### [Debugging](debugging)
+### [Debugging](debugging)
