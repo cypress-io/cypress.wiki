@@ -20,7 +20,7 @@ Bugfixes:
 Features:
 - There are now [Getting Started](../wiki/getting-started) docs including configuration options for `cypress.json`
 - Cypress now silently restarts the server whenever it detects a change to `cypress.json` - meaning you no longer have to manually reboot the server for changes to be picked up.
-- There is a new `Cypress.config` interface - akin to `Cypress.env` which provides access to configuration values.
+- There is a new [`Cypress.config`](config) interface - akin to `Cypress.env` which provides access to configuration values.
 
 Bugfixes:
 - Setup/Teardown code was not properly running on nested mocha `before`hooks which caused the error: `The XHR server is unavailable or missing...`. Fixes [#80](../issues/80) and [#86](../issues/86).
