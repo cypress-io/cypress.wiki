@@ -66,7 +66,7 @@ Cypress immediately errors because it cannot operate or interact with "dead" ele
 Understanding how this happens is very important - and it is quite easy to prevent. Let's investigate.
 
 ```html
-// your app HTML
+<!-- your app HTML -->
 <body>
   <div id="parent">
     <button>click me</button>
