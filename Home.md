@@ -194,6 +194,9 @@
 ##### Environment Variables
 * [Cypress.env](env)
 
+##### Configuration Options
+* [Cypress.config](config)
+
 ##### Custom Commands
 * [Cypress.addParentCommand](custom_commands#add-parent-command)
 * [Cypress.addChildCommand](custom_commands#add-child-command)
