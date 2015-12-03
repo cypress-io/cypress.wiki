@@ -59,4 +59,67 @@ If you are purposefully writing commands outside of a test then you are doing so
 
 ## cy.method() failed because the element you are chaining off of has become detached or removed from the dom
 
-WIP
+This message means you are trying to interact with a "dead" DOM element - meaning it is either detached or completely removed from the DOM.
+
+Cypress immediately errors because it cannot operate or interact with "dead" elements - just like a real user could not possibly do this either.
+
+Understanding how this happens is very important - and it is quite easy to prevent. Let's investigate.
+
+```html
+// your app HTML
+<body>
+  <div id="parent">
+    <button>click me</button>
+  </div>
+</body>
+```
+
+```js
+// your app code
+$("button").click(function(){
+  // when the <button> is clicked
+  // we remove it from the DOM
+  $(this).remove()
+})
+```
+
+```js
+// buggy test code
+cy
+   // as soon as this click event happens the <button> 
+   // becomes removed from the DOM
+  .get("button").click()
+
+  // When cypress begins processing the 'parent' command
+  // it will immediately detect that the current subject
+  // which is the <button> is detached from the DOM and
+  // will throw the error
+  .parent() 
+```
+
+We can prevent Cypress from throwing the error by rewriting our test code:
+
+```js
+// fixed test code
+cy
+  .get("button").click()
+  
+  // simply query for the parent directly here
+  // instead of chaining off the <button> subject
+  .get("#parent")
+```
+
+The above example is an oversimplification. Let's look at a more complex example.
+
+In modern JS frameworks, DOM elements are regularly `re-rendered` - meaning that the old element is thrown away and a new one is put in its place. Because this happens so fast, it may *appear* as if nothing has changed. But if you are in the middle of executing commands it's possible the element you're interacting with has become "dead". To deal with this situation you must:
+
+- understand when your application re-renders
+- re-query for the new DOM elements
+- **guard** Cypress from executing commands until a condition is met
+
+When we say **guard** we mean writing commands in such a way that prevents Cypress from moving on until a specific condition is met. This usually means:
+
+- writing an assertion
+- waiting on an XHR
+
+
