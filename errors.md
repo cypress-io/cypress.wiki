@@ -122,4 +122,4 @@ When we say **guard** we mean writing commands in such a way that prevents Cypre
 - writing an assertion
 - waiting on an XHR
 
-
+*TODO: write more complex example using Angular*
