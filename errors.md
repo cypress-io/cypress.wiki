@@ -59,6 +59,8 @@ If you are purposefully writing commands outside of a test then you are doing so
 
 ## cy.method() failed because the element you are chaining off of has become detached or removed from the dom
 
+![screen shot 2015-12-02 at 9 55 29 pm](https://cloud.githubusercontent.com/assets/1268976/11550618/79d68542-993f-11e5-8b5f-9418dfa964c1.png)
+
 This message means you are trying to interact with a "dead" DOM element - meaning it is either detached or completely removed from the DOM.
 
 Cypress immediately errors because it cannot operate or interact with "dead" elements - just like a real user could not possibly do this either.
