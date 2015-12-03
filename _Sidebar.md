@@ -120,6 +120,9 @@
 &nbsp;&nbsp;**Environment Variables** <br>
 &nbsp;&nbsp;[- Cypress.env](env) <br>
 
+&nbsp;&nbsp;**Configuration Options** <br>
+&nbsp;&nbsp;[- Cypress.config](config) <br>
+
 &nbsp;&nbsp;**Custom Commands** <br>
 &nbsp;&nbsp;[- Cypress.addParentCommand](custom_commands#add-parent-command) <br>
 &nbsp;&nbsp;[- Cypress.addChildCommand](custom_commands#add-child-command) <br>
