@@ -3,7 +3,7 @@ Summary:
 - Though it may not look like much, this upgrade was a long time in the making. There were limitations in the way we were currently handling headless / CI builds which restricted our ability to make updates or fix bugs. Additionally CI runs would randomly crash for no good reason. We decided to split out the headless / CI process into it's own independent Chromium application which is now independently controlled, and is much more reliable. This upgrade enables us to handle CI features coming down the pipe and was necessary for moving forward.
 
 Features:
-- Upgraded `Chromium` for headless and CI runs from 41 to 45
+- Upgraded `Chromium` for headless and CI runs from `41` to `45`
 - You will now see better stack traces and errors when running headlessly / in CI. No more `undefined is not a function` errors.
 - Ported all links to use the new Cypress CDN
 - [Documentation + updates for the CLI tool](https://github.com/cypress-io/cypress-cli)
