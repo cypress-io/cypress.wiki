@@ -26,7 +26,7 @@ Bugfixes:
 - Setup/Teardown code was not properly running on nested mocha `before`hooks which caused the error: `The XHR server is unavailable or missing...`. Fixes [#80](../issues/80) and [#86](../issues/86).
 - Prevent accidental mutation of `cy.server` options when `cy.route` was provided options. Fixes [#85](../issues/85) and [#84](../issues/84).
 - Using `cy.title` would incorrectly search the `<body>` for title elements, and is now restricted to only searching in the `<head>`
-- Cross-Origin requests are now proxied by Cypress. In other words their URL's are transparently rewritten which bypasses CORS problems. This is a quick fix which should satisfy most of the problems users were having with CORS requests. However there is a much bigger change coming in `0.14.0` where the entire proxy layer will be rewritten to accommodate CORS, `window.fetch` and `domain cookies` flawlessly. As it stands Cypress is prone to errors in complex setups. 
+- Cross-Origin requests are now proxied by Cypress. In other words their URL's are transparently rewritten which bypasses CORS problems. This is a quick fix which should satisfy most of the problems users were having with CORS requests. However there is a much bigger change coming in `0.14.0` where the entire proxy layer will be rewritten to accommodate CORS, `window.fetch` and `domain cookies` flawlessly. As it stands Cypress is prone to errors in complex setups.
 
 Misc:
 - Exposed `visitTimeout` and `requestTimeout` configuration options
@@ -67,7 +67,7 @@ Bugfixes:
 ## 0.12.2 (11/01/2015)
 Features:
 - There is now a `cy.cmd` and `cy.command` method which enables you to invoke commands by their string name. This is most useful when using *namespaced* custom commands. So `Cypress.addParentCommand("dashboard.setSlider", ...)` can be accessed by `cy.cmd("dashboard.setSlider", arg1, arg2)`. (Docs have not been written yet).
-- `Environment Variable` support has been added and can be accessed in your tests with `Cypress.env`. The docs have been written [here](../wiki/environment_variables) and [here](../wiki/env).
+- `Environment Variable` support has been added and can be accessed in your tests with `Cypress.env`. The docs have been written [here](../wiki/environment-variables) and [here](../wiki/env).
 
 Misc:
 - The `URL` property on all XHR's is now completely decoded, even on URL's which were originally encoded. The reason is for easier assertions and debugging. This `URL` property is specific to Cypress and does not actually affect the underlying XHR.
@@ -182,7 +182,7 @@ Features:
 
 Bugfixes:
 - "Cannot revert DOM while tests are running" now removes itself correctly
-- Aliased DOM objects are now correctly stored on the test's `ctx` as instances of **your** jQuery (if one exists). 
+- Aliased DOM objects are now correctly stored on the test's `ctx` as instances of **your** jQuery (if one exists).
 
 Misc:
 - Updated UI styles / tests list / run all
@@ -198,7 +198,7 @@ Bugfixes:
 ## 0.11.7 (09/25/2015)
 Bugfixes:
 - The debug window now works again.
-- Changed `Linux` build strategy which fixes not saving the internal `.cy cache`. Also fixes not being able to update from the GUI. Fixes [#66](../issues/66). 
+- Changed `Linux` build strategy which fixes not saving the internal `.cy cache`. Also fixes not being able to update from the GUI. Fixes [#66](../issues/66).
 
 ## 0.11.6 (09/25/2015)
 Bugfixes:
@@ -215,7 +215,7 @@ Misc:
 
 ## 0.11.5 (09/20/2015)
 Features:
-- The `Linux` version of Cypress now works correctly for GUI Desktop versions (tested on Ubuntu Desktop). Previously it would only work headlessly in server versions. The `tray` used in OSX does not work with the `Linux`, so in `Linux` we just use a standard window + menu. 
+- The `Linux` version of Cypress now works correctly for GUI Desktop versions (tested on Ubuntu Desktop). Previously it would only work headlessly in server versions. The `tray` used in OSX does not work with the `Linux`, so in `Linux` we just use a standard window + menu.
 - Added Desktop Icon
 
 Bugfixes:
@@ -368,7 +368,7 @@ Summary:
 - Because each operating system requires a specific build of Cypress - a new CLI tool has been created which abstracts away these differences and orchestrates the Desktop App regardless of which OS you are running.
 - This [CLI tool is now published on NPM](https://www.npmjs.com/package/cypress), though the documentation still needs to be written.
 - There is now a download service to access the latest version of Cypress and previous versions.
-- Cypress aims not only to make it easier to write tests, but after you build a test harness, it will make it easier to dive into failed tests (that run in CI). This release paves the way for providing after-run results and allowing you to dive into those failures. 
+- Cypress aims not only to make it easier to write tests, but after you build a test harness, it will make it easier to dive into failed tests (that run in CI). This release paves the way for providing after-run results and allowing you to dive into those failures.
 
 Breaking Changes:
 - Due to security upgrades, adding projects in previous versions will no longer work. Upgrade and everything should be okay.
@@ -414,7 +414,7 @@ Misc:
 
 ## 0.9.4 (07/06/2015)
 Features:
-- `cy.contains`, `cy.get`, and `traversal commands` will now all log out their last known `$el` on failure. This means the `$el` will be highlight during Command Log hovering, and will display in the console on click. This should make debugging failed DOM based commands much easier. Fixes [#52](../issues/52). 
+- `cy.contains`, `cy.get`, and `traversal commands` will now all log out their last known `$el` on failure. This means the `$el` will be highlight during Command Log hovering, and will display in the console on click. This should make debugging failed DOM based commands much easier. Fixes [#52](../issues/52).
 
 Bugfixes:
 - Fixed edge case with `cy.contains` and command options `visible` and `exist` where it would always fail even though the matched element was in the correct state.
@@ -490,7 +490,7 @@ Bugfixes:
 - `cy.type` and `cy.clear` will not issue `change` events or `focus` events unnecessary when chaining together multiple actions which do not change the element or cause it to lose focus. Fixes [#47](../issues/47).
 
 ## 0.8.0 (06/26/2015)
-Summary: 
+Summary:
 - `cy.type` now implements all DOM events to simulate every aspect of typing on a real keyboard
 - All of the [type docs have been updated](type) to reflect these changes
 
@@ -700,7 +700,7 @@ Bugfixes:
 
 ## 0.6.1 (05/15/2015)
 Bugfixes:
-- Using the `length` option in traversal commands works properly now. Fixes [#38](../issues/38) 
+- Using the `length` option in traversal commands works properly now. Fixes [#38](../issues/38)
 - Command logging now works even if no `cy` commands have been issued. Fixes [#37](../issues/37)
 
 Misc:
@@ -789,7 +789,7 @@ Features:
 - `cy.server` now accepts a `respond` option which can turn off automatic responding to requests
 - `cy.route` now accepts a `delay` option which overrides the delay option set in `cy.server` to just matched requests
 - `cy.route` now accepts a `respond` option which will turn off automatic responding to just matched requests
-- Fixes [#14](../issues/14) 
+- Fixes [#14](../issues/14)
 - `cy.wait` now accepts an alias property called `request`. Example: `cy.wait("@getUsers.request")` which will resolve once the XHR is initially requested, before it is responded to.  This allows you to test things when a request is in flight.
 - Added `cy.respond` command which will respond to all pending requests when `{respond: false}` is set in the `server` or `route`
 - `cy.debug` now displays pending requests and completed requests
@@ -804,13 +804,13 @@ Features
 - During an update Cypress will now display the updating message in the same coordinates as when the app was open by clicking the tray icon
 - After an update Cypress will now open back up and show itself in these same coordinates
 - `cy.wait` can now accept an array of route aliases which will wait until all have completed.  This array of resolved XHRs will become the next subject.
-- Each time an alias in used with a `cy.wait`, Cypress will not resolve until the Nth request matching the routing alias responds.  Fixes [#4](../issues/4) 
+- Each time an alias in used with a `cy.wait`, Cypress will not resolve until the Nth request matching the routing alias responds.  Fixes [#4](../issues/4)
 - `cy.get` has been upgraded to accept a routing alias.  By default it will yield the last matched request, but also supports special alias properties which return a different request or potentially an array of requests.
 
 ## 0.5.8 (04/24/2015)
 Features:
 - `cy.as` can now alias primitives and objects other than routes or DOM
-- `cy.as` automatically assigns this alias to `runnable.ctx` which makes it available synchronously 
+- `cy.as` automatically assigns this alias to `runnable.ctx` which makes it available synchronously
 - `cy.as` blacklists several reserved words and will throw if you attempt to alias as one of them
 - `cy.get` can now accept all alias types and will display the labels in the UI differently based on the alias type
 - Cypress now displays a message when the Desktop App update is actually being applied instead of doing nothing and looking like its crashed
@@ -830,7 +830,7 @@ Features:
 - The insanity that is URL parsing to figure out absolute, relative, absolute-path-relative, http, sub domains, and local files should work in most cases. In other words, Cypress has implemented the vast majority of url parsing based on the [w3c URL spec](http://www.w3.org/TR/url-1/#url-parsing).
 
 Bugfixes:
-- Prevent reverting the DOM while tests are running. Fixes [#28](../issues/28) 
+- Prevent reverting the DOM while tests are running. Fixes [#28](../issues/28)
 - Fix edge case with forced focusing / blurring an element when document is not in focus and the element is no longer in the DOM
 - Visiting relative paths which are served from your file system works again
 - Visiting absolute paths in the iframe now displays the correct URL in the address bar again
@@ -978,7 +978,7 @@ Features:
 - `cy.visit` now detects a local url.  `localhost`, `0.0.0.0`, `127.0.0.1` can omit the `http://` protocol
 
 Bugfixes:
-- `cy.contains` now properly escape quotes in the text 
+- `cy.contains` now properly escape quotes in the text
 - `cy.visit` now inserts a trailing slash intelligently into the correct `path` position (not after query params or hashes)
 - `cy.visit` will no longer log 2 failed commands on error
 - Hovering on commands which delay resolving their $el will now properly highlight again
@@ -992,7 +992,7 @@ Misc:
 ## 0.3.12 (03/26/2015)
 Bugfixes:
 - Aliases which replay their commands will no longer break the current chain and therefore not unintentionally null our their subject for the next command
-- Highlighting $el's on DOM restore now works again 
+- Highlighting $el's on DOM restore now works again
 - Asserting against `cy.focused` will indent command logs now
 - Prevent failed `cy.should` and `cy.to` from outputting a second error'd command log
 - Removed memory leaks surrounding mocha runner

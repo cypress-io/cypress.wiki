@@ -1,10 +1,10 @@
-#### **New to Cypress?** [Read about environment variables first.](environment_variables)
+#### **New to Cypress?** [Read about environment variables first.](environment-variables)
 
 ***
 
 `Cypress.env` allows you to `get` and `set` your environment variables.
 
-This document covers the API for consuming your environment variables *in your tests*. The [Environment Variable](environment_variables) guide explains the 4 ways you can set them *outside of your tests*.
+This document covers the API for consuming your environment variables *in your tests*. The [Environment Variable](environment-variables) guide explains the 4 ways you can set them *outside of your tests*.
 
 ### [Cypress.env()](#no-arguments-usage)
 
@@ -132,7 +132,7 @@ Methods on `cy` are local and specific to a single test. Side effects from `cy` 
 
 #### Why would I ever need to use environment variables?
 
-The [Environment Variables](environment_variables) guide explains common use cases.
+The [Environment Variables](environment-variables) guide explains common use cases.
 
 ***
 
@@ -140,4 +140,4 @@ The [Environment Variables](environment_variables) guide explains common use cas
 
 Yes. You can do that and much more.
 
-The [Environment Variables](environment_variables) guide explains the 4 ways you can set environment variables for your tests.
+The [Environment Variables](environment-variables) guide explains the 4 ways you can set environment variables for your tests.
