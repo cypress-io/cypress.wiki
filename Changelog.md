@@ -1,3 +1,23 @@
+## 0.13.0 (12/9/2015)
+Summary:
+- Though it may not look like much, this upgrade was a long time in the making. There were limitations in the way we were currently handling headless / CI builds which restricted our ability to make updates or fix bugs. Additionally CI runs would randomly crash for no good reason. We decided to split out the headless / CI process into it's own independent Chromium application which is now independently controlled, and is much more reliable. This upgrade enables us to handle CI features coming down the pipe and was necessary for moving forward.
+
+Features:
+- Upgraded `Chromium` for headless and CI runs from 41 to 45
+- You will now see better stack traces and errors when running headlessly / in CI. No more `undefined is not a function` errors.
+- Ported all links to use the new Cypress CDN
+- [Documentation + updates for the CLI tool](https://github.com/cypress-io/cypress-cli)
+
+Bugfixes:
+- New chromium upgrade prevents synchronous XHR freezes
+- New chromium upgrade fixes situation where extremely long CI runs would sometimes randomly crash
+- Fixed problem with rewriting content on elements which contained `<svg>` elements
+
+Breaking changes:
+- Temporarily ignoring the `--reporter` option for headless / CI runs
+- Accessing `window.history.go()`, `window.history.back()`, `window.history.forward()` will throw an error when running headlessly / CI. This is a regression that will be fixed - hopefully very soon.
+- While this new Chromium application passes our internal tests, it may crop up other regressions we aren't aware of. If you're experiencing different behavior in CI vs running locally in Chrome, this may be an indication of these. 
+
 ## 0.12.8 (12/2/2015)
 Features:
 - There is now a new [Errors Page](errors) which will provide additional explanation when you are getting errors from Cypress. These errors will be directly linked to (like how Angular provides errors).
