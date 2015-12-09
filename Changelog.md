@@ -14,7 +14,7 @@ Bugfixes:
 - Fixed problem with rewriting content on elements which contained `<svg>` elements
 
 Breaking changes:
-- Temporarily ignoring the `--reporter` option for headless / CI runs
+- Temporarily ignoring the `--reporter` option for headless / CI runs. Currently it is locked to the `spec` reporter, which is the default. This will be fixed in the next few patch releases.
 - Accessing `window.history.go()`, `window.history.back()`, `window.history.forward()` will throw an error when running headlessly / CI. This is a regression that will be fixed - hopefully very soon.
 - While this new Chromium application passes our internal tests, it may crop up other regressions we aren't aware of. If you're experiencing different behavior in CI vs running locally in Chrome, this may be an indication of these. 
 
