@@ -6,7 +6,7 @@ Bugfixes:
 - Prevent headless / CI from throwing errors on `history.pushState` and `history.replaceState`.
 - Prevent edge case where `aliasing` in the command log was aliasing the wrong command
 - Prevent XHR's from throwing errors on `arraybuffer` content. Properly set `xhr.responseBody` for `XML`, `blob`, and `arraybuffer`.
-- Headless running is now fixed in OSX. This was due to a bug with app signing + unzipping via the CLI. In `0.13.0` you could not run tests headlessly in OSX.
+- Headless running is now fixed in OSX. This was due to a bug with app signing + unzipping via the CLI.
 
 ## 0.13.0 (12/9/2015)
 Summary:
