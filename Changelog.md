@@ -1,3 +1,13 @@
+## 0.13.1 (12/11/2015)
+Notes:
+- We are aware of issues running in CI with Linux builds, and are working through those issues.
+
+Bugfixes:
+- Prevent headless / CI from throwing errors on `history.pushState` and `history.replaceState`.
+- Prevent edge case where `aliasing` in the command log was aliasing the wrong command
+- Prevent XHR's from throwing errors on `arraybuffer` content. Properly set `xhr.responseBody` for `XML`, `blob`, and `arraybuffer`.
+- Headless running is now fixed in OSX. This was due to a bug with app signing + unzipping via the CLI. In `0.13.0` you could not run tests headlessly in OSX.
+
 ## 0.13.0 (12/9/2015)
 Summary:
 - Though it may not look like much, this upgrade was a long time in the making. There were limitations in the way we were currently handling headless / CI builds which restricted our ability to make updates or fix bugs. Additionally CI runs would randomly crash for no good reason. We decided to split out the headless / CI process into it's own independent Chromium application which is now independently controlled, and is much more reliable. This upgrade enables us to handle CI features coming down the pipe and was necessary for moving forward.
