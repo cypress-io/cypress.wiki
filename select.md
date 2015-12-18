@@ -10,6 +10,19 @@ Selects an option within a `<select>` element based on the value of the option.
 
 ***
 
+### [cy.select( *text*, *options* )](#options-usage)
+### [cy.select( *value*, *options* )](#options-usage)
+
+Select supports these options:
+
+Option | Default | Notes
+--- | --- | ---
+force | false | Forces select, disables error checking prior to select
+timeout | 4000 | Total time to retry the select
+interval | 50 | Interval which to retry a select
+
+***
+
 ## Text Usage
 
 #### Select the option with the text `apples`
