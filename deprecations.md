@@ -2,6 +2,9 @@
 
 Deprecations which require additional explanation are listed here.
 
-- [Passing {stub: false} to cy.server() is deprecated](#sorry-theres-something-wrong-with-this-file)
+- [Passing cy.server({stub: false}) is now deprecated](#)
+- [Passing cy.server({stub: false}) is now deprecated](#)
 
-## Passing {stub: false} to cy.server() is deprecated
+## Passing cy.server({stub: false}) is now deprecated
+
+## Passing cy.route({stub: false}) is now deprecated
