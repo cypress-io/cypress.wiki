@@ -135,3 +135,5 @@
 &nbsp;&nbsp;[- Cypress.Cookies.debug](cookies#debug-usage) <br>
 &nbsp;&nbsp;[- Cypress.Cookies.preserveOnce](cookies#preserve-usage) <br>
 &nbsp;&nbsp;[- Cypress.Cookies.defaults](cookies#defaults-usage) <br>
+---
+###[Deprecations](deprecations)
