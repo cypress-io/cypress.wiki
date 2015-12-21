@@ -272,3 +272,4 @@ When clicking on `XHR Stub` within the command log, the console outputs the foll
 ## Related
 1. [server](server)
 2. [wait](wait)
+3. [as](as)
