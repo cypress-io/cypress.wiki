@@ -8,9 +8,13 @@ Use `cy.route` to route responses to matching requests.
 
 Set a route matching the specific `url` which is not stubbed but can be waited on later.
 
+***
+
 ### [cy.route( *method*, *url* )](#method-and-url-usage)
 
 Set a route matching the specific `method` and `url` which is not stubbed but can be waited on later.
+
+***
 
 ### [cy.route( *url*, *response* )](#url-and-response-usage)
 
