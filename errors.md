@@ -147,3 +147,5 @@ If you'd like to override these built-in checks simply provide `{force: true}` t
 // and force the action to happen
 cy.get("button").click({force: true}).
 ```
+
+Be careful with this option. It's possible to force your tests to pass but your feature may actually be failing.
