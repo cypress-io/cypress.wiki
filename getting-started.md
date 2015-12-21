@@ -119,7 +119,8 @@ Option | Default | Notes
 baseUrl | null | Prefixes [`cy.visit`](visit) with a base url.
 commandTimeout | 4000 | Time to wait until normal commands time out
 visitTimeout | 30000 | Time to wait until [`cy.visit`](visit) times out
-requestTimeout | 20000 | Time to wait until [`cy.request`](request) times out
+requestTimeout | 5000 | Time to wait for an XHR request for [`cy.wait`](wait)
+responseTimeout | 20000 | Time to wait until a response for [`cy.request`](request) and [`cy.wait`](wait)
 testFolder | `/tests` | Where Cypress will look for test files
 fixturesFolder | `/tests/_fixtures` | Where Cypress will look for fixture files
 supportFolder | `/tests/_support` | Where Cypress will auto load support files
