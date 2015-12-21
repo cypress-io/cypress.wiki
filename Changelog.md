@@ -8,7 +8,7 @@ Bugfixes:
 - Added cache buster to test files which forces them to be reloaded in the `Sources` panel after making modifications. In previous versions when test files were live reloaded Chrome would not display their new contents due to a bug in Dev Tools. We've now worked around this issue.
 
 Misc:
-- Removed `{stub: false}` option from `cy.server()` and `cy.route()`. Cypress will now log a warning when you use the this option. Removing this option helps simplify the API because now Cypress can figure out whether you really want to stub the route based on whether you've provided a response or not. If you have not provided a response, the default behavior will be to not stub. If you do provide a response, Cypress will stub the route.
+- Removed `{stub: false}` option from `cy.server()` and `cy.route()`. Cypress will now log a deprecation warning when you use the this option. Removing this option helps simplify the API because now Cypress can figure out whether you really want to stub the route based on whether you've provided a response or not. If you have not provided a response, the default behavior will be to not stub. If you do provide a response, Cypress will stub the route.
 - Repurposed `requestTimeout` to now mean the time we wait for an XHR to be requested. Changed `cy.request` to now use `responseTimeout` configuration value.
 - Updated many error messages to be more consistent.
 - Added special error messages when elements can not have actions applied to them with a suggestion to use `{force: true}`.
