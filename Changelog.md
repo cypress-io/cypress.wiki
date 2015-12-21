@@ -4,7 +4,7 @@ Features:
 - `cy.wait` has been upgraded to now use two separate `timeout` values. In previous versions `cy.wait` used the `commandTimeout` and would automatically time out if the XHR did not achieve a response in that time frame. Now `cy.wait` will go through two independent timeout phases. At first `cy.wait` will wait for an XHR to be requested which matches its route. It will wait up to the value configured with `requestTimeout` (default 5000ms). After it sees a matching request it will then go into `response` waiting mode. It will wait up to the value configured with `responseTimeout` (default 20000ms). When `cy.wait` fails you now receive a much better error message indicating exactly which phase failed. Whether a request was never sent out, or whether it timed out waiting for a response. This gives you the best of both worlds and prevents situations where Cypress was timing out on slow servers. By creating new configuration values: `requestTimeout` and `responseTimeout` you can now directly control this behavior without affecting other regular commands.
 
 Bugfixes:
-- Prevent removed trailing new lines on fixtures after formatting
+- Prevent removing trailing new lines on fixtures after formatting
 - Added cache buster to test files which forces them to be reloaded in the `Sources` panel after making modifications. In previous versions when test files were live reloaded Chrome would not display their new contents due to a bug in Dev Tools. We've now worked around this issue.
 
 Misc:
