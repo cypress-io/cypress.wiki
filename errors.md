@@ -133,3 +133,15 @@ You will see a variation of this message for 3 different reasons:
 - the element is not visible
 - the element is being covered by another element
 - the element's center is hidden from view
+
+By default Cypress runs several calculations to ensure the element can actually be interacted with like a real user would.
+
+If you're seeing this error, the solution should be fairly obvious. You may need to add  **command guards** due to a timing or animation issue. There are have been situations where edge cases crop up where Cypress does not correctly allow you to interact with an element which should be interactive. If that's the case simply [open an issue](../issues) or force the action to happen.
+
+If you'd like to override these built-in checks simply provide `{force: true}` to the action itself. Refer to the document for each command for additional use cases and details.
+
+```js
+// we ignore the built in error checking
+// and force the action to happen
+cy.get("button").click({force: true}).
+```
