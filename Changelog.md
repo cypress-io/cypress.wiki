@@ -1,6 +1,6 @@
 ## 0.13.2 (12/20/2015)
 Notes:
-- *Docs have not yet been updated for the new features*
+- Docs have been updated for [cy.wait](wait), [cy.route](route), [cy.server](server) to reflect these changes.
 
 Features:
 - Added `responseTimeout` configuration value.
