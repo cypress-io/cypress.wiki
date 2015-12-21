@@ -34,16 +34,16 @@ Set a route matching the `method` and `url` stubbed with the supplied `response`
 
 Pass in an object containing the following key/values.
 
-| Option | Default |
-| ------ | ------- |
-|`method`|      GET|
-|`url`|         null|
-|`status`|      200|
-|`response`|    null|
-|`headers`|     null|
-|`delay`|       null|
-|`onRequest`|   null|
-|`onResponse`|   null|
+Option | Default | Notes
+--- | --- | ---
+method | GET | method to match against requests
+url    | null | string or regexp url to match against request urls
+response | null | response body when stubbing roues
+status | 200 | response status code when stubbing routes
+delay | 0 | delay for stubbed responses
+headers | null | response headers for stubbed routes
+onRequest | null | callback function when a request is sent
+onResponse | null | callback function when a response is returned
 
 ***
 
