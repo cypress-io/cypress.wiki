@@ -127,7 +127,7 @@ When we say **guard** we mean writing commands in such a way that prevents Cypre
 
 *TODO: write more complex example using Angular*
 
-## cy.method() failed failed because the element cannot be interacted with
+## cy.method() failed because the element cannot be interacted with
 
 You will see a variation of this message for 3 different reasons:
 - the element is not visible
