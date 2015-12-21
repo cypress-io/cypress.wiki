@@ -91,6 +91,7 @@ cy
   .route(/users/).as("getUsers")
   .route(/activities/).as("getActivities")
   .route(/comments/).as("getComments")
+  .visit("/dashboard")
   .wait(["@getUsers", "@getActivities", "getComments"])
   .then(function(xhrs){
     // xhrs will now be an array of matching XHR's
