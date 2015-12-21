@@ -5,6 +5,7 @@ Errors which require additional explanation are listed here.
 - [Sorry, there's something wrong with this file](#sorry-theres-something-wrong-with-this-file)
 - [Cypress cannot execute commands outside a running test](#cypress-cannot-execute-commands-outside-a-running-test)
 - [cy.method() failed because the element you are chaining off of has become detached or removed from the dom](#cymethod-failed-because-the-element-you-are-chaining-off-of-has-become-detached-or-removed-from-the-dom)
+- [cy.method() failed failed because the element cannot be interacted with](#foo)
 
 ## Sorry, there's something wrong with this file
 
@@ -125,3 +126,10 @@ When we say **guard** we mean writing commands in such a way that prevents Cypre
 - waiting on an XHR
 
 *TODO: write more complex example using Angular*
+
+## cy.method() failed failed because the element cannot be interacted with
+
+You will see a variation of this message for 3 different reasons:
+- the element is not visible
+- the element is being covered by another element
+- the element's center is hidden from view
