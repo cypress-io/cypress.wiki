@@ -1,3 +1,7 @@
+#### **New to Cypress?** [Read about XHR strategy first.](xhr)
+
+***
+
 ### [cy.wait( *number* )](#number-usage)
 
 Wait a specific amount of `ms` before resolving and continuing onto the next command.
@@ -6,7 +10,13 @@ Wait a specific amount of `ms` before resolving and continuing onto the next com
 
 ### [cy.wait( *alias* )](#alias-usage)
 
-wait until the `nth` request matches this route alias
+Wait until the matching aliased XHR has a response.
+
+***
+
+### [cy.wait( *\[alias1*, *alias2*, *alias3\]* )](#alias-array-usage)
+
+Wait for an array of aliases to have responses.
 
 ***
 
@@ -21,13 +31,87 @@ cy.wait(500)
 
 ## Alias Usage
 
+#### Wait for a specific XHR to finish
+
 ```js
-// Wait for the route aliased as `getAccount` to respond.
+// Wait for the route aliased as `getAccount` to respond
+// without actually changing or stubbing its response
 cy
   .server()
   .route(/accounts\/d+/).as("getAccount")
   .visit("/accounts/123")
-  .wait("@getAccount")
+  .wait("@getAccount").then(function(xhr){
+    // we can now access the low level xhr
+    // which contains the request body,
+    // response body, status, etc
+  })
+```
+
+#### Wait automatically increments responses
+
+```js
+// each time we cy.wait() for an alias Cypress will
+// wait for the next nth matching request
+cy
+  .server()
+  .route(/books/, []).as("getBooks")
+  .get("#books").type("Grendel")
+
+  // wait for the first response to finish
+  .wait("@getBooks")
+
+  // the results should be empty because we
+  // responded with an empty array first
+  .get("#book-results").should("be.empty")
+
+  // now re-route the books endpoint and force it to
+  // have a response this time
+  .route(/books/, [{name: "Emperor of all maladies"}])
+
+  .get("#books").type("Emperor of")
+
+  // now when we wait for 'getBooks' again Cypress will
+  // automatically know to wait for the 2nd response
+  .wait("@getBooks")
+
+  // we responded with 1 book item so now we should
+  // have one result
+  .get("#book-results").should("have.length", 1)
+```
+
+***
+
+## Alias Array Usage
+
+You can pass an array of aliases which will be waited on before resolving.
+
+```js
+cy
+  .server()
+  .route(/users/).as("getUsers")
+  .route(/activities/).as("getActivities")
+  .route(/comments/).as("getComments")
+  .wait(["@getUsers", "@getActivities", "getComments"])
+  .then(function(xhrs){
+    // xhrs will now be an array of matching XHR's
+    // xhrs[0] <-- getUsers
+    // xhrs[1] <-- getActivities
+    // xhrs[2] <-- getComments
+  })
+```
+
+You could also use the [`spread`](spread) command here to spread out this array into multiple arguments.
+
+```js
+cy
+  .server()
+  .route(/users/).as("getUsers")
+  .route(/activities/).as("getActivities")
+  .route(/comments/).as("getComments")
+  .wait(["@getUsers", "@getActivities", "getComments"])
+  .spread(function(getUsers, getActivities, getComments){
+    // each XHR is now an individual argument
+  })
 ```
 
 ***
@@ -40,7 +124,7 @@ cy
   .route("PUT", /users/, {}).as("userPut")
   .get("form").submit()
   .wait("@userPut")
-    .its("url").should("contain", "users")
+    .its("url").should("include", "users")
 ```
 
 The commands above will display in the command log as:

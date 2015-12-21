@@ -4,9 +4,17 @@
 
 Use `cy.route` to route responses to matching requests.
 
+### [cy.route( *url* )](#url-usage)
+
+Set a route matching the specific `url` which is not stubbed but can be waited on later.
+
+### [cy.route( *method*, *url* )](#method-and-url-usage)
+
+Set a route matching the specific `method` and `url` which is not stubbed but can be waited on later.
+
 ### [cy.route( *url*, *response* )](#url-and-response-usage)
 
-Set a route matching the `url` with the supplied `response`.
+Set a route matching the `url` stubbed with the supplied `response`.
 
 By default this will match `GET` request methods.
 
@@ -14,7 +22,7 @@ By default this will match `GET` request methods.
 
 ### [cy.route( *method*, *url*, *response* )](#method-url-and-response-usage)
 
-Set a route matching the `method` and `url` with the supplied `response`.
+Set a route matching the `method` and `url` stubbed with the supplied `response`.
 
 ***
 
@@ -24,15 +32,51 @@ Pass in an object containing the following key/values.
 
 | Option | Default |
 | ------ | ------- |
-|`method`|      "GET"|
+|`method`|      GET|
 |`url`|         null|
-|`response`|    null|
 |`status`|      200|
-|`headers`|     {}|
-|`contentType`| "application/json"|
-|`delay`|       (inherited from `cy.server` **delay** option)|
-|`onRequest`|   function(){}|
-|`onResponse`|   function(){}|
+|`response`|    null|
+|`headers`|     null|
+|`delay`|       null|
+|`onRequest`|   null|
+|`onResponse`|   null|
+
+***
+
+## Url Usage
+
+#### Wait on non-stubbed XHR's by url
+
+```js
+// by not passing a response to the route
+// Cypress will pass this request through
+// without stubbing it - but still allow
+// us to wait for it later
+cy
+  .server()
+  .route(/users/).as("getUsers")
+  .visit("/users")
+  .wait("@getUsers")
+```
+
+***
+
+## Method and Url Usage
+
+#### Wait on non-stubbed XHR's by method + url
+
+```js
+// by not passing a response to the route
+// Cypress will pass this request through
+// without stubbing it - but still allow
+// us to wait for it later
+cy
+  .server()
+  .route("POST", /users/).as("postUser")
+  .visit("/users")
+  .get("#first-name").type("Brian{enter}")
+  .wait("@postUser")
+```
 
 ***
 
@@ -40,20 +84,32 @@ Pass in an object containing the following key/values.
 
 #### Url as a string
 
+When passing a `string` as the `url`, the XHR's URL must match exactly what you've written.
+
 ```js
 cy
   .server()
-  .route("/users", {id: 1, name: "Brian"})
+  .route("/users", [{id: 1, name: "Brian"}])
 ```
 
 ***
 
-#### Url as a regex
+#### Url as a regexp
+
+When passing a `regexp` as the `url`, the XHR's url will be tested against this regular expression and will apply if it passes.
 
 ```js
 cy
   .server()
-  .route(/users\/\d+/, {errors: ["name can't be blank"]})
+  .route(/users\/\d+/, {id: 1, name: "Randall"})
+```
+
+```js
+// Application Code
+
+$.get("/users/1337", function(data){
+  console.log(data) // => {id: 1, name: "Randall"}
+})
 ```
 
 ***
@@ -95,8 +151,6 @@ The above application code will issue **3** AJAX requests.
 1. The `GET /users` will match our 1st route, it will respond with 200 and the array of users.
 2. The `POST /messages` will match our 2nd route, it will respond with 200 with the message object.
 3. The `GET /updates` did not match any routes, and its response automatically sent back a **404** with an empty response body.
-
-All of these responses were **automatically** responded to after `10ms` which is the default delay.
 
 ***
 
@@ -146,7 +200,7 @@ cy
 
 ***
 
-#### Setting a delay for one specific route
+#### Setting a delay for a specific route
 
 You can optionally pass in a delay option which will cause a delay (in ms) to the response for matched requests. The example below will cause the response to be delayed by 3 secs.
 
@@ -167,19 +221,25 @@ cy.route({
 
 By default, **all** requests which do not match a route will automatically be handed back:
 
-- Status: `404`
-- Response: `""`
-- Headers: `{}`
+Status | Body | Headers
+--- | --- | ---
+404 | "" | null
+
+If you'd like to disable this behavior you need to pass:
+
+```js
+cy.server({force404: false})
+```
+
+You can [read more about this here.](server#prevent-sending-404s-to-unmatched-requests)
 
 ***
 
-#### Responses are automatically JSON.stringify()
+#### Response Headers are automatically set
 
-By default, passing an `object literal` as the `response` will go through `JSON.stringify()` before being handed off as the actual response.
+By default, Cypress will automatically set `Content-Type` and `Content-Length` based on what your `response body` looks like.
 
-In other words, you don't have to worry about converting between JSON and basic object literals. Just set your response and Cypress will figure out the conversion.
-
-If you pass a string instead of an object, it is passed on as is without being transformed.
+If you'd like to override this, explicitly pass in `headers` as an `object literal`.
 
 ***
 
@@ -187,9 +247,9 @@ If you pass a string instead of an object, it is passed on as is without being t
 
 ```js
 cy
-  .route(/^\/company/, "fixture:company").as("companyGet")
-  .route(/^\/roles/, "fixture:roles").as("rolesGet")
-  .route(/^\/users\/\d+$/, "fixture:user").as("userGet")
+  .route(/company/,    "fixture:company").as("companyGet")
+  .route(/roles/,      "fixture:roles").as("rolesGet")
+  .route(/users\/\d+/, "fixture:user").as("userGet")
 ```
 
 The commands above will display in the command log as:

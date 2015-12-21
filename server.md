@@ -28,7 +28,6 @@ headers | null | Default response Headers
 response | null | Default response Body
 onRequest | null | Default callback function when a request is sent
 onResponse | null | Default callback function when a response is returned
-stub | true | Whether cy.routes should stub responses
 
 And these options control the behavior of the server affecting all requests.
 
@@ -68,7 +67,6 @@ By default `cy.route` inherits its options from `cy.server`. Passing any of the 
 - response
 - onRequest
 - onResponse
-- stub
 
 ```js
 cy
@@ -137,39 +135,7 @@ $(function(){
 })
 ```
 
-***
-
-#### Turn off all route stubbing for all routes
-
-Typically when you turn on `cy.server` you're going to stub responses, wait on responses, and make assertions. However you can still get all the benefits of being able to **wait** and **assert** on XHR objects without stubbing or modifying the responses at all.
-
-```js
-cy
-  .server({stub: false})
-  .route("PUT", /todos/).as("updateTodo")
-  .visit("/todos")
-  .get("#todo").type("foo{enter}")
-  .wait("@updateTodo")
-    .its("requestBody").should("deep.eq", {todo: "foo"})
-```
-
-In this example above we still used a `cy.route` and aliased it, but by passing `{stub: false}` to the server we've preventing actually stubbing or modifying the response. Note that we still were able to `wait` for the request, and make assertions about the underlying `XHR` object.
-
-`cy.routes` simply inherit the default options from `cy.server`, so this is the same thing as below:
-
-```js
-cy
-  .server()
-  .route({
-    method: "PUT",
-    url: /todos/,
-    stub: false
-  }).as("updateTodo")
-  .visit("/todos")
-  .get("#todo").type("foo{enter}")
-  .wait("@updateTodo")
-    .its("requestBody").should("deep.eq", {todo: "foo"})
-```
+<!-- COULD USE A PICTURE HERE -->
 
 ***
 

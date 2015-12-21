@@ -15,8 +15,8 @@ Create an alias to be used later.
 ```javascript
 cy
   .route("PUT", /^\/users\/\d+/, "fixture:user").as("userPut")
-    .get("form").submit().wait("@userPut")
-      .its("url").should("contain", "users")
+  .get("form").submit().wait("@userPut")
+    .its("url").should("contain", "users")
 
 ```
 
