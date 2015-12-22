@@ -233,7 +233,9 @@ XHR's which indicate `(XHR)` have not been stubbed and were passed directly thro
 
 Additionally Cypress logs this to the console when you click on the command log. It will indicate whether a request was stubbed, which url it matched, or that it did not match any routes.
 
-![screen shot 2015-12-21 at 7 22 23 pm](https://cloud.githubusercontent.com/assets/1268976/11944949/71193908-a818-11e5-8909-aa0c118cd9be.png)
+![screen shot 2015-12-21 at 7 22 23 pm](https://cloud.githubusercontent.com/assets/1268976/11945010/0358123a-a819-11e5-9080-f4e0abf8aaa3.png)
+
+Even the `Initiator` is included which is a stack trace of what caused the XHR to be sent.
 
 ***
 
