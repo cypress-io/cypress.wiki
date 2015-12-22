@@ -221,6 +221,22 @@ cy.route({
 
 ## Notes
 
+#### Understanding Stubbed vs Regular XHR's
+
+Cypress indicates whether an XHR was sent back a stubbed response vs actually going out to your server.
+
+XHR's which indicate `(XHR STUB)` have been stubbed and their response, status, headers, and delay have been controlled by your matching `cy.route`.
+
+XHR's which indicate `(XHR)` have not been stubbed and were passed directly through to your server.
+
+![screen shot 2015-12-21 at 7 03 57 pm](https://cloud.githubusercontent.com/assets/1268976/11944790/9b3fe2d8-a816-11e5-9e90-7405555d0c58.png)
+
+Additionally Cypress logs this to the console when you click on the command log. It will indicate whether a request was stubbed, which url it matched, or that it did not match any routes.
+
+![screen shot 2015-12-21 at 7 22 23 pm](https://cloud.githubusercontent.com/assets/1268976/11944949/71193908-a818-11e5-8909-aa0c118cd9be.png)
+
+***
+
 #### Requests which don't match a route
 
 By default, **all** requests which do not match a route will automatically be handed back:
@@ -239,6 +255,22 @@ You can [read more about this here.](server#prevent-sending-404s-to-unmatched-re
 
 ***
 
+#### Using Fixtures as Responses
+
+Instead of writing a response inline you can automatically connect a response with a fixture.
+
+```js
+cy
+  .server()
+  .route(/posts/, "fixture:logo.png").as("getLogo")
+  .route(/users/, "fixture:users/all.json").as("getUsers")
+  .route(/admin/, "fixtures:users/admin.json").as("getAdmin")
+```
+
+You can [read more about fixtures here.](https://github.com/cypress-io/cypress/wiki/fixture#usage-with-cyroute)
+
+***
+
 #### Response Headers are automatically set
 
 By default, Cypress will automatically set `Content-Type` and `Content-Length` based on what your `response body` looks like.
@@ -251,22 +283,25 @@ If you'd like to override this, explicitly pass in `headers` as an `object liter
 
 ```js
 cy
-  .route(/company/,    "fixture:company").as("companyGet")
-  .route(/roles/,      "fixture:roles").as("rolesGet")
-  .route(/users\/\d+/, "fixture:user").as("userGet")
+  .server()
+  .route(/accounts/).as("accountsGet")
+  .route(/company/, "fixtures:company").as("companyGet")
+  .route(/teams/,   "fixtures:teams").as("teamsGet")
 ```
 
-The commands above will display in the command log as:
+Whenever you start a server and add routes, Cypress will display a new `Instrument Log` called **Routes**.
 
-<img width="572" alt="screen shot 2015-11-29 at 1 46 13 pm" src="https://cloud.githubusercontent.com/assets/1271364/11459211/b3750226-969f-11e5-993e-4ddf2e6912cd.png">
+It will list the routing table in this, including the `method`, `url`, `stubbed`, `alias`, and number of matched requests:
 
-Additionally, the defined routes will display in the Routes instrument panel:
+![screen shot 2015-12-21 at 7 04 41 pm](https://cloud.githubusercontent.com/assets/1268976/11944789/9b3f69b6-a816-11e5-8b8f-bf8a235cf700.png)
 
-<img width="530" alt="screen shot 2015-11-29 at 1 49 33 pm" src="https://cloud.githubusercontent.com/assets/1271364/11459236/1bbc4d76-96a0-11e5-84e8-4dd2a28a4a4b.png">
+When XHR's are made Cypress will log them and indicate whether they matched a routing alias:
+
+![screen shot 2015-12-21 at 7 19 20 pm](https://cloud.githubusercontent.com/assets/1268976/11944892/ca762cf0-a817-11e5-8713-91ced4a36a8a.png)
 
 When clicking on `XHR Stub` within the command log, the console outputs the following:
 
-<img width="707" alt="screen shot 2015-11-29 at 1 46 48 pm" src="https://cloud.githubusercontent.com/assets/1271364/11459213/b6d22d40-969f-11e5-89cc-f7dde92f99d9.png">
+![screen shot 2015-12-21 at 7 22 23 pm copy](https://cloud.githubusercontent.com/assets/1268976/11944950/711af9e6-a818-11e5-86b6-d17554403355.png)
 
 ***
 ## Related
