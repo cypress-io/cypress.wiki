@@ -19,7 +19,15 @@ You no longer have to do this, because whether a `cy.route` is stubbed or not is
 
 ## Passing cy.route({stub: false}) is now deprecated
 
-In previous versions of Cypress `cy.route` would require you pass it a `response` unless you specified `stub: false` in its options. 
+In previous versions of Cypress `cy.route` would require you pass it a `response` unless you specified `stub: false` in its options.
+
+You used to have to write this:
+
+```js
+cy
+  .server()
+  .route({url: /posts/, stub: false})
+```
 
 That was unnecessary because now Cypress has been upgraded to automatically stub a `cy.route` based on whether or not it has a `response` property.
 
