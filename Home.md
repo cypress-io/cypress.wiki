@@ -82,6 +82,7 @@
 - [Sorry, there's something wrong with this file](errors#sorry-theres-something-wrong-with-this-file)
 - [Cypress cannot execute commands outside a running test](errors#cypress-cannot-execute-commands-outside-a-running-test)
 - [cy.method() failed because the element you are chaining off of has become detached or removed from the dom](errors#cymethod-failed-because-the-element-you-are-chaining-off-of-has-become-detached-or-removed-from-the-dom)
+- [cy.method() failed because the element cannot be interacted with](#cymethod-failed-because-the-element-cannot-be-interacted-with)
 
 ## Commands
 ##### Querying
