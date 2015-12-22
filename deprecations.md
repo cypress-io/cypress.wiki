@@ -29,7 +29,7 @@ cy
   .route({url: /posts/, stub: false})
 ```
 
-That was unnecessary because now Cypress has been upgraded to automatically stub a `cy.route` based on whether or not it has a `response` property.
+This is now deprecated because now Cypress has been upgraded to automatically stub a `cy.route` based on whether or not it has a `response` property.
 
 ```js
 cy
