@@ -131,11 +131,11 @@ $(function(){
   // cy.routes - but by turning off `force404`
   // it will not be stubbed and will hit your
   // server like normal
-  $.get("/users")
+  $.getJSON("/users.json")
 })
 ```
 
-<!-- COULD USE A PICTURE HERE -->
+![screen shot 2015-12-21 at 7 38 13 pm](https://cloud.githubusercontent.com/assets/1268976/11945137/73afe840-a81a-11e5-8290-ef62ef6f62e6.png)
 
 ***
 
