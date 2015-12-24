@@ -26,6 +26,8 @@ You'll also get this message if you've just created an empty file, and have not 
 
 *TODO: we should not display this message if the file is empty, and instead provide a more accurate error message*
 
+***
+
 ## Cypress cannot execute commands outside a running test
 
 ![screen shot 2015-12-02 at 9 57 23 pm](https://cloud.githubusercontent.com/assets/1268976/11550645/b9b8bd42-993f-11e5-896e-f6a6ca43acb4.png)
