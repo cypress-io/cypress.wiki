@@ -9,7 +9,7 @@ Features:
 - Upgraded `cy.select` to automatically retry when it is disabled, its matching `<option>` is disabled, or when Cypress cannot find a matching `<option>`. This more correctly aligns with the behavior of other actions like `cy.click` which automatically retry until the element is ready to receive the action.
 
 Bugfixes:
-- Throw on `cy.select` when it cannot find any matching `<option>`. Also throw when `<select>` or a matching `<option>` is disabled. Fixes Fixes [#91](../issues/91).
+- Throw on `cy.select` when it cannot find any matching `<option>`. Also throw when `<select>` or a matching `<option>` is disabled. Fixes [#91](../issues/91).
 - "Hidden" elements which actually displace height or width are now highlighted when we restore the DOM when a command is hovered.
 - Margin on zero client width / client height is now displayed correctly and more accurately mimics the way Chrome Dev Tools highlights elements.
 
