@@ -4,6 +4,8 @@
 
 Returns a boolean indicating whether an element is hidden.
 
+Cypress internally uses this method everywhere to figure out whether an element is hidden.
+
 ***
 
 ## Is Hidden Usage
