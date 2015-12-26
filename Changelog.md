@@ -1,3 +1,17 @@
+## 0.13.3 (12/25/2015)
+Notes:
+- Merry Christmas everyone ;-)
+
+Features:
+- Overhauled the entire subsystem dealing with an elements visibility state. Previously we were simply using jQuery's `.is(":visible")` selector which was horribly ineffective at truly determining when an element is "visible". Our changes now differ significantly from jQuery but they are much easier to explain. An element is considered visible if it can be "interactive" with a user. In other words, if the user is able to click, type, drag, or otherwise physically interact with the element it is considered visible.
+- Because of the additional complexities of how Cypress considers an element `visible` we now have added the **exact** reason why an element is not visible when throwing an error. This means you'll see errors detailing whether an element or its parents have `display: none`, or `visibility: hidden`, or whether an element is considered hidden because its effective `width` or `height` is zero. Whatever the reason, Cypress will precisely indicate why your element is hidden.
+- Upgraded `cy.select` to automatically retry when it is disabled, its matching `<option>` is disabled, or when Cypress cannot find a matching `<option>`. This more correctly aligns with the behavior of other actions like `cy.click` which automatically retry until the element is ready to receive the action.
+
+Bugfixes:
+- Throw on `cy.select` when it cannot find any matching `<option>`. Also throw when `<select>` or a matching `<option>` is disabled. Fixes Fixes [#91](../issues/91).
+- "Hidden" elements which actually displace height or width are now highlighted when we restore the DOM when a command is hovered.
+- Margin on zero client width / client height is now displayed correctly and more accurately mimics the way Chrome Dev Tools highlights elements.
+
 ## 0.13.2 (12/20/2015)
 Notes:
 - Docs have been updated for [cy.wait](wait), [cy.route](route), [cy.server](server), and [deprecations](deprecations) to reflect these changes.
