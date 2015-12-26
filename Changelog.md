@@ -16,6 +16,7 @@ Bugfixes:
 Misc:
 - Updated many error messages to be more explanatory and precise
 - Elements which are stringified during errors now indicate their text content (truncated to 10 characters) `<button>Save</button>` or whether they contain children elements by indicated an ellipsis `<div>...</div>`
+- The `Routes` instrument panel now displays the column: `Stubbed` instead of `Status`, which indicates whether a route is stubbing matching XHR's responses or not.
 
 ## 0.13.2 (12/20/2015)
 Notes:
