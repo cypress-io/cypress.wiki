@@ -136,5 +136,8 @@
 &nbsp;&nbsp;[- Cypress.Cookies.preserveOnce](cookies#preserve-usage) <br>
 &nbsp;&nbsp;[- Cypress.Cookies.defaults](cookies#defaults-usage) <br>
 
+&nbsp;&nbsp;**DOM** <br>
+&nbsp;&nbsp;[- Cypress.Dom.isHidden](dom#is-hidden-usage) <br>
+
 ---
 ###[Deprecations](deprecations)
