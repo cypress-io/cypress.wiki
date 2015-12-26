@@ -12,6 +12,10 @@ Bugfixes:
 - "Hidden" elements which actually displace height or width are now highlighted when we restore the DOM when a command is hovered.
 - Margin on zero client width / client height is now displayed correctly and more accurately mimics the way Chrome Dev Tools highlights elements.
 
+Misc:
+- Updated many error messages to be more explanatory and precise
+- Elements which are stringified during errors now indicate their text content (truncated to 10 characters) `<button>Save</button>` or whether they contain children elements by indicated an ellipsis `<div>...</div>`
+
 ## 0.13.2 (12/20/2015)
 Notes:
 - Docs have been updated for [cy.wait](wait), [cy.route](route), [cy.server](server), and [deprecations](deprecations) to reflect these changes.
