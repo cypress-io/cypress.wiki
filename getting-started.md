@@ -127,6 +127,6 @@ supportFolder | `/tests/_support` | Where Cypress will auto load support files
 viewportWidth | 1000 | Initial width in pixels for [`cy.viewport`](viewport)
 viewportHeight | 660 | Initial hidth in pixels for  [`cy.viewport`](viewport)
 waitForAnimations | true | Whether to wait for elements to finish animating before applying actions
-animationDistanceThreshold | 5 | The distance an element must move to be considered animating
+animationDistanceThreshold | 5 | The distance in pixels an element must exceed to be considered animating
 port | 2020 | Port to run Cypress on
 env | `{}` | [Environment Variables](environment-variables)
