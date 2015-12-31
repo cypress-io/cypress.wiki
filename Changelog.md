@@ -8,7 +8,7 @@ Bugfixes:
 - Prevent infinite loop in edge cases when checking whether an element was hidden
 
 Misc:
-- The default behavior of `cy.server` has changed from `force404: true` to become `force404: false`. In other words, Cypress will now no longer send force XHR's which don't match a route to be 404. This change better aligns with predictable usage for most Cypress users.
+- The default behavior of `cy.server` has changed from `force404: true` to become `force404: false`. In other words, Cypress will no longer forcibly send XHR's to 404 status when these XHR's do not match any existing `cy.routes`. This change better aligns with predictable usage for most Cypress users.
 
 ## 0.13.3 (12/25/2015)
 Notes:
