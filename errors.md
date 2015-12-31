@@ -163,6 +163,8 @@ Be careful with this option. It's possible to force your tests to pass but your 
 
 ## cy.method() failed because the element is currently animating
 
+![screen shot 2015-12-30 at 11 44 22 pm](https://cloud.githubusercontent.com/assets/1268976/12061262/4f9a252e-af4f-11e5-9139-9c8bdb08ae58.png)
+
 By default Cypress will automatically detect if the element you're attempting to interact with is animating. This check ensures that an element is not animating too quickly for a real user to interact with the element. This also prevents some serious edge cases where actions such as `typing` or `clicking` happen too fast while a transition is your application is running.
 
 Cypress will continuously attempt to interact with the element until it eventually times out.
