@@ -1,3 +1,15 @@
+## 0.13.4 (12/31/2015)
+Features:
+- Added `waitForAnimations` and `animationDistanceThreshold` [configuration options](getting-started#configuration)
+- Cypress now automatically detects and waits for an element which is animating to stop animating. The threshold is what Cypress considers an animation is set to a distance of `5px` per `60fps`. In other words, if your element is moving too fast for a user to interact with, then Cypress considers the element animating and will wait until it finishes before attempting to interact with it. When we say 'interact' we mean apply command actions like `cy.click`, `cy.select`, `cy.type`, `cy.check`, etc. Waiting for animations prevents a series of edge cases and weird bugs where Cypress was interacting with elements **too** quickly which might cause undesired side effects in your application which are hard to track down. The downside to this implementation is that for every action Cypress must wait at least 2 run frames before calculating animations. If your app does not use animations you may wish to turn off this behavior in your `cypress.json` file.
+
+Bugfixes:
+- Prevent `undefined` error when attempting to click an element which is fixed position when it is covered by another element. Fixes [#90](../issues/90).
+- Prevent infinite loop in edge cases when checking whether an element was hidden
+
+Misc:
+- The default behavior of `cy.server` has changed from `force404: true` to become `force404: false`. In other words, Cypress will now no longer send force XHR's which don't match a route to be 404. This change better aligns with predictable usage for most Cypress users.
+
 ## 0.13.3 (12/25/2015)
 Notes:
 - Merry Christmas everyone ;-)
