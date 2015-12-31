@@ -173,7 +173,11 @@ If you'd like to force Cypress to interact with the element you can do the follo
 - Pass `{waitForAnimations: false}` to disable animation error checking only
 - Pass `{animationDistanceThreshold: 20}` to decrease the sensitivity to detecting if an element is animating too quickly for a user to interact with. By increasing the threshold this enables your element to move farther on the page without causing Cypress to continuously retry.
 
-You can disable animation error checking, or increase the threshold by modifying your `cypress.json`
+```js
+cy.get("#modal button").click({waitForAnimations: false})
+```
+
+You can globally disable animation error checking, or increase the threshold by modifying your `cypress.json`
 
 ```js
 // cypress.json
