@@ -6,6 +6,7 @@ Errors which require additional explanation are listed here.
 - [Cypress cannot execute commands outside a running test](#cypress-cannot-execute-commands-outside-a-running-test)
 - [cy.method() failed because the element you are chaining off of has become detached or removed from the dom](#cymethod-failed-because-the-element-you-are-chaining-off-of-has-become-detached-or-removed-from-the-dom)
 - [cy.method() failed because the element cannot be interacted with](#cymethod-failed-because-the-element-cannot-be-interacted-with)
+- [cy.method() failed because the element is currently animating](asdf)
 
 ***
 
@@ -157,3 +158,27 @@ cy.get("button").click({force: true}).
 ```
 
 Be careful with this option. It's possible to force your tests to pass but your feature may actually be failing.
+
+***
+
+## cy.method() failed because the element is currently animating
+
+By default Cypress will automatically detect if the element you're attempting to interact with is animating. This check ensures that an element is not animating too quickly for a real user to interact with the element. This also prevents some serious edge cases where actions such as `typing` or `clicking` happen too fast while a transition is your application is running.
+
+Cypress will continuously attempt to interact with the element until it eventually times out.
+
+If you'd like to force Cypress to interact with the element you can do the following:
+
+- Pass `{force: true}` which disables **all** error checking
+- Pass `{waitForAnimations: false}` to disable animation error checking only
+- Pass `{animationDistanceThreshold: 20}` to decrease the sensitivity to detecting if an element is animating too quickly for a user to interact with. By increasing the threshold this enables your element to move farther on the page without causing Cypress to continuously retry.
+
+You can disable animation error checking, or increase the threshold by modifying your `cypress.json`
+
+```js
+// cypress.json
+{
+  "waitForAnimations": false,
+  "animationDistanceThreshold": 50
+}
+```
