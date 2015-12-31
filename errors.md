@@ -6,7 +6,7 @@ Errors which require additional explanation are listed here.
 - [Cypress cannot execute commands outside a running test](#cypress-cannot-execute-commands-outside-a-running-test)
 - [cy.method() failed because the element you are chaining off of has become detached or removed from the dom](#cymethod-failed-because-the-element-you-are-chaining-off-of-has-become-detached-or-removed-from-the-dom)
 - [cy.method() failed because the element cannot be interacted with](#cymethod-failed-because-the-element-cannot-be-interacted-with)
-- [cy.method() failed because the element is currently animating](asdf)
+- [cy.method() failed because the element is currently animating](#cymethod-failed-because-the-element-is-currently-animating)
 
 ***
 
