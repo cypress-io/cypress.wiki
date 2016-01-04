@@ -1,3 +1,14 @@
+## 0.13.5 (01/03/2016)
+Notes:
+- The documentation has not yet been updated to reflect these changes
+
+Features:
+- Added new command: `cy.go` which accepts `back`, `forward`, or an arbitrary Number. 
+- `cy.go` enables you to navigate back or forward in your history. Cypress intelligently handles situations where moving forward or back causing a full page refresh, and will wait for the new page to load before resolving and moving onto new commands. It additionally handles situations where a page load was not caused (such as hash routing) and will resolve immediately.
+
+Misc:
+- Using `{force404: false}` will now output a warning explaining this is now the default option and can be removed safely.
+
 ## 0.13.4 (12/31/2015)
 Notes:
 - The documentation has not yet been updated to reflect these changes
