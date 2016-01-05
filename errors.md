@@ -138,10 +138,11 @@ When we say **guard** we mean writing commands in such a way that prevents Cypre
 
 ## cy.method() failed because the element cannot be interacted with
 
-You will see a variation of this message for 3 different reasons:
+You will see a variation of this message for 4 different reasons:
 - the element is not visible
 - the element is being covered by another element
 - the element's center is hidden from view
+- the element is disabled
 
 By default Cypress runs several calculations to ensure the element can actually be interacted with like a real user would.
 
