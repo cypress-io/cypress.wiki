@@ -5,7 +5,7 @@ Features:
 
 Bugfixes:
 - Fixed edge case where XHR's which were already aborted were aborted a 2nd time when tests end. Cypress now only aborts currently running XHR's which have not already been aborted.
-- When passing an array of aliases to `cy.wait` there was an edge case where the incorrect error message was being thrown based on the currently timed out alias, the timeout value, and the specific alias which did indeed timed out. Now Cypress correctly provides all 3 of these values.
+- When passing an array of aliases to `cy.wait` there was an edge case where an incorrect error message was being thrown based on the currently timed out alias, the timeout value, and the specific alias which did indeed timed out. Now Cypress correctly provides all 3 of these values.
 
 ## 0.13.5 (01/03/2016)
 Notes:
