@@ -1,3 +1,12 @@
+## 0.13.6 (01/09/2016)
+Features:
+- All commands now retry if the the associated element is disabled until the element is no longer disabled. If the command times out a specific error message is now thrown.
+- `cy.server` and `cy.route` now take an optional `onAbort` callback which fires anytime an XHR is aborted
+
+Bugfixes:
+- Fixed edge case where XHR's which were already aborted were aborted a 2nd time when tests end. Cypress now only aborts currently running XHR's which have not already been aborted.
+- When passing an array of aliases there was an edge case where the incorrect error message was being thrown based on the currently timed out alias, the timeout value, and the specific alias which did indeed timed out. Now Cypress correctly provides all 3 of these values.
+
 ## 0.13.5 (01/03/2016)
 Notes:
 - The documentation has not yet been updated to reflect these changes
