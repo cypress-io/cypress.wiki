@@ -1,7 +1,7 @@
 ## 0.13.7 (01/17/2016)
 Bugfixes:
 - Prevent error during element stringification on `<svg>`. Fixes [#93](../issues/93).
-- Clarified on errors related to not being able to run in CI. Previously there was a "catch all" error indicating your Cypress API Key was invalid. This was oftentimes incorrect.
+- Clarified on errors related to not being able to run in CI. Previously there was a "catch all" error indicating your Cypress API Key was invalid. This was oftentimes incorrect. More specific errors have been added.
 - `cy.type` has been upgraded to handle current selection ranges. Previously if an `<input>` had a selection range as Cypress began to type, this would be ignored. Cypress now takes this into account and will type over any selected text (as native typing would do).
 
 Misc:
