@@ -1,3 +1,12 @@
+## 0.13.7 (01/17/2016)
+Bugfixes:
+- Prevent error during element stringification on `<svg>`. Fixes [#93](../issues/93).
+- Clarified on errors related to not being able to run in CI. Previously there was a "catch all" error indicating your Cypress API Key was invalid. This was oftentimes incorrect.
+- `cy.type` has been upgraded to handle current selection ranges. Previously if an `<input>` had a selection range as Cypress began to type, this would be ignored. Cypress now takes this into account and will type over any selected text (as native typing would do).
+
+Misc:
+- All Cypress related services have been updated to use `https`. We are forcing `https` redirects for everything except for `api.cypress.io`, which is a breaking change. By the next minor release we will force that as well. Once we make this change we will remove all versions below `0.13.7`. So make sure you **are not** locking the Cypress version when running in CI. We periodically remove old Cypress versions which have security flaws and this is an example of one.
+
 ## 0.13.6 (01/09/2016)
 Features:
 - All commands now retry if the the associated element is disabled until the element is no longer disabled. If the command times out a specific error message is now thrown.
