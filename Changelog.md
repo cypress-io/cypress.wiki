@@ -1,3 +1,17 @@
+## 0.13.8 (01/24/2016)
+Notes:
+- We are releasing a new **documentation** hub with updated docs in the next few days.
+
+Features:
+- Added `cy.reload` command which does a full page refresh. This is the same as the user hitting the 'Reload' button. Additionally it matches the same argument signature as `window.location.reload`.
+
+Bugfixes:
+- Fixed situation where `viewport` would not restore correctly between tests. Previously this would cause subsequent tests to be issued at the modified `viewport`. Now viewport is automatically restored to the settings in your `cypress.json` file.
+
+Misc:
+- Using `cy.its` on a function or `cy.invoke` on a property now logs a deprecation warning. In the next major release this will become a full error. It is valuable to make a distinction whether you're operating on a property vs a function, and this change improves overall readability with less confusion.
+- Cypress deprecations and warnings are now prefixed with: `Cypress Warning:` to indicate this message is coming from Cypress
+
 ## 0.13.7 (01/17/2016)
 Bugfixes:
 - Prevent error during element stringification on `<svg>`. Fixes [#93](../issues/93).
