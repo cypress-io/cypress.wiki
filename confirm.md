@@ -1,1 +1,0 @@
-#### [cy.confirm()](#confirm-usage)
