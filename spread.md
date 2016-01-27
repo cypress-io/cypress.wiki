@@ -1,5 +1,0 @@
-### [cy.spead()](#usage)
-
-***
-
-## Usage
