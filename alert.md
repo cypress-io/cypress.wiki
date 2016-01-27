@@ -1,1 +1,0 @@
-#### [cy.alert()](#alert-usage)
