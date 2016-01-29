@@ -1,3 +1,12 @@
+## 0.13.9 (01/28/2016)
+Bugfixes:
+- Prevent regression with not automatically scaling the viewport to fit into the window size
+
+Misc:
+- Update links to match new documentation hub
+- `cy.debug` has been zipped up - it no longer logs confusing debugging information and now logs information about the previously run command.
+- `_`, `$`, `Promise`, `Blob`, `moment` utilities have been moved off of `cy` and are now attached to `Cypress`. This is much more consistent with how the `cy` and `Cypress` API's work. You can continue to use these objects off of `cy` but this has been deprecated and you will see a warning message.
+
 ## 0.13.8 (01/24/2016)
 Notes:
 - We are releasing a new **documentation** hub with updated docs in the next few days.
