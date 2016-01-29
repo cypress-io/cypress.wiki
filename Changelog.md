@@ -3,29 +3,26 @@ Bugfixes:
 - Prevent regression with not automatically scaling the viewport to fit into the window size
 
 Misc:
-- Update links to match new documentation hub
-- `cy.debug` has been zipped up - it no longer logs confusing debugging information and now logs information about the previously run command.
-- `_`, `$`, `Promise`, `Blob`, `moment` utilities have been moved off of `cy` and are now attached to `Cypress`. This is much more consistent with how the `cy` and `Cypress` API's work. You can continue to use these objects off of `cy` but this has been deprecated and you will see a warning message.
+- Update links to match new [documentation hub](https://docs.cypress.io)
+- [`cy.debug`](https://on.cypress.io/api/debug) has been zipped up - it no longer logs confusing debugging information and now logs information about the previously run command.
+- [`_`](https://on.cypress.io/api/cypress-underscore), [`$`](https://on.cypress.io/api/cypress-jquery), [`Promise`](https://on.cypress.io/api/cypress-promise), [`Blob`](https://on.cypress.io/api/cypress-blob), [`moment`](https://on.cypress.io/api/cypress-moment) utilities have been moved off of `cy` and are now attached to `Cypress`. This is much more consistent with how the `cy` and `Cypress` API's work. You can continue to use these objects off of `cy` but this has been deprecated and you will see a warning message.
 
 ## 0.13.8 (01/24/2016)
-Notes:
-- We are releasing a new **documentation** hub with updated docs in the next few days.
-
 Features:
-- Added `cy.reload` command which does a full page refresh. This is the same as the user hitting the 'Reload' button. Additionally it matches the same argument signature as `window.location.reload`.
+- Added [`cy.reload`](https://on.cypress.io/api/reload) command which does a full page refresh. This is the same as the user hitting the 'Reload' button. Additionally it matches the same argument signature as `window.location.reload`.
 
 Bugfixes:
-- Fixed situation where `viewport` would not restore correctly between tests. Previously this would cause subsequent tests to be issued at the modified `viewport`. Now viewport is automatically restored to the settings in your `cypress.json` file.
+- Fixed situation where [`cy.viewport`](https://on.cypress.io/api/viewport) would not restore correctly between tests. Previously this would cause subsequent tests to be issued at the modified `cy.viewport`. Now viewport is automatically restored to the settings in your `cypress.json` file.
 
 Misc:
-- Using `cy.its` on a function or `cy.invoke` on a property now logs a deprecation warning. In the next major release this will become a full error. It is valuable to make a distinction whether you're operating on a property vs a function, and this change improves overall readability with less confusion.
+- Using [`cy.its`](https://on.cypress.io/api/its) on a function or [`cy.invoke`](https://on.cypress.io/api/its) on a property now logs a deprecation warning. In the next major release this will become a full error. It is valuable to make a distinction whether you're operating on a property vs a function, and this change improves overall readability with less confusion.
 - Cypress deprecations and warnings are now prefixed with: `Cypress Warning:` to indicate this message is coming from Cypress
 
 ## 0.13.7 (01/17/2016)
 Bugfixes:
 - Prevent error during element stringification on `<svg>`. Fixes [#93](../issues/93).
 - Clarified on errors related to not being able to run in CI. Previously there was a "catch all" error indicating your Cypress API Key was invalid. This was oftentimes incorrect. More specific errors have been added.
-- `cy.type` has been upgraded to handle current selection ranges. Previously if an `<input>` had a selection range as Cypress began to type, this would be ignored. Cypress now takes this into account and will type over any selected text (as native typing would do).
+- [`cy.type`](https://on.cypress.io/api/type) has been upgraded to handle current selection ranges. Previously if an `<input>` had a selection range as Cypress began to type, this would be ignored. Cypress now takes this into account and will type over any selected text (as native typing would do).
 
 Misc:
 - All Cypress related services have been updated to use `https`. We are forcing `https` redirects for everything except for `api.cypress.io`, which would be a breaking change. By the next minor release we will force that as well. Once we make this change we will remove all versions below `0.13.7`. So make sure you **are not** locking the Cypress version when running in CI. We periodically remove old Cypress versions which have security flaws and this is an example of one.
@@ -33,7 +30,7 @@ Misc:
 ## 0.13.6 (01/09/2016)
 Features:
 - All commands now retry if the the associated element is disabled until the element is no longer disabled. If the command times out a specific error message is now thrown.
-- `cy.server` and `cy.route` now take an optional `onAbort` callback which fires anytime an XHR is aborted
+- [`cy.server`](https://on.cypress.io/api/server) and [`cy.route`](https://on.cypress.io/api/route) now take an optional `onAbort` callback which fires anytime an XHR is aborted
 
 Bugfixes:
 - Fixed edge case where XHR's which were already aborted were aborted a 2nd time when tests end. Cypress now only aborts currently running XHR's which have not already been aborted.
