@@ -25,11 +25,11 @@ Bugfixes:
 - The desktop GUI will now display your email address when you have not set a name in GitHub.
 
 Misc:
-- Improved element display in Command when multiple elements are part of an assertion. Fixes [#96](../issues/96).
+- Improved element display in Command Log when multiple elements are part of an assertion. Fixes [#96](../issues/96).
 - [`cy.reload`](https://on.cypress.io/api/reload) now returns the window object of the newly reloaded page. Fixes [#105](../issues/105).
 
 Known Issues:
-- Clicking the 'reload' icon next to a test which does not have an ID will not work anymore. We're reworking this feature to work without the presence of IDs.
+- Clicking the 'reload' icon next to a test that does not have an ID will not work anymore. We're reworking this feature to work without the presence of IDs.
 
 ## 0.13.9 (01/28/2016)
 Bugfixes:
