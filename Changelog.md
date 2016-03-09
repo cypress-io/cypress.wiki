@@ -14,6 +14,7 @@ Features:
 - We've put together a new example repo called [`The Kitchen Sink`](https://github.com/cypress-io/examples-kitchen-sink). It demonstrates usage of every single Cypress Command.
 
 Bugfixes:
+- Using `cypress run` in OSX now works again.
 - Added fs polling support to fix issues where Cypress would not detect file changes.
 - Tests should reload inside of Cypress even faster now when they are changed.
 - Better error messages when a command times out waiting for a promise to resolve. Fixes [#108](../issues/108).
