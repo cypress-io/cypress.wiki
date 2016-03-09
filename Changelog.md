@@ -4,12 +4,12 @@ Summary:
 - If you choose to install Cypress from the [`CLI Tool`](https://github.com/cypress-io/cypress-cli) you must update to the latest version `0.9.1`. Just run `npm install -g cypress` and then you can run [`cypress install`](https://github.com/cypress-io/cypress-cli#cypress-install-1). You don't need to do anything if you update from within the Desktop GUI itself.
 
 Features:
-- The Desktop App has been re-skinned with misc GUI enhancements such as help text, popovers, nicer errors, better loading indicators, etc.
-- The Desktop App is now much smaller in file size and unzips much faster. In the next release there will be a special `CI` build which removes the need to run `XVFB`.
-- IDs have been removed. You will no longer see Cypress insert IDs into your tests. This was a feature we implemented since day 1 - the idea being we could track test performance and do regression analysis. Unfortunately it will be a long time before we actually implement the data science to make this happen. For the time being IDs presented unnecessary technical complexity and challenges with no real upside. We recommend you remove all of the existing IDs and we've added a new command to the CLI tool which can do this in one shot. [`cypress remove:ids`](https://github.com/cypress-io/cypress-cli#cypress-removeids-1) You may see this feature be reintroduced at a later time once we provide analytics.
+- The Desktop App has been re-skinned with misc GUI enhancements such as help text, popovers, clearer errors, better loading indicators, etc.
+- The Desktop App's file size is now much smaller and unzips much faster. In the next release there will be a special `CI` build which removes the need to run `XVFB`.
+- Test IDs have been removed. You will no longer see Cypress insert IDs into your test files. This was a feature we implemented on day 1 - the idea being we could track test performance and do regression analysis. Unfortunately, it will be a long time before we actually implement the data science to make this happen. For the time being, IDs presented unnecessary technical complexity and challenges with no real upside. We recommend you remove all of your existing IDs. We've added a new command to the CLI tool that can do this in one shot. [`cypress remove:ids`](https://github.com/cypress-io/cypress-cli#cypress-removeids-1) You may see IDs be reintroduced at a later time when we provide analytics.
 - [`cy.then`](https://on.cypress.io/api/then) now supports a `timeout` option. Fixes [#110](../issues/110).
 - All error messages from using the CLI have been rewritten and improved.
-- Cypress will now automatically prompt you to add a project when using `cypress run` on a project which has not yet been added.
+- Cypress will now automatically prompt you to add a project when using [`cypress run`]() on a project which has not yet been added.
 - Domain cookies are now proxied much better. There's still more work to do before they are 100% fixed but now most typical domain cookie scenarios should 'just work'.
 - We've put together a new example repo called [`The Kitchen Sink`](https://github.com/cypress-io/examples-kitchen-sink). It demonstrates usage of every single Cypress Command.
 
