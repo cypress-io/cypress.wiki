@@ -1,3 +1,35 @@
+## 0.14.0 (03/08/2016)
+Summary:
+- This update represents mostly a lot of internal structure changes. We swapped out the underlying Desktop architecture and refactored all of the backend code to be open-source.
+- If you choose to install Cypress from the [`CLI Tool`](https://github.com/cypress-io/cypress-cli) you must update to the latest version `0.9.1`. Just run `npm install -g cypress` and then you can run `cypress install`. You don't need to do anything if you update from within the GUI itself.
+
+Features:
+- The Desktop App has been reskinned with misc GUI enhancements such as help text, popovers, nicer errors, better loading indicators, etc.
+- The Desktop App is now much smaller in file size and unzips much faster. In the next release there will be a special `CI` build which removes the need to run `XVFB`.
+- IDs have been removed. You will no longer see Cypress insert IDs into your tests. This was a feature we implemented since day 1 - the idea being we could track test performance and do regression analysis. Unfortunately it will be a long time before we actually implement the data science to make this happen. For the time being IDs presented unnecessary technical complexity and challenges with no real upside. We recommend you remove all of the existing IDs and we've added a new command to the CLI tool which can do this in one shot. [`cypress remove:ids`](https://github.com/cypress-io/cypress-cli#cypress-removeids-1) You may see this feature be reintroduced at a later time once we provide analytics.
+- [`cy.then`](https://on.cypress.io/api/then) now supports a `timeout` option. Fixes [#110](../issues/110).
+- All error messages from using the CLI have been rewritten and improved.
+- Cypress will now automatically prompt you to add a project when using `cypress run` on a project which has not yet been added.
+- Domain cookies are now proxied much better. There's still more work to do before they are 100% fixed but now most typical domain cookie scenarios should 'just work'.
+- We've put together a new example repo called [`The Kitchen Sink`](https://github.com/cypress-io/examples-kitchen-sink). It demonstrates usage of every single Cypress Command.
+
+Bugfixes:
+- Added fs polling support to fix issues where Cypress would not detect file changes.
+- Tests should reload inside of Cypress even faster now when they are changed.
+- Better error messages when a command times out waiting for a promise to resolve. Fixes [#108](../issues/108).
+- [`cy.viewport("ipad-2")`](https://on.cypress.io/api/viewport) now displays by default in portrait. Landscape orientation is now properly landscape. Fixes [#100](../issues/100).
+- [`cy.click`](https://on.cypress.io/api/click) will now properly click within an element's bounding box when a `position` option passed and the calculated coordinates was a fraction which forced the click to happen outside of the element. Fixes [#99](../issues/99).
+- `clientX` and `clientY` event properties are now correctly calculated for elements when the page is scrolled. Fixes [#98](../issues/98).
+- [`cy.check`](https://on.cypress.io/api/check) and [`cy.uncheck`](https://on.cypress.io/api/uncheck) now correctly filter down the subject when a value is passed as an option. Fixes [#94](../issues/94).
+- The desktop GUI will now display your email address when you have not set your name in Github.
+
+Misc:
+- Improved element display in Command when multiple elements are part of an assertion. Fixes [#96](../issues/96).
+- [`cy.reload`](https://on.cypress.io/api/reload) now returns the window object of the newly reloaded page. Fixes [#105](../issues/105).
+
+Known Issues:
+- Clicking the 'reload' icon next to a test which does not have an ID will not work anymore. We're reworking this feature to work without the presence of IDs.
+
 ## 0.13.9 (01/28/2016)
 Bugfixes:
 - Prevent regression with not automatically scaling the viewport to fit into the window size
