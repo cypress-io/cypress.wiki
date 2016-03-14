@@ -1,3 +1,11 @@
+## 0.14.2 (03/14/2016)
+Bugfixes:
+- Chaining more cy commands after using `cy.wrap` now works. Fixes [#114](../issues/114).
+- Cypress now handles events property when a DOM element is removed during a `cy.click` event. As per the spec, if `mousedown` causes element removal then `mouseup` and `click` events will not be fired. Additionally if removal happens during `mouseup` then `click` event will not be fired. Also updated the `onConsole` groups to only display and indicate the events which actually fired. Fixes [#109](../issues/109).
+
+Misc:
+- Removed `fa-refresh` icons next to suites and tests until this behavior has been reimplemented due to ID removal.
+
 ## 0.14.1 (03/13/2016)
 Features:
 - Project ID's and `cypress.json` are now only generated once you start your Cypress server. Previously they were created initially when you choose the project folder. This now means you won't have to cleanup excess files if you accidentally select the wrong folder. Additionally you can now use Cypress 100% offline. Previously the GUI would block until the project had an ID but this restriction has been lifted.
