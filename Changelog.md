@@ -15,7 +15,7 @@ Bugfixes:
 - The proxy server can now correctly proxy content on a `ipv6` host only. We had to patch node core to get this in, as by default node prefers `ipv4`. We now concurrently test all hosts via `dns.lookup` to find the first one that responds. This updated behavior now matches how other clients, like `curl`, and browsers resolve hosts. Fixes [#112](../issues/112).
 - Simplified how Cypress stores projects and fixed some edge cases where Cypress would send an outdated Project ID.
 - Prevent server from opening and immediately closing + re-opening when project is missing a Project ID and one is generated.
-- Using Cypress as a file server and serving a file that's part of a folder that has a name containing a space now works. Fixtures [#113](../issues/113).
+- Using Cypress as a file server and serving a file that's part of a folder that has a name containing a space now works. Fixes [#113](../issues/113).
 - The existing `.cy` cache and settings are now correctly copied again after an app update.
 
 Misc:
