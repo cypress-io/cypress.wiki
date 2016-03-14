@@ -5,6 +5,7 @@ Bugfixes:
 
 Misc:
 - Removed `fa-refresh` icons next to suites and tests until this behavior has been reimplemented due to ID removal.
+- Removed resetting the runnable timeout when a `page load` event resolves. This prevents an edge case where the next test may show as timed out when running headlessly.
 
 ## 0.14.1 (03/13/2016)
 Features:
