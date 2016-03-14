@@ -1,7 +1,7 @@
 ## 0.14.2 (03/14/2016)
 Bugfixes:
 - Chaining more cy commands after using `cy.wrap` now works. Fixes [#114](../issues/114).
-- Cypress now handles events property when a DOM element is removed during a `cy.click` event. As per the spec, if `mousedown` causes element removal then `mouseup` and `click` events will not be fired. Additionally if removal happens during `mouseup` then `click` event will not be fired. Also updated the `onConsole` groups to only display and indicate the events which actually fired. Fixes [#109](../issues/109).
+- Cypress now handles events property when a DOM element is removed during a `cy.click` event. As per the spec, if `mousedown` causes element removal then `mouseup` and `click` and `focus` events will not be fired. Additionally if removal happens during `mouseup` then `click` event will not be fired. Also updated the `onConsole` groups to only display and indicate the events which actually fired. Fixes [#109](../issues/109).
 
 Misc:
 - Removed `fa-refresh` icons next to suites and tests until this behavior has been reimplemented due to ID removal.
