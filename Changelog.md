@@ -1,3 +1,20 @@
+## 0.14.3 (03/20/2016)
+Features:
+- Added `cy.getCookies` command for easy chainability
+- Cypress now outputs its version when passed the `--version` argument
+- If you are not logged in on OSX, Cypress now issues a native system notification indicating to you that Cypress is running in your tray (many users often complained they could not tell Cypress was actually running)
+
+Bugfixes:
+- Handle clearing cookies better when they are created on a path other than `/`. Fixes [#104](../issues/104).
+- Issuing Cypress Commands inside of a Promise now works. Fixes [#111](../issues/111).
+- 'Add Project' dialog is no longer lost on blur. Fixes [#115](../issues/115).
+- Desktop windows which are transparent no longer lose their box shadow.
+
+Misc:
+- `cy.visit` callback functions: `onBeforeLoad` and `onLoad` are now invoked with the current runnables context instead of with `cy`. This makes accessing properties in your tests much easier.
+
+
+
 ## 0.14.2 (03/14/2016)
 Bugfixes:
 - Chaining more cy commands after using `cy.wrap` now works. Fixes [#114](../issues/114).
