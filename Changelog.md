@@ -1,6 +1,6 @@
 ## 0.14.3 (03/20/2016)
 Features:
-- Added `cy.getCookies` command for easy chainability
+- Added `cy.getCookies` command for easy chainability. Fixes [#103](../issues/103).
 - Cypress now outputs its version when passed the `--version` argument
 - If you are not logged in on OSX, Cypress now issues a native system notification indicating to you that Cypress is running in your tray (many users often complained they could not tell Cypress was actually running)
 
