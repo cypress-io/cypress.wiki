@@ -5,14 +5,13 @@ Overview:
 Features:
 - There is now an `example_spec.js` file that is scaffolded on new projects. This allows new users to instantly see Cypress successfully running on an example project and will answer many questions on writing your first tests. This `example_spec.js` file contains every single Cypress command and has approximately 70 tests.
 - Added a welcome dialog for new projects that explains how Cypress scaffolds out it's folder structure. This dialog will only display if Cypress detects that you haven't written any tests or changed the initial `example_spec.js` file. The welcome dialog will no longer display after you've changed or added any tests.
-- Added the ability to click on links from within the Cypress webapp which will automatically spawn finder and show you exactly where the files came from.
-- There is now a default `cypress` folder which contains your test files, `fixtures`, and `support` files. Inside `cypress` there is an `integration` folder which will contain your integration tests.
-- We've updated the example support files and renamed the files.
-- You can now officially turn off `supportFolder` and `fixturesFolder` by passing `false` in `cypress.json`. This will automatically remove the folders the next time you open your project. Fixes [#102](../issues/102).
+- Added the ability to click on file/folder links from within the Cypress webapp that will spawn your OS file/folder finder and show you where the files are located in your project.
+- There is now a default `cypress` folder that contains your test files, a `fixtures` folder with an example fixture, and a `support` folder with example support files. Inside `cypress` there is an `integration` folder that will contain your integration tests.
+- You can now turn off `supportFolder` and `fixturesFolder` by passing `false` in `cypress.json`. This will automatically remove the folders the next time you open your project in Cypress. Fixes [#102](../issues/102).
 - Restyled the tests list.
 
 Breaking Changes:
-- Cypress no longer looks at your `tests` directory. Now by default it looks at `cypress/integration`.
+- Cypress no longer looks at your `tests` directory for test files. Now, by default, it looks in the `cypress/integration` directory.
 - We've removed the configuration `testFolder` and renamed it to `integrationFolder` inside of `cypress.json`.
 - We've also renamed the `cypress` npm package to be `cypress-cli`. You'll see a giant warning until you update your scripts to reference `cypress-cli`. [More info here](https://www.npmjs.com/package/cypress).
 - Added new `fileServerFolder` configuration options that can mount a directory other than your `projectRoot` when using Cypress as the webserver.
