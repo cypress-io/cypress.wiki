@@ -1,10 +1,10 @@
 ## 0.15.0 (03/28/2016)
 Overview:
-- As we near closer to a public release we've decided to focus on onboarding new users and new projects. We've made several breaking changes to help with this process.
+- As we get closer to a public release we've decided to focus on onboarding new users and new projects. We've made several breaking changes to help with this process.
 
 Features:
-- There is now an `example_spec.js` file that is scaffolded on new projects. This allows new users to instantly see Cypress successfully running, and will answer many questions as to how to write your first tests. This `example_spec.js` file contains every single Cypress command and has approximately 90 tests in it.
-- Added a 'welcome dialog' for new projects which explains how Cypress scaffolds out your folder structure. This dialog will display if Cypress detects you have not written any tests or changed the existing example spec. This will automatically stop opening the moment you've changed or added any tests.
+- There is now an `example_spec.js` file that is scaffolded on new projects. This allows new users to instantly see Cypress successfully running on an example project and will answer many questions on writing your first tests. This `example_spec.js` file contains every single Cypress command and has approximately 70 tests.
+- Added a welcome dialog for new projects that explains how Cypress scaffolds out it's folder structure. This dialog will only display if Cypress detects that you haven't written any tests or changed the initial `example_spec.js` file. The welcome dialog will no longer display after you've changed or added any tests.
 - Added the ability to click on links from within the Cypress webapp which will automatically spawn finder and show you exactly where the files came from.
 - There is now a default `cypress` folder which contains your test files, `fixtures`, and `support` files. Inside `cypress` there is an `integration` folder which will contain your integration tests.
 - We've updated the example support files and renamed the files.
@@ -15,7 +15,7 @@ Breaking Changes:
 - Cypress no longer looks at your `tests` directory. Now by default it looks at `cypress/integration`.
 - We've removed the configuration `testFolder` and renamed it to `integrationFolder` inside of `cypress.json`.
 - We've also renamed the `cypress` npm package to be `cypress-cli`. You'll see a giant warning until you update your scripts to reference `cypress-cli`. [More info here](https://www.npmjs.com/package/cypress).
-- Added new `fileServerFolder` which can mount a directory other than your `projectRoot` when using Cypress as the webserver.
+- Added new `fileServerFolder` configuration options that can mount a directory other than your `projectRoot` when using Cypress as the webserver.
 
 Misc:
 - Using `cy.hover` will provided a detailed error message with a link for working around hover constraints.
