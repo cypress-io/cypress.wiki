@@ -12,12 +12,12 @@ Features:
 
 Breaking Changes:
 - Cypress no longer looks at your `tests` directory for test files. Now, by default, it looks in the `cypress/integration` directory.
-- We've removed the configuration `testFolder` and renamed it to `integrationFolder` inside of `cypress.json`.
-- We've also renamed the `cypress` npm package to be `cypress-cli`. You'll see a giant warning until you update your scripts to reference `cypress-cli`. [More info here](https://www.npmjs.com/package/cypress).
-- Added new `fileServerFolder` configuration options that can mount a directory other than your `projectRoot` when using Cypress as the webserver.
+- We've removed the [configuration option](https://on.cypress.io/guides/configuration) `testFolder` and renamed it to `integrationFolder` inside of the `cypress.json`.
+- We've renamed the `cypress` npm package to be [`cypress-cli`](https://github.com/cypress-io/cypress-cli). You'll see a giant deprecation warning until your scripts have been updated to reference `cypress-cli`. [More info here](https://www.npmjs.com/package/cypress).
+- Added new `fileServerFolder` [configuration option](https://on.cypress.io/guides/configuration) that can mount a directory other than your project root when using Cypress as a webserver.
 
 Misc:
-- Using `cy.hover` will provided a detailed error message with a link for working around hover constraints.
+- Using [`cy.hover`](https://on.cypress.io/api/hover) will provide a detailed error message with a link for working around hover constraints. Addresses [#10](../issues/10)
 - Internal routing errors in Cypress are now gracefully handled with `x-cypress-error` and `x-cypress-stack` set on response headers.
 
 **What you need to do**:
