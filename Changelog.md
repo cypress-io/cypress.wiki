@@ -19,6 +19,7 @@ Breaking Changes:
 Misc:
 - Using [`cy.hover`](https://on.cypress.io/api/hover) will provide a detailed error message with a link for working around hover constraints. Addresses [#10](../issues/10)
 - Internal routing errors in Cypress are now gracefully handled with `x-cypress-error` and `x-cypress-stack` set on response headers.
+- Updated all of the repo names to be modular.
 
 **What you need to do**:
 - We did not write an automatic migration from `tests` -> `cypress`
