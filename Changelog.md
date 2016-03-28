@@ -1,3 +1,35 @@
+## 0.15.0 (03/28/2016)
+Overview:
+- As we near closer to a public release we've decided to focus on onboarding new users and new projects. We've made several breaking changes to help with this process.
+
+Features:
+- There is now an `example_spec.js` file that is scaffolded on new projects. This allows new users to instantly see Cypress successfully running, and will answer many questions as to how to write your first tests. This `example_spec.js` file contains every single Cypress command and has approximately 90 tests in it.
+- Added a 'welcome dialog' for new projects which explains how Cypress scaffolds out your folder structure. This dialog will display if Cypress detects you have not written any tests or changed the existing example spec. This will automatically stop opening the moment you've changed or added any tests.
+- Added the ability to click on links from within the Cypress webapp which will automatically spawn finder and show you exactly where the files came from.
+- There is now a default `cypress` folder which contains your test files, `fixtures`, and `support` files. Inside `cypress` there is an `integration` folder which will contain your integration tests.
+- We've updated the example support files and renamed the files.
+- You can now officially turn off `supportFolder` and `fixturesFolder` by passing `false` in `cypress.json`. This will automatically remove the folders the next time you open your project. Fixes [#102](../issues/102).
+- Restyled the tests list.
+
+Breaking Changes:
+- Cypress no longer looks at your `tests` directory. Now by default it looks at `cypress/integration`.
+- We've removed the configuration `testFolder` and renamed it to `integrationFolder` inside of `cypress.json`.
+- We've also renamed the `cypress` npm package to be `cypress-cli`. You'll see a giant warning until you update your scripts to reference `cypress-cli`. [More info here](https://www.npmjs.com/package/cypress).
+- Added new `fileServerFolder` which can mount a directory other than your `projectRoot` when using Cypress as the webserver.
+
+Misc:
+- Using `cy.hover` will provided a detailed error message with a link for working around hover constraints.
+- Internal routing errors in Cypress are now gracefully handled with `x-cypress-error` and `x-cypress-stack` set on response headers.
+
+**What you need to do**:
+- We did not write an automatic migration from `tests` -> `cypress`
+- You need to manually move your existing test files from `tests` into `cypress/integration`.
+- [Come into the gitter channel](https://gitter.im/cypress-io/cypress) and let us know if you have any problems or need help.
+
+More Info:
+- Why did you change the default test folder to be `cypress/integration`?
+- We are adding support for unit testing in the near future and decided that there needs to be a separation between `unit` and `integration` tests. The actual runner will handle these two sets of specs very differently. It's important to make the change now so when we do add support for unit tests, you only have to create a `unit` folder inside of your `cypress` folder.
+
 ## 0.14.3 (03/20/2016)
 Features:
 - Added [`cy.getCookies`](https://on.cypress.io/api/getcookies) command for easy chain-ability. Fixes [#103](../issues/103).
