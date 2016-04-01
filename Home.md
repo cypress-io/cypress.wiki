@@ -6,7 +6,7 @@ Cypress is a test engine that runs unit and integration tests in your browser.
 
 Currently this repo is used to house all of the issues (from early adopters) and the changelog.
 
-- #### [Changelog](../../wiki/changelog)
+- #### [Changelog](../wiki/changelog)
 
 - #### [Documentation](https://docs.cypress.io/)
 
