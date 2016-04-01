@@ -1,6 +1,6 @@
 ## 0.15.1 (04/01/2016)
 Features:
-- [`cy.go`](https://on.cypress.io/api/go) and [`cy.reload`](https://on.cypress.io/api/reload) now accept a timeout option. Also, these commands would previously time out after the default `commandTimeout` of `4000ms`, but now they will timeout after `3000ms`.
+- [`cy.go`](https://on.cypress.io/api/go) and [`cy.reload`](https://on.cypress.io/api/reload) now accept a timeout option. Also, these commands would previously time out after the default `commandTimeout` of `4000ms`, but now they will timeout after `pageLoadTimeout` of `30000ms`.
 
 BugFixes:
 - When an integration test file is unable to run and the `integrationFolder` is not the default path, the UI error now properly prints the integration test file's path by stripping off `integration` in the path. Fixes [#117](../issues/117).
