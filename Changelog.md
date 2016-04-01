@@ -1,3 +1,15 @@
+## 0.15.1 (04/01/2016)
+Features:
+- [`cy.go()`](https://on.cypress.io/api/go) and [`cy.reload()`](https://on.cypress.io/api/reload) now accepts a timeout option (called `pageLoadTimeout`). Previously these commands timed out after 4000ms, now they timeout after 30000ms.
+
+BugFixes:
+- When an integration test file is unable to run and the `integrationFolder` is not the default path, the UI error now properly prints the integration test file's path by stripping off `integration` in the path. Fixes [#117](../issues/117).
+- [Cypress.Dom.isHidden()](https://on.cypress.io/api/dom#section-is-hidden-usage) will now throw error when it isn't passed a DOM element.
+
+Misc:
+- Renamed [configuration](https://on.cypress.io/guides/configuration) option `visitTimeout` to `pageLoadTimeout`. 
+- The Cypress' Logo has been updated in all applications.
+
 ## 0.15.0 (03/28/2016)
 Overview:
 - As we get closer to a public release we've decided to focus on onboarding new users and new projects. We've made several breaking changes to help with this process.
