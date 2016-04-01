@@ -7,8 +7,8 @@ BugFixes:
 - [Cypress.Dom.isHidden()](https://on.cypress.io/api/dom#section-is-hidden-usage) will now throw error when it isn't passed a DOM element.
 
 Misc:
-- Renamed [configuration](https://on.cypress.io/guides/configuration) option `visitTimeout` to `pageLoadTimeout`. 
-- The Cypress' Logo has been updated in all applications.
+- Renamed [configuration](https://on.cypress.io/guides/configuration) option `visitTimeout` to `pageLoadTimeout`. You don't need to change anything. If you were specifically setting `visitTimeout` in your `cypress.json` file it will be transparently rewritten `pageLoadTimeout` on the next server boot. This option was renamed because now multiple commands `cy.visit`, `cy.go`, and `cy.reload` all depend on this timeout option.
+- The Cypress tray icon has been updated. It's much better now.
 
 ## 0.15.0 (03/28/2016)
 Overview:
