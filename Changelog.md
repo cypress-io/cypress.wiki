@@ -4,7 +4,7 @@ Features:
 - There is now a new configuration option: `watchForFileChanges` which when set to false in the `cypress.json` will prevent Cypress from attempting to watch for file changes and restart your tests.
 
 Bugfixes:
-- The `--reporter` option is now working again.
+- The `--reporter` CLI option is now working again.
 - the `teamcity` reporter is now also working again.
 
 Misc:
