@@ -1,7 +1,7 @@
 ## 0.15.2 (04/03/2016)
 Features:
 - The error message when Cypress detects that a test has ended early (there are still commands left in the queue) now displays a list of these commands with a much improved explanation.
-- There is now a new configuration option: `watchForFileChanges` which when set to false in the `cypress.json` will prevent Cypress from attempting to watch for file changes and restart your tests.
+- There is now a new configuration option: `watchForFileChanges` which when set to `false` in the `cypress.json` will prevent Cypress from attempting to watch for file changes and restart your tests.
 
 Bugfixes:
 - The `--reporter` CLI option is now working again.
