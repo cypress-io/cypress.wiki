@@ -2,7 +2,7 @@
 Features:
 - The [error message when Cypress detects that a test has ended early](https://on.cypress.io/guides/errors#section-the-test-has-finished-but-cypress-still-has-commands-in-its-queue) (there are still commands left in the queue) now displays a list of these commands with a much improved explanation.
 - There is now a new [configuration option](https://on.cypress.io/guides/configuration): `watchForFileChanges` that, when set to `false` in the `cypress.json`, will prevent Cypress from attempting to watch for file changes and restart your tests.
-- You can now set the default `reporter` in `cypress.json` for use when running headlessly or in CI.
+- You can now set the default [`reporter`](https://on.cypress.io/guides/configuration) in `cypress.json` for use when running headlessly or in CI.
 
 Bugfixes:
 - The [`--reporter`](https://github.com/cypress-io/cypress-cli#cypress-run-1) CLI option is now working again.
