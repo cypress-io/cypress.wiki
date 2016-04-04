@@ -1,3 +1,12 @@
+## 0.15.2 (04/03/2016)
+Features:
+- The error message when Cypress detects that a test has ended early (there are still commands left in the queue) now displays a list of these commands with a much improved explanation.
+- There is now a new configuration option: `watchForFileChanges` which when set to false in the `cypress.json` will prevent Cypress from attempting to watch for file changes and restart your tests.
+
+Bugfixes:
+- The `--reporter` option is now working again.
+- the `teamcity` reporter is now also working again.
+
 ## 0.15.1 (04/01/2016)
 Features:
 - [`cy.go`](https://on.cypress.io/api/go) and [`cy.reload`](https://on.cypress.io/api/reload) now accept a timeout option. Also, these commands would previously time out after the default `commandTimeout` of `4000ms`, but now they will timeout after `pageLoadTimeout` of `30000ms`.
