@@ -7,6 +7,9 @@ Bugfixes:
 - The `--reporter` option is now working again.
 - the `teamcity` reporter is now also working again.
 
+Misc:
+- Updated favicon + logo mark
+
 ## 0.15.1 (04/01/2016)
 Features:
 - [`cy.go`](https://on.cypress.io/api/go) and [`cy.reload`](https://on.cypress.io/api/reload) now accept a timeout option. Also, these commands would previously time out after the default `commandTimeout` of `4000ms`, but now they will timeout after `pageLoadTimeout` of `30000ms`.
