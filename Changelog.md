@@ -1,3 +1,16 @@
+## 0.15.3 (04/10/2016)
+Features:
+- Cypress will not display the **resolved** configuration values when you open a project. **TODO: upload image here**. This tells you exactly where all values came from.
+- If you upgrade to the latest version of the `[Cypress CLI](https://github.com/cypress-io/cypress-cli)` you can now pass CLI Arguments when calling `cypress open`. This enables you to set and override local `cypress.json` configuration without having to fuss with environment variables.
+- Environment Variables which match configuration keys like `pageLoadTimeout` or `watchForFileChanges` now override their values. Therefore if you `export CYPRESS_WATCH_FOR_FILE_CHANGES=false` it will turn off this configuration option. Also note that we'll automatically normalize environment keys so: `CYPRESS_pageLoadTimeout=100000` and `CYPRESS_PAGE_LOAD_TIMEOUT=100000` will both be correctly handled.
+- Cypress now correctly proxies `Websockets` which are pointed at the local Cypress server (typically `localhost:2020`). Because most users use Socket.io, when Socket.io could not correctly connect over Websockets it would fall back to XHR polling. You may notice many less XHR requests in your command log (which is the correct behavior).
+- The tray icon in OSX will now change colors. It'll turn blue when you're running a Cypress project, and red on any kind of failures such as syntax errors in `cypress.json`. It'll turn back black when nothing is actively running.
+- The title of your project is now the title of the tab (so you can easily tell Cypress tabs from one another)
+- There is now a link to our [Gitter Chat](https://gitter.im/cypress-io/cypress) in the nav.
+
+Bugfixes:
+- The `-s` or `--spec` option now works correctly. You now must path a relative or absolute path to your spec file. This is much less confusing, allows you to easily autocomplete entries from bash, and will support `unitFolder` later when it's added. Assuming you want to run a spec file that is located in `cypress/integration/foo_spec.js` you would pass: `cypress run --spec cypress/integration/foo_spec.js`. Previously you could just pass `--spec foo_spec.js` which now no longer works (and was broken anyway). Fixes [#120](../issues/120).
+
 ## 0.15.2 (04/03/2016)
 Features:
 - The [error message when Cypress detects that a test has ended early](https://on.cypress.io/guides/errors#section-the-test-has-finished-but-cypress-still-has-commands-in-its-queue) (there are still commands left in the queue) now displays a list of these commands with a much improved explanation.
