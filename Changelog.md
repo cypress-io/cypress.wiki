@@ -1,8 +1,8 @@
 ## 0.15.3 (04/10/2016)
 Highlights: 
-**TODO: upload image here for resolved values**
-**TODO: upload image here for nav links**
-**TODO: upload image here for cypress tray icon**
+- *TODO: upload image here for resolved values*
+- *TODO: upload image here for nav links*
+- *TODO: upload image here for cypress tray icon*
 
 Features:
 - Cypress will now display the **resolved** configuration values when you open a project. This tells you exactly where all values came from.
