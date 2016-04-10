@@ -3,7 +3,7 @@ Screenshot:
 **TODO: upload image here**
 
 Features:
-- Cypress will not display the **resolved** configuration values when you open a project. This tells you exactly where all values came from.
+- Cypress will now display the **resolved** configuration values when you open a project. This tells you exactly where all values came from.
 - If you upgrade to the latest version of the `[Cypress CLI](https://github.com/cypress-io/cypress-cli)` you can now pass CLI Arguments when calling `cypress open`. This enables you to set and override local `cypress.json` configuration without having to fuss with environment variables.
 - Environment Variables which match configuration keys like `pageLoadTimeout` or `watchForFileChanges` now override their values. Therefore if you `export CYPRESS_WATCH_FOR_FILE_CHANGES=false` it will turn off this configuration option. Also note that we'll automatically normalize environment keys so: `CYPRESS_pageLoadTimeout=100000` and `CYPRESS_PAGE_LOAD_TIMEOUT=100000` will both be correctly handled.
 - Cypress now correctly proxies `Websockets` which are pointed at the local Cypress server (typically `localhost:2020`). Because most users use Socket.io, when Socket.io could not correctly connect over Websockets it would fall back to XHR polling. You may notice many less XHR requests in your command log (which is the correct behavior).
