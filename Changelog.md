@@ -11,6 +11,9 @@ Features:
 Bugfixes:
 - The `-s` or `--spec` option now works correctly. You now must path a relative or absolute path to your spec file. This is much less confusing, allows you to easily autocomplete entries from bash, and will support `unitFolder` later when it's added. Assuming you want to run a spec file that is located in `cypress/integration/foo_spec.js` you would pass: `cypress run --spec cypress/integration/foo_spec.js`. Previously you could just pass `--spec foo_spec.js` which now no longer works (and was broken anyway). Fixes [#120](../issues/120).
 
+Misc:
+- [Open sourced another core repo](https://github.com/cypress-io/cypress-core-desktop-gui) which make up the Cypress Desktop Application.
+
 ## 0.15.2 (04/03/2016)
 Features:
 - The [error message when Cypress detects that a test has ended early](https://on.cypress.io/guides/errors#section-the-test-has-finished-but-cypress-still-has-commands-in-its-queue) (there are still commands left in the queue) now displays a list of these commands with a much improved explanation.
