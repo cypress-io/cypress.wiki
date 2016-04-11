@@ -13,6 +13,7 @@ Bugfixes:
 
 Misc:
 - Open sourced another core repo: [Cypress Core Desktop GUI](https://github.com/cypress-io/cypress-core-desktop-gui) which makes up the Cypress Desktop Application.
+- Improved the [error message](https://github.com/cypress-io/cypress/issues/74#issuecomment-208422453) displayed to users on Windows attempting to open the Cypress Desktop app.
 
 ## 0.15.2 (04/03/2016)
 Features:
