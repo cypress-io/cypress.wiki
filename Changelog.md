@@ -1,3 +1,24 @@
+## 0.15.4 (04/22/2016)
+Notes:
+- The docs have not yet been updated to reflect the changes to `cy.its` and `cy.invoke`.
+
+Breaking Changes:
+- You can now longer improperly use `cy.its` and `cy.invoke`. Using `cy.invoke` on a non function property will result in an error which tells you how to write it properly using `cy.its`.
+
+Features:
+- Gitter Chat has now been directly integrated into Cypress's nav. Clicking on the `chat` icon will immediately display the current gitter chat log.
+- `cy.its` and `cy.invoke` now support **dot separated** nested properties.
+- Error messages and command messages for `cy.its` and `cy.invoke` have been improved.
+- Adding an attribute called `data-cypress-ignore` to an element will prevent the internal Cypress proxy from rewriting any of its content or attributes
+
+Bugfixes:
+- When running headlessly windows created with `window.open` will no longer physically display. They are now correctly headless.
+- The auto generated `example_spec.js` no longer errors on `cy.visit("app/index.html")` since that file would likely not locally exist.
+
+Misc:
+- Bumped the internal version of Chromium when running headlessly from `Chromium 47` to `Chromium 49`.
+- Better error handling of unauthorized users attempting to log into Cypress.
+
 ## 0.15.3 (04/10/2016)
 Features:
 - Cypress will now [display the **resolved** configuration values when you open a project](https://on.cypress.io/configuration#section-resolved-configuration). This tells you the source of all config values.
