@@ -17,7 +17,6 @@ Bugfixes:
 - The auto generated `example_spec.js` no longer errors on `cy.visit("app/index.html")` since that file would likely not locally exist.
 
 Misc:
-- Bumped the internal version of Chromium when running headlessly from `Chromium 47` to `Chromium 49`.
 - Better error handling of unauthorized users attempting to log into Cypress.
 
 ## 0.15.3 (04/10/2016)
