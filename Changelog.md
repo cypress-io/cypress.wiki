@@ -8,11 +8,12 @@ Breaking Changes:
 Features:
 - Gitter Chat has now been directly integrated into Cypress's nav. Clicking on the `chat` icon will immediately display the current gitter chat log.
 - `cy.its` and `cy.invoke` now support **dot separated** nested properties.
+- Using `cy.its` on a function will now allow you to access its properties instead of automatically calling the function. Fixes [#122](../issues/122). 
 - Error messages and command messages for `cy.its` and `cy.invoke` have been improved.
 - Adding an attribute called `data-cypress-ignore` to an element will prevent the internal Cypress proxy from rewriting any of its content or attributes
 
 Bugfixes:
-- When running headlessly windows created with `window.open` will no longer physically display. They are now correctly headless.
+- When running headlessly windows created with `window.open` will no longer physically display. They are now correctly headless. Fixes [#123](../issues/123).
 - The auto generated `example_spec.js` no longer errors on `cy.visit("app/index.html")` since that file would likely not locally exist.
 
 Misc:
