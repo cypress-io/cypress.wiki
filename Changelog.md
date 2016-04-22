@@ -1,6 +1,6 @@
 ## 0.15.4 (04/22/2016)
 Notes:
-- The docs have not yet been updated to reflect the changes to `cy.its` and `cy.invoke`.
+- The docs have not yet been updated to reflect the changes to [`cy.its`](https://on.cypress.io/api/its) and [`cy.invoke`](https://on.cypress.io/api/invoke).
 
 Breaking Changes:
 - You can no longer improperly use [`cy.its`](https://on.cypress.io/api/its) and [`cy.invoke`](https://on.cypress.io/api/invoke). Using [`cy.invoke`](https://on.cypress.io/api/invoke) on a non function property will result in an error that tells you how to write it properly using [`cy.its`](https://on.cypress.io/api/its).
