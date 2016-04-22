@@ -3,11 +3,11 @@ Notes:
 - The docs have not yet been updated to reflect the changes to `cy.its` and `cy.invoke`.
 
 Breaking Changes:
-- You can now longer improperly use `cy.its` and `cy.invoke`. Using `cy.invoke` on a non function property will result in an error which tells you how to write it properly using `cy.its`.
+- You can no longer improperly use [`cy.its`](https://on.cypress.io/api/its) and [`cy.invoke`](https://on.cypress.io/api/invoke). Using [`cy.invoke`](https://on.cypress.io/api/invoke) on a non function property will result in an error that tells you how to write it properly using [`cy.its`](https://on.cypress.io/api/its).
 
 Features:
-- Gitter Chat has now been directly integrated into Cypress's nav. Clicking on the `chat` icon will immediately display the current gitter chat log.
-- `cy.its` and `cy.invoke` now support **dot separated** nested properties.
+- Our [Gitter Chat channel](https://gitter.im/cypress-io/cypress) has now been directly integrated into Cypress's nav. Clicking on the `chat` icon will immediately display the current gitter chat log.
+- [`cy.its`](https://on.cypress.io/api/its) and [`cy.invoke`](https://on.cypress.io/api/invoke) now support **dot separated** nested properties.
 - Using `cy.its` on a function will now allow you to access its properties instead of automatically calling the function. Fixes [#122](../issues/122). 
 - Error messages and command messages for `cy.its` and `cy.invoke` have been improved.
 - Adding an attribute called `data-cypress-ignore` to an element will prevent the internal Cypress proxy from rewriting any of its content or attributes
