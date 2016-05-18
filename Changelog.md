@@ -2,6 +2,7 @@
 Notes:
 - Updating through the Desktop App in Linux does not work. To update please run `cypress install` from the command line.
 - We are still updating the docs to reflect all of these changes.
+- All users must *LOG IN AGAIN* and re-add their projects. Sorry, we've changed the way we store local data.
 
 Overview:
 - `0.16.0` marks a significant change for Cypress. Before this we only issued commands using regular `Javascript` and coordinated these with the backend server which is running. As of `0.16.0` we are now tapping into the underlying browser automation libraries which enable us to exceed the limitations of the Javascript sandbox. This means we have total control over the browser for more powerful automation tooling. The downside is that we have only implemented these API's for Chrome, and therefore running on multiple browsers will no longer work. This is a temporary setback as we'll be adding driver support for all of the other browsers over a period of time. You can read more **TODO: add link to docs**
@@ -12,25 +13,38 @@ Breaking Changes:
 - Changed return of [`cy.getCookies`](https://on.cypress.io/api/getcookies) to return an array of cookies, each with properties include name, value, etc.
 - Changed return of [`cy.clearCookies`](https://on.cypress.io/api/clearcookies) to return null (previously was returning Cookie that was cleared.
 - Browsers are spawned in a Cypress specific profile so that we can maintain a clean state apart of your regular browsing usage. You will notice that your extensions are no longer installed. This is on purpose. 3rd party extensions can often get in the way of Cypress and cause failures. However, developer specific extensions for `Angular`, `Ember`, `React` do not cause any issues and you'll want to reinstall them. You only have to install them once and they will persist.
+- The `whitelist` callback function of `Cypress.Cookies.defaults` now receives a `cookie object` instead of just the `cookies name` as a string.
 
 Features:
 - When a project is initially run from the desktop app, you can now choose to run Cypress in a select number of browsers including: Chrome, Chromium, or Canary (depending on what's installed on your OS).
 - Browser sessions are spawned independently of your existing profiles and we've disabled things like `password saving / prompting`, `javascript popup blocking`, and other features which get in the way of testing.
-- Added new commands to handle getting, setting, and clearing cookies: [`cy.clearCookie`](https://on.cypress.io/api/clearcookie), [`cy.getCookie`](https://on.cypress.io/api/getcookie), and [`cy.setCookie`](https://on.cypress.io/api/getcookie). These new cookie commands can be chained onto other commands. Additionally, like other commands, they are asynchronous.
+- We automatically spawn Chrome in a **custom theme** so you can visually distinguish the difference between browser sessions spawned with Cypress vs your normal sessions. We know this may feel a little jarring because you're used to running Cypress alongside your other tabs. You will now see 2 chrome icons in your dock and you'll need to switch between them. We know this is problematic and confusing and we're looking into **changing the icon** of the chrome running Cypress so it's easier to tell the Chrome sessions apart.
+- Added new commands to handle getting, setting, and clearing cookies: [`cy.clearCookie`](https://on.cypress.io/api/clearcookie), [`cy.getCookie`](https://on.cypress.io/api/getcookie), and [`cy.setCookie`](https://on.cypress.io/api/getcookie).
+- All the `cy.cookie` commands have been upgraded to take new options and can do much more powerful things outside of the Javascript sandbox.
+- Upgraded the Chromium version running headlessly and in CI from `47` to `49`.
 
 Bugfixes:
 - Cypress taskbar icon now displays correctly in OS X dark theme. Fixes [#132](../issues/132).
 - Fixed issue where server error's stack traces were being truncated in the Desktop app rendering them impossible to debug. Fixes [#133](../issues/133).
 - woff Fonts are now properly served from a local file system when using Cypress' web server. Fixes [#135](../issues/135).
-
-Enhancements:
-- XHR requests for `.svg` files are no longer shown in the Command Log by default. Addresses [#131](../issues/131).
-- Improved error when `cy.request` fails. The request parameters are no included in the error. Addresses [#134](../issues/134).
+- When an elements center is not visible the error message now includes the stringified element in question, and not `undefined`.
+- Typing into an `input[type=tel]` now works. Fixes [#141](../issues/141). 
 
 Misc:
+- XHR requests for `.svg` files are no longer shown in the Command Log by default. Addresses [#131](../issues/131).
+- Improved error when `cy.request` fails. The request parameters are no included in the error. Addresses [#134](../issues/134).
 - When running a project in the new Cypress browser environment, if a new tab is opened, a message now displays discouraging the use of multiple tabs while testing. Addresses [#9](../issues/9).
 - When navigating directly to `localhost:2020` outside of the new Cypress browser environment, a message now displays discouraging running tests outside of the new Cypress browser environment.
 - If for whatever reason Cypress cannot communicate with the automation servers your testing session will immediately end and you'll have the ability to re-spawn the browser.
+- `cy.fixture` now has a default timeout of `responseTimeout` which is `20s`.
+- `cy.fixture` can now properly time out and accepts an `options` argument which can override its default timeout.
+- Improved initial Desktop Application startup performace by about `1.5s`.
+- `Cypress.Cookies.debug` has been temporarily disabled and will be re-enabled later.
+- We now correctly store local data in each operating system's correct `Application Data` area. This will be more resilient to upgrades in the future.
+- Running Cypress in a linux VM on VirtualBox no longer displays 'black screens'.
+- Our internal proxy no longer strips `HttpOnly` cookie flags.
+- Improved command errors and normalized many of them. Fixes [#137](../issues/137). 
+- Javascript popup blocking is now disable and will not interfere with running tests. Fixes [#125](../issues/125). 
 
 ## 0.15.4 (04/22/2016)
 Notes:
