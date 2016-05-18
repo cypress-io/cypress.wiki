@@ -1,3 +1,37 @@
+## 0.16.0 (05/17/2016)
+Notes:
+- Updating through the Desktop App in Linux does not work. To update please run `cypress install` from the command line.
+- We are still updating the docs to reflect all of these changes.
+
+Overview:
+- `0.16.0` marks a significant change for Cypress. Before this we only issued commands using regular `Javascript` and coordinated these with the backend server which is running. As of `0.16.0` we are now tapping into the underlying browser automation libraries which enable us to exceed the limitations of the Javascript sandbox. This means we have total control over the browser for more powerful automation tooling. The downside is that we have only implemented these API's for Chrome, and therefore running on multiple browsers will no longer work. This is a temporary setback as we'll be adding driver support for all of the other browsers over a period of time. You can read more **TODO: add link to docs**
+
+Breaking Changes:
+- Running tests in Cypress now requires either Chrome, Chromium, or Canary to be installed on your OS environment. We intend to expand support for more browsers in the future, but for now, only these 3 are supported.
+- Removed support for [`Cypress.Cookies.get`](https://on.cypress.io/api/cookies), [`Cypress.Cookies.set`](https://on.cypress.io/api/cookies) and [`Cypress.Cookies.remove`](https://on.cypress.io/api/cookies).
+- Changed return of [`cy.getCookies`](https://on.cypress.io/api/getcookies) to return an array of cookies, each with properties include name, value, etc.
+- Changed return of [`cy.clearCookies`](https://on.cypress.io/api/clearcookies) to return null (previously was returning Cookie that was cleared.
+- Browsers are spawned in a Cypress specific profile so that we can maintain a clean state apart of your regular browsing usage. You will notice that your extensions are no longer installed. This is on purpose. 3rd party extensions can often get in the way of Cypress and cause failures. However, developer specific extensions for `Angular`, `Ember`, `React` do not cause any issues and you'll want to reinstall them. You only have to install them once and they will persist.
+
+Features:
+- When a project is initially run from the desktop app, you can now choose to run Cypress in a select number of browsers including: Chrome, Chromium, or Canary (depending on what's installed on your OS).
+- Browser sessions are spawned independently of your existing profiles and we've disabled things like `password saving / prompting`, `javascript popup blocking`, and other features which get in the way of testing.
+- Added new commands to handle getting, setting, and clearing cookies: [`cy.clearCookie`](https://on.cypress.io/api/clearcookie), [`cy.getCookie`](https://on.cypress.io/api/getcookie), and [`cy.setCookie`](https://on.cypress.io/api/getcookie). These new cookie commands can be chained onto other commands. Additionally, like other commands, they are asynchronous.
+
+Bugfixes:
+- Cypress taskbar icon now displays correctly in OS X dark theme. Fixes [#132](../issues/132).
+- Fixed issue where server error's stack traces were being truncated in the Desktop app rendering them impossible to debug. Fixes [#133](../issues/133).
+- woff Fonts are now properly served from a local file system when using Cypress' web server. Fixes [#135](../issues/135).
+
+Enhancements:
+- XHR requests for `.svg` files are no longer shown in the Command Log by default. Addresses [#131](../issues/131).
+- Improved error when `cy.request` fails. The request parameters are no included in the error. Addresses [#134](../issues/134).
+
+Misc:
+- When running a project in the new Cypress browser environment, if a new tab is opened, a message now displays discouraging the use of multiple tabs while testing. Addresses [#9](../issues/9).
+- When navigating directly to `localhost:2020` outside of the new Cypress browser environment, a message now displays discouraging running tests outside of the new Cypress browser environment.
+- If for whatever reason Cypress cannot communicate with the automation servers your testing session will immediately end and you'll have the ability to re-spawn the browser.
+
 ## 0.15.4 (04/22/2016)
 Notes:
 - The docs have not yet been updated to reflect the changes to [`cy.its`](https://on.cypress.io/api/its) and [`cy.invoke`](https://on.cypress.io/api/invoke).
