@@ -1,6 +1,6 @@
 ## 0.16.0 (05/17/2016)
 Notes:
-- Updating through the Desktop App in Linux does not work. To update please run `cypress install` from the command line.
+- Updating through the Desktop App in **Linux** does not work. To update please run `cypress install` from the command line.
 - We are still updating the docs to reflect all of these changes.
 - All users must *LOG IN AGAIN* and re-add their projects. Sorry, we've changed the way we store local data.
 
