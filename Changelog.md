@@ -20,7 +20,7 @@ Features:
 - When a project is initially run from the desktop app, you can now choose to run Cypress in a select number of browsers including: Chrome, Chromium, or Canary (depending on what's installed on your OS).
 - Browser sessions are spawned independently of your existing profiles and we've disabled things like password saving / prompting, JavaScript popup blocking, and other features which get in the way of testing. Read more [here](https://docs.cypress.io/docs/browser-management)
 - We automatically spawn Chrome in a **custom theme** so you can visually distinguish the difference between browser sessions spawned with Cypress vs your normal sessions. We know this may feel a little jarring because you're used to running Cypress alongside your other tabs. You will now see 2 chrome icons in your dock and you'll need to switch between them. We know this is problematic and confusing and we're looking into **changing the icon** of the Chrome running Cypress so it's easier to tell the Chrome sessions apart.
-- Added new commands to handle getting, setting, and clearing cookies: [`cy.clearCookie`](https://on.cypress.io/api/clearcookie), [`cy.getCookie`](https://on.cypress.io/api/getcookie), and [`cy.setCookie`](https://on.cypress.io/api/getcookie).
+- Added new commands to handle getting, setting, and clearing cookies: [`cy.clearCookie`](https://on.cypress.io/api/clearcookie), [`cy.getCookie`](https://on.cypress.io/api/getcookie), and [`cy.setCookie`](https://on.cypress.io/api/setcookie).
 - All the `cy.cookie` commands have been upgraded to take new options and can do much more powerful things outside of the JavaScript sandbox.
 - Upgraded the Chromium version running headlessly and in CI from `47` to `49`.
 - There is a new [`cy.exec`](https://on.cypress.io/api/exec) command that can execute any arbitrary system command. Additionally there is a new [`execTimeout` configurable option](https://on.cypress.io/guides/configuration#section-other) which is set to `60s` by default. Fixes [#126](../issues/126).
@@ -36,12 +36,12 @@ Bugfixes:
 
 Misc:
 - XHR requests for `.svg` files are no longer shown in the Command Log by default. Addresses [#131](../issues/131).
-- Improved error when `cy.request` fails. The request parameters are now included in the error. Addresses [#134](../issues/134).
+- Improved error when [`cy.request`](https://on.cypress.io/api/request) fails. The request parameters are now included in the error. Addresses [#134](../issues/134).
 - When running a project in the new Cypress browser environment, if a new tab is opened, a message now displays discouraging the use of multiple tabs while testing. Addresses [#9](../issues/9).
 - When navigating directly to `localhost:2020` outside of the new Cypress browser environment, a message now displays discouraging running tests outside of the new Cypress browser environment.
 - If, for whatever reason, Cypress cannot communicate with the automation servers, your testing session will immediately end and you'll have the ability to re-spawn the browser.
 - [`cy.fixture`](https://on.cypress.io/api/fixture) now has a default timeout of `responseTimeout` which is `20s`.
-- [`cy.fixture`](https://on.cypress.io/api/getcookie) can now properly time out and accepts an `options` argument that can override its default timeout.
+- [`cy.fixture`](https://on.cypress.io/api/fixture) can now properly time out and accepts an `options` argument that can override its default timeout.
 - Improved initial Desktop Application startup performance by about `1.5s`.
 - We now correctly store local data in each operating system's correct `Application Data` area. This will be more resilient to upgrades in the future.
 - Running Cypress in a linux VM on VirtualBox no longer displays "black screens".
