@@ -22,16 +22,16 @@ Features:
 - Added new commands to handle getting, setting, and clearing cookies: [`cy.clearCookie`](https://on.cypress.io/api/clearcookie), [`cy.getCookie`](https://on.cypress.io/api/getcookie), and [`cy.setCookie`](https://on.cypress.io/api/getcookie).
 - All the `cy.cookie` commands have been upgraded to take new options and can do much more powerful things outside of the JavaScript sandbox.
 - Upgraded the Chromium version running headlessly and in CI from `47` to `49`.
-- There is a new [`cy.exec`](https://on.cypress.io/api/exec) command that can execute any arbitrary system command. Additionally there is a new `execTimeout` configurable option which is set to `60s` by default. Fixes [#126](../issues/126).
+- There is a new [`cy.exec`](https://on.cypress.io/api/exec) command that can execute any arbitrary system command. Additionally there is a new [`execTimeout` configurable option](https://on.cypress.io/guides/configuration#section-other) which is set to `60s` by default. Fixes [#126](../issues/126).
+- There is a new `numTestsKeptInMemory` configuration option that controls how many tests snapshots are kept in memory for while tests are running. Reducing this number will reduce the memory used in the browser while tests are running. Whatever this number is - is how many tests you can walk back in time when inspecting their snapshots and return values.  Addresses [#142](../issues/142).
 
 Bugfixes:
 - Cypress taskbar icon now displays correctly in OS X dark theme. Fixes [#132](../issues/132).
 - Fixed issue where server error's stack traces were being truncated in the Desktop app rendering them impossible to debug. Fixes [#133](../issues/133).
 - woff Fonts are now properly served from a local file system when using Cypress' web server. Fixes [#135](../issues/135).
-- When an elements center is not visible the error message now includes the stringified element in question, and not `undefined`.
+- When an element's center is not visible the error message now includes the stringified element in question, and not `undefined`.
 - Typing into an `input[type=tel]` now works. Fixes [#141](../issues/141). 
-- There is now a configurable property called `numTestsKeptInMemory` which controls how many tests snapshots are kept in memory for while tests are running. Reducing this number will reduce the memory used in the browser while tests are running. Whatever this number is - is how many tests you can walk back in time when inspecting their snapshots and return values.
-- XHR's which have their `onload` handler replaced after `XHR#send` is called is now properly factored in. Fixes [#143](../issues/143).
+- XHR's which have their `onload` handler replaced after `XHR#send` is called is now properly accounted for. Fixes [#143](../issues/143).
 
 Misc:
 - XHR requests for `.svg` files are no longer shown in the Command Log by default. Addresses [#131](../issues/131).
