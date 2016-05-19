@@ -23,8 +23,8 @@ Features:
 - Added new commands to handle getting, setting, and clearing cookies: [`cy.clearCookie`](https://on.cypress.io/api/clearcookie), [`cy.getCookie`](https://on.cypress.io/api/getcookie), and [`cy.setCookie`](https://on.cypress.io/api/setcookie).
 - All the `cy.cookie` commands have been upgraded to take new options and can do much more powerful things outside of the JavaScript sandbox.
 - Upgraded the Chromium version running headlessly and in CI from `47` to `49`.
-- There is a new [`cy.exec`](https://on.cypress.io/api/exec) command that can execute any arbitrary system command. Additionally there is a new [`execTimeout` configurable option](https://on.cypress.io/guides/configuration#section-other) which is set to `60s` by default. Fixes [#126](../issues/126).
-- There is a new `numTestsKeptInMemory` configuration option that controls how many test's snapshots and command data is kept in memory while tests are running. Reducing this number will reduce the memory used in the browser while tests are running. Whatever this number is - is how many tests you can walk back in time when inspecting their snapshots and return values.  Addresses [#142](../issues/142).
+- There is a new [`cy.exec`](https://on.cypress.io/api/exec) command that can execute any arbitrary system command. Additionally there is a new [`execTimeout` configurable option](https://on.cypress.io/guides/configuration#section-global) which is set to `60s` by default. Fixes [#126](../issues/126).
+- There is a new [`numTestsKeptInMemory` configuration option](https://on.cypress.io/guides/configuration#section-global) that controls how many test's snapshots and command data is kept in memory while tests are running. Reducing this number will reduce the memory used in the browser while tests are running. Whatever this number is - is how many tests you can walk back in time when inspecting their snapshots and return values.  Addresses [#142](../issues/142).
 
 Bugfixes:
 - Cypress taskbar icon now displays correctly in OS X dark theme. Fixes [#132](../issues/132).
