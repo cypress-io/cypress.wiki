@@ -22,7 +22,7 @@ Features:
 - Added new commands to handle getting, setting, and clearing cookies: [`cy.clearCookie`](https://on.cypress.io/api/clearcookie), [`cy.getCookie`](https://on.cypress.io/api/getcookie), and [`cy.setCookie`](https://on.cypress.io/api/getcookie).
 - All the `cy.cookie` commands have been upgraded to take new options and can do much more powerful things outside of the Javascript sandbox.
 - Upgraded the Chromium version running headlessly and in CI from `47` to `49`.
-- There is a new `cy.exec` command which can execute any arbitrary system command. Additionally there is a new `execTimeout` configurable option which is set to `60s` by default.
+- There is a new `cy.exec` command which can execute any arbitrary system command. Additionally there is a new `execTimeout` configurable option which is set to `60s` by default. Fixes [#126](../issues/126).
 
 Bugfixes:
 - Cypress taskbar icon now displays correctly in OS X dark theme. Fixes [#132](../issues/132).
