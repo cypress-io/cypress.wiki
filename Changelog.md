@@ -22,6 +22,7 @@ Features:
 - Added new commands to handle getting, setting, and clearing cookies: [`cy.clearCookie`](https://on.cypress.io/api/clearcookie), [`cy.getCookie`](https://on.cypress.io/api/getcookie), and [`cy.setCookie`](https://on.cypress.io/api/getcookie).
 - All the `cy.cookie` commands have been upgraded to take new options and can do much more powerful things outside of the Javascript sandbox.
 - Upgraded the Chromium version running headlessly and in CI from `47` to `49`.
+- There is a new `cy.exec` command which can execute any arbitrary system command.
 
 Bugfixes:
 - Cypress taskbar icon now displays correctly in OS X dark theme. Fixes [#132](../issues/132).
@@ -29,6 +30,8 @@ Bugfixes:
 - woff Fonts are now properly served from a local file system when using Cypress' web server. Fixes [#135](../issues/135).
 - When an elements center is not visible the error message now includes the stringified element in question, and not `undefined`.
 - Typing into an `input[type=tel]` now works. Fixes [#141](../issues/141). 
+- There is now a configurable property called `numTestsKeptInMemory` which controls how many tests snapshots are kept in memory for while tests are running. Reducing this number will reduce the memory used in the browser while tests are running. Whatever this number is - is how many tests you can walk back in time when inspecting their snapshots and return values.
+- XHR's which have their `onload` handler replaced after `XHR#send` is called is now properly factored in. Fixes [#143](../issues/143).
 
 Misc:
 - XHR requests for `.svg` files are no longer shown in the Command Log by default. Addresses [#131](../issues/131).
@@ -44,7 +47,8 @@ Misc:
 - Running Cypress in a linux VM on VirtualBox no longer displays 'black screens'.
 - Our internal proxy no longer strips `HttpOnly` cookie flags.
 - Improved command errors and normalized many of them. Fixes [#137](../issues/137). 
-- Javascript popup blocking is now disable and will not interfere with running tests. Fixes [#125](../issues/125). 
+- Javascript popup blocking is now disable and will not interfere with running tests. Fixes [#125](../issues/125).
+- We now capture synchronous errors from XHR `onreadystatechange` handlers. 
 
 ## 0.15.4 (04/22/2016)
 Notes:
