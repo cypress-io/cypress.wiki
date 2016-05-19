@@ -12,6 +12,7 @@ Breaking Changes:
 - Removed support for [`Cypress.Cookies.get`](https://on.cypress.io/api/cookies), [`Cypress.Cookies.set`](https://on.cypress.io/api/cookies) and [`Cypress.Cookies.remove`](https://on.cypress.io/api/cookies).
 - Changed return of [`cy.getCookies`](https://on.cypress.io/api/getcookies) to return an array of cookies, each with properties include name, value, etc.
 - Changed return of [`cy.clearCookies`](https://on.cypress.io/api/clearcookies) to return null (previously was returning Cookie that was cleared).
+- [`Cypress.Cookies.debug`](https://on.cypress.io/api/cookies) has been temporarily disabled and will be re-enabled later.
 - Browsers are spawned in a Cypress specific profile so that we can maintain a clean state apart of your regular browsing usage. You will notice that your extensions are no longer installed. This is on purpose. 3rd party extensions can often get in the way of Cypress and cause failures. However, developer specific extensions for Angular, Ember, and React do not cause any issues but you'll want to reinstall them. You only have to install them once and they will persist.
 - The `whitelist` callback function of `Cypress.Cookies.defaults` now receives a `cookie object` instead of just the `cookies name` as a string.
 
@@ -35,19 +36,18 @@ Bugfixes:
 
 Misc:
 - XHR requests for `.svg` files are no longer shown in the Command Log by default. Addresses [#131](../issues/131).
-- Improved error when `cy.request` fails. The request parameters are no included in the error. Addresses [#134](../issues/134).
+- Improved error when `cy.request` fails. The request parameters are now included in the error. Addresses [#134](../issues/134).
 - When running a project in the new Cypress browser environment, if a new tab is opened, a message now displays discouraging the use of multiple tabs while testing. Addresses [#9](../issues/9).
 - When navigating directly to `localhost:2020` outside of the new Cypress browser environment, a message now displays discouraging running tests outside of the new Cypress browser environment.
-- If for whatever reason Cypress cannot communicate with the automation servers your testing session will immediately end and you'll have the ability to re-spawn the browser.
-- `cy.fixture` now has a default timeout of `responseTimeout` which is `20s`.
-- `cy.fixture` can now properly time out and accepts an `options` argument which can override its default timeout.
-- Improved initial Desktop Application startup performace by about `1.5s`.
-- `Cypress.Cookies.debug` has been temporarily disabled and will be re-enabled later.
+- If, for whatever reason, Cypress cannot communicate with the automation servers, your testing session will immediately end and you'll have the ability to re-spawn the browser.
+- [`cy.fixture`](https://on.cypress.io/api/fixture) now has a default timeout of `responseTimeout` which is `20s`.
+- [`cy.fixture`](https://on.cypress.io/api/getcookie) can now properly time out and accepts an `options` argument that can override its default timeout.
+- Improved initial Desktop Application startup performance by about `1.5s`.
 - We now correctly store local data in each operating system's correct `Application Data` area. This will be more resilient to upgrades in the future.
-- Running Cypress in a linux VM on VirtualBox no longer displays 'black screens'.
+- Running Cypress in a linux VM on VirtualBox no longer displays "black screens".
 - Our internal proxy no longer strips `HttpOnly` cookie flags.
 - Improved command errors and normalized many of them. Fixes [#137](../issues/137). 
-- Javascript popup blocking is now disable and will not interfere with running tests. Fixes [#125](../issues/125).
+- JavaScript popup blocking is now disabled and will not interfere with running tests. Fixes [#125](../issues/125).
 - We now capture synchronous errors from XHR `onreadystatechange` handlers. 
 
 ## 0.15.4 (04/22/2016)
