@@ -4,6 +4,12 @@ Features:
 
 Bugfixes:
 - Copy / Paste now works when logging in on OSX. Fixes [#145](../issues/145).
+- Grammar: 'Login -> Log in'. Fixes [#146](../issues/146).
+- Cypress now uses the body instead of headers to send external requests. Fixes [#148](../issues/148).
+- When `cy.then` throws this no longer prevents the next test from issuing any commands. Fixes [#149](../issues/149).
+
+Misc:
+- Passing multiple arguments to `cy.its` now throws and suggests you use `cy.invoke`. Fixes [#147](../issues/147).
 
 ## 0.16.0 (05/17/2016)
 Notes:
