@@ -1,3 +1,10 @@
+## 0.16.1 (05/22/2016)
+Features:
+- `Cypress.Cookies.debug()` now works again. Additionally it provides much more feedback than it used to.
+
+Bugfixes:
+- Copy / Paste now works when logging in on OSX. Fixes [#145](../issues/145).
+
 ## 0.16.0 (05/17/2016)
 Notes:
 - Updating through the Desktop App in **Linux** does not work. To update please run `cypress install` from the command line.
