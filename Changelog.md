@@ -1,7 +1,7 @@
 ## 0.16.1 (05/22/2016)
 Features:
-- `Cypress.Cookies.debug()` now works again. Additionally it provides much more feedback than it used to.
-- `Cypress.Cookies.debug(true, {verbose: false})` option has been added to remove verbose cookie object logging.
+- [`Cypress.Cookies.debug()`](https://on.cypress.io/api/cookies#section-debug-usage) now works again. Additionally it provides much more feedback than it used to.
+- [`Cypress.Cookies.debug(true, {verbose: false})`](https://on.cypress.io/api/cookies#section-debug-usage) option has been added to remove verbose cookie object logging.
 
 Bugfixes:
 - Copy / Paste now works when logging in on OSX. Fixes [#145](../issues/145).
