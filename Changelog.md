@@ -1,3 +1,22 @@
+## 0.16.2 (06/11/2016)
+Features:
+- Added new `cy.screenshot`command which can take screenshots on demand.
+- When running headlessly or in CI Cypress will now automatically take a screenshot.
+- Added new `screenshotsFolder` configuration option defaulted to `cypress/screenshots`.
+- When running in Circle CI we will automatically export screenshots as artifacts which makes them available directly in their web UI.
+- Added new `cy.each` command which iterates serially on a collection of elements yielding the element, the index, and the collection. Fixes XYZ
+- `cy.route` can now accept a single function, and / or you can pass a function to the `response` property which allows you to lazily evaluate routing responses. Great for referencing fixtures. Fixes XYZ
+- `cy.contains` now accepts a regular expression. Fixes XYZ
+
+Bugfixes:
+- `cy.exec` improvements
+- `cy.then` yielding nested subjects
+- Cypress now longer errors when you return a raw DOM element. It now correctly wraps this as the new subject.
+
+Misc:
+- `cy.contains` now provides an even more specific error message when it was scoped to a particular DOM element and contained a selector. Fixes XYZ
+- You will now see a very specific error message when we detect that you've mixed up `async` and `sync` code in a `cy.then` callback function. An example would be queuing up a new cypress command but the synchronously returning a different value.
+
 ## 0.16.1 (05/22/2016)
 Features:
 - [`Cypress.Cookies.debug()`](https://on.cypress.io/api/cookies#section-debug-usage) now works again. Additionally it provides much more feedback than it used to.
