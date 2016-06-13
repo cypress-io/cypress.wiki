@@ -7,16 +7,16 @@ Features:
 - When running headlessly or in CI Cypress will now automatically take a screenshot when a test fails. You can optionally turn this off by setting [`screenshotOnHeadlessFailure`](https://on.cypress.io/guides/configuration#section-global) to `false` your [configuration](https://on.cypress.io/guides/configuration#section-global).
 - Added new [`screenshotsFolder` configuration option](https://on.cypress.io/guides/configuration#section-folders) with default of `cypress/screenshots`.
 - When running in [Circle CI](https://circleci.com/), we automatically export screenshots as artifacts which makes them available directly in their web UI. If you're using Circle CI, you'll be able to see screenshots without doing anything. If you're using [Travis CI](https://travis-ci.org/), you'll need to upload artifacts to an `s3 bucket`. This is a small slice of what is coming to help diagnose and understand errors in CI. Also in `0.17.0` we will automatically scroll the tests and more intelligently and open / close test commands so you can visually see what happened. Currently you may not see the test command's failure in the Command Log due to the view not scrolling.
-- Added new `cy.each` command which iterates serially on a collection of elements yielding the element, the index, and the collection. Fixes [#156](../issues/156).
-- `cy.route` can now accept a single function, and / or you can pass a function to the `response` property which allows you to lazily evaluate routing responses. Great for referencing fixtures. Fixes [#152](../issues/152).
-- `cy.contains` now accepts a regular expression. Fixes [#158](../issues/158).
-- `cy.type` now accepts `{downarrow}` and `{uparrow}`. We do not move the caret but do fire all the proper events. Fixes [#157](../issues/157).
+- Added new [`cy.each`](https://on.cypress.io/api/each) command which iterates serially on a collection yielding the iteratee, the index, and the collection. Addresses [#156](../issues/156).
+- [`cy.route`](https://on.cypress.io/api/route) can now accept a single function and/or you can pass a function to the `response` property. This allows you to lazily evaluate routing responses. Great for referencing [fixtures](https://on.cypress.io/guides/creating-fixtures). Addresses [#152](../issues/152).
+- [`cy.contains`](https://on.cypress.io/api/contains) now accepts a regular expression. Addresses [#158](../issues/158).
+- [`cy.type`](https://on.cypress.io/api/type) now accepts `{downarrow}` and `{uparrow}`. We do not move the caret but do fire all the proper events. Addresses [#157](../issues/157).
 
 Bugfixes:
-- `cy.exec` now outputs additional `stderr` and `stdout` information. It additionally will automatically `source` your `$SHELL` which makes GUI apps behave as if they've been launched from your terminal. Fixes [#153](../issues/153) and fixes [#154](../issues/154).
-- `cy.then` yielding nested subjects
-- `cy.contains` no longer returns the last element found when siblings both contain the same content. Fixes [#158](../issues/158).
-- Cypress now longer errors when you return a raw DOM element. It now correctly wraps this as the new subject.
+- [`cy.exec`](https://on.cypress.io/api/exec) now outputs additional `stderr` and `stdout` information. It additionally will automatically `source` your `$SHELL` which makes GUI apps behave as if they've been launched from your terminal. Fixes [#153](../issues/153) and fixes [#154](../issues/154).
+- [`cy.then`](https://on.cypress.io/api/then) yielding nested subjects.
+- [`cy.contains`](https://on.cypress.io/api/contains) no longer returns the last element found when siblings both contain the same content. Fixes [#158](../issues/158).
+- Cypress no longer errors when you return a raw DOM element. It now correctly wraps this as the new subject.
 
 Misc:
 - `cy.contains` now provides an even more specific error message when it was scoped to a particular DOM element and contained a selector. Fixes [#160](../issues/160).
