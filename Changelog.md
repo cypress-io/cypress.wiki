@@ -1,4 +1,7 @@
 ## 0.16.2 (06/11/2016)
+Notes:
+- The docs are still being updated to reflect these changes.
+
 Features:
 - Added new `cy.screenshot`command which can take screenshots on demand.
 - When running headlessly or in CI Cypress will now automatically take a screenshot when a test fails. You can optionally turn this off by setting `screenshotOnHeadlessFailure` to `false` in `cypress.json`.
