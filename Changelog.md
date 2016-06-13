@@ -18,7 +18,7 @@ Bugfixes:
 - Cypress now longer errors when you return a raw DOM element. It now correctly wraps this as the new subject.
 
 Misc:
-- `cy.contains` now provides an even more specific error message when it was scoped to a particular DOM element and contained a selector. Fixes XYZ
+- `cy.contains` now provides an even more specific error message when it was scoped to a particular DOM element and contained a selector. Fixes [#160](../issues/160).
 - You will now see a very specific error message when we detect that you've mixed up `async` and `sync` code in a `cy.then` callback function. An example would be queuing up a new cypress command but the synchronously returning a different value.
 
 ## 0.16.1 (05/22/2016)
