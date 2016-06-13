@@ -7,14 +7,15 @@ Features:
 - When running headlessly or in CI Cypress will now automatically take a screenshot when a test fails. You can optionally turn this off by setting `screenshotOnHeadlessFailure` to `false` in `cypress.json`.
 - Added new `screenshotsFolder` configuration option defaulted to `cypress/screenshots`.
 - When running in Circle CI we will automatically export screenshots as artifacts which makes them available directly in their web UI. If you're using Circle CI you'll be able to see screenshots without doing anything. If you're using Travis you'll need to upload artifacts to an `s3 bucket`. This is a small slice of what is about to come to help diagnose and understand errors in CI. Also in `0.17.0` we will automatically scroll the tests and more intelligently open / close test commands so you can visually see what happened. Currently you cannot see the test command's failure due to the view not scrolling.
-- Added new `cy.each` command which iterates serially on a collection of elements yielding the element, the index, and the collection. Fixes XYZ
-- `cy.route` can now accept a single function, and / or you can pass a function to the `response` property which allows you to lazily evaluate routing responses. Great for referencing fixtures. Fixes XYZ
-- `cy.contains` now accepts a regular expression. Fixes XYZ
+- Added new `cy.each` command which iterates serially on a collection of elements yielding the element, the index, and the collection. Fixes [#156](../issues/156).
+- `cy.route` can now accept a single function, and / or you can pass a function to the `response` property which allows you to lazily evaluate routing responses. Great for referencing fixtures. Fixes [#152](../issues/152).
+- `cy.contains` now accepts a regular expression. Fixes [#158](../issues/158).
+- `cy.type` now accepts `{downarrow}` and `{uparrow}`. We do not move the caret but do fire all the proper events. Fixes [#157](../issues/157).
 
 Bugfixes:
 - `cy.exec` now outputs additional `stderr` and `stdout` information. It additionally will automatically `source` your `$SHELL` which makes GUI apps behave as if they've been launched from your terminal. Fixes [#153](../issues/153) and fixes [#154](../issues/154).
 - `cy.then` yielding nested subjects
-- `cy.contains` no longer returns the last element found when siblings both contain the same content.
+- `cy.contains` no longer returns the last element found when siblings both contain the same content. Fixes [#158](../issues/158).
 - Cypress now longer errors when you return a raw DOM element. It now correctly wraps this as the new subject.
 
 Misc:
