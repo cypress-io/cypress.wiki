@@ -12,7 +12,7 @@ Features:
 - `cy.contains` now accepts a regular expression. Fixes XYZ
 
 Bugfixes:
-- `cy.exec` improvements
+- `cy.exec` now outputs additional `stderr` and `stdout` information. It additionally will automatically `source` your `$SHELL` which makes GUI apps behave as if they've been launched from your terminal. Fixes [#153](../issues/153) and fixes [#154](../issues/154).
 - `cy.then` yielding nested subjects
 - `cy.contains` no longer returns the last element found when siblings both contain the same content.
 - Cypress now longer errors when you return a raw DOM element. It now correctly wraps this as the new subject.
