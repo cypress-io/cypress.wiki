@@ -19,8 +19,8 @@ Bugfixes:
 - Cypress no longer errors when you return a raw DOM element. It now correctly wraps this as the new subject.
 
 Misc:
-- `cy.contains` now provides an even more specific error message when it was scoped to a particular DOM element and contained a selector. Fixes [#160](../issues/160).
-- You will now see a very specific error message when we detect that you've mixed up `async` and `sync` code in a `cy.then` callback function. An example would be queuing up a new cypress command but the synchronously returning a different value.
+- [`cy.contains`](https://on.cypress.io/api/contains) now provides an even more specific error message when it was scoped to a particular DOM element and contained a selector. Fixes [#160](../issues/160).
+- You will now see a very specific error message when we detect that you've mixed up `async` and `sync` code in a [`cy.then`](https://on.cypress.io/api/then) callback function. An example would be queuing up a new cypress command but then synchronously returning a different value.
 
 ## 0.16.1 (05/22/2016)
 Features:
@@ -31,7 +31,7 @@ Bugfixes:
 - Copy / Paste now works when logging in on OSX. Fixes [#145](../issues/145).
 - Grammar: 'Login -> Log in'. Fixes [#146](../issues/146).
 - Cypress now uses the body instead of headers to send external requests. Fixes [#148](../issues/148).
-- When `cy.then` throws this no longer prevents the next test from issuing any commands. Fixes [#149](../issues/149).
+- When [`cy.then`](https://on.cypress.io/api/then) throws this no longer prevents the next test from issuing any commands. Fixes [#149](../issues/149).
 
 Misc:
 - Passing multiple arguments to [`cy.its`](https://on.cypress.io/api/its) now throws and suggests you use [`cy.invoke`](https://on.cypress.io/api/invoke). Fixes [#147](../issues/147).
