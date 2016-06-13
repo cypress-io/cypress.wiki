@@ -3,7 +3,7 @@ Notes:
 - The docs are still being updated to reflect these changes.
 
 Features:
-- Added new `cy.screenshot`command which can take screenshots on demand.
+- Added new [`cy.screenshot`](https://on.cypress.io/api/screenshot) command which can take screenshots on demand.
 - When running headlessly or in CI Cypress will now automatically take a screenshot when a test fails. You can optionally turn this off by setting `screenshotOnHeadlessFailure` to `false` in `cypress.json`.
 - Added new `screenshotsFolder` configuration option defaulted to `cypress/screenshots`.
 - When running in Circle CI we will automatically export screenshots as artifacts which makes them available directly in their web UI. If you're using Circle CI you'll be able to see screenshots without doing anything. If you're using Travis you'll need to upload artifacts to an `s3 bucket`. This is a small slice of what is about to come to help diagnose and understand errors in CI. Also in `0.17.0` we will automatically scroll the tests and more intelligently open / close test commands so you can visually see what happened. Currently you cannot see the test command's failure due to the view not scrolling.
@@ -34,7 +34,7 @@ Bugfixes:
 - When `cy.then` throws this no longer prevents the next test from issuing any commands. Fixes [#149](../issues/149).
 
 Misc:
-- Passing multiple arguments to `cy.its` now throws and suggests you use `cy.invoke`. Fixes [#147](../issues/147).
+- Passing multiple arguments to [`cy.its`](https://on.cypress.io/api/its) now throws and suggests you use [`cy.invoke`](https://on.cypress.io/api/invoke). Fixes [#147](../issues/147).
 
 ## 0.16.0 (05/17/2016)
 Notes:
