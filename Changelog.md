@@ -9,12 +9,12 @@ Bugfixes:
 - Fixed a bug where Cypress could get into a weird state and continuously error due to the `before:log` event not being properly disposed. Fixes [#173](../issues/173).
 - Fixed a bug where invalid UTF-8 characters were being set in XHR headers which caused XHR's to fail. We now properly encode and decode all values. Fixes [#168](../issues/168).
 - Nested directories under `cypress/support` no longer cause a `500` when tests run. This was due to Cypress not ignoring directories and trying to serve them as regular files. Fixes [#163](../issues/163).
-- Fixed situations where 3rd party libs (such as New Relic) were instrumenting XHR's identically to how Cypress was. This caused an infinite loop which would crash the browser. We've now updated how we instrument XHR's to take this into account and deployed multiple fallbacks and strategies to prevent this kind of thing from happening in the future. Fixes [#166](../issues/166).
+- Fixed situations where 3rd party libraries (such as [New Relic](https://newrelic.com/) were instrumenting XHR's identical to Cypress' implementation. This caused an infinite loop which would crash the browser. We've updated how we instrument XHR's to take this into account and deployed multiple fallbacks and strategies to prevent this kind of thing from happening in the future. Fixes [#166](../issues/166).
 
 Misc:
-- `Cypress.Server.defaults({})` now accepts a `urlMatchingOptions` option for passing options to `minimatch`.
-- `cypress run` now exits with the number of test failures instead of always exiting with 0. This matches the same way `cypress ci` works. Fixes [#167](../.issues/167)
-- Update your `cypress-cli` package to `0.11.1` and you can now pass the `--spec` option to `cypress ci` which enables you to run a specific spec file as opposed to all tests. Fixes [#161](../issues/161).
+- [`Cypress.Server.defaults({})`](https://on.cypress.io/api/api-server) now accepts a `urlMatchingOptions` option for passing options to [minimatch](https://github.com/isaacs/minimatch).
+- [`cypress run`](https://github.com/cypress-io/cypress-cli#cypress-run-1) now exits with the number of test failures instead of always exiting with 0. This matches the same way [`cypress ci`](https://github.com/cypress-io/cypress-cli#cypress-ci-1) works. Fixes [#167](../.issues/167)
+- In the [`cypress-cli`](https://github.com/cypress-io/cypress-cli) package version `0.11.1`, you can now pass the `--spec` option to [`cypress ci`](https://github.com/cypress-io/cypress-cli#cypress-ci-1). This enables you to run a specific spec file as opposed to all tests. Fixes [#161](../issues/161).
 
 
 ## 0.16.2 (06/11/2016)
