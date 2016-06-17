@@ -1,3 +1,7 @@
+## 0.16.4 (06/17/2016)
+Bugfixes:
+- Fixed regression caused by `0.16.2` where a failed `cy.contains` would not be cancelled and would continue to run and display failed assertions in between test runs (without a full page refresh). Fixes [#174](../issues/174).
+
 ## 0.16.3 (06/17/2016)
 Features:
 - [`cy.route`](https://on.cypress.io/api/route) now accepts string glob patterns using [minimatch](https://github.com/isaacs/minimatch) under the hood. This means you can more easily route dynamic urls without using `regex`. Example: `cy.route("POST", "/users/*/comments", {})`
