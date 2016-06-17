@@ -1,3 +1,22 @@
+## 0.16.3 (06/17/2016)
+Features:
+- `cy.route` now accepts string glob patterns using `minimatch` under the hood. This means you can more easily route dynamic url's without using `regex`. Example: `cy.route("POST", "/users/*/comments", {})`
+- `Cypress.minimatch` is now exposed so you can easily test globbing patterns.
+- `cy.type` can now be used on non-input based elements with a `tabindex` attribute. Key events will fire but no text content will change and no input based events fire. Fixes [#172](../issues/172).
+- There is now an `ignoreTestFiles` configuration option which accepts an array of `glob` patterns. This enables you to ignore extraneous spec files which are created during a build process. The default pattern is `*.hot-update.js` which will ignore dynamically generated webpack hot module swapping files. Fixes [#159](../issues/159).
+
+Bugfixes:
+- Fixes a bug where Cypress could get into a weird state and continuously error due to the `before:log` event not being properly disposed. Fixes [#173](../issues/173).
+- Fixes a bug where invalid UTF-8 characters were being set in XHR headers which caused XHR's to fail. We are now properly encoding and decoding all values. Fixes [#168](../issues/168).
+- Nested directories under `cypress/support` no longer cause a `500` when tests run. This was due to Cypress not ignoring directories and trying to serve them as regular files. Fixes [#163](../issues/163).
+- Fixed situations where 3rd party libs (such as New Relic) were instrumenting XHR's identically to how Cypress was. This caused an infinite loop which would crash the browser. We've now updated how we instrument XHR's to take this into account and deployed multiple fallbacks and strategies to prevent this kind of thing from happening in the future. Fixes [#166](../issues/166).
+
+Misc:
+- `Cypress.Server.defaults({})` now accepts a `urlMatchingOptions` option for passing options to `minimatch`.
+- `cypress run` now exits with the number of test failures instead of always exiting with 0. This matches the same way `cypress ci` works. Fixes [#167](../.issues/167)
+- Update your `cypress-cli` package to `0.11.1` and you can now pass the `--spec` option to `cypress ci` which enables you to run a specific spec file as opposed to all tests. Fixes [#161](../issues/161).
+
+
 ## 0.16.2 (06/11/2016)
 Features:
 - Added new [`cy.screenshot`](https://on.cypress.io/api/screenshot) command which can take screenshots on demand.
@@ -66,7 +85,7 @@ Bugfixes:
 - Fixed issue where server error's stack traces were being truncated in the Desktop app rendering them impossible to debug. Fixes [#133](../issues/133).
 - woff Fonts are now properly served from a local file system when using Cypress' web server. Fixes [#135](../issues/135).
 - When an element's center is not visible the error message now includes the stringified element in question, and not `undefined`.
-- Typing into an `input[type=tel]` now works. Fixes [#141](../issues/141). 
+- Typing into an `input[type=tel]` now works. Fixes [#141](../issues/141).
 - XHR's which have their `onload` handler replaced after `XHR#send` is called is now properly accounted for. Fixes [#143](../issues/143).
 
 Misc:
@@ -81,9 +100,9 @@ Misc:
 - We now correctly store local data in each operating system's correct `Application Data` area. This will be more resilient to upgrades in the future.
 - Running Cypress in a linux VM on VirtualBox no longer displays "black screens".
 - Our internal proxy no longer strips `HttpOnly` cookie flags.
-- Improved command errors and normalized many of them. Fixes [#137](../issues/137). 
+- Improved command errors and normalized many of them. Fixes [#137](../issues/137).
 - JavaScript popup blocking is now disabled and will not interfere with running tests. Fixes [#125](../issues/125).
-- We now capture synchronous errors from XHR `onreadystatechange` handlers. 
+- We now capture synchronous errors from XHR `onreadystatechange` handlers.
 
 ## 0.15.4 (04/22/2016)
 Notes:
@@ -96,7 +115,7 @@ Features:
 - Our [Gitter Chat channel](https://gitter.im/cypress-io/cypress) has now been directly integrated into Cypress's nav. Clicking on the `chat` icon will immediately display the current gitter chat log.
 - Added a new link to Options dropdown in Desktop app for "Chat" that goes to our [Gitter Chat channel](https://gitter.im/cypress-io/cypress).
 - [`cy.its`](https://on.cypress.io/api/its) and [`cy.invoke`](https://on.cypress.io/api/invoke) now support **dot separated** nested properties.
-- Using [`cy.its`](https://on.cypress.io/api/its) on a function will now allow you to access its properties instead of automatically calling a function. Fixes [#122](../issues/122). 
+- Using [`cy.its`](https://on.cypress.io/api/its) on a function will now allow you to access its properties instead of automatically calling a function. Fixes [#122](../issues/122).
 - Error messages and command messages for [`cy.its`](https://on.cypress.io/api/its) and [`cy.invoke`](https://on.cypress.io/api/invoke) have been improved.
 - Adding an attribute called `data-cypress-ignore` to an element will prevent the internal Cypress proxy from rewriting any of its content or attributes.
 
@@ -297,7 +316,7 @@ Bugfixes:
 
 ## 0.13.5 (01/03/2016)
 Features:
-- Added new command: [`cy.go`](https://on.cypress.io/api/go) which accepts `back`, `forward`, or an arbitrary Number. 
+- Added new command: [`cy.go`](https://on.cypress.io/api/go) which accepts `back`, `forward`, or an arbitrary Number.
 - [`cy.go`](https://on.cypress.io/api/go) enables you to navigate back or forward in your history. Cypress intelligently handles situations where moving forward or back causing a full page refresh, and will wait for the new page to load before resolving and moving onto new commands. It additionally handles situations where a page load was not caused (such as hash routing) and will resolve immediately.
 
 Misc:
@@ -384,7 +403,7 @@ Bugfixes:
 Breaking changes:
 - Temporarily ignoring the `--reporter` option for headless / CI runs. Currently it is locked to the `spec` reporter, which is the default. This will be fixed in the next few patch releases.
 - ~~Accessing `window.history.go()`, `window.history.back()`, `window.history.forward()` will throw an error when running headlessly / CI. This is a regression that will be fixed - hopefully very soon.~~ This is fixed in [`0.13.3`](https://github.com/cypress-io/cypress/wiki/changelog#0133-12252015)
-- While this new Chromium application passes our internal tests, it may crop up other regressions we aren't aware of. If you're experiencing different behavior in CI vs running locally in Chrome, this may be an indication of these. 
+- While this new Chromium application passes our internal tests, it may crop up other regressions we aren't aware of. If you're experiencing different behavior in CI vs running locally in Chrome, this may be an indication of these.
 
 ## 0.12.8 (12/2/2015)
 Features:
