@@ -1,13 +1,13 @@
 ## 0.16.3 (06/17/2016)
 Features:
-- `cy.route` now accepts string glob patterns using `minimatch` under the hood. This means you can more easily route dynamic url's without using `regex`. Example: `cy.route("POST", "/users/*/comments", {})`
+- [`cy.route`](https://on.cypress.io/api/route) now accepts string glob patterns using [minimatch](https://github.com/isaacs/minimatch) under the hood. This means you can more easily route dynamic urls without using `regex`. Example: `cy.route("POST", "/users/*/comments", {})`
 - `Cypress.minimatch` is now exposed so you can easily test globbing patterns.
-- `cy.type` can now be used on non-input based elements with a `tabindex` attribute. Key events will fire but no text content will change and no input based events fire. Fixes [#172](../issues/172).
-- There is now an `ignoreTestFiles` configuration option which accepts an array of `glob` patterns. This enables you to ignore extraneous spec files which are created during a build process. The default pattern is `*.hot-update.js` which will ignore dynamically generated webpack hot module swapping files. Fixes [#159](../issues/159).
+- [`cy.type`](https://on.cypress.io/api/type) can now be used on non-input elements that have a `tabindex` attribute. Key events will fire but no text content will change and no input based events fire. Fixes [#172](../issues/172).
+- There is now an [`ignoreTestFiles`](https://on.cypress.io/guides/configuration) configuration option that accepts an array of `glob` patterns. This enables you to ignore extraneous spec files that may be created during a build process. The default pattern is `*.hot-update.js` which will ignore dynamically generated webpack hot module swapping files. Fixes [#159](../issues/159).
 
 Bugfixes:
-- Fixes a bug where Cypress could get into a weird state and continuously error due to the `before:log` event not being properly disposed. Fixes [#173](../issues/173).
-- Fixes a bug where invalid UTF-8 characters were being set in XHR headers which caused XHR's to fail. We are now properly encoding and decoding all values. Fixes [#168](../issues/168).
+- Fixed a bug where Cypress could get into a weird state and continuously error due to the `before:log` event not being properly disposed. Fixes [#173](../issues/173).
+- Fixed a bug where invalid UTF-8 characters were being set in XHR headers which caused XHR's to fail. We now properly encode and decode all values. Fixes [#168](../issues/168).
 - Nested directories under `cypress/support` no longer cause a `500` when tests run. This was due to Cypress not ignoring directories and trying to serve them as regular files. Fixes [#163](../issues/163).
 - Fixed situations where 3rd party libs (such as New Relic) were instrumenting XHR's identically to how Cypress was. This caused an infinite loop which would crash the browser. We've now updated how we instrument XHR's to take this into account and deployed multiple fallbacks and strategies to prevent this kind of thing from happening in the future. Fixes [#166](../issues/166).
 
