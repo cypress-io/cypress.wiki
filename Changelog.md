@@ -5,7 +5,7 @@ Bugfixes:
 ## 0.16.3 (06/17/2016)
 Features:
 - [`cy.route`](https://on.cypress.io/api/route) now accepts string glob patterns using [minimatch](https://github.com/isaacs/minimatch) under the hood. This means you can more easily route dynamic urls without using `regex`. Example: `cy.route("POST", "/users/*/comments", {})`
-- `Cypress.minimatch` is now exposed so you can easily test globbing patterns.
+- [`Cypress.minimatch`](https://on.cypress.io/api/cypress-minimatch)  is now exposed so you can easily test globbing patterns.
 - [`cy.type`](https://on.cypress.io/api/type) can now be used on non-input elements that have a `tabindex` attribute. Key events will fire but no text content will change and no input based events fire. Fixes [#172](../issues/172).
 - There is now an [`ignoreTestFiles`](https://on.cypress.io/guides/configuration) configuration option that accepts an array of `glob` patterns. This enables you to ignore extraneous spec files that may be created during a build process. The default pattern is `*.hot-update.js` which will ignore dynamically generated webpack hot module swapping files. Fixes [#159](../issues/159).
 
