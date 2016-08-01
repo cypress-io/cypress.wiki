@@ -1,3 +1,10 @@
+## 0.16.5 (07/31/2016)
+Bugfixes:
+- Force exit codes which are `null` to `0`. Fixes [#184](../issues/184).
+
+Other News:
+- `0.17.0` is *almost* here :D
+
 ## 0.16.4 (06/17/2016)
 Bugfixes:
 - Fixed regression caused by `0.16.2` where a failed [`cy.contains`](https://on.cypress.io/api/contains) would not be cancelled and would continue to run and display failed assertions in between test runs (without a full page refresh). Fixes [#174](../issues/174).
