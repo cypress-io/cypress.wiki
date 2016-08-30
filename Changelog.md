@@ -30,7 +30,7 @@ Bugfixes:
 - Cypress now correctly injects and handles pages which are missing a `<head>`, a `<body`>, or even an `<html>` tag. Previously it would bomb on pages missing these tags.
 
 Misc:
-- `cypress run` no longer requires being logged in.
+- [`cypress run`](https://github.com/cypress-io/cypress-cli#cypress-run-1) no longer requires being logged in.
 - Renamed `commandTimeout` -> `defaultCommandTimeout`. Cypress will transparently rewrite this if you have it in your `cypress.json` so you don't have to do anything.
 - Renamed `onConsole` and `onRender` Command Log options to `consoleProps` and `renderProps`. We still support the older property names for backwards compatibility.
 - The default value of `port` within a project's global [configuration](https://on.cypress.io/guides/configuration) has changed from `2020` to now being a random open port. You can still configure a specific `port` if needed within the [configuration](https://on.cypress.io/guides/configuration).
