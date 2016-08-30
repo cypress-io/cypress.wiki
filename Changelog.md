@@ -31,7 +31,7 @@ Bugfixes:
 
 Misc:
 - [`cypress run`](https://github.com/cypress-io/cypress-cli#cypress-run-1) no longer requires being logged in.
-- Renamed `commandTimeout` -> `defaultCommandTimeout`. Cypress will transparently rewrite this if you have it in your `cypress.json` so you don't have to do anything.
+- Renamed configuration option `commandTimeout` to [`defaultCommandTimeout`](https://on.cypress.io/guides/configuration#section-timeouts). Cypress will transparently rewrite this if you have it in your `cypress.json` so you don't have to do anything.
 - Renamed `onConsole` and `onRender` Command Log options to `consoleProps` and `renderProps`. We still support the older property names for backwards compatibility.
 - The default value of `port` within a project's global [configuration](https://on.cypress.io/guides/configuration) has changed from `2020` to now being a random open port. You can still configure a specific `port` if needed within the [configuration](https://on.cypress.io/guides/configuration).
 - We have upgraded the `Chrome` which runs headlessly on `cypress run` to version `51`.
