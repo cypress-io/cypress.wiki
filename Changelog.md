@@ -1,9 +1,51 @@
+## 0.17.0 (08/30/2016)
+
+Overview:
+- The desktop application has been completely redesigned. We have moved from a tray application to a standard dock appliation. The list of projects is now in the same window as the list of tests in a project. As each test runs, the application will highlight the currently running spec and display the browser as running. The configuration of a project is now displayed in it's own tab. There is now a Menu where you can logout, check for updates, or view help links.
+- The test runner has been rebuilt from the ground up in React.js. The Command Log (the left side of the runner) and the Application Preview (the right side of the runner) are now separate applications. This, as well as other changes, markedly improved the performance of running tests. Your tests will now run faster.
+- We have rewritten the entire proxy layer of the Cypress server to finally fix all the problems with CORS.
+
+Breaking Changes:
+- You cannot `cy.visit` two different super domains within a single test. Example: `cy.visit("https://google.com").visit("https://apple.com")`. There shouldn't be any reason you ever need to do this in a single test, if you do, make these two separate tests.
+
+Features:
+- All CORS related issues should finally be fixed now. It was nothing less than an engineering miracle to accomplish this. Cypress will now internally switch to the domain that you are currently `cy.visit`ing. This means you'll see the correct domain in the URL based on the application currently under test. That means that your application's code will run under the current domain at all times. Previously we implemented an endless amount of hacks and internal translations to figure out the domain you were *supposed* to be on without actually being on the domain. This caused code to behave different and caused all kinds of subtle issues. Those issues should now be resolved. To accomplish this we had to rewrite the entire proxy layer, handle all https certificates flawlessly, continue to inject (even on https pages), and yet still know when to automatically bypass injection so you can open other tabs while testing within Cypress. These new proxy changes will also unlock the ability to do things like whitelisting / blacklisting of specific 3rd party domains, or even be able to stub not just XHR's but any kind of HTTP request.
+- `window.fetch` finally works correctly now. Stubbing these does not yet work but it is now possible for us to implement this feature. Addresses [#95](../issues/95).
+- The list of tests now automatically refreshes when test files are renamed, deleted, or added.
+- Way better error messages for `cy.visit`. We can now programmatically determine why a `cy.visit` failed and will give you a ridiculously accurate error message. Addresses [#138](../issues/138).
+- `cy.visit` now displays redirects and the cookies set.
+- The Command Log now scrolls to the currently running test, this behavior can be turned off by scrolling in the command log or selecting to disable auto-scroll at the top of the command log.
+- Tests in the Command Log now automatically expand when specific commands take longer than `1000ms` to run. Previously when running more than 1 test we did not expand commands until a test failed. Now they will be expanded and automatically collapsed whenever a single command is taking a long time to finish.
+- The running tests are now automatically scrolled into view. Addresses [#194](../issues/194).
+- You can now navigate to a subdomain either directly via a `cy.visit` or by navigating in your application naturally (such as clicking an `<a>`).
+- `cy.request` now attaches and sets cookies transparently on the browser. Even though the browser will not physically make the request, we now automatically apply outgoing cookies *as if* the browser had made the request. Additionally we will automatically *set* cookies on the browser based on the response. This now means you can use `cy.request` to bypass not just CORS but handle things like automatically logging in without having to manually perform these actions in the UI.
+- We now handle HTTP request errors much better. Previously if your webserver sent us back a 4xx or 5xx response we would automatically send back a 500. Now we transparently pass these through.
+- Improved dozens of error messages.
+- `cy.debug` output has been much improved, and you can now easily inspect the current subject.
+- We have built the Cypress Reporter application to be detachable, which will enable you to test your application in full screen. Additionally this paves this way for being able to spawn multiple browsers as once and synchronize testing across them. The UI for doing this hasn't been implemented but the vast majority of the work to accomplish this is done now.
+- We now use a menu in the desktop app.
+
+Bugfixes:
+- explain url proxy issue. Fixed [#183](../issues/183)
+- Viewport size maximum has been decreased from `3001px` to `3000px` and minimum has been increased from `199px` to `200px` to match error messages. Fixes [#189](../issues/189)
+- Websockets are now correctly proxied through https and through subdomains different than the current domain under test.
+- Stopped `cy.debug` from accidentally mutating subjects.
+
+Misc:
+- `cypress run` no longer requires being logged in.
+- Renamed `commandTimeout` -> `defaultCommandTimeout`. Cypress will transparently rewrite this if you have it in your `cypress.json` so you don't have to do anything.
+- Renamed `onConsole` and `onRender` Command Log options to `consoleProps` and `renderProps`. We still support the older property names for backwards compatibility.
+- The default value of `port` within a project's global [configuration](https://on.cypress.io/guides/configuration) has changed from `2020` to now being a random open port. You can still configure a specific `port` if needed within the [configuration](https://on.cypress.io/guides/configuration).
+- Cypress now correctly injects and handles pages which are missing a `<head>`, a `<body`>, or even an `<html>` tag. Previously it would bomb on pages missing these tags.
+- We have upgraded the `Chrome` which runs headlessly on `cypress run` to version `51`.
+- The internal version of node which is built into Cypress is now `6.1.0`.
+- Cypress `.js` files are no longer minified to make them easier to debug.
+- We are cleaning up internal `__cypress` cookies more so they won't get in the way as much.
+- We now opt into `gzip` handling instead of forcing requests to omit it.
+
 ## 0.16.5 (07/31/2016)
 Bugfixes:
 - Force exit codes which are `null` to `0`. Fixes [#184](../issues/184).
-
-Other News:
-- `0.17.0` is *almost* here :D
 
 ## 0.16.4 (06/17/2016)
 Bugfixes:
