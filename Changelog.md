@@ -2,7 +2,7 @@
 
 Overview:
 - The desktop application has been completely redesigned. We have moved from a tray application to a standard dock application. The list of projects is now in the same window as the list of tests in a project. As each test runs, the application highlights the currently running spec and displays the browser version running. The configuration of a project is now displayed in it's own tab. There is now a Desktop Menu where you can logout, check for updates, or view help links.
-- The test runner has been rebuilt from the ground up in [React.js](https://facebook.github.io/react/). The Command Log (the left side of the runner) and the Application Preview (the right side of the runner) are now separate applications. This, as well as other changes, markedly improved the performance of running tests. *Your tests will now run faster.*
+- The test runner has been rebuilt from the ground up in [React.js](https://facebook.github.io/react/). The Command Log (the left side of the runner) and the Application Preview (the right side of the runner) are now separate applications. This, as well as other changes, markedly improved the performance of running tests. *Your tests will now run faster.* This will also  enable you to test your application in full screen. Additionally this paves the way for being able to spawn multiple browsers at once and synchronize testing across them. The UI for doing this hasn't been implemented but the vast majority of the work to accomplish this is done now.
 - We have rewritten the entire proxy layer of the Cypress server to finally fix all the problems with CORS.
 
 Breaking Changes:
@@ -14,33 +14,30 @@ Features:
 - The list of tests now automatically refresh when test files are renamed, deleted, or added.
 - [`cy.visit`](https://on.cypress.io/api/visit) has better error messages. Cypress now programmatically determines why a [`cy.visit`](https://on.cypress.io/api/visit) failed and gives you a ridiculously accurate error message. Addresses [#138](../issues/138).
 - [`cy.visit`](https://on.cypress.io/api/visit) now displays redirects and any cookies set.
-- The Command Log now scrolls to the currently running test, this behavior can be turned off by scrolling in the command log or selecting to disable auto-scroll at the top of the command log.
+- The currently running test is now scrolled into view. This behavior can be turned off by scrolling in the command log or selecting to disable auto-scroll at the top of the command log. Addresses [#194](../issues/194)
 - Tests in the Command Log now automatically expand when specific commands take longer than `1000ms` to run. Previously when running more than 1 test we did not expand commands until a test failed. Now they will be expanded and automatically collapsed whenever a single command is taking a long time to finish.
-- The running tests are now automatically scrolled into view. Addresses [#194](../issues/194).
-- You can now navigate to a subdomain either directly via a `cy.visit` or by navigating in your application naturally (such as clicking an `<a>`).
-- `cy.request` now attaches and sets cookies transparently on the browser. Even though the browser will not physically make the request, we now automatically apply outgoing cookies *as if* the browser had made the request. Additionally we will automatically *set* cookies on the browser based on the response. This now means you can use `cy.request` to bypass not just CORS but handle things like automatically logging in without having to manually perform these actions in the UI.
-- We now handle HTTP request errors much better. Previously if your webserver sent us back a 4xx or 5xx response we would automatically send back a 500. Now we transparently pass these through.
+- You can now navigate to a subdomain either directly via a [`cy.visit`](https://on.cypress.io/api/visit) or by navigating in your application naturally (such as clicking an `<a>`).
+- [`cy.request`](https://on.cypress.io/api/request) now attaches and sets cookies transparently on the browser. Even though the browser will not physically make the request, we automatically apply outgoing cookies *as if* the browser had made the request. Additionally we will automatically *set* cookies on the browser based on the response. This means you can use [`cy.request`](https://on.cypress.io/api/request) to bypass not just CORS but handle things like automatically logging in without having to manually perform these actions in the UI.
+- We now handle `HTTP` request errors much better. Previously if your web server sent us back a `4xx` or `5xx` response we would automatically send back a `500`. Now we transparently pass these through.
 - Improved dozens of error messages.
-- `cy.debug` output has been much improved, and you can now easily inspect the current subject.
-- We have built the Cypress Reporter application to be detachable, which will enable you to test your application in full screen. Additionally this paves this way for being able to spawn multiple browsers as once and synchronize testing across them. The UI for doing this hasn't been implemented but the vast majority of the work to accomplish this is done now.
-- We now use a menu in the desktop app.
+- [`cy.debug`](https://on.cypress.io/api/debug) output has been improved, and you can now easily inspect the current command's subject.
 
 Bugfixes:
-- explain url proxy issue. Fixed [#183](../issues/183)
+- Fixed url proxy issue. Fixed [#183](../issues/183)
 - Viewport size maximum has been decreased from `3001px` to `3000px` and minimum has been increased from `199px` to `200px` to match error messages. Fixes [#189](../issues/189)
-- Websockets are now correctly proxied through https and through subdomains different than the current domain under test.
-- Stopped `cy.debug` from accidentally mutating subjects.
+- Websockets are now correctly proxied through `https` and through subdomains different than the current domain under test.
+- Stopped [`cy.debug`](https://on.cypress.io/api/debug) from accidentally mutating subjects.
+- Cypress now correctly injects and handles pages which are missing a `<head>`, a `<body`>, or even an `<html>` tag. Previously it would bomb on pages missing these tags.
 
 Misc:
 - `cypress run` no longer requires being logged in.
 - Renamed `commandTimeout` -> `defaultCommandTimeout`. Cypress will transparently rewrite this if you have it in your `cypress.json` so you don't have to do anything.
 - Renamed `onConsole` and `onRender` Command Log options to `consoleProps` and `renderProps`. We still support the older property names for backwards compatibility.
 - The default value of `port` within a project's global [configuration](https://on.cypress.io/guides/configuration) has changed from `2020` to now being a random open port. You can still configure a specific `port` if needed within the [configuration](https://on.cypress.io/guides/configuration).
-- Cypress now correctly injects and handles pages which are missing a `<head>`, a `<body`>, or even an `<html>` tag. Previously it would bomb on pages missing these tags.
 - We have upgraded the `Chrome` which runs headlessly on `cypress run` to version `51`.
 - The internal version of node which is built into Cypress is now `6.1.0`.
 - Cypress `.js` files are no longer minified to make them easier to debug.
-- We are cleaning up internal `__cypress` cookies more so they won't get in the way as much.
+- We are cleaning up internal `__cypress` cookies more so they won't get in the way of testing your application.
 - We now opt into `gzip` handling instead of forcing requests to omit it.
 - The runner is now responsive. It will correctly scale down URL's on smaller screen sizes instead of looking completely broken in CSS. We also designed a much better loading indicator.
 
