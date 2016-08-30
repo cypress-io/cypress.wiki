@@ -28,6 +28,7 @@ Bugfixes:
 - Websockets are now correctly proxied through `https` and through subdomains different than the current domain under test.
 - Stopped [`cy.debug`](https://on.cypress.io/api/debug) from accidentally mutating subjects.
 - Cypress now correctly injects and handles pages which are missing a `<head>`, a `<body`>, or even an `<html>` tag. Previously it would bomb on pages missing these tags.
+- All commands which a long message (such as assertions) are automatically scaled down in font size and truncated properly. In addition, assertions will correctly bold the `expected` and `actual` values correctly.
 
 Misc:
 - [`cypress run`](https://github.com/cypress-io/cypress-cli#cypress-run-1) no longer requires being logged in.
