@@ -1,8 +1,8 @@
 ## 0.17.0 (08/30/2016)
 
 Overview:
-- The desktop application has been completely redesigned. We have moved from a tray application to a standard dock appliation. The list of projects is now in the same window as the list of tests in a project. As each test runs, the application will highlight the currently running spec and display the browser as running. The configuration of a project is now displayed in it's own tab. There is now a Menu where you can logout, check for updates, or view help links.
-- The test runner has been rebuilt from the ground up in React.js. The Command Log (the left side of the runner) and the Application Preview (the right side of the runner) are now separate applications. This, as well as other changes, markedly improved the performance of running tests. Your tests will now run faster.
+- The desktop application has been completely redesigned. We have moved from a tray application to a standard dock application. The list of projects is now in the same window as the list of tests in a project. As each test runs, the application highlights the currently running spec and displays the browser version running. The configuration of a project is now displayed in it's own tab. There is now a Desktop Menu where you can logout, check for updates, or view help links.
+- The test runner has been rebuilt from the ground up in [React.js](https://facebook.github.io/react/). The Command Log (the left side of the runner) and the Application Preview (the right side of the runner) are now separate applications. This, as well as other changes, markedly improved the performance of running tests. *Your tests will now run faster.*
 - We have rewritten the entire proxy layer of the Cypress server to finally fix all the problems with CORS.
 
 Breaking Changes:
