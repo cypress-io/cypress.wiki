@@ -42,6 +42,7 @@ Misc:
 - Cypress `.js` files are no longer minified to make them easier to debug.
 - We are cleaning up internal `__cypress` cookies more so they won't get in the way as much.
 - We now opt into `gzip` handling instead of forcing requests to omit it.
+- The runner is now responsive. It will correctly scale down URL's on smaller screen sizes instead of looking completely broken in CSS. We also designed a much better loading indicator.
 
 ## 0.16.5 (07/31/2016)
 Bugfixes:
