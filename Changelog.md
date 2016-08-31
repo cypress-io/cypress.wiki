@@ -23,7 +23,7 @@ Features:
 - [`cy.debug`](https://on.cypress.io/api/debug) output has been improved, and you can now easily inspect the current command's subject.
 
 Bugfixes:
-- Fixed url proxy issue. Fixed [#183](../issues/183)
+- Fixed url proxy issue with subdomains. Fixes [#183](../issues/183).
 - Viewport size maximum has been decreased from `3001px` to `3000px` and minimum has been increased from `199px` to `200px` to match error messages. Fixes [#189](../issues/189)
 - Websockets are now correctly proxied through `https` and through subdomains different than the current domain under test.
 - Stopped [`cy.debug`](https://on.cypress.io/api/debug) from accidentally mutating subjects.
