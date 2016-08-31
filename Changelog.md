@@ -35,8 +35,8 @@ Misc:
 - Renamed configuration option `commandTimeout` to [`defaultCommandTimeout`](https://on.cypress.io/guides/configuration#section-timeouts). Cypress will transparently rewrite this if you have it in your `cypress.json` so you don't have to do anything.
 - Renamed `onConsole` and `onRender` Command Log options to `consoleProps` and `renderProps`. We still support the older property names for backwards compatibility.
 - The default value of `port` within a project's global [configuration](https://on.cypress.io/guides/configuration) has changed from `2020` to now being a random open port. You can still configure a specific `port` if needed within the [configuration](https://on.cypress.io/guides/configuration).
-- We have upgraded the `Chrome` that runs headlessly on `cypress run` to version `51`.
-- The internal version of node which is built into Cypress is now `6.1.0`.
+- We have upgraded the `Chromium` that runs headlessly on `cypress run` to version `51`.
+- The internal version of `nod`e which is built into Cypress is now `6.1.0`.
 - Cypress `.js` files are no longer minified to make them easier to debug.
 - We are cleaning up internal `__cypress` cookies more so they won't get in the way of testing your application.
 - We now opt into `gzip` handling instead of forcing requests to omit it.
