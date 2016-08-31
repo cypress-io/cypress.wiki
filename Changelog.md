@@ -21,26 +21,31 @@ Features:
 - We now handle `HTTP` request errors much better. Previously if your web server sent us back a `4xx` or `5xx` response we would automatically send back a `500`. Now we transparently pass these through.
 - Improved dozens of error messages.
 - [`cy.debug`](https://on.cypress.io/api/debug) output has been improved, and you can now easily inspect the current command's subject.
+- Clicking the URL in the header of the runner now opens that URL in a new tab.
 
 Bugfixes:
-- Fixed url proxy issue with subdomains. Fixes [#183](../issues/183).
+- Fixed URL proxy issue with subdomains. Fixes [#183](../issues/183).
 - Viewport size maximum has been decreased from `3001px` to `3000px` and minimum has been increased from `199px` to `200px` to match error messages. Fixes [#189](../issues/189)
 - Websockets are now correctly proxied through `https` and through subdomains different than the current domain under test.
 - Stopped [`cy.debug`](https://on.cypress.io/api/debug) from accidentally mutating subjects.
 - Cypress now correctly injects and handles pages which are missing a `<head>`, a `<body`>, or even an `<html>` tag. Previously it would bomb on pages missing these tags.
-- All commands which a long message (such as assertions) are automatically scaled down in font size and truncated properly. In addition, assertions will correctly bold the `expected` and `actual` values correctly.
+- All commands with a long message (such as assertions) are automatically scaled down in font size and truncated properly. In addition, assertions will correctly bold the `expected` and `actual` values.
 
 Misc:
 - [`cypress run`](https://github.com/cypress-io/cypress-cli#cypress-run-1) no longer requires being logged in.
-- Renamed configuration option `commandTimeout` to [`defaultCommandTimeout`](https://on.cypress.io/guides/configuration#section-timeouts). Cypress will transparently rewrite this if you have it in your `cypress.json` so you don't have to do anything.
+- Renamed configuration option `commandTimeout` to [`defaultCommandTimeout`](https://on.cypress.io/guides/configuration#section-timeouts). Cypress will transparently rewrite this if you have it in your `cypress.json`, so you don't have to do anything.
 - Renamed `onConsole` and `onRender` Command Log options to `consoleProps` and `renderProps`. We still support the older property names for backwards compatibility.
+- Added support for a command's `message` or `renderProps.message` to use markdown.
 - The default value of `port` within a project's global [configuration](https://on.cypress.io/guides/configuration) has changed from `2020` to now being a random open port. You can still configure a specific `port` if needed within the [configuration](https://on.cypress.io/guides/configuration).
 - We have upgraded the `Chromium` that runs headlessly on `cypress run` to version `51`.
 - The internal version of `node` which is built into Cypress is now `6.1.0`.
 - Cypress `.js` files are no longer minified to make them easier to debug.
 - We are cleaning up internal `__cypress` cookies more so they won't get in the way of testing your application.
 - We now opt into `gzip` handling instead of forcing requests to omit it.
-- The runner is now responsive. It will correctly scale down URL's on smaller screen sizes instead of looking completely broken in CSS. We also designed a much better loading indicator.
+- The runner is now responsive. It will correctly scale down URLs on smaller screen sizes instead of looking completely broken in CSS. We also designed a much better loading indicator.
+- Added button to the reporter that focuses the Desktop GUI and shows the list of tests.
+- The reporter now updates the duration every `100ms` instead of only when a test changes.
+- In the reporter, suites that are pending or contain only pending tests have the blue "pending" indicator on the left instead of the white "processing" indicator.
 
 ## 0.16.5 (07/31/2016)
 Bugfixes:
