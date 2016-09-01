@@ -1,3 +1,19 @@
+## 0.17.1 (08/31/2016)
+Features:
+- You can now pass keyboard modifiers such as `ctrl`, `cmd`, `shift`, `alt`, etc to `cy.type`. In addition we've added support for not "releasing" these keys so they can affect other actions such as `cy.click`.
+- You can now type into the `<body>` as opposed to previously *having* to target a valid typeable element. This is useful is situations where you're just testing keyboard shortcuts and do not want to target a specific element.
+- There is a new command `cy.readFile` which reads files on your file system and changes the subject to the contents.
+- There is a new command `cy.writeFile` which creates + writes contents to files on your file system.
+
+Bugfixes:
+- `defaultCommandTimeout` now works correctly. The driver was still referencing the old `commandTimeout` value.
+- We've removed the `__cypress.initial` cookie during `cy.visits`, which should fix some edge cases with the proxy accidentally injecting content when it shouldn't. We also added a ton more e2e tests covering these edge cases and other behavior.
+- Additionally we've made the proxy much smarter by restricting its injection to only `text/html` `Content-Type` headers so it will not accidentally inject into the wrong responses.
+
+Misc:
+- All fixture extensions are now supported by default. For known fixture extensions we'll continue to apply a default `encoding` and for everything else it will default to `utf8`.
+- `cy.fixture` now accepts `encoding` as a 2nd optional argument.
+
 ## 0.17.0 (08/30/2016)
 
 Overview:
