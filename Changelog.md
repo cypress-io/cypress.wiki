@@ -1,19 +1,19 @@
 ## 0.17.1 (08/31/2016)
 Features:
-- You can now pass keyboard modifiers such as `ctrl`, `cmd`, `shift`, `alt`, etc to `cy.type`. In addition we've added support for not "releasing" these keys so they can affect other actions such as `cy.click`. Fixes [#196](../issues/196).
-- You can now type into the `<body>` as opposed to previously *having* to target a valid typeable element. This is useful is situations where you're just testing keyboard shortcuts and do not want to target a specific element. Fixes [#150](../issues/150).
-- There is a new command `cy.readFile` which reads files on your file system and changes the subject to the contents. Fixes [#179](../issues/179).
-- There is a new command `cy.writeFile` which creates + writes contents to files on your file system. Fixes [#179](../issues/179).
+- You can now pass keyboard modifiers such as `ctrl`, `cmd`, `shift`, and `alt` to [`cy.type`](https://on.cypress.io/api/type). In addition we've added support for not "releasing" these keys so they can affect other actions such as [`cy.click`](https://on.cypress.io/api/click). Addresses [#196](../issues/196).
+- You can now type into the `<body>` or `document` as opposed to previously *having* to target a valid focusable element. This is useful in situations where you're testing keyboard shortcuts and do not want to target a specific element. Addresses [#150](../issues/150).
+- There is a new command [`cy.readFile`](https://on.cypress.io/api/readfile) that reads files on your file system and changes the subject to the contents. Addresses [#179](../issues/179).
+- There is a new command [`cy.writeFile`](https://on.cypress.io/api/writefile) that creates and/or writes contents to files on your file system. Addresses [#179](../issues/179).
 
 Bugfixes:
-- `defaultCommandTimeout` now works correctly. The driver was still referencing the old `commandTimeout` value.
-- We've removed the `__cypress.initial` cookie during `cy.visits`, which should fix some edge cases with the proxy accidentally injecting content when it shouldn't. We also added a ton more e2e tests covering these edge cases and other behavior.
-- Additionally we've made the proxy much smarter by restricting its injection to only `Content-Type: text/html` headers so it will not accidentally inject into the wrong responses.
+- [`defaultCommandTimeout`](https://on.cypress.io/guides/configuration#section-timeouts) now works correctly. The driver was still referencing the old `commandTimeout` value.
+- The `__cypress.initial` cookie should now be removed during any [`cy.visit`](https://on.cypress.io/api/visit), which should fix some edge cases with the proxy accidentally injecting content when it shouldn't. We also added a ton more e2e tests covering these edge cases and other behavior.
+- The proxy now restricts it's injection to only `Content-Type: text/html` headers so it will not accidentally inject into the wrong responses.
 
 Misc:
-- All `cy.fixture` extensions are now supported and Cypress will no longer throw on extensions it doesn't recognize. For known fixture extensions we'll continue to apply a default `encoding` and for everything else it will default to `utf8`. Fixes [#200](../issues/200).
-- `cy.fixture` now accepts `encoding` as a 2nd optional argument.
-- We now display a keyboard modifiers column when clicking on a `cy.type` in the Command Log.
+- All [`cy.fixture`](https://on.cypress.io/api/fixture) extensions are now supported and Cypress will no longer throw on extensions it doesn't recognize. For known fixture extensions we'll continue to apply a default `encoding` and for everything else it will default to `utf8`. Fixes [#200](../issues/200).
+- [`cy.fixture`](https://on.cypress.io/api/fixture) now accepts `encoding` as a 2nd optional argument.
+- We now display a keyboard 'modifiers' column when clicking on a [`cy.type`](https://on.cypress.io/api/type) in the Command Log.
 
 ## 0.17.0 (08/30/2016)
 
