@@ -11,7 +11,7 @@ Bugfixes:
 - Additionally we've made the proxy much smarter by restricting its injection to only `text/html` `Content-Type` headers so it will not accidentally inject into the wrong responses.
 
 Misc:
-- All fixture extensions are now supported by default. For known fixture extensions we'll continue to apply a default `encoding` and for everything else it will default to `utf8`.
+- All `cy.fixture` extensions are now supported and Cypress will no longer throw on extensions it doesn't recognize. For known fixture extensions we'll continue to apply a default `encoding` and for everything else it will default to `utf8`.
 - `cy.fixture` now accepts `encoding` as a 2nd optional argument.
 
 ## 0.17.0 (08/30/2016)
