@@ -1,4 +1,4 @@
-## 0.17.2 (09/07/2016)
+## 0.17.2 (09/06/2016)
 Notes:
 - After this update if you are seeing `<iframe>` origin errors **please let us know**. We will screenshare with you to diagnose the issue. We're no longer aware of any situation where this should happen, so if you're experiencing these bugs, please help us track them down.
 
