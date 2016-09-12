@@ -1474,30 +1474,6 @@ Misc:
 - Aggressively cleaned up listeners after each test completion + run
 - Added additional `Cypress` events for 3rd party custom handling
 
-## 0.3.15 (03/28/2015)
-Misc:
-- Drastically improved file watching on large projects with many tests.  Instead of choking the CPU at nearly 100% indefinitely we now optimally watch the current working files for changes.
-
-## 0.3.14 (03/27/2015)
-Bugfixes:
-- `Socket.io` and `chokidar` are now being cleaned up when a project is closed.  Previously `chokidar` file watchers would stick around indefinitely causing a memory leak each time any project is closed and reopened.
-
-## 0.3.13 (03/27/2015)
-Features:
-- [`cy.visit`](https://on.cypress.io/api/visit) now detects a local url.  `localhost`, `0.0.0.0`, `127.0.0.1` can omit the `http://` protocol
-
-Bugfixes:
-- [`cy.contains`](https://on.cypress.io/api/contains)` now properly escape quotes in the text
-- [`cy.visit`](https://on.cypress.io/api/visit) now inserts a trailing slash intelligently into the correct `path` position (not after query params or hashes)
-- [`cy.visit`](https://on.cypress.io/api/visit) will no longer log 2 failed commands on error
-- Hovering on commands which delay resolving their $el will now properly highlight again
-
-Misc:
-- [`cy.debug`](https://on.cypress.io/api/debug) returns the current subject now
-- upgraded jsUri to `1.3.0`
-- [`cy.visit`](https://on.cypress.io/api/visit) now throws when url argument isnt a string
-- `Cypress.Log` instances now fire `attrs:changed` event. Removed `state:change` event.
-
 ---
 
-## We've removed changelog entries earlier than `3/26/2015` because Github refuses to display wiki pages which are too long.
+## We've removed changelog entries earlier than `04/02/2015` because Github refuses to display wiki pages which are too long.
