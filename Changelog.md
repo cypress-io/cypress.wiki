@@ -640,4 +640,4 @@ Almost there:
 
 ---
 
-## We've removed changelog entries earlier than `06/15/2015` because Github refuses to display wiki pages which are too long.
+## We've removed changelog entries earlier than `10/23/2015` because Github refuses to display wiki pages which are too long.
