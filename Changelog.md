@@ -1546,18 +1546,6 @@ Bugfixes:
 - `cy.chain` is now coercively returned instead of `cy` which prevents losing access to the subject in custom commands
 - Trailing slashes are removed when serving initial files from the file system directly
 
-## 0.3.8 (03/22/2015)
-Features:
-- Added icons + tray icons
-
-Bugfixes:
-- Prevent cypress.app from showing in taskbar
-- Clicking on tray twice will toggle hide/show of app
-
-## 0.3.7 (03/21/2015)
-Features:
- - Code Signed Mac App to prevent "Unidentified Developer" message on open
-
 ---
 
-## We've removed changelog entries earlier than `3/20/2015` because Github refuses to display wiki pages which are too long.
+## We've removed changelog entries earlier than `3/22/2015` because Github refuses to display wiki pages which are too long.
