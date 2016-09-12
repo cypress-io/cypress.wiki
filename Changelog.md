@@ -1558,49 +1558,6 @@ Bugfixes:
 Features:
  - Code Signed Mac App to prevent "Unidentified Developer" message on open
 
-## 0.3.6 (03/20/2015)
-Features:
- - Added external link to changelog when checking for updates :-)
+---
 
-Bugfixes:
- - Force trailing slash on all [`cy.visit`](https://on.cypress.io/api/visit) to fix relative links `href="assets/app.js"`
- - Fix sourceMappingURL browser bug `http:/localhost:4200/app.css.map`
- - Fix test titles not being escaped due to refactoring
-
-## 0.3.5 (03/20/2015)
-Bugfixes:
- - Fix missing `moment.js` from `bower.json`
- - Fix missing trailing slash from initial [`cy.visit`](https://on.cypress.io/api/visit) requests
- - Fix missing `__initial=true` query param on initial redirects
-
-Misc:
- - Updated $.simulate to 1.0.1
-
-## 0.3.4 (03/19/2015)
-Features
- - [`cy.type`](https://on.cypress.io/api/type) now causes the subject to receive `focus` event
- - [`cy.type`](https://on.cypress.io/api/type) now causes previously `focused` elements to receive `blur` event
- - Typing `{enter}` now handles form submit logic as per the HTML spec
-   - Form with 1 input, no defaultButton
-   - Form with 2 inputs, no defaultButton
-   - Form with disabled defaultButton
-   - Form with multiple defaultButtons
-   - Correctly processes defaultButton click event, form submit event
-   - Intelligently handle defaultPrevented events from descendents
-
-Bugfixes:
- - [`cy.clear`](https://on.cypress.io/api/clear) now returns a promise
-
-Misc:
- - Updated `bluebird` to 2.9.14
-
-## 0.3.3 (03/18/2015)
-Features:
- - Filtered out AJAX requests for `.js`, `.html`, `.css` files by default
- - [`cy.server`](https://on.cypress.io/api/server) can configure whether this is turned on or off
-
-Bugfixes:
- - Prevent [`cy.server`](https://on.cypress.io/api/server) from slurping up Angular async template GETs
-
-Misc:
- - Inlined Google Fonts into `vendor.css`
+## We've removed changelog entries earlier than `3/20/2015` because Github refuses to display wiki pages which are too long.
