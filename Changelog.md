@@ -523,26 +523,42 @@ Breaking changes:
 - ~~Accessing `window.history.go()`, `window.history.back()`, `window.history.forward()` will throw an error when running headlessly / CI. This is a regression that will be fixed - hopefully very soon.~~ This is fixed in [`0.13.3`](https://github.com/cypress-io/cypress/wiki/changelog#0133-12252015)
 - While this new Chromium application passes our internal tests, it may crop up other regressions we aren't aware of. If you're experiencing different behavior in CI vs running locally in Chrome, this may be an indication of these.
 
----
+## 0.12
 
-## [0.12 Changelog](0.12 Changelog)
+[0.12 Changelog](0.12 Changelog)
 
-## [0.11 Changelog](0.11 Changelog)
+## 0.11
 
-## [0.10 Changelog](0.10 Changelog)
+[0.11 Changelog](0.11 Changelog)
 
-## [0.09 Changelog](0.09 Changelog)
+## 0.10
 
-## [0.08 Changelog](0.08 Changelog)
+[0.10 Changelog](0.10 Changelog)
 
-## [0.07 Changelog](0.07 Changelog)
+## 0.09
 
-## [0.06 Changelog](0.06 Changelog)
+[0.09 Changelog](0.09 Changelog)
 
-## [0.05 Changelog](0.05 Changelog)
+## 0.08
 
-## [0.04 Changelog](0.04 Changelog)
+[0.08 Changelog](0.08 Changelog)
 
-## [0.03 Changelog](0.03 Changelog)
+## 0.07
 
-## We've removed changelog entries earlier than `10/28/2015` because Github refuses to display wiki pages which are too long.
+[0.07 Changelog](0.07 Changelog)
+
+## 0.06
+
+[0.06 Changelog](0.06 Changelog)
+
+## 0.05
+
+[0.05 Changelog](0.05 Changelog)
+
+## 0.04
+
+[0.04 Changelog](0.04 Changelog)
+
+## 0.03
+
+[0.03 Changelog](0.03 Changelog)
