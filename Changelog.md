@@ -1,3 +1,14 @@
+## 0.17.4 (09/11/2016)
+Breaking Changes:
+- Using subsequent `cy.visits` *in the same test* will now not necessarily force a full page refresh. If all that has changed is the hash, then the hash changes will take affect without a full page refresh. This matches the identical behavior of a real browser. Previously `cy.visit` always forced a full page refresh and this was not correct.
+
+Features:
+- Using `cy.visit` will now act *exactly* how physically modifying the URL in a browser works. This means that if you visit a url with a hash in it, instead of forcing a full page refresh, it will now simply modify the hash route as if you had manually changed it. This more accurately reflects real user behavior.
+
+Bugfixes:
+- Fixed a regression in `0.17.2` which caused **separate** tests that were visiting the same URL not to actually visit the new URL and time out. 
+- Fixed displaying `(null)` contentType when a `cy.visit` returned a `404` status code. We now only display `contentType` when one exists.
+
 ## 0.17.3 (09/11/2016)
 Features:
 - When `visible` assertions such as `should('be.visible')` fail we now print the reason Cypress thought the element was invisible. Matches what Cypress prints out when attempting to interact with invisible elements. Fixes [#221](../issues/221). 
