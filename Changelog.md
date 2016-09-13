@@ -523,87 +523,26 @@ Breaking changes:
 - ~~Accessing `window.history.go()`, `window.history.back()`, `window.history.forward()` will throw an error when running headlessly / CI. This is a regression that will be fixed - hopefully very soon.~~ This is fixed in [`0.13.3`](https://github.com/cypress-io/cypress/wiki/changelog#0133-12252015)
 - While this new Chromium application passes our internal tests, it may crop up other regressions we aren't aware of. If you're experiencing different behavior in CI vs running locally in Chrome, this may be an indication of these.
 
-## 0.12.8 (12/2/2015)
-Features:
-- There is now a new [Errors Page](https://on.cypress.io/guides/errors) which will provide additional explanation when you are getting errors from Cypress. These errors will be directly linked to (like how Angular provides errors).
-- Instead of hard coding external documentation, we now link everything through a redirection portal. This will prevent any links / documentation from ever breaking due to reorganization or renaming.
-- Cypress now throws a specific error message (with a link to further explanation) if you attempt to run commands outside of a test. Usually this happens accidentally when you write `cy.commands` inside of a `describe` or `context` block instead of the `it`. I've wasted too much time and almost bombed entire presentations / demos so I've finally stopped this from ever happening again. If you ever see this error message, trust me, you will forever thank me.
-- The error message: `Cannot call cy.method() because the current subject has been removed or detached from the DOM.` has been rewritten to provide much clearer information on why this is happening, including a string representation of your DOM element. Additionally it will have its own error page dedicated to explaining how this happens and what you can do to prevent it.
-
-Misc:
-- Rewrote error message which is displayed when Cypress cannot parse your test / spec file. Now a list of suggestions are given and an external link is provided which further explains how this may happen.
-- Clarified the "Default Message" page when you have not [`cy.visit`](https://on.cypress.io/api/visit) your application yet.
-- Whitelisted `.coffee`, `.scss`, `.less` XHR's from displaying in the Command Log
-
-## 0.12.7 (11/30/2015)
-Bugfixes:
-- Prevent passing `{multiple: true}` incorrectly showing up in Command Log. Fixes [#88](../issues/88).
-- Properly whitelist resource like XHR's which have query params such as jquery's `{cache: false}` option.
-- Correctly take into account `<base>` tag on XHR's. Fixes [#89](../issues/89).
-
-## 0.12.6 (11/29/2015)
-Features:
-- There are now [Getting Started](https://on.cypress.io/guides/installing-and-running) docs including [configuration options](https://on.cypress.io/guides/configuration) for `cypress.json`
-- Cypress now silently restarts the server whenever it detects a change to `cypress.json` - meaning you no longer have to manually reboot the server for changes to be picked up.
-- There is a new [`Cypress.config`](https://on.cypress.io/api/config) interface - akin to [`Cypress.env`](https://on.cypress.io/api/env) which provides access to configuration values.
-
-Bugfixes:
-- Setup/Teardown code was not properly running on nested mocha `before`hooks which caused the error: `The XHR server is unavailable or missing...`. Fixes [#80](../issues/80) and [#86](../issues/86).
-- Prevent accidental mutation of [`cy.server`](https://on.cypress.io/api/server) options when [`cy.route`](https://on.cypress.io/api/route) was provided options. Fixes [#85](../issues/85) and [#84](../issues/84).
-- Using [`cy.title`](https://on.cypress.io/api/title) would incorrectly search the `<body>` for title elements, and is now restricted to only searching in the `<head>`
-- Cross-Origin requests are now proxied by Cypress. In other words their URL's are transparently rewritten which bypasses CORS problems. This is a quick fix which should satisfy most of the problems users were having with CORS requests. However there is a much bigger change coming in `0.14.0` where the entire proxy layer will be rewritten to accommodate CORS, `window.fetch` and `domain cookies` flawlessly. As it stands Cypress is prone to errors in complex setups.
-
-Misc:
-- Exposed `visitTimeout` and `requestTimeout` [configuration options](https://on.cypress.io/guides/configuration)
-- Increased `visitTimeout` from `20s` to `30s`
-- [`cy.click`](https://on.cypress.io/api/click) will now throw if you are attempting to click more than 1 element. Pass `{multiple: true}` to enable this behavior again. Each element will be clicked serially and inserted into the Command Log.
-
-## 0.12.5 (11/22/2015)
-Features:
-- Errors reading / writing `cypress.json` on project add are now displayed inline
-
-Bugfixes:
-- Prevent app crashing when `cypress.json` could not be read or written to when adding a project
-
-Misc:
-- App crashes now send a full stack trace (instead of 10 line truncation)
-- Better error handling + error messages when trying to read / write from `cypress.json`
-
-## 0.12.4 (11/19/2015)
-Features:
-- There is a new [`Cypress.Cookies`](https://on.cypress.io/api/cookies) interface which enables you to `get`, `set`, and even `preserve` cookies throughout your test. Useful to preserve cookie-based sessions between your tests. [Documentation is written here](https://on.cypress.io/api/cookies).
-
-Bugfixes:
-- Removed problematic `content-security-policy` headers
-- Fixed situation where Cypress was not injected correctly when `<head>` tag had attributes
-- Prevent [`fixtures`](https://on.cypress.io/guides/creating-fixtures) from being accidentally overwritten and having their content blanked out. There was a very subtle chance due to node's async file writing that as a file was being written with a formatted fixture, that another call to the same fixture would read in at that exact moment. If this happened the 2nd read would resolve with zero bytes, which would then end up rewriting the file back with zero bytes.
-
-Misc:
-- `alerts` are automatically accepted now and a message logs to the console
-- Added retina favicon. Fixes [#83](../issues/83).
-- Removed nested `cypress` object in the `cypress.json`. Existing `cypress.json` files are transparently rewritten on the next server boot, so you can check in the modified `cypress.json` and all will be well. Fixes [#82](../issues/82).
-- Improved performance of formatting fixtures
-
-## 0.12.3 (11/04/2015)
-Bugfixes:
-- Prevent [`cy.pause`](https://on.cypress.io/api/pause) from actually pausing when running headlessly
-- Fix for [`cy.request`](https://on.cypress.io/api/request) SSL issues when host certificates were self signed
-
-## 0.12.2 (11/01/2015)
-Features:
-- There is now a `cy.cmd` and `cy.command` method which enables you to invoke commands by their string name. This is most useful when using *namespaced* custom commands. So `Cypress.addParentCommand("dashboard.setSlider", ...)` can be accessed by `cy.cmd("dashboard.setSlider", arg1, arg2)`. (Docs have not been written yet).
-- `Environment Variable` support has been added and can be accessed in your tests with [`Cypress.env`](https://on.cypress.io/api/env). The docs have been written [here](https://on.cypress.io/guides/environment-variables) and [here](https://on.cypress.io/api/env).
-
-Misc:
-- The `URL` property on all XHR's is now completely decoded, even on URL's which were originally encoded. The reason is for easier assertions and debugging. This `URL` property is specific to Cypress and does not actually affect the underlying XHR.
-
-## 0.12.1 (10/28/2015)
-Bugfixes:
-- [`cy.route`](https://on.cypress.io/api/route) will no longer throw that a response is needed when using [`cy.server({stub: false})`](https://on.cypress.io/api/server)
-- Applying server defaults to `Cypress.Server.defaults({})` now [works as documented](https://on.cypress.io/api/api-server)
-- `onRequest` and `onResponse` can now be correctly set as permanent server defaults
-- XHR `URL` is now decoded to make assertions easier. Fixes [#75](../issues/75).
-
 ---
+
+## [0.12 Changelog](0.12 Changelog)
+
+## [0.11 Changelog](0.11 Changelog)
+
+## [0.10 Changelog](0.10 Changelog)
+
+## [0.09 Changelog](0.09 Changelog)
+
+## [0.08 Changelog](0.08 Changelog)
+
+## [0.07 Changelog](0.07 Changelog)
+
+## [0.06 Changelog](0.06 Changelog)
+
+## [0.05 Changelog](0.05 Changelog)
+
+## [0.04 Changelog](0.04 Changelog)
+
+## [0.03 Changelog](0.03 Changelog)
 
 ## We've removed changelog entries earlier than `10/28/2015` because Github refuses to display wiki pages which are too long.
