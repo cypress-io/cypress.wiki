@@ -6,7 +6,7 @@ Features:
 - Using `cy.visit` will now act *exactly* how physically modifying the URL in a browser works. This means that if you visit a url with a hash in it, instead of forcing a full page refresh, it will now simply modify the hash route as if you had manually changed it. This more accurately reflects real user behavior, and previously this was impossible to do with Cypress other than manually altering `window.location.hash = '...'`
 
 Bugfixes:
-- Fixed a regression in `0.17.2` which caused **separate** tests that were visiting the same URL not to actually visit the new URL and time out. We've updated some of our internal QA processes around this because we rarely have regressions and they are a pretty big deal.
+- Fixed a regression in `0.17.2` which caused **separate** tests that were visiting the same URL not to actually visit the new URL and time out. We've updated some of our internal QA processes around this because we rarely have regressions and they are a pretty big deal. Fixes [#225](../issues/225). 
 - Fixed displaying `(null)` contentType when a `cy.visit` returned a `404` status code. We now only display `contentType` when one exists.
 
 ## 0.17.3 (09/11/2016)
