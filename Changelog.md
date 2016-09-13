@@ -1,4 +1,4 @@
-## 0.17.4 (09/11/2016)
+## 0.17.4 (09/12/2016)
 Breaking Changes:
 - Using subsequent [`cy.visit`](https://on.cypress.io/api/visit)'s *in the same test* will not necessarily force a full page refresh. If all that changed was the hash of a url, then the hash changes will take affect **without** a full page refresh. This matches the behavior of a real browser. Previously [`cy.visit`](https://on.cypress.io/api/visit) always forced a full page refresh and this was not correct.
 
