@@ -1,3 +1,26 @@
+## 0.17.5 (10/02/2016)
+Features:
+- We've added `JUnit` as a valid [built-in reporter](https://on.cypress.io/guides/reporters). Fixes [#178](../issues/178). 
+- You can now [add or write your own custom reporters](https://on.cypress.io/guides/reporters). This means you can `npm install xyz-mocha-reporter` and we'll automatically correctly `require` that package. Alternatively you can write your own `xyz-custom_reporter.js` file. Fixes [#231](../issues/231). 
+- The `reporter` can now be resized. We persist this state locally so it should "stick" between browser launches / app restarts. Fixes [#204](../issues/204). 
+- Cypress now "remembers" the last browser you had open and will suggest opening that whenever a project is opened. Fixes [#193](../issues/193).
+- Instead of seeing `Script error.` - cross origins script errors are now handled specially and we throw a very long and exciting error explaining what just happened. Fixes [#241](../issues/241). 
+- When uncaught errors are thrown in hooks we now indicate Mocha's behavior as part of the error - that it is skipping the remaining tests in the current suite. Fixes [#240](../issues/240). 
+
+Bugfixes:
+- The reporter now more intelligently scrolls to prevent commands from being cut off. Useful in screenshots / video recording. Fixes [#228](../issues/228). 
+- We've improved the logic of how snapshots are restored so that it does not break the CSS when there were full page navigations in the test and the CSS changed. Fixes [#223](../issues/223). 
+- Iframes are now correctly handled when we restore snapshots. Previously we removed them which would change the page layout and the hitboxes are coordinates we drew were always wrong. Now we insert iframe placeholders which prevent the page layout from changing. Fixes [#234](../issues/234). 
+- Snapshot hitboxes no longer show incorrectly for hidden elements. Fixes [#251](../issues/251). 
+- Fixed a bug that caused commands to time out on subsequent tests whenever there was an uncaught error + an assertion conflict. Fixes [#238](../issues/238). 
+- Fixed an edge cases where assertions would be incorrectly associated to a previous run assertion. Fixes [#252](../issues/252). 
+- Cypress commands now correctly execute in `after` and `afterEach` hooks on a failed test. Previously they would only run on passing tests. Fixes [#203](../issues/203). 
+
+Misc:
+- We're bypassing Mocha's default uncaught error handling and replaced it with something much better - like actually using the thrown error instances instead of creating a new arbitrary one. This means you'll see better stack traces on uncaught errors. Fixes [#193](../issues/193). 
+- We're also bypassing Mocha's default uncaught error handling in a `hook`. Normally immediately ends the run and instead we are just skipping the remaining tests in the current suite. This prevents skipping potentially dozens or hundreds of tests downstream which are typically unrelated to the hook failure.
+- We've updated `cypress-cli` package to `0.12.0` which you'll need to download if you want to pass `--reporter-options`.
+
 ## 0.17.4 (09/12/2016)
 Breaking Changes:
 - Using subsequent [`cy.visit`](https://on.cypress.io/api/visit)'s *in the same test* will not necessarily force a full page refresh. If all that changed was the hash of a url, then the hash changes will take affect **without** a full page refresh. This matches the behavior of a real browser. Previously [`cy.visit`](https://on.cypress.io/api/visit) always forced a full page refresh and this was not correct.
