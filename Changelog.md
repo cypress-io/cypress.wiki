@@ -20,7 +20,7 @@ Misc:
 - We've bypassed Mocha's default uncaught error handling and replaced it with something much better - actually using the thrown error instances instead of creating a new arbitrary one. This means you'll see better stack traces on uncaught errors. Fixes [#193](../issues/193). 
 - We've bypassed Mocha's default uncaught error handling in a `hook`. Normally this immediately ends the run. Instead we are skipping the remaining tests in the current suite. This prevents skipping potentially dozens or hundreds of tests downstream that are typically unrelated to the hook failure.
 - We've updated `cypress-cli` package to `0.12.0`. You will need to download this new CLI version if you want to pass `--reporter-options`.
-- Bumped the interval version of `mocha` from `2.2.1` to `2.4.5`.
+- Bumped the internal version of `mocha` from `2.2.1` to `2.4.5`.
 
 ## 0.17.4 (09/12/2016)
 Breaking Changes:
