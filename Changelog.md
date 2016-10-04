@@ -1,11 +1,11 @@
 ## 0.17.6 (10/04/2016)
 Features:
-- Snapshots will now be *pinned* when clicking on a Command Log. This enables you to inspect the state of the DOM when the snapshot was taken. We've given you a new series of controls for turning off the element highlighting and hitboxes, and additionally the ability to manually iterate through each named snapshot. Fixes [#247](../issues/247).
+- Snapshots will now be *pinned* when clicking on a command in the Command Log. This enables you to inspect the state of the DOM when the snapshot was taken. We've given you a new series of controls for turning off the element highlighting and hitboxes. Additionally we've given you the ability to manually click through each named snapshot when there are multiple states (like before and after). Fixes [#247](../issues/247).
 
 Bugfixes:
-- Fixed a regression where tests which failed outside of a hook would incorrectly indicate themselves as a `before each hook`. In addition, in the default `spec` reporter we now display the test name when a hook was the source of failure. Fixes [#253](../issues/253).
+- Fixed a regression where tests that failed outside of a hook would incorrectly indicate themselves as a `before each hook`. In addition, in the default `spec` reporter will now display the test name when a hook was the source of failure. Fixes [#253](../issues/253).
 - Fixed a deployment bug in the `core-desktop-gui`.
-- Prevent `cy.visit` from accidentally snapshotting twice.
+- We now prevent `cy.visit` from accidentally snapshotting twice.
 
 ## 0.17.5 (10/02/2016)
 Features:
