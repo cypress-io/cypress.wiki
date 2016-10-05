@@ -7,6 +7,9 @@ Bugfixes:
 - Fixed a deployment bug in the `core-desktop-gui`.
 - We now prevent `cy.visit` from accidentally snapshotting twice.
 
+Misc:
+- `cy.request` and `cy.visit` now correctly send `User-Agent` headers based on the current open browsing session. Fixes [#230](../issues/230). 
+
 ## 0.17.5 (10/02/2016)
 Features:
 - We've added `JUnit` as a valid [built-in reporter](https://on.cypress.io/guides/reporters). Fixes [#178](../issues/178). 
