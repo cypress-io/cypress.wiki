@@ -1,3 +1,12 @@
+## 0.17.7 (10/12/2016)
+Features:
+- There is now a new `chromeWebSecurity` property you can set in `cypress.json` to turn off Chrome's Web Security features. We've written a brand new reference that details why and how you could use this. [Cypress Web Security](https://on.cypress.io/guides/web-security). This option can be used for accessing `cross origin` `<iframes>` or if your application is built and needs to test navigation across super domains. Fixes [#262](../issues/262).
+
+Bugfixes:
+- We now capture `cross origin` errors correctly instead of these showing as `Uncaught DOMExceptions` in the console. Fixes [#261](../issues/261).
+- We no longer trash the wrong folder on OSX in-app updates (when a project is open). Sorry about this! Fixes [#260](../issues/260).
+- `cy.visit` urls with domain-like segments (which weren't actually the domain) no longer cause Cypress to think you're trying to navigate to a different superdomain. Fixes [#255](../issues/255).
+
 ## 0.17.6 (10/04/2016)
 Features:
 - Snapshots will now be *pinned* when clicking on a command in the Command Log. This enables you to inspect the state of the DOM when the snapshot was taken. We've given you a new series of controls for turning off the element highlighting and hitboxes. Additionally we've given you the ability to manually click through each named snapshot when there are multiple states (like before and after). Fixes [#247](../issues/247).
