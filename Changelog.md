@@ -1,33 +1,33 @@
 ## 0.17.8 (10/13/2016)
 Bugfixes:
 - Fixed `opener of undefined` errors due to `page load` events causing snapshots prior to the `load` event of the remote application. Thanks to everyone who helped pitched in on this one! Fixes [#258](../issues/258).
-- Cypress now correctly sets cookies with `expirationDate` in the past. Chrome did not handle these cookies as documented and our code did not take this into account. Added a lot more `e2e` tests around this behavior. Fixes [#266](../issues/266).
+- Cypress now correctly sets cookies with `expirationDate` in the past. Chrome did not handle these cookies as documented and our code did not take this into account. We also added a lot more `e2e` tests around this behavior. Fixes [#266](../issues/266).
 - We are now taking additional precautions to prevent Cypress from trashing the wrong folder during an upgrade (with an open project). This was actually fixed in `0.17.7` but the problem was is that during an update, the new version (which was fixed) was still being passed the wrong arguments from the older (broken) application. We've now upgraded `0.17.8` to detect this, and just use the expected default install location of Cypress. If you're concerned, just *close* your currently open project before updating. Fixes [#265](../issues/265).
 
 Misc:
-- When an in app update fails in `linux` we now provide instructions how to manually update Cypress.
-- We now properly take `maxAge` cookie flag into account and give it preference over `expires` flag as per the cookie spec.
+- When an in app update fails in `linux` we now provide instructions on how to manually update Cypress.
+- We now properly take the `maxAge` cookie flag into account and give it preference over the `expires` flag as per the cookie spec.
 
 ## 0.17.7 (10/12/2016)
 Features:
-- There is now a new `chromeWebSecurity` property you can set in `cypress.json` to turn off Chrome's Web Security features. We've written a brand new reference that details why and how you could use this. [Cypress Web Security](https://on.cypress.io/guides/web-security). This option can be used for accessing `cross origin` `<iframes>` or if your application is built and needs to test navigation across super domains. Fixes [#262](../issues/262).
+- There is now a new [`chromeWebSecurity`](https://on.cypress.io/guides/configuration#section-browser) option you can set in `cypress.json` to turn off Chrome's Web Security features. We've written a brand new reference that details why and how you could use this. [Cypress Web Security](https://on.cypress.io/guides/web-security). This option can be used for accessing `cross origin` `<iframes>` or if your application needs to test navigation across super domains. Fixes [#262](../issues/262).
 
 Bugfixes:
 - We now capture `cross origin` errors correctly instead of these showing as `Uncaught DOMExceptions` in the console. Fixes [#261](../issues/261).
 - We no longer trash the wrong folder on OSX in-app updates (when a project is open). Sorry about this! Fixes [#260](../issues/260).
-- `cy.visit` urls with domain-like segments (which weren't actually the domain) no longer cause Cypress to think you're trying to navigate to a different superdomain. Fixes [#255](../issues/255).
+- [`cy.visit`](https://on.cypress.io/api/visit) urls with domain-like segments (which weren't actually the domain) no longer cause Cypress to think you're trying to navigate to a different superdomain. Fixes [#255](../issues/255).
 
 ## 0.17.6 (10/04/2016)
 Features:
 - Snapshots will now be *pinned* when clicking on a command in the Command Log. This enables you to inspect the state of the DOM when the snapshot was taken. We've given you a new series of controls for turning off the element highlighting and hitboxes. Additionally we've given you the ability to manually click through each named snapshot when there are multiple states (like before and after). Fixes [#247](../issues/247).
 
 Bugfixes:
-- Fixed a regression where tests that failed outside of a hook would incorrectly indicate themselves as a `before each hook`. In addition, in the default `spec` reporter will now display the test name when a hook was the source of failure. Fixes [#253](../issues/253).
+- Fixed a regression where tests that failed outside of a hook would incorrectly indicate themselves as a `before each` hook. In addition, in the default `spec`, reporter will now display the test name when a hook was the source of failure. Fixes [#253](../issues/253).
 - Fixed a deployment bug in the `core-desktop-gui`.
-- We now prevent `cy.visit` from accidentally snapshotting twice.
+- We now prevent [`cy.visit`](https://on.cypress.io/api/visit) from accidentally snapshotting twice.
 
 Misc:
-- `cy.request` and `cy.visit` now correctly send `User-Agent` headers based on the current open browsing session. Fixes [#230](../issues/230). 
+- [`cy.request`](https://on.cypress.io/api/request) and [`cy.visit`](https://on.cypress.io/api/visit) now correctly send `User-Agent` headers based on the current open browsing session. Fixes [#230](../issues/230). 
 
 ## 0.17.5 (10/02/2016)
 Features:
