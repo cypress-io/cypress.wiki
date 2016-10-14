@@ -1,4 +1,4 @@
-## 0.17.8 (10/14/2016)
+## 0.17.8 (10/13/2016)
 Bugfixes:
 - Fixed `opener of undefined` errors due to `page load` events causing snapshots prior to the `load` event of the remote application. Thanks to everyone who helped pitched in on this one! Fixes [#258](../issues/258).
 - Cypress now correctly sets cookies with `expirationDate` in the past. Chrome did not handle these cookies as documented and our code did not take this into account. Added a lot more `e2e` tests around this behavior. Fixes [#266](../issues/266).
