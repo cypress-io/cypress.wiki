@@ -1,3 +1,14 @@
+## 0.17.9 (10/13/2016)
+Bugfixes:
+- Cypress now applies cookies which were cleared between redirects. Fixes [#224](../issues/224).
+- Snapshots now work even when `<html>` tag has invalid attributes. Fixes [#271](../issues/271).
+- Cypress no longer crashes on initial `cy.visit` when the 3rd party webserver never ends the response. Fixes [#272](../issues/272).
+
+Misc:
+- Changed default `responseTimeout` from `20000` to `30000`
+- Changed default `pageLoadTimeout` from `30000` to `60000`
+- The internal Cypress proxy now forcibly responds to requests taking longer than `responseTimeout`. Currently this sends back `text/html` with the `ETIMEDOUT` error, but this likely needs to be configurable. The reason we are now forcibly applying timeouts is to prevent `socket pooling exhaustion` in the where tests are running and a 3rd party server never responds to the request.
+
 ## 0.17.8 (10/13/2016)
 Bugfixes:
 - Fixed `opener of undefined` errors due to `page load` events causing snapshots prior to the `load` event of the remote application. Thanks to everyone who helped pitched in on this one! Fixes [#258](../issues/258).
