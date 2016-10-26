@@ -1,4 +1,4 @@
-## 0.17.9 (10/13/2016)
+## 0.17.9 (10/22/2016)
 Bugfixes:
 - Cypress now applies cookies to the browser which were cleared between redirects. Fixes [#224](../issues/224).
 - Snapshots now work even when `<html>` tag has invalid attributes. Fixes [#271](../issues/271).
