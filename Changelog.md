@@ -1,11 +1,11 @@
 ## 0.17.10 (11/07/2016)
 Bugfixes:
 - Fixed switching between two different spec files from the desktop app causing `document.domain` to be wrong. Fixes [#276](../issues/276).
-- Fixed inserting the string `null` into `cy.request` urls when provided a `baseUrl` in `cypress.json` when origin could not be determined. Fixes [#274](../issues/274).
+- Fixed inserting the string `null` into [`cy.request`](https://on.cypress.io/api/request) urls when providing a `baseUrl` in `cypress.json` while origin could not be determined. Fixes [#274](../issues/274).
 - Fixed incorrect error message on reverse visibility assertions. Fixes [#275](../issues/275).
 
 Misc:
-- We've improved the way we inject content into `<html>` responses by being smarter about filtering the underlying HTTP request headers. We no longer inject content into templates which were loaded via XHR. Fixes [#257](../issues/257) and [#288](../issues/288).
+- We've improved the way we inject content into `<html>` responses by filtering the underlying HTTP request headers. We no longer inject content into templates which were loaded via XHR. Fixes [#257](../issues/257) and [#288](../issues/288).
 
 ## 0.17.9 (10/22/2016)
 Bugfixes:
