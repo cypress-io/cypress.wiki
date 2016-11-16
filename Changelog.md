@@ -1,5 +1,15 @@
+Roadmap:
+- The changes in version [0.7.11](#0.17.11) are in preparation for upcoming Cypress services, mainly a portal where screenshots, videos, and logs of your builds while running `cypress ci` will be available.
+
+**Our Upcoming View of Builds in the Desktop App**
+![desktop](https://cloud.githubusercontent.com/assets/1271364/20360333/4ed80f7a-ac01-11e6-849a-cea67637dad4.png)
+
+**Our Upcoming CI Portal**
+![Portal Online](https://cloud.githubusercontent.com/assets/1271364/20360298/305b6f6a-ac01-11e6-94e9-6a8264002fa3.jpg)
+
 ## 0.17.11 (11/16/2016)
-Things you should know:
+
+Overview:
 - [`cypress ci`](https://github.com/cypress-io/cypress-cli#cypress-ci-1) now uploads build assets to our servers after a test run completes. Additionally, it tracks the `config` settings used during the build, and tracks each individual test failure.
 - If you do *not* want these assets to be tracked by Cypress, you need to switch to using [`cypress run`](https://github.com/cypress-io/cypress-cli#cypress-run-1). We will happily remove any build assets that are accidentally uploaded to us during the update transition.
 - We are updating our [docs](https://docs.cypress.io/) and are going to do a better job explaining the differences between [`cypress ci`](https://github.com/cypress-io/cypress-cli#cypress-ci-1) and [`cypress run`](https://github.com/cypress-io/cypress-cli#cypress-run-1). 
