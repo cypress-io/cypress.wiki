@@ -10,6 +10,7 @@ Features:
 - After completing `cypress ci`, we will now upload build assets (such as `screenshots` and `videos`) to be used in the upcoming admin interface. This will enable you review assets without having to touch your CI server. Fixes [#292](../issues/292).
 
 Misc:
+- Screenshot names now include their parent titles, and invalid file system characters are scrubbed. Fixes [#297](../issues/297).
 - We no longer artificially restrict the environment `cypress ci` can run in. It can now run anywhere. Fixes [#296](../issues/296).
 - We removed scaffolding any directories on a new project (when running headlessly). Fixes [#295](../issues/295).
 - `cypress run` no longer prompts the user for any kind of interaction, thus enabling you to use this in CI if you choose to do so. Fixes [#294](../issues/294).
