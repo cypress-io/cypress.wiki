@@ -1,13 +1,13 @@
 ## 0.17.11 (11/16/2016)
 Things you should know:
-- `cypress ci` now uploads build assets to our servers after a run completes. Additionally it tracks the `config` settings used during this build, and tracks each individual test failure.
-- If you do not want these assets to be tracked by us you need to switch to using `cypress run`. Alternatively we will happily remove any build assets which are accidentally uploaded to us.
-- We are updating our docs and are going to do a better job explaining the differences between `cypress ci` and `cypress run`. 
-- To put it briefly, `cypress ci` records build assets and will be part of our service offering, whereas `cypress run` will not communicate with our services.
+- [`cypress ci`](https://github.com/cypress-io/cypress-cli#cypress-ci-1) now uploads build assets to our servers after a test run completes. Additionally, it tracks the `config` settings used during the build, and tracks each individual test failure.
+- If you do *not* want these assets to be tracked by Cypress, you need to switch to using [`cypress run`](https://github.com/cypress-io/cypress-cli#cypress-run-1). We will happily remove any build assets that are accidentally uploaded to us during the update transition.
+- We are updating our [docs](https://docs.cypress.io/) and are going to do a better job explaining the differences between [`cypress ci`](https://github.com/cypress-io/cypress-cli#cypress-ci-1) and [`cypress run`](https://github.com/cypress-io/cypress-cli#cypress-run-1). 
+- To put it briefly, [`cypress ci`](https://github.com/cypress-io/cypress-cli#cypress-ci-1) records build assets and will be part of our service offering, whereas [`cypress run`](https://github.com/cypress-io/cypress-cli#cypress-run-1) will not communicate with our services.
 
 Features:
-- We now record videos during a headless run with both `cypress ci` and `cypress run`. Fixes [#229](../issues/229).
-- After completing `cypress ci`, we will now upload build assets (such as `screenshots` and `videos`) to be used in the upcoming admin interface. This will enable you review assets without having to touch your CI server. Fixes [#292](../issues/292).
+- We now record videos during a headless run with both [`cypress ci`](https://github.com/cypress-io/cypress-cli#cypress-ci-1) and [`cypress run`](https://github.com/cypress-io/cypress-cli#cypress-run-1). Fixes [#229](../issues/229).
+- After completing [`cypress ci`](https://github.com/cypress-io/cypress-cli#cypress-ci-1), we now upload build assets (such as `screenshots` and `videos`) to be used in our upcoming admin interface. This will enable you to review assets without having to touch your CI server. Fixes [#292](../issues/292).
 
 Misc:
 - We've redesigned the headless run `stdout` to give you more details of the run, the stats after the run, which screenshots were taken, the video that was taken, compressing the video, uploading assets, etc.
