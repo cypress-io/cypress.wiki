@@ -14,7 +14,7 @@ Misc:
 - We removed scaffolding any directories on a new project (when running headlessly). Fixes [#295](../issues/295).
 - `cypress run` no longer prompts the user for any kind of interaction, thus enabling you to use this in CI if you choose to do so. Fixes [#294](../issues/294).
 - There is a new configuration property called: `trashAssetsBeforeHeadlessRuns` which is set to `true` by default and will automatically clear out screenshots + videos before each run. These files are not deleted, they are just moved to your trash.
-- There are several new configuration properties for video recording: `videoRecord`, `videoCompress`, and `videosFolder`.
+- There are several new configuration properties for video recording: `videoRecording`, `videoCompression`, and `videosFolder`.
 
 ## 0.17.10 (11/07/2016)
 Bugfixes:
