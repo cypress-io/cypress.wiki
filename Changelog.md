@@ -12,7 +12,7 @@ Roadmap:
 Overview:
 - [`cypress ci`](https://github.com/cypress-io/cypress-cli#cypress-ci-1) now uploads build assets to our servers after a test run completes. Additionally, it tracks the `config` settings used during the build, and tracks each individual test failure.
 - If you do *not* want these assets to be tracked by Cypress, you need to switch to using [`cypress run`](https://github.com/cypress-io/cypress-cli#cypress-run-1). We will happily remove any build assets that are accidentally uploaded to us during the update transition.
-- We are updating our [docs](https://docs.cypress.io/) and are going to do a better job explaining the differences between [`cypress ci`](https://github.com/cypress-io/cypress-cli#cypress-ci-1) and [`cypress run`](https://github.com/cypress-io/cypress-cli#cypress-run-1). 
+- Read about the differences between [`cypress ci`](https://github.com/cypress-io/cypress-cli#cypress-ci-1) and [`cypress run`](https://github.com/cypress-io/cypress-cli#cypress-run-1) [here](https://on.cypress.io/guides/continuous-integration#section-what-is-the-difference-between-cypress-run-and-cypress-ci-). 
 - To put it briefly, [`cypress ci`](https://github.com/cypress-io/cypress-cli#cypress-ci-1) records build assets and will be part of our service offering, whereas [`cypress run`](https://github.com/cypress-io/cypress-cli#cypress-run-1) will not communicate with our services.
 
 Features:
