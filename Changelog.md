@@ -10,20 +10,20 @@ Roadmap:
 ## 0.17.11 (11/16/2016)
 
 Overview:
-- [`cypress ci`](https://github.com/cypress-io/cypress-cli#cypress-ci-1) now uploads build assets to our servers after a test run completes. Additionally, it tracks the `config` settings used during the build, and tracks each individual test failure.
-- If you do *not* want these assets to be tracked by Cypress, you need to switch to using [`cypress run`](https://github.com/cypress-io/cypress-cli#cypress-run-1). We will happily remove any build assets that are accidentally uploaded to us during the update transition.
-- **Read about the differences between [`cypress ci`](https://github.com/cypress-io/cypress-cli#cypress-ci-1) and [`cypress run`](https://github.com/cypress-io/cypress-cli#cypress-run-1) [here](https://on.cypress.io/guides/continuous-integration#section-what-is-the-difference-between-cypress-run-and-cypress-ci-).**
+- [`cypress ci`](https://docs.cypress.io/docs/continuous-integration#section-what-is-the-difference-between-cypress-run-and-cypress-ci-) now uploads build assets to our servers after a test run completes. Additionally, it tracks the `config` settings used during the build, and tracks each individual test failure.
+- If you do *not* want these assets to be tracked by Cypress, you need to switch to using [`cypress run`](https://docs.cypress.io/docs/continuous-integration#section-what-is-the-difference-between-cypress-run-and-cypress-ci-). We will happily remove any build assets that are accidentally uploaded to us during the update transition.
+- **Read about the differences between [`cypress ci`](https://docs.cypress.io/docs/continuous-integration#section-what-is-the-difference-between-cypress-run-and-cypress-ci-) and [`cypress run`](https://docs.cypress.io/docs/continuous-integration#section-what-is-the-difference-between-cypress-run-and-cypress-ci-) here.**
 
 Features:
-- We now record videos during a headless run with both [`cypress ci`](https://github.com/cypress-io/cypress-cli#cypress-ci-1) and [`cypress run`](https://github.com/cypress-io/cypress-cli#cypress-run-1). Fixes [#229](../issues/229).
-- After completing [`cypress ci`](https://github.com/cypress-io/cypress-cli#cypress-ci-1), we now upload build assets (such as `screenshots` and `videos`) to be used in our upcoming admin interface. This will enable you to review assets without having to touch your CI server. Fixes [#292](../issues/292).
+- We now record videos during a headless run with both [`cypress ci`](https://docs.cypress.io/docs/continuous-integration#section-what-is-the-difference-between-cypress-run-and-cypress-ci-) and [`cypress run`](https://docs.cypress.io/docs/continuous-integration#section-what-is-the-difference-between-cypress-run-and-cypress-ci-). Fixes [#229](../issues/229).
+- After completing [`cypress ci`](https://docs.cypress.io/docs/continuous-integration#section-what-is-the-difference-between-cypress-run-and-cypress-ci-), we now upload build assets (such as `screenshots` and `videos`) to be used in our upcoming admin interface. This will enable you to review assets without having to touch your CI server. Fixes [#292](../issues/292).
 
 Misc:
 - We've redesigned the headless run `stdout` to give you more details of the run, the stats after the run, what screenshots were taken, the video that was recorded, compression settings for the video, uploading asset progress, etc.
 - Screenshot names now include their parent titles, and invalid file system characters are scrubbed. Fixes [#297](../issues/297).
-- We no longer artificially restrict the environment [`cypress ci`](https://github.com/cypress-io/cypress-cli#cypress-ci-1) can run in. It can now run *anywhere*. Fixes [#296](../issues/296).
+- We no longer artificially restrict the environment [`cypress ci`](https://docs.cypress.io/docs/continuous-integration#section-what-is-the-difference-between-cypress-run-and-cypress-ci-) can run in. It can now run *anywhere*. Fixes [#296](../issues/296).
 - We removed scaffolding any directories on a new project (when running headlessly). Fixes [#295](../issues/295).
-- [`cypress run`](https://github.com/cypress-io/cypress-cli#cypress-run-1) no longer prompts the user for any kind of interaction, thus enabling you to use this in CI if you choose to do so. Fixes [#294](../issues/294).
+- [`cypress run`](https://docs.cypress.io/docs/continuous-integration#section-what-is-the-difference-between-cypress-run-and-cypress-ci-) no longer prompts the user for any kind of interaction, thus enabling you to use this in CI if you choose to do so. Fixes [#294](../issues/294).
 - There is a new [configuration](https://on.cypress.io/guides/configuration) property called: `trashAssetsBeforeHeadlessRuns` that is set to `true` by default and will automatically clear out screenshots + videos folders before each run. These files are not deleted, they are just moved to your trash.
 - There are several new [configuration](https://on.cypress.io/guides/configuration) properties for video recording: `videoRecording`, `videoCompression`, and `videosFolder`.
 
