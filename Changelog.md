@@ -1,6 +1,6 @@
 ## 0.17.11 (11/16/2016)
 Things you should know:
-- `cypress ci` now uploads build assets to our servers after a run completes.
+- `cypress ci` now uploads build assets to our servers after a run completes. Additionally it tracks the `config` settings used during this build, and tracks each individual test failure.
 - If you do not want these assets to be tracked by us you need to switch to using `cypress run`. Alternatively we will happily remove any build assets which are accidentally uploaded to us.
 - We are updating our docs and are going to do a better job explaining the differences between `cypress ci` and `cypress run`. 
 - To put it briefly, `cypress ci` records build assets and will be part of our service offering, whereas `cypress run` will not communicate with our services.
