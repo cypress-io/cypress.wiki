@@ -12,7 +12,7 @@ Features:
 Misc:
 - We've redesigned the headless run `stdout` to give you more details of the run, the stats after the run, what screenshots were taken, the video that was recorded, compression settings for the video, uploading asset progress, etc.
 - Screenshot names now include their parent titles, and invalid file system characters are scrubbed. Fixes [#297](../issues/297).
-- We no longer artificially restrict the environment [`cypress ci`](https://github.com/cypress-io/cypress-cli#cypress-ci-1) can run in. It can now run **anywhere**. Fixes [#296](../issues/296).
+- We no longer artificially restrict the environment [`cypress ci`](https://github.com/cypress-io/cypress-cli#cypress-ci-1) can run in. It can now run *anywhere*. Fixes [#296](../issues/296).
 - We removed scaffolding any directories on a new project (when running headlessly). Fixes [#295](../issues/295).
 - [`cypress run`](https://github.com/cypress-io/cypress-cli#cypress-run-1) no longer prompts the user for any kind of interaction, thus enabling you to use this in CI if you choose to do so. Fixes [#294](../issues/294).
 - There is a new [configuration](https://on.cypress.io/guides/configuration) property called: `trashAssetsBeforeHeadlessRuns` that is set to `true` by default and will automatically clear out screenshots + videos folders before each run. These files are not deleted, they are just moved to your trash.
