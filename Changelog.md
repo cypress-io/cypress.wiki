@@ -1,5 +1,5 @@
 Roadmap:
-- The changes in version [0.7.11](#01711-11162016) below are in preparation for upcoming Cypress services, mainly a portal where screenshots, videos, and logs of your builds while running `cypress ci` will be available.
+- The changes in version [`0.17.11`](#01711-11162016) below are in preparation for upcoming Cypress services, mainly a portal where screenshots, videos, and logs of your builds while running `cypress ci` will be available.
 
 **Our Upcoming View of Builds in the Desktop App**
 ![desktop](https://cloud.githubusercontent.com/assets/1271364/20360333/4ed80f7a-ac01-11e6-849a-cea67637dad4.png)
