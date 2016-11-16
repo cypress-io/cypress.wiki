@@ -6,7 +6,7 @@ Things you should know:
 - To put it briefly, `cypress ci` records build assets and will be part of our service offering, whereas `cypress run` will not communicate with our services.
 
 Features:
-- We now record videos during a headless run with both `cypress ci` and `cypress run`
+- We now record videos during a headless run with both `cypress ci` and `cypress run`. Fixes [#229](../issues/229).
 - After completing `cypress ci`, we will now upload build assets (such as `screenshots` and `videos`) to be used in the upcoming admin interface. This will enable you review assets without having to touch your CI server. Fixes [#292](../issues/292).
 
 Misc:
