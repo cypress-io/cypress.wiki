@@ -3,7 +3,7 @@ Bugfixes:
 - You no longer have to log in again after updating. Fixes [#305](../issues/305).
 - Updating in app now works again. Sorry about that. Fixes [#304](../issues/304).
 - Headless framerate is now correctly set to `20` instead of resetting back to `60`. Fixes [#303](../issues/303).
-- We now automatically drop frames which the CPU cannot keep up with when video recording headlessly. Previously we would buffer all frames in memory and it was possible to exhaust all memory due to the way that streaming backpressure works. Fixes [#302](../issues/302).
+- We now automatically drop frames which the CPU cannot keep up with video recording headlessly. Previously we would buffer all frames in memory and it was possible to exhaust all memory due to the way that streaming backpressure works. Fixes [#302](../issues/302).
 - Fixed an edge case in the `driver` which could lead to memory leaks. This happened when Command Logs updated from previously run tests. Normally in headless mode we automatically remove references to purge memory after each test, but when logs were updated after this, their references were merged back in again and held onto forever. If you were seeing long Cypress runs die or eventually halt, this was likely the cause. We did extensive memory regression analysis on Cypress and could not find any more memory leaks. Fixes [#301](../issues/301).
 
 Misc: 
