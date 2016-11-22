@@ -10,6 +10,8 @@ Misc:
 - Improved `cypress run` and `cypress ci` headless output. Fixes [#306](../issues/306). 
 - Improved performance by preventing `snapshots` from being taken during headless runs.
 
+## 0.17.11 (11/16/2016)
+
 Roadmap:
 - The changes in version [`0.17.11`](#01711-11162016) below are in preparation for Cypress’ platform service: a portal where screenshots, videos, config, and logs of your builds are accessible.
 
@@ -18,8 +20,6 @@ Roadmap:
 
 **Our Upcoming CI Portal**
 ![Portal Online](https://cloud.githubusercontent.com/assets/1271364/20360298/305b6f6a-ac01-11e6-94e9-6a8264002fa3.jpg)
-
-## 0.17.11 (11/16/2016)
 
 Overview:
 - [`cypress ci`](https://docs.cypress.io/docs/continuous-integration#section-what-is-the-difference-between-cypress-run-and-cypress-ci-) now uploads build assets to our servers after a test run completes. Additionally, it tracks the `config` settings used during the build and tracks each individual test failure.
