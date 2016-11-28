@@ -8,7 +8,7 @@ Summary:
 - Because we're now processing the spec files prior to handing them off to the browser, this means we will display problems like syntax errors when something in the processing goes wrong. Additionally, we print these out when running headlessly, so you're not stuck wondering what went wrong.
 
 Breaking Changes:
-- Previously, we auto-magically included all files within [`cypress/support`](https://docs.cypress.io/docs/writing-your-first-test#section-folder-structure). This has now [gone away](https://on.cypress.io/guides/errors#section-the-supportfolder-option-has-been-removed) and we've simplified this to automatically including a single `cypress/support/index.js` file. That single file acts as the entry point meaning you should `import` or `require` the other support files you'd like to include. Although this is still "automatic" it's much less magical and we'll be updating all of our docs to reflect this. The purpose of `cypress/support` hasn't really changed, just the implementation of it has. We will automatically seed a `cypress/support/index.js` file for you (even on existing projects). The file location of `cypress/support/index.js` can be changed with the new [`supportFile`](https://docs.cypress.io/docs/configuration#section-folders) option in your `cypress.json`. This feature can also be turned off by specifying `supportFile: false`.
+- Previously, we auto-magically included all files within [`cypress/support`](https://on.cypress.io/guides/writing-your-first-test#section-folder-structure). This has now [gone away](https://on.cypress.io/guides/errors#section-the-supportfolder-option-has-been-removed) and we've simplified this to automatically including a single `cypress/support/index.js` file. That single file acts as the entry point meaning you should `import` or `require` the other support files you'd like to include. Although this is still "automatic" it's much less magical and we'll be updating all of our docs to reflect this. The purpose of `cypress/support` hasn't really changed, just the implementation of it has. We will automatically seed a `cypress/support/index.js` file for you (even on existing projects). The file location of `cypress/support/index.js` can be changed with the new [`supportFile`](https://on.cypress.io/guides/configuration#section-folders) option in your `cypress.json`. This feature can also be turned off by specifying `supportFile: false`.
 
 Features:
 - We now support ES2015+, modules, and JSX in all spec files. Fixes [#246](../issues/246).
@@ -18,13 +18,13 @@ Features:
 Misc:
 - We improved the logic around when and if we scaffold files on a new project. We're much smarter about this and not generating these forcibly every time. Fixes [#285](../issues/285).
 - Simplified handling of support files and made them less "magical". Fixes [#286](../issues/286).
-- Renamed `supportFolder` to [`supportFile`](https://docs.cypress.io/docs/configuration#section-folders) in `cypress.json`. We will automatically rename your `cypress.json` if this property was present on update.
+- Renamed `supportFolder` to [`supportFile`](https://on.cypress.io/guides/configuration#section-folders) in `cypress.json`. We will automatically rename your `cypress.json` if this property was present on update.
 
 ## 0.17.12 (11/21/2016)
 Bugfixes:
 - You no longer have to log in again after updating. Fixes [#305](../issues/305).
 - Updating in app now works again. Sorry about that. Fixes [#304](../issues/304).
-- Headless framerate is now correctly set to `20` instead of resetting back to `60`. Fixes [#303](../issues/303).
+- Headless frame rate is now correctly set to `20` instead of resetting back to `60`. Fixes [#303](../issues/303).
 - We now automatically drop frames that the CPU cannot keep up with while video recording headlessly. Previously we would buffer all frames in memory and it was possible to exhaust all memory due to the way that streaming backpressure works. Fixes [#302](../issues/302).
 - Fixed an edge case in the `driver` that could lead to memory leaks. This happened when Command Logs updated from previously run tests. Normally, in headless mode, we automatically remove references to purge memory after each test, but when logs were updated after this, their references were merged back in again and held onto forever. If you were seeing long Cypress runs die or eventually halt, this was likely the cause. We did extensive memory regression analysis on Cypress and could not find any more memory leaks. Fixes [#301](../issues/301).
 
