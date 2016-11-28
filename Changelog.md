@@ -3,9 +3,9 @@ Notes:
 - We are still updating the docs to reflect these changes.
 
 Summary:
-- We've added automatic ES2015+, module, and JSX support to all test files. This means you can use `require` or `import` syntax to load in other files. You can also use this to import your own application specific javascript modules and write unit tests for them. More of these details are yet to come.
-- This also enables you to use your regularly installed `node_modules` in your project to do things like utilize `lodash` for utility functions or extend `chai` with assertion plugins.
-- Because we're now processing the spec files prior to handing them off to the browser, that means we will display things like syntax errors for seeing what went wrong. Additionally, we print these out when running headlessly, so you're not stuck wondering what went wrong.
+- We've added automatic ES2015+, module, JSX, and CJSX support to all test files. This means you can use `require`, `import`, or `export` declarations to load other files. You can also use this to import your own application specific JavaScript modules and write unit tests for them. More of these details are yet to come.
+- You can now use your regularly installed `node_modules` in your project to do things like utilizing [`lodash`](https://lodash.com/) for utility functions or extending [`chai`](http://chaijs.com/) with assertion plugins.
+- Because we're now processing the spec files prior to handing them off to the browser, this means we will display problems like syntax errors when something in the processing goes wrong. Additionally, we print these out when running headlessly, so you're not stuck wondering what went wrong.
 
 Breaking Changes:
 - Previously, we auto-magically included all files within `cypress/support`. This has now gone away and we've simplified this to automatically including a single `cypress/support/index.js` file. That single file acts as the entry point meaning you should `import` or `require` the other support files you'd like to include. Although this is still "automatic" it's much less magical and we'll be updating all of our docs to reflect this. The purpose of `cypress/support` hasn't really changed, just the implementation of it has. We will automatically seed a `cypress/support/index.js` file for you even on existing projects. The file location of `cypress/support/index.js` can be changed with the new `supportFile` option in your `cypress.json`. This feature can also be turned off by specifying `supportFile: false`.
