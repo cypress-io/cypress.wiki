@@ -8,16 +8,16 @@ Summary:
 - Because we're now processing the spec files prior to handing them off to the browser, this means we will display problems like syntax errors when something in the processing goes wrong. Additionally, we print these out when running headlessly, so you're not stuck wondering what went wrong.
 
 Breaking Changes:
-- Previously, we auto-magically included all files within `cypress/support`. This has now gone away and we've simplified this to automatically including a single `cypress/support/index.js` file. That single file acts as the entry point meaning you should `import` or `require` the other support files you'd like to include. Although this is still "automatic" it's much less magical and we'll be updating all of our docs to reflect this. The purpose of `cypress/support` hasn't really changed, just the implementation of it has. We will automatically seed a `cypress/support/index.js` file for you even on existing projects. The file location of `cypress/support/index.js` can be changed with the new `supportFile` option in your `cypress.json`. This feature can also be turned off by specifying `supportFile: false`.
+- Previously, we auto-magically included all files within [`cypress/support`](https://docs.cypress.io/docs/writing-your-first-test#section-folder-structure). This has now gone away and we've simplified this to automatically including a single `cypress/support/index.js` file. That single file acts as the entry point meaning you should `import` or `require` the other support files you'd like to include. Although this is still "automatic" it's much less magical and we'll be updating all of our docs to reflect this. The purpose of `cypress/support` hasn't really changed, just the implementation of it has. We will automatically seed a `cypress/support/index.js` file for you (even on existing projects). The file location of `cypress/support/index.js` can be changed with the new [`supportFile`](https://docs.cypress.io/docs/configuration#section-folders) option in your `cypress.json`. This feature can also be turned off by specifying `supportFile: false`.
 
 Features:
 - We now support ES2015+, modules, and JSX in all spec files. Fixes [#246](../issues/246).
-- Test files with JS syntax errors are now handled and we provide a GUI and point to the exact line/column number. Additionally we print these out when running headlessly too and exit the process with `code 1`. Fixes [#293](../issues/293).
+- Test files with JS syntax errors are now handled and we provide a GUI that points to the exact line/column number. Additionally we print these out when running headlessly and exit the process with `code 1`. Fixes [#293](../issues/293).
 
 Misc:
-- We improved the logic around when and if to scaffold files on a new project. We're much smarter about this and not generating these forcibly every time. Fixes [#285](../issues/285).
+- We improved the logic around when and if we scaffold files on a new project. We're much smarter about this and not generating these forcibly every time. Fixes [#285](../issues/285).
 - Simplified handling of support files and made them less "magical". Fixes [#286](../issues/286).
-- Renamed `supportFolder` to `supportFile` in `cypress.json`. We will automatically rename your `cypress.json` if this property was present.
+- Renamed `supportFolder` to [`supportFile`](https://docs.cypress.io/docs/configuration#section-folders) in `cypress.json`. We will automatically rename your `cypress.json` if this property was present on update.
 
 ## 0.17.12 (11/21/2016)
 Bugfixes:
