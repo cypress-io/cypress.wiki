@@ -1,3 +1,24 @@
+## 0.18.0 (11/21/2016)
+Notes:
+- We are still updating the docs to reflect these changes.
+
+Summary:
+- We've added automatica ES2016/babel/browserify/jsx support to all spec files. This means you can **finally** use `require` or `import` syntax to load in other files. You can also use this to import your own application specific javascript modules and write unit tests for them. More of these details are yet to come.
+- This also enables you to use regular `node_modules` and extend things like `chai` with assertion plugins.
+- Because we're now processing the spec files prior to handing them off to the browser that means we will display things like syntax errors (and give you a very nice GUI) for seeing what went wrong. Additionally we print these out when running headlessly so you're not stuck wondering what went wrong.
+
+Breaking Changes:
+- Previously we auto-magically included all files within `cypress/support`. This has now gone away and we've simplified this to automatically including a single `cypress/support/index.js` file. That single file acts as the entry point meaning you should `import` or `require` the other support files you'd like to include. Although this is still "automatic" it's much less magical and we'll be updating all of our docs to reflect this. The purpose of `cypress/support` hasn't really changed, just the implementation of it has. We will automatically seed a `cypress/support/index.js` file for you even on existing projects.
+
+Features:
+- We now support ES2015/babel/browserify in all spec files. Fixes [#246](../issues/246).
+- Test files with JS syntax errors are now handled and we provide a GUI and point to the exact line/column number. Additionally we print these out when running headlessly too and exit the process with `code 1`. Fixes [#293](../issues/293).
+
+Misc:
+- We improved the logic around when and if to scaffold files on a new project. We're much smarter about this and not generating these forcibly every time. Fixes [#285](../issues/285).
+- Simplified handling of support files and made them less "magical". Fixes [#286](../issues/286).
+- Renamed `supportFolder` to `supportFile` in `cypress.json`. We will automatically rename your `cypress.json` if this property was present.
+
 ## 0.17.12 (11/21/2016)
 Bugfixes:
 - You no longer have to log in again after updating. Fixes [#305](../issues/305).
