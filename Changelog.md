@@ -4,7 +4,7 @@ Notes:
 
 Summary:
 - We've added automatic ES2016/babel/browserify/jsx support to all test files. This means you can **finally** use `require` or `import` syntax to load in other files. You can also use this to import your own application specific javascript modules and write unit tests for them. More of these details are yet to come.
-- This also enables you to use regular `node_modules` and extend things like `chai` with assertion plugins.
+- This also enables you to use your regularly installed `node_modules` in your project to do things like extending `chai` with assertion plugins.
 - Because we're now processing the spec files prior to handing them off to the browser that means we will display things like syntax errors (and give you a very nice GUI) for seeing what went wrong. Additionally we print these out when running headlessly so you're not stuck wondering what went wrong.
 
 Breaking Changes:
