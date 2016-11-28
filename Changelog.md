@@ -1,4 +1,4 @@
-## 0.18.0 (11/21/2016)
+## 0.18.0 (11/27/2016)
 Notes:
 - We are still updating the docs to reflect these changes.
 
