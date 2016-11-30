@@ -1,6 +1,7 @@
 ## 0.18.0 (11/27/2016)
 Notes:
 - We are still updating the docs to reflect these changes.
+- We've created a new [example recipes repo](https://github.com/cypress-io/cypress-example-recipes) to show you common testing scenarios including how to use the new module support.
 
 Summary:
 - We've added automatic ES2015+, module, JSX, and CJSX support to all test files. This means you can use `require`, `import`, or `export` declarations to load other files. You can also use this to import your own application specific JavaScript modules and write unit tests for them. More of these details are yet to come.
