@@ -5,7 +5,7 @@ Notes:
 - We are adding several other recipes to show examples of all the ways you can use `cy.request` to improve your tests.
 
 Features:
-- `cy.request` can now have its automatic redirect following turned off by passing `followRedirect: false`. Fixes [#308](../issues/308).
+- `cy.request` can now have its automatic redirect following turned off by passing `{followRedirect: false}`. Fixes [#308](../issues/308).
 - `cy.request` now has a `qs` option which automatically appends query params to the `url` property. Fixes [#321](../issues/321).
 - `cy.request` now follows redirects exactly like a real browser. Previously if you `POST`ed to an endpoint and it redirected to a `GET` then `cy.request` would not follow this. It now does by default. Fixes [#322](../issues/322).
 - `cy.request` now accepts the `form` property which will convert the `body` values to urlencoded content and automatically set the `x-www-form-urlencoded` header. This means you can *now* use `cy.request` to bypass your UI and login with standard form values. Fixes [#319](../issues/319).
