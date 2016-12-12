@@ -23,14 +23,13 @@ Bugfixes:
 - Cypress now retries up to 3 times for the browser to connect when running headlessly. The warning / error messages were also updated to be clearer. Partially addresses [#334](../issues/334).
 
 Misc:
-- Deprecated `failOnStatus` property for `cy.request` and renamed to `failOnStatusCode`. Fixes [#323](../issues/323). 
-- Removed the `cookie` property from `cy.request` because cookies are *always* get/set on requests. This option really never made any sense to have. Fixes [#320](../issues/320).
+- Deprecated `failOnStatus` property for [`cy.request`](https://on.cypress.io/api/request) and renamed to `failOnStatusCode`. Fixes [#323](../issues/323). 
+- Removed the `cookie` property from [`cy.request`](https://on.cypress.io/api/request) because cookies are now *always* get/set on requests. This option really never made any sense to have. Fixes [#320](../issues/320).
 - Better data reporting when recording builds in CI.
-- We now collect "global" errors that may prevent any tests from running, and will be displaying these in our CI platform.
+- We now collect "global" errors that may prevent any tests from running. We will be displaying these in our future CI platform.
 
 ## 0.18.0 (11/27/2016)
 Notes:
-- We are still updating the docs to reflect these changes.
 - We've created a new [example recipes repo](https://github.com/cypress-io/cypress-example-recipes) to show you common testing scenarios including how to use the new module support.
 
 Summary:
