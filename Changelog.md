@@ -2,25 +2,25 @@
 Notes:
 - We are still updating the docs to reflect these changes.
 - There is a new [recipe showcasing these new features](https://github.com/cypress-io/cypress-example-recipes).
-- We are adding several other recipes to show examples of all the ways you can use `cy.request` to improve your tests.
+- We are adding several other recipes to show examples of all the ways you can use [`cy.request`](https://on.cypress.io/api/request) to improve your tests.
 
 Features:
-- `cy.request` can now have its automatic redirect following turned off by passing `{followRedirect: false}`. Fixes [#308](../issues/308).
-- `cy.request` now has a `qs` option which automatically appends query params to the `url` property. Fixes [#321](../issues/321).
-- `cy.request` now follows redirects exactly like a real browser. Previously if you `POST`ed to an endpoint and it redirected to a `GET` then `cy.request` would not follow this. It now does by default. Fixes [#322](../issues/322).
-- `cy.request` now accepts the `form` property which will convert the `body` values to urlencoded content and automatically set the `x-www-form-urlencoded` header. This means you can *now* use `cy.request` to bypass your UI and login with standard form values. Fixes [#319](../issues/319).
-- When `cy.request` fails it now outputs the full request / response information which closer aligns to what happens during a `cy.visit` failure. Fixes [#324](../issues/324).
-- `cy.request` now includes **all** of the underlying HTTP request / response in your dev tools console (when clicking on the Command Log). This means nothing is hidden from you and matches everything you would normally see from the `Network` tab if the request was made from the browser. We even include redirects. Fixes [#325](../issues/325).
+- [`cy.request`](https://on.cypress.io/api/request) can now have its automatic redirect following turned off by passing `{followRedirect: false}`. Fixes [#308](../issues/308).
+- [`cy.request`](https://on.cypress.io/api/request) now has a `qs` option that automatically appends query params to the `url` property. Fixes [#321](../issues/321).
+- [`cy.request`](https://on.cypress.io/api/request) now follows redirects exactly like a real browser. Previously if you `POST`ed to an endpoint and it redirected to a `GET` then [`cy.request`](https://on.cypress.io/api/request) would not follow it. It now follows redirects by default. Fixes [#322](../issues/322).
+- [`cy.request`](https://on.cypress.io/api/request) now accepts the `form` property which will convert the `body` values to urlencoded content and automatically set the `x-www-form-urlencoded` header. This means you can now use [`cy.request`](https://on.cypress.io/api/request) to bypass your UI and login with standard form values. Fixes [#319](../issues/319).
+- When [`cy.request`](https://on.cypress.io/api/request) fails, it now outputs the full request / response information. This behaves more similar to [`cy.visit`](https://on.cypress.io/api/visit) failures. Fixes [#324](../issues/324).
+- [`cy.request`](https://on.cypress.io/api/request) now prints **all** of the underlying HTTP request / response information into the Dev Tools' console (when clicking on the Command Log). This means that you will see everything you would normally see from the `Network` tab as if the request were made from the browser. We even print redirect information. Fixes [#325](../issues/325).
 
 Bugfixes:
-- Cypress internal `babel` will no longer attempt to load your project's `.babelrc` which avoids a potential version conflict. Fixes [#312](../issues/312).
-- We no longer watch the `supportFile` when running headlessly. Fixes [#329](../issues/329).
-- `watchForFileChanges` is now correctly respected in regards to watching the `supportFile`. Fixes [#336](../issues/336).
+- Cypress' internal `babel` will no longer attempt to load your project's `.babelrc`. This helps avoid potential version conflicts. Fixes [#312](../issues/312).
+- We no longer watch the `supportFile` while running headlessly. Fixes [#329](../issues/329).
+- `watchForFileChanges` is now correctly respected in regards to watching all files, including the `supportFile`. Fixes [#336](../issues/336).
 - There is no longer an error when scaffolding a new Cypress project. Fixes [#326](../issues/326).
 - The Runner UI no longer appears to be "running" when there is a spec bundle error in the `supportFile`.
 - Cypress now correctly exits when running headlessly in `linux` when the browser fails to connect. Fixes [#333](../issues/333).
-- Cypress now correctly exits when running headlessly in `linux` and there is a spec bundle error. Fixes [#337](../issues/337).
-- Cypress now retries up to 3 times for the browser to connect when running headlessly. Updated the warnings / error messages to be clearer. Partially addresses [#334](../issues/334).
+- Cypress now correctly exits when running headlessly in `linux` when there is a spec bundle error. Fixes [#337](../issues/337).
+- Cypress now retries up to 3 times for the browser to connect when running headlessly. The warning / error messages were also updated to be clearer. Partially addresses [#334](../issues/334).
 
 Misc:
 - Deprecated `failOnStatus` property for `cy.request` and renamed to `failOnStatusCode`. Fixes [#323](../issues/323). 
