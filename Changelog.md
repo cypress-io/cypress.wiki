@@ -24,7 +24,7 @@ Bugfixes:
 
 Misc:
 - Deprecated `failOnStatus` property for [`cy.request`](https://on.cypress.io/api/request) and renamed to `failOnStatusCode`. Fixes [#323](../issues/323). 
-- Removed the `cookies` opriont from [`cy.request`](https://on.cypress.io/api/request) because cookies are now *always* get/set on requests. This option really never made any sense to have. Fixes [#320](../issues/320).
+- Removed the `cookies` option from [`cy.request`](https://on.cypress.io/api/request) because cookies are now *always* get/set on requests. This option really never made any sense to have. Fixes [#320](../issues/320).
 - Better data reporting when recording builds in CI.
 - We now collect "global" errors that may prevent any tests from running. We will be displaying these in our future CI platform.
 
