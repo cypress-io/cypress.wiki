@@ -1,6 +1,5 @@
 ## 0.18.1 (12/11/2016)
 Notes:
-- We are still updating the docs to reflect these changes.
 - There is a new [recipe showcasing these new features](https://github.com/cypress-io/cypress-example-recipes).
 - We are adding several other recipes to show examples of all the ways you can use [`cy.request`](https://on.cypress.io/api/request) to improve your tests.
 
