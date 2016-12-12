@@ -13,7 +13,7 @@ Features:
 - `cy.request` now includes **all** of the underlying HTTP request / response in your dev tools console (when clicking on the Command Log). This means nothing is hidden from you and matches everything you would normally see from the `Network` tab if the request was made from the browser. We even include redirects. Fixes [#325](../issues/325).
 
 Bugfixes:
-- Cypress internal `babel` will no longer attempt to load the project's `.babelrc` which avoids a potential version conflict. Fixes [#312](../issues/312).
+- Cypress internal `babel` will no longer attempt to load your project's `.babelrc` which avoids a potential version conflict. Fixes [#312](../issues/312).
 - We no longer watch the `supportFile` when running headlessly. Fixes [#329](../issues/329).
 - `watchForFileChanges` is now correctly respected in regards to watching the `supportFile`. Fixes [#336](../issues/336).
 - There is no longer an error when scaffolding a new Cypress project. Fixes [#326](../issues/326).
