@@ -1,3 +1,12 @@
+## 0.18.2 (12/15/2016)
+Bugfixes
+- Under the hood `cy.visit` now sets a `Accept: text/html,*/*` header to prevent some web servers from sending back `404` in the case where they required this header. Only a small % of servers would ever do this, but `webpack-dev-server` was one of them. Fixes [#308](../issues/308).
+- `cy.request` now sends an `Accept: */*` all header by default too. Fixes [#338](../issues/338).
+
+Misc:
+- `cy.request` now includes more debugging information (related to headers) in the error output. Fixes [#341](../issues/341).
+- When `cy.request` times out we now output much better error message including information about the request sent. Fixes [#340](../issues/340).
+
 ## 0.18.1 (12/11/2016)
 Notes:
 - There is a new [recipe showcasing these new features](https://github.com/cypress-io/cypress-example-recipes).
