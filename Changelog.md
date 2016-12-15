@@ -1,7 +1,7 @@
 ## 0.18.2 (12/15/2016)
 Bugfixes
-- Under the hood `cy.visit` now sets a `Accept: text/html,*/*` header to prevent some web servers from sending back `404` in the case where they required this header. Only a small % of servers would ever do this, but `webpack-dev-server` was one of them. Fixes [#308](../issues/308).
-- `cy.request` now sends an `Accept: */*` all header by default too. Fixes [#338](../issues/338).
+- Under the hood `cy.visit` now sets a `Accept: text/html,*/*` request header to prevent some web servers from sending back `404` in the case where they required this header. Only a small % of servers would ever do this, but `webpack-dev-server` was one of them. Fixes [#308](../issues/308).
+- `cy.request` now sends an `Accept: */*` request header by default too. Fixes [#338](../issues/338).
 
 Misc:
 - `cy.request` now includes more debugging information (related to headers) in the error output. Fixes [#341](../issues/341).
