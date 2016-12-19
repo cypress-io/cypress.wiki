@@ -1,9 +1,9 @@
 ## 0.18.3 (12/18/2016)
 Features:
-- There is now a `cy.log` command for displaying an arbitrary message and args. Useful for providing context while testing and debugging long tests. Fixes [#342](../issues/342).
+- There is now a `cy.log` command for displaying an arbitrary message and args. Useful for providing context while testing and debugging long tests. (Documentation will soon be updated to list this command.) Fixes [#342](../issues/342).
 
 Bugfixes:
-- `cy.title` now uses the `document.title` property as opposed to querying for `<title>` elements in the `<head>`. Fixes [#331](../issues/331) and [#351](../issues/351).
+- [`cy.title`](https://on.cypress.io/api/title) now uses the `document.title` property as opposed to querying for `<title>` elements in the `<head>`. Fixes [#331](../issues/331) and [#351](../issues/351).
 - We now exit correctly (with status of 1) in the case of headless renderer crashes. Additionally we capture these errors properly, explain what happened, and link to external error document to suggest fixes. Fixes [#348](../issues/348) and [#270](../issues/270).
 
 Misc:
