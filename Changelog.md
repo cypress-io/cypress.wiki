@@ -1,5 +1,16 @@
+## 0.18.3 (12/18/2016)
+Features:
+- There is now a `cy.log` command for displaying an arbitrary message and args. Useful for providing context while testing and debugging long tests. Fixes [#342](../issues/342).
+
+Bugfixes:
+- `cy.title` now uses the `document.title` property as opposed to querying for `<title>` elements in the `<head>`. Fixes [#331](../issues/331) and [#351](../issues/351).
+- We now exit correctly (with status of 1) in the case of headless renderer crashes. Additionally we capture these errors properly, explain what happened, and link to external error document to suggest fixes. Fixes [#348](../issues/348).
+
+Misc:
+- Improved headless performance, and added optimizations for early and often GC. 
+
 ## 0.18.2 (12/15/2016)
-Bugfixes
+Bugfixes:
 - Under the hood [`cy.visit`](https://on.cypress.io/api/visit) now sets an `Accept: text/html,*/*` request header to prevent some web servers from sending back `404` in the case where they required this header. Only a small % of servers would ever do this, but `webpack-dev-server` was one of them. Fixes [#309](../issues/309).
 - [`cy.request`](https://on.cypress.io/api/request) now sends an `Accept: */*` request header by default too. Fixes [#338](../issues/338).
 
