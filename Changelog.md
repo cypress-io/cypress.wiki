@@ -4,7 +4,7 @@ Features:
 
 Bugfixes:
 - `cy.title` now uses the `document.title` property as opposed to querying for `<title>` elements in the `<head>`. Fixes [#331](../issues/331) and [#351](../issues/351).
-- We now exit correctly (with status of 1) in the case of headless renderer crashes. Additionally we capture these errors properly, explain what happened, and link to external error document to suggest fixes. Fixes [#348](../issues/348).
+- We now exit correctly (with status of 1) in the case of headless renderer crashes. Additionally we capture these errors properly, explain what happened, and link to external error document to suggest fixes. Fixes [#348](../issues/348) and [#270](../issues/270).
 
 Misc:
 - Improved headless performance, and added optimizations for early and often GC. 
