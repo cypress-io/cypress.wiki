@@ -1,6 +1,6 @@
 ## 0.18.3 (12/18/2016)
 Features:
-- There is now a `cy.log` command for displaying an arbitrary message and args. Useful for providing context while testing and debugging long tests. (Documentation will soon be updated to list this command.) Fixes [#342](../issues/342).
+- There is now a [`cy.log`](https://on.cypress.io/api/log) command for displaying an arbitrary message and args. Useful for providing context while testing and debugging long tests. Fixes [#342](../issues/342).
 
 Bugfixes:
 - [`cy.title`](https://on.cypress.io/api/title) now uses the `document.title` property as opposed to querying for `<title>` elements in the `<head>`. Fixes [#331](../issues/331) and [#351](../issues/351).
