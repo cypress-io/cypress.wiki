@@ -2,7 +2,7 @@
 Bugfixes:
 - Prevent `cy.url` accessing the URL during transition phase and throwing an error. Fixes [#356](../issues/356).
 - Stubbed functions now serialize correctly when switching domains on a `cy.visit`. Fixes [#354](../issues/354).
-- Fixed a handful of scenarios and edge cases where cookies were not properly synchronized between external requests and the browser. This lead to situations where cookies were either duplicates on requests, or were not sent. Fixes [#357](../issues/357) and [#361](../issues/361) and [#362](../issues/362).
+- Fixed a handful of scenarios and edge cases where cookies were not properly synchronized between external requests and the browser. This lead to situations where cookies were either duplicated on requests, or were not sent. Fixes [#357](../issues/357) and [#361](../issues/361) and [#362](../issues/362).
 
 Misc:
 - `cy.request` now favors `baseUrl` config over remote origin when you do not pass a fully qualified URL. Fixes [#360](../issues/360).
