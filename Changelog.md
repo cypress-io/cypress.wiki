@@ -3,10 +3,10 @@ Features:
 - You can now disable `videoCompression` by passing `false` in `cypress.json` or env variables. In very long runs and on CPU throttled instances compression can take a considerable amount of time, possibly as much as 50% of the time spent running actual tests. Fixes [#372](../issues/372).
 
 Misc:
-- Improved performance when running headlessly by caching the last bundled spec. This prevents having the same spec file rebundled each time `cy.visit` caused a full page navigation. You should see a moderate improvement in test run time. Fixes [#370](../issues/370).
+- Improved performance when running headlessly by caching the last bundled spec. This prevents having the same spec file rebundled each time [`cy.visit`](https://on.cypress.io/api/visit) caused a full page navigation. You should see a moderate improvement in test run time. Fixes [#370](../issues/370).
 - We are now capturing `stdout` and several other properties for use + display in our Dashboard on `cypress ci` runs.
-- Enable `cy.fixture` to send an encoding for images other than forcing the default encoding of `base64`. Fixes [#373](../issues/373).
-- Enable `cy.route` to pass an `encoding` parameter when using `fx:fixture` syntax. Fixes [#374](../issues/374).
+- Enable [`cy.fixture`](https://on.cypress.io/api/fixture) to send an encoding for images other than forcing the default encoding of `base64`. Fixes [#373](../issues/373).
+- Enable [`cy.route`](https://on.cypress.io/api/route) to pass an `encoding` parameter when using `fx:fixture` syntax. Fixes [#374](../issues/374).
 
 ## 0.18.4 (12/28/2016)
 Bugfixes:
