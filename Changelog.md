@@ -5,8 +5,8 @@ Features:
 Misc:
 - Improved performance when running headlessly by caching the last bundled spec. This prevents having the same spec file rebundled each time `cy.visit` caused a full page navigation. You should see a moderate improvement in test run time. Fixes [#370](../issues/370).
 - We are now capturing `stdout` and several other properties for use + display in our Dashboard on `cypress ci` runs.
-- Enable `cy.fixture` to send an encoding for images other than forcing the default encoding of `base64`.
-- Enable `cy.route` to pass an `encoding` parameter when using `fx:fixture` syntax.
+- Enable `cy.fixture` to send an encoding for images other than forcing the default encoding of `base64`. Fixes [#373](../issues/373).
+- Enable `cy.route` to pass an `encoding` parameter when using `fx:fixture` syntax. Fixes [#374](../issues/374).
 
 ## 0.18.4 (12/28/2016)
 Bugfixes:
