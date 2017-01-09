@@ -1,6 +1,6 @@
 ## 0.18.5 (01/08/2017)
 Features:
-- You can now disable `videoCompression` by passing `false` in `cypress.json` or env variables. In very long runs and on CPU throttled instances this would take a considerable amount of time, possibly as much as 50% of the time spent running actual tests. We will move this functionality (when its disabled) into our Dashboard. Fixes [#372](../issues/372).
+- You can now disable `videoCompression` by passing `false` in `cypress.json` or env variables. In very long runs and on CPU throttled instances this would take a considerable amount of time, possibly as much as 50% of the time spent running actual tests. Fixes [#372](../issues/372).
 
 Misc:
 - Improved performance when running headlessly caching the last bundled spec. This prevents having the same spec file rebundled each time `cy.visit` caused a full page navigation. You should see a reduction in overall test runs. Fixes [#370](../issues/370).
