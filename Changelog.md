@@ -1,3 +1,18 @@
+## 0.18.6 (01/29/2017)
+Features:
+- We will now launch Cypress directly to `baseUrl` which avoids the initial page refresh. Should improve test speed. Fixes [#382](../issues/382).
+
+Bugfixes:
+- Fixed issue where `stdout` would not be displayed on a completed `cypress ci` run.
+- Fixed a longstanding issue in Cypress where logging in from another computer would kill the session on all other computers, and prevent you from accessing `cypress get:key` amongst other things.
+
+Misc:
+- We now validate all of the configuration options set in `cypress.json` are valid types.
+- We now validate that `baseUrl` is accessible **prior** to running tests. This prevents a common situation where you forgot to boot your webserver and you get a ton of instantly failing tests. Fixes [#383](../issues/383).
+- We now show the entire scaffolded tree of files when adding a brand new project.
+- Changed to using `JWT` for authorization. **You will have to log in again**.
+- - We display errors coming from `babel` with a bit more information now
+
 ## 0.18.5 (01/08/2017)
 Features:
 - You can now disable `videoCompression` by passing `false` in `cypress.json` or env variables. In very long runs and on CPU throttled instances compression can take a considerable amount of time, possibly as much as 50% of the time spent running actual tests. Fixes [#372](../issues/372).
