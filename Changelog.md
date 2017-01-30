@@ -3,6 +3,7 @@ Features:
 - We will now launch Cypress directly to `baseUrl` which avoids an initial page refresh when encountering the first `cy.visit`. This should improve test speed. Fixes [#382](../issues/382).
 
 Bugfixes:
+- Uninstalling the last used browser no longer causes the Desktop GUI to error and hang. Fixes [#371](../issues/371).
 - Fixed issue where `stdout` would not be displayed on a completed `cypress ci` run.
 - Fixed a longstanding issue in Cypress where logging in from another computer would kill the session on all other computers, and prevent you from accessing `cypress get:key` amongst other things.
 
