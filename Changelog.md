@@ -1,6 +1,6 @@
 ## 0.18.6 (01/29/2017)
 Features:
-- We will now launch Cypress directly to `baseUrl` which avoids the initial page refresh. Should improve test speed. Fixes [#382](../issues/382).
+- We will now launch Cypress directly to `baseUrl` which avoids an initial page refresh when encountering the first `cy.visit`. This should improve test speed. Fixes [#382](../issues/382).
 
 Bugfixes:
 - Fixed issue where `stdout` would not be displayed on a completed `cypress ci` run.
