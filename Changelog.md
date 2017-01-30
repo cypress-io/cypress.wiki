@@ -4,11 +4,11 @@ Features:
 
 Bugfixes:
 - Uninstalling the last used browser no longer causes the Desktop GUI to error and hang. Fixes [#371](../issues/371).
-- Fixed issue where `stdout` would not be displayed on a completed `cypress ci` run.
+- Fixed issue where `stdout` would not be displayed on a completed `cypress ci` run. Fixes [#398](../issues/398).
 - Fixed a longstanding issue in Cypress where logging in from another computer would kill the session on all other computers, and prevent you from accessing `cypress get:key` amongst other things.
 
 Misc:
-- We now validate all of the configuration options set in `cypress.json` are valid types.
+- We now validate all of the configuration options set in `cypress.json` are valid types. Fixes [#399](../issues/399).
 - We now validate that `baseUrl` is accessible **prior** to running tests. This prevents a common situation where you forgot to boot your webserver and you get a ton of instantly failing tests. Fixes [#383](../issues/383).
 - We now show the entire scaffolded tree of files when adding a brand new project.
 - We display errors coming from `babel` with a bit more information now.
