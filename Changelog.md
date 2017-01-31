@@ -1,3 +1,7 @@
+## 0.18.7 (01/29/2017)
+Bugfixes:
+- Fixed regression in `0.18.6` which caused Cypress to fail when switching spec files and having a `baseUrl` set in `cypress.json`. Fixes [#403](../issues/403).
+
 ## 0.18.6 (01/29/2017)
 Features:
 - We will now launch Cypress directly to `baseUrl` which avoids an initial page refresh when encountering the first `cy.visit`. This should improve test speed. Fixes [#382](../issues/382).
