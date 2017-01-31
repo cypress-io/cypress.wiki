@@ -1,4 +1,4 @@
-## 0.18.7 (01/29/2017)
+## 0.18.7 (01/30/2017)
 Bugfixes:
 - Fixed regression in `0.18.6` which caused Cypress to fail when switching spec files when `baseUrl` was set in `cypress.json`. Fixes [#403](../issues/403).
 
