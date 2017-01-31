@@ -1,22 +1,22 @@
 ## 0.18.7 (01/30/2017)
 Bugfixes:
-- Fixed regression in `0.18.6` which caused Cypress to fail when switching spec files when `baseUrl` was set in `cypress.json`. Fixes [#403](../issues/403).
+- Fixed regression in `0.18.6` that caused Cypress to fail when switching spec files when `baseUrl` was set in `cypress.json`. Fixes [#403](../issues/403).
 
 ## 0.18.6 (01/29/2017)
 Features:
-- We will now launch Cypress directly to `baseUrl` which avoids an initial page refresh when encountering the first `cy.visit`. This should improve test speed. Fixes [#382](../issues/382).
+- We now launch Cypress tests directly to the `baseUrl` to avoid an initial page refresh when encountering the first [`cy.visit`](https://on.cypress.io/api/visit) command. This should help tests run faster. Fixes [#382](../issues/382).
 
 Bugfixes:
-- Uninstalling the last used browser no longer causes the Desktop GUI to error and hang. Fixes [#371](../issues/371).
+- Uninstalling the last used browser no longer causes the [Desktop GUI](https://github.com/cypress-io/cypress-core-desktop-gui) to error and hang. Fixes [#371](../issues/371).
 - Fixed issue where `stdout` would not be displayed on a completed `cypress ci` run. Fixes [#398](../issues/398).
-- Fixed a longstanding issue in Cypress where logging in from another computer would kill the session on all other computers, and prevent you from accessing `cypress get:key` amongst other things. Fixes [#400](../issues/400).
+- Fixed a longstanding issue in Cypress where logging in from another computer would kill the session on all other computers, and prevent you from accessing `cypress get:key` (amongst other things). Fixes [#400](../issues/400).
 
 Misc:
-- We now validate all of the configuration options set in `cypress.json` are valid types. Fixes [#399](../issues/399).
-- We now validate that `baseUrl` is accessible **prior** to running tests. This prevents a common situation where you forgot to boot your webserver and you get a ton of instantly failing tests. Fixes [#383](../issues/383).
+- We now validate all of the configuration options set in `cypress.json` to ensure it has valid types. Fixes [#399](../issues/399).
+- We now validate that `baseUrl` is accessible **prior** to running tests. This prevents a common situation where you may forget to boot your web server and have instantly failing tests. Fixes [#383](../issues/383).
 - We now show the entire scaffolded tree of files when adding a brand new project. Fixes [#401](../issues/401).
-- We display errors coming from `babel` with a bit more information now.
-- Changed to using `JWT` for authorization. **You will have to log in again**.
+- We display errors coming from `babel` with more helpful information now.
+- Changed the [Desktop GUI](https://github.com/cypress-io/cypress-core-desktop-gui) to use `JWT` for authorization. **You will have to log in again**.
 
 ## 0.18.5 (01/08/2017)
 Features:
