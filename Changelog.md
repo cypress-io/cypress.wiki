@@ -1,6 +1,6 @@
 ## 0.18.8 (02/05/2017)
 Notes:
-- We have already documented the new methods, but are writing up a more comprehensive guide and adding recipes to show these in use.
+- We have already documented the new methods, but are writing up a more comprehensive guide and adding recipes to show these API's in use.
 
 Overview:
 - We have officially implemented our `sinon` integration: adding `cy.stub`, `cy.spy`, `cy.clock`, and `cy.tick`. We've matched sinons API's, added `sinon-as-promised`, and `chai-sinon`. In addition we've improved the command log display of these, fixed a `sinon` performance issues, and improved the display of assertion passes and failures.
