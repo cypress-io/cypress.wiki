@@ -4,6 +4,7 @@ Notes:
 
 Overview:
 - We have officially implemented our `sinon` integration: adding `cy.stub`, `cy.spy`, `cy.clock`, and `cy.tick`. We've matched sinons API's, added `sinon-as-promised`, and `chai-sinon`. In addition we've improved the command log display of these, fixed `sinon` performance issues, and improved the display of assertion passes and failures.
+- These new API's will work well in both `unit` tests and `integration` tests.
 
 Features:
 - You can now use `cy.stub` and `cy.spy` synchronously. These obth match the `sinon` API identically. We will display stub/spy calls in the command log and provide the call count, arguments, context, and return values when you click on the logs. Stubs are automatically reset between tests.
