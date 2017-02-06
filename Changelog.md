@@ -10,10 +10,13 @@ Features:
 - We've added our own special aliasing flavor to `cy.stub` and `cy.spy` in that you can use the `.as(alias)` syntax and we will associate spy and stub invocations (the same way we do XHR aliasing and route matching).
 - We've added `cy.clock` and `cy.tick` which are both asynchronous methods to modify timers in your application under test. We automatically apply clock (even if you invoke it before your first `cy.visit`) and will automatically reapply it after page load. `cy.tick` will enable you to control the amount of time you want passed in your application. This is great for controlling *throttled* or *debounced* functions.
 - `sinon-as-promised` is automatically applied under the hood which extends `sinon` and provides the `.resolves(...)` and `.rejects(...)` API's which makes it easy to stub promise returning functions.
+- We support and display multiple sub spies when using sinon's `.withArgs(...)` function.
 
 Misc:
 - We've enhanced `chai-sinon` by improving the output during passes or failures.
 - We've ripped out `sinons` terrible argument serialization in favor of our own.
+- We no longer send `sinon` to the remote application under test. In other words you'll no longer see `sinon.js` being sent as a network request.
+- Deprecated the undocumented `cy.agents` function, but it will continue to work and will be officially removed later.
 
 ## 0.18.7 (01/30/2017)
 Bugfixes:
