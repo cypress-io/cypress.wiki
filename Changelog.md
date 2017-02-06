@@ -1,3 +1,20 @@
+## 0.18.8 (02/05/2017)
+Notes:
+- We have already documented the new methods, but are writing up a more comprehensive guide and adding recipes to show these in use.
+
+Overview:
+- We have officially implemented our `sinon` integration: adding `cy.stub`, `cy.spy`, `cy.clock`, and `cy.tick`. We've matched sinons API's, added `sinon-as-promised`, and `chai-sinon`. In addition we've improved the command log display of these, fixed a `sinon` performance issues, and improved the display of assertion passes and failures.
+
+Features:
+- You can now use `cy.stub` and `cy.spy` synchronously. These obth match the `sinon` API identically. We will display stub/spy calls in the command log and provide the call count, arguments, context, and return values when you click on the logs. Stubs are automatically reset between tests.
+- We've added our own special aliasing flavor to `cy.stub` and `cy.spy` in that you can use the `.as(alias)` syntax and we will associate spy and stub invocations (the same way we do XHR aliasing and route matching).
+- We've added `cy.clock` and `cy.tick` which are both asynchronous methods to modify timers in your application under test. We automatically apply clock (even if you invoke it before your first `cy.visit`) and will automatically reapply it after page load. `cy.tick` will enable you to control the amount of time you want passed in your application. This is great for controlling *throttled* or *debounced* functions.
+- `sinon-as-promised` is automatically applied under the hood which extends `sinon` and provides the `.resolves(...)` and `.rejects(...)` API's which makes it easy to stub promise returning functions.
+
+Misc:
+- We've enhanced `chai-sinon` by improving the output during passes or failures.
+- We've ripped out `sinons` terrible argument serialization in favor of our own.
+
 ## 0.18.7 (01/30/2017)
 Bugfixes:
 - Fixed regression in [`0.18.6`](#0186-01292017) that caused Cypress to fail when switching spec files when `baseUrl` was set in `cypress.json`. Fixes [#403](../issues/403).
