@@ -3,7 +3,7 @@ Notes:
 - We have documented the new commands, but are writing up a more comprehensive guide and adding recipes to show these API's in use.
 
 Overview:
-- We have officially implemented our [Sinon.JS](http://sinonjs.org/docs/) integration: adding [`cy.stub`](https://on.cypress.io/api/stub), [`cy.spy`](https://on.cypress.io/api/spy), [`cy.clock`](https://on.cypress.io/api/clock), and [`cy.tick`](https://on.cypress.io/api/tick). We've matched Sinon's API's by adding `sinon-as-promised` and `chai-sinon`. In addition we've added a command log display of these previously undocumented commands, fixed Sinon performance issues, and improved the display of assertion passes and failures.
+- We have officially implemented our [Sinon.JS](http://sinonjs.org/docs/) integration: adding [`cy.stub`](https://on.cypress.io/api/stub), [`cy.spy`](https://on.cypress.io/api/spy), [`cy.clock`](https://on.cypress.io/api/clock), and [`cy.tick`](https://on.cypress.io/api/tick). We've matched Sinon's API's and added `sinon-as-promised` and `chai-sinon`. In addition we've added a command log display of these previously undocumented commands, fixed Sinon performance issues, and improved the display of assertion passes and failures.
 - These new API's will work well in both `unit` tests and `integration` tests.
 
 Features:
