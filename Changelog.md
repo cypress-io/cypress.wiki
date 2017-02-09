@@ -146,12 +146,6 @@ Misc:
 Roadmap:
 - The changes in version [`0.17.11`](#01711-11162016) below are in preparation for Cypress’ platform service: a portal where screenshots, videos, config, and logs of your builds are accessible.
 
-**Our Upcoming View of Builds in the Desktop App**
-![desktop](https://cloud.githubusercontent.com/assets/1271364/20360333/4ed80f7a-ac01-11e6-849a-cea67637dad4.png)
-
-**Our Upcoming CI Portal**
-![Portal Online](https://cloud.githubusercontent.com/assets/1271364/20360298/305b6f6a-ac01-11e6-94e9-6a8264002fa3.jpg)
-
 Overview:
 - [`cypress ci`](https://docs.cypress.io/docs/continuous-integration#section-what-is-the-difference-between-cypress-run-and-cypress-ci-) now uploads build assets to our servers after a test run completes. Additionally, it tracks the `config` settings used during the build and tracks each individual test failure.
 - If you do *not* want these assets to be tracked by Cypress, you need to switch to using [`cypress run`](https://docs.cypress.io/docs/continuous-integration#section-what-is-the-difference-between-cypress-run-and-cypress-ci-). We will happily remove any build assets that are accidentally uploaded to us during the update transition.
