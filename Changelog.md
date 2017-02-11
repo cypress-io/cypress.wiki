@@ -1,7 +1,38 @@
-## 0.18.8 (02/05/2017)
+## 0.19.0 (02/11/2017)
 Notes:
-- We have documented the new commands, but are writing up a more comprehensive guide and adding recipes to show these API's in use.
+- We are still updating the docs to reflect these changes (but many of them are already updated).
+- There is a new docs section related to the [Dashboard](https://docs.cypress.io/docs/dashboard-features).
 
+Overview:
+- We have officially released our [Dashboard](https://on.cypress.io/dashboard) which is our service that will record your runs.
+- This Service has now been fully integrated into the Desktop Application. There is a new onboarding process (which matches similar apps like Github Desktop) which enables you to setup projects for recording.
+
+Breaking Changes:
+- We have done our very best to create as little breaking changes as possible.
+- You will need to download a new `cypress-cli` - version `0.13.0`. 
+- Older CLI versions will continue to work on `0.19.0` except for the `cypress open` command - and will we print a warning to nudge you to upgrade.
+- Newer CLI versions will not work on older versions of Cypress < `0.19.0` (but we don't know why this would ever even happen).
+
+Features:
+- There is a new [Dashboard](https://on.cypress.io/dashboard) service which displays your recorded runs.
+- The Dashboard enables you to view your recorded runs, manage projects, create organizations, and invite users (and set permissions).
+- Projects are either **public** with their runs being publicly viewable by anyone, or **private** which restricts their access to only users you've invited.
+- When you invite users (from the Dashboard) we will **automatically** whitelist them. This means you can invite all of your teammates (or anyone else). They can start using Cypress without talking to us.
+- We now list all of the recorded runs directly in the Desktop GUI under a new `Runs` tab. Fixes [#236](../issues/236).
+- Your list of projects now displays their last recorded run status - passing, failing, pending, running, etc.
+- We've added two new sections to the `Settings` tab which displays your `projectId` and your `Record Key`. These sections do a much better job explaining what these are and how you use them.
+- You no longer have to use `cypress get:key` to get your `Record Key`. We now display this in your `Settings` tab and also in the Dashboard.
+- Projects will no longer automatically acquire a `projectId` when being added. There is now a very explicit **opt-in** process where you setup your project to record on our Dashboard. This should make it much clearer what's going on behind the scenes.
+- `cypress run` now behaves likes `cypress ci` and downloads + installs Cypress if its not already installed.
+- `cypress ci` now works in OSX, and also works in Linux in Desktop flavors (like Ubuntu).
+
+Misc:
+- We renamed `CYPRESS_CI_KEY` TO `CYPRESS_RECORD_KEY`. This makes it clearer what this key actually does - and the fact that it can be run anywhere irrespective of CI. We still look for the old named key but will print a warning if we detect it.
+- We print a warning when using an older CLI tool version. Fixes [#424](../issues/424).
+- We've improved many of the error messages related to recording runs. Fixes [#423](../issues/423).
+- `cypress ci` has been deprecated. You now use `cypress run --key <record_key>`. The key you used to pass to `cypress ci` is the same key. We've simply consolidated these commands into just `cypress run` which makes it simpler and clearer. Their only difference is that passing a `--key` to `cypress run` will **record** the build to our Dashboard. Fixes [#417](../issues/417).
+
+## 0.18.8 (02/05/2017)
 Overview:
 - We have officially implemented our [Sinon.JS](http://sinonjs.org/docs/) integration: adding [`cy.stub`](https://on.cypress.io/api/stub), [`cy.spy`](https://on.cypress.io/api/spy), [`cy.clock`](https://on.cypress.io/api/clock), and [`cy.tick`](https://on.cypress.io/api/tick). We've matched Sinon's API's and added `sinon-as-promised` and `chai-sinon`. In addition we've fixed Sinon performance issues, and improved the display of assertion passes and failures.
 - These new API's will work well in both `unit` tests and `integration` tests.
