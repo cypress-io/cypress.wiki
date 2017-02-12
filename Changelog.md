@@ -27,6 +27,7 @@ Features:
 - `cypress ci` now works in OSX, and also works in Linux in Desktop flavors (like Ubuntu).
 
 Misc:
+- `cypress run` will now download and install Cypress if its not already installed.
 - We renamed `CYPRESS_CI_KEY` TO `CYPRESS_RECORD_KEY`. This makes it clearer what this key actually does - and the fact that it can be run anywhere irrespective of CI. We still look for the old named key but will print a warning if we detect it.
 - We print a warning when using an older CLI tool version. Fixes [#424](../issues/424).
 - We've improved many of the error messages related to recording runs. Fixes [#423](../issues/423).
