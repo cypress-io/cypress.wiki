@@ -9,7 +9,7 @@ Overview:
 
 Breaking Changes:
 - We have done our very best to create as little breaking changes as possible.
-- You will need to download a new `cypress-cli` - version `0.13.0`. 
+- You will need to download a new `cypress-cli` - version `0.13.1`. 
 - Older CLI versions will continue to work on `0.19.0` except for the `cypress open` command - and will we print a warning to nudge you to upgrade.
 - Newer CLI versions will not work on older versions of Cypress < `0.19.0` (but we don't know why this would ever even happen).
 
