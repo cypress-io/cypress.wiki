@@ -1,6 +1,6 @@
 ## 0.19.0 (02/11/2017)
 Notes:
-- We have already updated all of the docs related to these changes. The [CI Docs](https://on.cypress.io/continous-integration) got a much needed facelift.
+- We have updated all of the docs related to these changes. The [CI Docs](https://on.cypress.io/continous-integration) got a much needed facelift.
 - There is a new docs section related to the [Dashboard](https://docs.cypress.io/docs/dashboard-features) and the new features.
 
 Overview:
