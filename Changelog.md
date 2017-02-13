@@ -27,11 +27,11 @@ Features:
 - `cypress ci` now works in OSX, and also works in Linux in Desktop flavors (like Ubuntu).
 
 Misc:
-- `cypress run` will now download and install Cypress if its not already installed.
+- [`cypress run`](https://on.cypress.io/guides/cli#section--cypress-run-) will now download and install Cypress if its not already installed.
 - We renamed `CYPRESS_CI_KEY` TO `CYPRESS_RECORD_KEY`. This makes it clearer what this key actually does - and the fact that it can be run anywhere irrespective of CI. We still look for the old named key but will print a warning if we detect it.
 - We print a warning when using an older CLI tool version. Fixes [#424](../issues/424).
 - We've improved many of the error messages related to recording runs. Fixes [#423](../issues/423).
-- `cypress ci` has been deprecated. You now use `cypress run --record --key <record_key>`. The key you used to pass to `cypress ci` is the same key. We've simply consolidated these commands into just `cypress run` which makes it simpler and clearer. Their only difference is that passing `--record` to `cypress run` will **record** the build to our Dashboard. Fixes [#417](../issues/417).
+- `cypress ci` has been deprecated. You now use [`cypress run --record --key <record_key>`](https://on.cypress.io/guides/cli#section--cypress-run-record-). The key you used to pass to `cypress ci` is the same key. We've simply consolidated these commands into just `cypress run` which makes it simpler and clearer. Their only difference is that passing `--record` to `cypress run` will **record** the build to our Dashboard. Fixes [#417](../issues/417).
 
 ## 0.18.8 (02/05/2017)
 Overview:
