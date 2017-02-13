@@ -17,10 +17,10 @@ Features:
 - There is a new [Dashboard](https://on.cypress.io/dashboard) service that displays your recorded runs.
 - The [Dashboard](https://on.cypress.io/dashboard) enables you to view your recorded runs, manage projects, create organizations, invite users and set permissions.
 - Projects are either **[public](https://on.cypress.io/guides/projects#section-what-is-the-difference-between-public-and-private-projects-)** with their runs being publicly viewable by anyone, or **[private](https://on.cypress.io/guides/projects#section-what-is-the-difference-between-public-and-private-projects-)** which restricts their access to only users you've invited. All **existing** projects were set to **private** by default.
-- When you invite users (from the Dashboard) we will **automatically** whitelist them. This means you can invite all of your teammates (or anyone else). They can start using Cypress without talking to us.
+- When you [invite users](https://on.cypress.io/guides/organizations#section-inviting-users) (from the Dashboard) we will **automatically** whitelist them. This means you can invite all of your teammates (or anyone else). They can start using Cypress without talking to us.
 - We now list all of the recorded runs directly in the Desktop GUI under a new `Runs` tab. Fixes [#236](../issues/236).
-- Your list of projects now displays their last recorded run status - passing, failing, pending, running, etc.
-- We've added two new sections to the `Settings` tab which displays your `projectId` and your `Record Key`. These sections do a much better job explaining what these are and how you use them.
+- Your list of projects in the Desktop GUI now displays their last recorded run status - passing, failing, pending, running, etc.
+- We've changed the `Config` tab to now be called `Settings. We added two new sections to the `Settings` tab which displays your [`projectId`](https://on.cypress.io/guides/projects#section-what-is-a-projectid-) and your [`Record Key`](https://on.cypress.io/guides/projects#section-what-is-a-record-key-). These sections do a much better job explaining what these are and how you use them.
 - You no longer have to use `cypress get:key` to get your `Record Key`. We now display this in your `Settings` tab and also in the Dashboard.
 - Projects will no longer automatically acquire a `projectId` when being added. There is now a very explicit **opt-in** process where you setup your project to record on our Dashboard. This should make it much clearer what's going on behind the scenes.
 - `cypress run` now behaves likes `cypress ci` and downloads + installs Cypress if its not already installed.
