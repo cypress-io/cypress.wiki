@@ -14,9 +14,9 @@ Breaking Changes:
 - Newer CLI versions will not work on versions of Cypress < `0.19.0` (but we don't know why this would ever even happen).
 
 Features:
-- There is a new [Dashboard](https://on.cypress.io/dashboard) service which displays your recorded runs.
-- The Dashboard enables you to view your recorded runs, manage projects, create organizations, and invite users (and set permissions).
-- Projects are either **public** with their runs being publicly viewable by anyone, or **private** which restricts their access to only users you've invited. All **existing** projects were set to **private** by default.
+- There is a new [Dashboard](https://on.cypress.io/dashboard) service that displays your recorded runs.
+- The [Dashboard](https://on.cypress.io/dashboard) enables you to view your recorded runs, manage projects, create organizations, invite users and set permissions.
+- Projects are either **[public](https://on.cypress.io/guides/projects#section-what-is-the-difference-between-public-and-private-projects-)** with their runs being publicly viewable by anyone, or **[private](https://on.cypress.io/guides/projects#section-what-is-the-difference-between-public-and-private-projects-)** which restricts their access to only users you've invited. All **existing** projects were set to **private** by default.
 - When you invite users (from the Dashboard) we will **automatically** whitelist them. This means you can invite all of your teammates (or anyone else). They can start using Cypress without talking to us.
 - We now list all of the recorded runs directly in the Desktop GUI under a new `Runs` tab. Fixes [#236](../issues/236).
 - Your list of projects now displays their last recorded run status - passing, failing, pending, running, etc.
