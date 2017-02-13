@@ -4,14 +4,14 @@ Notes:
 - There is a new docs section related to the [Dashboard](https://docs.cypress.io/docs/dashboard-features) and the new features.
 
 Overview:
-- We have officially released our [Dashboard](https://on.cypress.io/dashboard) which is our service that will record your runs.
-- This Service has now been fully integrated into the Desktop Application. There is a new onboarding process (which matches similar apps like Github Desktop) which enables you to setup projects for recording.
+- We have officially released our [Dashboard](https://on.cypress.io/dashboard) which is our service that will display recorded runs.
+- This service has now been fully integrated into the Desktop Application. There is a new on-boarding process that helps you setup projects for recording.
 
 Breaking Changes:
 - We have done our very best to create as little breaking changes as possible.
-- You will need to download a new `cypress-cli` - version `0.13.1`. 
-- Older CLI versions will continue to work on `0.19.0` except for the `cypress open` command - and will we print a warning to nudge you to upgrade.
-- Newer CLI versions will not work on older versions of Cypress < `0.19.0` (but we don't know why this would ever even happen).
+- You will need to download a new [`cypress-cli`](https://on.cypress.io/guides/cli) - version `0.13.1`. 
+- Older CLI versions will continue to work on `0.19.0` except for the [`cypress open`](https://on.cypress.io/guides/cli#section--cypress-open-) command - and will we print a warning to nudge you to upgrade.
+- Newer CLI versions will not work on versions of Cypress < `0.19.0` (but we don't know why this would ever even happen).
 
 Features:
 - There is a new [Dashboard](https://on.cypress.io/dashboard) service which displays your recorded runs.
