@@ -1,3 +1,21 @@
+## 0.19.1 (02/11/2017)
+Features:
+- Added `Cypress.version` property. Fixes [#404](../issues/404).
+- Selecting `<option>` inside `<optgroup>` now works with `cy.select`. Fixes [#423](../issues/423).
+
+Bugfixes:
+- `EMFILE` errors have been fixed. These were being caused due to `ulimit` being too low on your OS. This should fix the file watching problems people were having. Fixes [#369](../issues/369).
+- We now ignore watching `node_modules`, `bower_components` and a few other folders to
+- Now you can select the error text in the GUI. Fixes [#344](../issues/344).
+- Cypress now correctly rebundles files even when `watchForFileChanges` is set to `false`. Fixes [#347](../issues/347) and [#446](../issues/446) 
+- Fixed file watching when changing the `integrationFolder` to something other the default value. Fixes [#438](../issues/438).
+- `cy.select` noq works on options that have the same value. Fixes [#441](../issues/441).
+- Cypress no longer crashes when you click links in the onboarding screen called "To help you get started...". Fixes [#227](../issues/227).
+
+Misc:
+- We now preserve the Desktop GUI's position and sizing after its closed + reopened. Fixes [#443](../issues/443).
+- We now ignore watching `node_modules`, `bower_components` and a few other folders to reduce the number of watched files. Fixes [#437](../issues/437).
+
 ## 0.19.0 (02/11/2017)
 Notes:
 - We have updated all of the docs related to these changes. The [CI Docs](https://on.cypress.io/continuous-integration) got a much needed facelift.
