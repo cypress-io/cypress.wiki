@@ -4,7 +4,7 @@ Features:
 - Selecting `<option>` inside `<optgroup>` now works with `cy.select`. Fixes [#367](../issues/367).
 
 Bugfixes:
-- `EMFILE` errors have been fixed. These were being caused due to `ulimit` being too low on your OS. This should fix the file watching problems people were having. Fixes [#369](../issues/369).
+- `EMFILE` errors have been fixed. These were being caused due to `ulimit` being too low on your OS. This should fix the file watching problems people were having. Essentially we just replaced `fs` with `graceful-fs` and cross our fingers this works. (It did on our machines). Fixes [#369](../issues/369).
 - Now you can select the error text in the GUI. Fixes [#344](../issues/344).
 - Cypress now correctly re-bundles files even when `watchForFileChanges` is set to `false`. Fixes [#347](../issues/347) and [#446](../issues/446) 
 - Fixed file watching when changing the `integrationFolder` to something other the default value. Fixes [#438](../issues/438).
