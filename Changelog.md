@@ -1,4 +1,4 @@
-## 0.19.1 (02/11/2017)
+## 0.19.1 (03/09/2017)
 Features:
 - Added `Cypress.version` property. Fixes [#404](../issues/404).
 - Selecting `<option>` inside `<optgroup>` now works with `cy.select`. Fixes [#423](../issues/423).
