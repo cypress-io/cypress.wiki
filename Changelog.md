@@ -1,7 +1,7 @@
 ## 0.19.1 (03/09/2017)
 Features:
 - Added `Cypress.version` property. Fixes [#404](../issues/404).
-- Selecting `<option>` inside `<optgroup>` now works with `cy.select`. Fixes [#423](../issues/423).
+- Selecting `<option>` inside `<optgroup>` now works with `cy.select`. Fixes [#367](../issues/423).
 
 Bugfixes:
 - `EMFILE` errors have been fixed. These were being caused due to `ulimit` being too low on your OS. This should fix the file watching problems people were having. Fixes [#369](../issues/369).
