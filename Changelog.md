@@ -5,11 +5,10 @@ Features:
 
 Bugfixes:
 - `EMFILE` errors have been fixed. These were being caused due to `ulimit` being too low on your OS. This should fix the file watching problems people were having. Fixes [#369](../issues/369).
-- We now ignore watching `node_modules`, `bower_components` and a few other folders to
 - Now you can select the error text in the GUI. Fixes [#344](../issues/344).
-- Cypress now correctly rebundles files even when `watchForFileChanges` is set to `false`. Fixes [#347](../issues/347) and [#446](../issues/446) 
+- Cypress now correctly re-bundles files even when `watchForFileChanges` is set to `false`. Fixes [#347](../issues/347) and [#446](../issues/446) 
 - Fixed file watching when changing the `integrationFolder` to something other the default value. Fixes [#438](../issues/438).
-- `cy.select` noq works on options that have the same value. Fixes [#441](../issues/441).
+- `cy.select` now works on options that have the same value. Fixes [#441](../issues/441).
 - Cypress no longer crashes when you click links in the onboarding screen called "To help you get started...". Fixes [#227](../issues/227).
 
 Misc:
