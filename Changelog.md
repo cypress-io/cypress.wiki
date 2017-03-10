@@ -10,6 +10,7 @@ Bugfixes:
 - Fixed file watching when changing the `integrationFolder` to something other the default value. Fixes [#438](../issues/438).
 - `cy.select` now works on options that have the same value. Fixes [#441](../issues/441).
 - Cypress no longer crashes when you click links in the onboarding screen called "To help you get started...". Fixes [#227](../issues/227).
+- The `example_spec.js` file which gets seeded on a new project no longer fails on `cy.readFile`. Fixes [#414](../issues/414).
 
 Misc:
 - We now preserve the Desktop GUI's position and sizing after its closed + reopened. Fixes [#443](../issues/443).
