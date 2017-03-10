@@ -1,16 +1,16 @@
 ## 0.19.1 (03/09/2017)
 Features:
 - Added `Cypress.version` property. Fixes [#404](../issues/404).
-- Selecting `<option>` inside `<optgroup>` now works with `cy.select`. Fixes [#367](../issues/367).
+- Selecting `<option>` inside `<optgroup>` now works with [`cy.select`](https://on.cypress.io/api/select). Fixes [#367](../issues/367).
 
 Bugfixes:
 - `EMFILE` errors have been fixed. These were being caused due to `ulimit` being too low on your OS. This should fix the file watching problems people were having. Essentially we just replaced `fs` with `graceful-fs` and crossed our fingers this works. (It did on our machines). Fixes [#369](../issues/369).
 - Now you can select the error text in the GUI. Fixes [#344](../issues/344).
 - Cypress now correctly re-bundles files even when `watchForFileChanges` is set to `false`. Fixes [#347](../issues/347) and [#446](../issues/446) 
-- Fixed file watching when changing the `integrationFolder` to something other the default value. Fixes [#438](../issues/438).
-- `cy.select` now works on options that have the same value. Fixes [#441](../issues/441).
-- Cypress no longer crashes when you click links in the onboarding screen called "To help you get started...". Fixes [#227](../issues/227).
-- The `example_spec.js` file which gets seeded on a new project no longer fails on `cy.readFile`. Fixes [#414](../issues/414).
+- Fixed file watching when changing the `integrationFolder` to something other than the default value. Fixes [#438](../issues/438).
+- [`cy.select`](https://on.cypress.io/api/select) now works on options that have the same value. Fixes [#441](../issues/441).
+- Cypress no longer crashes when you click links in the on-boarding screen called "To help you get started...". Fixes [#227](../issues/227).
+- The `example_spec.js` file that gets seeded on a new project no longer fails on [`cy.readFile`](https://on.cypress.io/api/readFile). Fixes [#414](../issues/414).
 
 Misc:
 - We now preserve the Desktop GUI's position and sizing after its closed + reopened. Fixes [#443](../issues/443).
