@@ -1,2 +1,2 @@
-###[Changelog](changelog) <br>
-###[Documentation](https://docs.cypress.io)
+### [Changelog](changelog) <br>
+### [Documentation](https://docs.cypress.io)
