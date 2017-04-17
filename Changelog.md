@@ -6,6 +6,7 @@ Features:
 Bugfixes:
 - An error is now thrown if an `undefined` value is mistakenly passed into [`cy.wait`](https://on.cypress.io/api/wait). Previously, it would set the command timeout to an unimaginably large number of ms. Fixes [#332](../issues/332)
 - Fixed issue where the contents of `state.json` were emptied, which would cause a crash and loss of state information. Fixes [#473](../issues/473) and [#474](../issues/474).
+- We no longer write the chrome extension within `node_modules`, and instead write this to the proper OS specific `appData` folder. Fixes [#290](../issues/290) and [#245](../issues/245).
 
 Misc:
 - Error handling for invalid arguments passed to [`cy.wait`](https://on.cypress.io/api/wait) have been improved and will now suggest valid arguments that are acceptable.
