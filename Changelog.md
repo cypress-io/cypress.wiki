@@ -1,3 +1,24 @@
+## Roadmap
+- [Windows Support](../issues/74)
+
+## 0.20.0 (UNRELEASED)
+Features:
+- [ ] [`cy.trigger` command](../issues/485)
+- [ ] `cy.scrollTo` command #485
+- [ ] `cy.scrollIntoView` command
+
+Misc:
+- [ ] Updating hidden / view logic
+- [ ] Error messages when elements are covered
+- [ ] Convert zip -> tar.gz
+- [ ] NPM Module versioning
+- [ ] Remove `npm install -g cypress-cli`
+- [ ] No global projects list
+- [ ] No add project GUI
+- [ ] App cache needs per project `state.json`
+- [ ] Project show needs "title" instead of "Back to Projects" button
+- [ ] Display full absolute path to project as window title
+
 ## 0.19.2 (04/16/2017)
 Features:
 - You can now run your tests in the [Electron browser](https://on.cypress.io/guides/browser-management#section-electron-browser) that comes built with Cypress. You will see it as an option in the browser dropdown. This is the same browser that Cypress uses when running Cypress headlessly. This is useful for debugging issues that only occur during headless runs. Addresses [#452](../issues/452).
