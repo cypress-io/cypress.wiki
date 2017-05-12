@@ -1,6 +1,3 @@
-## Roadmap
-- [Windows Support](../issues/74)
-
 ## 0.20.0 (UNRELEASED)
 Features:
 - [ ] [`cy.trigger` command](../issues/485)
