@@ -1,4 +1,4 @@
-## 0.20.0 (UNRELEASED)
+## 0.20.0 (Upcoming)
 Features:
 - [ ] [`cy.trigger` command](../issues/485)
 - [ ] `cy.scrollTo` command #485
