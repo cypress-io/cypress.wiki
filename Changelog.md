@@ -7,9 +7,9 @@ Features:
 
 Bugfixes:
 - [ ] [When editing cypress.json file, dead Chrome page is shown](../issues/492)
+- [x] Updating hidden / view logic. Fixes [#410](../issues/410)
 
 Misc:
-- [ ] Updating hidden / view logic
 - [ ] Error messages when elements are covered
 - [ ] Convert zip -> tar.gz
 - [ ] NPM Module versioning
