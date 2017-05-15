@@ -1,7 +1,7 @@
 ## 0.20.0 (Upcoming)
 Features:
 - [x] [`cy.trigger` command](../issues/406)
-- [x] `cy.scrollTo` command
+- [x] [`cy.scrollTo` command](../issues/497)
 - [x] `cy.scrollIntoView` command
 
 Bugfixes:
