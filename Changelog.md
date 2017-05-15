@@ -4,6 +4,9 @@ Features:
 - [x] `cy.scrollTo` command
 - [x] `cy.scrollIntoView` command
 
+Bugfixes:
+- [ ] [When editing cypress.json file, dead Chrome page is shown](../issues/492)
+
 Misc:
 - [ ] Updating hidden / view logic
 - [ ] Error messages when elements are covered
