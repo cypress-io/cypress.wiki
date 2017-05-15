@@ -13,6 +13,7 @@ the element is outside of the boundaries of that parent element and validate vis
 Misc:
 - [x] When element's are not visible due to being covered by another element, the error message now says what element is covering the element.
 - [x] Update Cypress jQuery version from 2.1.4 to 2.2.4 
+- [x] [`cy.select()` Should Look For Trimmed Value Inside of `<option></option>`](..issues/175)
 - [ ] Convert zip -> tar.gz
 - [ ] NPM Module versioning
 - [ ] Remove `npm install -g cypress-cli`
