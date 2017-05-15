@@ -7,7 +7,8 @@ Features:
 
 Bugfixes:
 - [ ] [When editing cypress.json file, dead Chrome page is shown](../issues/492)
-- [x] Updating hidden / view logic. Fixes [#410](../issues/410)
+- [x] If any of an element's parent's overflow is ‘hidden’, we now calculate if
+the element is outside of the boundaries of that parent element and validate visibility assertions accordingly. Fixes [#410](../issues/410)
 
 Misc:
 - [ ] Error messages when elements are covered
