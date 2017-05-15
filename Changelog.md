@@ -11,8 +11,8 @@ Bugfixes:
 the element is outside of the boundaries of that parent element and validate visibility assertions accordingly. Fixes [#410](../issues/410)
 
 Misc:
-- [ ] When element's are not visible due to being covered by another element, the error message now says what element is covering the element.
-- [ ] Update Cypress jQuery version from 2.1.4 to 2.2.4 
+- [x] When element's are not visible due to being covered by another element, the error message now says what element is covering the element.
+- [x] Update Cypress jQuery version from 2.1.4 to 2.2.4 
 - [ ] Convert zip -> tar.gz
 - [ ] NPM Module versioning
 - [ ] Remove `npm install -g cypress-cli`
