@@ -11,7 +11,7 @@ Bugfixes:
 the element is outside of the boundaries of that parent element and validate visibility assertions accordingly. Fixes [#410](../issues/410)
 
 Misc:
-- [ ] Error messages when elements are covered
+- [ ] When element's are not visible due to being covered by another element, the error message now says what element is covering the element.
 - [ ] Convert zip -> tar.gz
 - [ ] NPM Module versioning
 - [ ] Remove `npm install -g cypress-cli`
