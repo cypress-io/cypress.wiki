@@ -1,8 +1,8 @@
 ## 0.20.0 (Upcoming)
 Features:
-- [ ] [`cy.trigger` command](../issues/406)
-- [ ] `cy.scrollTo` command #485
-- [ ] `cy.scrollIntoView` command
+- [x] [`cy.trigger` command](../issues/406)
+- [x] `cy.scrollTo` command
+- [x] `cy.scrollIntoView` command
 
 Misc:
 - [ ] Updating hidden / view logic
