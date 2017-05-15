@@ -3,7 +3,7 @@ Features:
 - [x] [`cy.trigger` command](../issues/406)
 - [x] [`cy.scrollTo` command](../issues/497)
 - [x] [`cy.scrollIntoView` command](../issues/498)
-- [ ] [Update cy.click() command to accept more position arguments]()
+- [ ] [Update cy.click() command to accept more position arguments](../issues/499)
 
 Bugfixes:
 - [ ] [When editing cypress.json file, dead Chrome page is shown](../issues/492)
