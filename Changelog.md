@@ -17,11 +17,8 @@ Misc:
 - [ ] Convert zip -> tar.gz
 - [ ] NPM Module versioning
 - [ ] Remove `npm install -g cypress-cli`
-- [ ] No global projects list
-- [ ] No add project GUI
 - [ ] App cache needs per project `state.json`
-- [ ] Project show needs "title" instead of "Back to Projects" button
-- [ ] Display full absolute path to project as window title
+- [ ] [Cypress GUI needs to be updated to account for cypress being installed per project as npm module](../issues/500)
 
 ## 0.19.2 (04/16/2017)
 Features:
