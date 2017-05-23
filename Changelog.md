@@ -9,6 +9,8 @@ Bugfixes:
 - [ ] [When editing cypress.json file, dead Chrome page is shown](../issues/492)
 - [x] If any of an element's parent's overflow is ‘hidden’, we now calculate if
 the element is outside of the boundaries of that parent element and validate visibility assertions accordingly. Fixes [#410](../issues/410)
+- [x] Fix bugs with cy.type() and email/numbre inputs [#503](../issues/503), [#504](../issues/504)
+- [ ] [Add support to cy.type() for inputs of type date, time, month, week](../issues/27)
 
 Misc:
 - [x] When element's are not visible due to being covered by another element, the error message now says what element is covering the element.
