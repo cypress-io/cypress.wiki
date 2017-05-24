@@ -12,6 +12,7 @@ Bugfixes:
 the element is outside of the boundaries of that parent element and validate visibility assertions accordingly. Fixes [#410](../issues/410)
 - [x] [Fix issues with cy.type() appending text](../issues/503)
 - [ ] [Fix issue with cy.type() and email inputs](../issues/504)
+- [ ] [Improve browser detection](../issues/511)
 
 Misc:
 - [x] When element's are not visible due to being covered by another element, the error message now says what element is covering the element.
