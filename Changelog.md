@@ -4,14 +4,15 @@ Features:
 - [x] [`cy.scrollTo` command](../issues/497)
 - [x] [`cy.scrollIntoView` command](../issues/498)
 - [x] [Update cy.click() command to accept more position arguments](../issues/499)
-- [ ] [Add support to cy.type() for inputs of type date, time, month, week](../issues/27)
+- [x] [Add support to cy.type() for inputs of type date, time, month, week](../issues/27)
 
 Bugfixes:
 - [ ] [When editing cypress.json file, dead Chrome page is shown](../issues/492)
 - [x] If any of an element's parent's overflow is ‘hidden’, we now calculate if
 the element is outside of the boundaries of that parent element and validate visibility assertions accordingly. Fixes [#410](../issues/410)
 - [x] [Fix issues with cy.type() appending text](../issues/503)
-- [ ] [Fix issue with cy.type() and email inputs](../issues/504)
+- [x] [Fix issue with cy.type() and email inputs](../issues/504)
+- [x] [Fix issue with cy.clear() and number inputs](../issues/490)
 - [ ] [Improve browser detection](../issues/511)
 
 Misc:
