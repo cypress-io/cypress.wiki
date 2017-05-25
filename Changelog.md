@@ -22,7 +22,8 @@ Misc:
 - [ ] Convert zip -> tar.gz
 - [ ] NPM Module versioning
 - [ ] Remove `npm install -g cypress-cli`
-- [ ] App cache needs per project `state.json`
+- [ ] [Support per-project `state.json`](../issues/512)
+- [ ] [Change Desktop GUI update banner with messaging about package.json versioning](../issues/513)
 - [ ] [Cypress GUI needs to be updated to account for cypress being installed per project as npm module](../issues/500)
 
 ## 0.19.2 (04/16/2017)
