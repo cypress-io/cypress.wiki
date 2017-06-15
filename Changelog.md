@@ -27,6 +27,10 @@ Misc:
 - [ ] [Change Desktop GUI update banner with messaging about package.json versioning](../issues/513)
 - [ ] [Cypress GUI needs to be updated to account for cypress being installed per project as npm module](../issues/500)
 
+## 0.19.3 (06/14/2017)
+Bugfixes:
+- Server's which send `Content-Encoding: br` no longer cause Cypress to fail due to incorrect decoding. Cypress now strips encodings it cannot accept. Fixes [#535](../issues/535).
+
 ## 0.19.2 (04/16/2017)
 Features:
 - You can now run your tests in the [Electron browser](https://on.cypress.io/guides/browser-management#section-electron-browser) that comes built with Cypress. You will see it as an option in the browser dropdown. This is the same browser that Cypress uses when running Cypress headlessly. This is useful for debugging issues that only occur during headless runs. Addresses [#452](../issues/452).
