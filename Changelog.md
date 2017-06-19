@@ -27,6 +27,10 @@ Misc:
 - [ ] [Change Desktop GUI update banner with messaging about package.json versioning](../issues/513)
 - [ ] [Cypress GUI needs to be updated to account for cypress being installed per project as npm module](../issues/500)
 
+## 0.19.4 (06/18/2017)
+Bugfixes:
+- Fixed `cy.type` not firing `input` event for React on versions `15.6.x`. Fixes [#536](../issues/536).
+
 ## 0.19.3 (06/14/2017)
 Bugfixes:
 - Server's which send `Content-Encoding: br` no longer cause Cypress to fail due to incorrect decoding. Cypress now strips encodings it cannot accept. Fixes [#535](../issues/535).
