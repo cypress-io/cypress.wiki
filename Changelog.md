@@ -15,6 +15,7 @@ the element is outside of the boundaries of that parent element and validate vis
 - [x] [Fix issue with cy.clear() and number inputs](../issues/490)
 - [ ] [Improve browser detection](../issues/511)
 - [x] [cy.exec() fails when running Cypress in docker](../issues/517)
+- [x] [Cypress CLI no longer requires git to install](../issues/124)
 
 Misc:
 - [x] When element's are not visible due to being covered by another element, the error message now says what element is covering the element.
