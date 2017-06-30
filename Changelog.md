@@ -5,6 +5,7 @@ Features:
 - [x] [`cy.scrollIntoView` command](../issues/498)
 - [x] [Update cy.click() command to accept more position arguments](../issues/499)
 - [x] [Add support to cy.type() for inputs of type date, time, month, week](../issues/27)
+- [x] [Update `Cypress._` to use lodash instead of Underscore](../issues/548)
 
 Bugfixes:
 - [ ] [When editing cypress.json file, dead Chrome page is shown](../issues/492)
