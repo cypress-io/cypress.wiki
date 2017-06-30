@@ -6,6 +6,7 @@ Features:
 - [x] [Update cy.click() command to accept more position arguments](../issues/499)
 - [x] [Add support to cy.type() for inputs of type date, time, month, week](../issues/27)
 - [x] [Update `Cypress._` to use lodash instead of Underscore](../issues/548)
+- [ ] [Refactor custom command rules, remove undocumented `cy.chain`](../issues/465)
 
 Bugfixes:
 - [ ] [When editing cypress.json file, dead Chrome page is shown](../issues/492)
@@ -28,6 +29,9 @@ Misc:
 - [ ] [Support per-project `state.json`](../issues/512)
 - [ ] [Change Desktop GUI update banner with messaging about package.json versioning](../issues/513)
 - [ ] [Cypress GUI needs to be updated to account for cypress being installed per project as npm module](../issues/500)
+- [ ] [Throw when a value other than `cy` is returned from a test or command function](https://github.com/cypress-io/cypress/issues/463)
+- [ ] [returning a promise in a custom command should throw](https://github.com/cypress-io/cypress/issues/435)
+- [ ] Addressing [Resolve data in custom command](https://github.com/cypress-io/cypress/issues/198)
 
 ## 0.19.4 (06/18/2017)
 Bugfixes:
