@@ -32,3 +32,7 @@ Misc:
 - [ ] [Throw when a value other than `cy` is returned from a test or command function](https://github.com/cypress-io/cypress/issues/463)
 - [ ] [returning a promise in a custom command should throw](https://github.com/cypress-io/cypress/issues/435)
 - [ ] Addressing [Resolve data in custom command](https://github.com/cypress-io/cypress/issues/198)
+
+## Previous Releases
+
+- For previous releases, please see our [Changelog](https://on.cypress.io/changelog)
