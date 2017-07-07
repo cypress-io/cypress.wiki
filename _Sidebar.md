@@ -1,5 +1,5 @@
 #### [Changelog](https://on.cypress.io/changelog)
-#### [Roadmap](../roadmap)
+#### [Roadmap](./roadmap)
 #### [Documentation](https://docs.cypress.io/)
 #### [Blog](https://www.cypress.io/blog)
 #### [FAQ](https://on.cypress.io/faq)
