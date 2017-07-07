@@ -1,0 +1,1 @@
+The Changelog has been moved to our docs [here](https://docs.cypress.io/guides/references/changelog.html)
