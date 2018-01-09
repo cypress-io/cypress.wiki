@@ -22,10 +22,8 @@ Currently this repo is used to house all of the [issues](https://github.com/cypr
 
 ### Where's the code?
 
-When Cypress releases its public beta, we will [open source the code base](https://www.cypress.io/blog/2017/05/04/cypress-is-going-open-source/). This will consist of our `driver`, `desktop-gui`, `runner` and `reporter`, `server` and all backend adapters. It will also contain our `documentation`.
+https://github.com/cypress-io/cypress
 
 ### How do I get Cypress?
 
-Right now you have to be an early adopter to use Cypress. Visit [http://www.cypress.io](http://www.cypress.io) and get on our mailing list.
-
-The public beta is on track for sometime in 2017.
+npm install cypress
